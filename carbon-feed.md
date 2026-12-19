@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-19 23:27:42 UTC
-- **GENERATED_WARSAW:** 2026-12-20 00:27:42 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.002426
+- **GENERATED_UTC:** 2026-12-19 23:57:07 UTC
+- **GENERATED_WARSAW:** 2026-12-20 00:57:07 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.005544
 - **EXT_VERSION:** 3.0.48
 - **EXT_HASH:** 9c9ba8036dfc6d723f7e497a01e22fec28560001cb6998a2ba7300df3124d7f7
-- **LAST_DEPLOYED_PROMPT:** #173
-- **NEXT_FREE_PROMPT:** #174
-- **TOTAL_WORKLOG_ENTRIES:** 227
+- **LAST_DEPLOYED_PROMPT:** #174
+- **NEXT_FREE_PROMPT:** #175
+- **TOTAL_WORKLOG_ENTRIES:** 228
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #174 | 2026-12-20 00:55 | v1.20261220.005544 | commit: `91ad7d2`
+PROMPT #174: Naprawa kontrastu białego tekstu na jasnym tle w modalu wtyczki Chrome (.hq-ext-primary-btn z background: linear-gradient(180deg, #059669 0%, #047857 100%) !important i color: #ffffff !important oraz .hq-ext-secondary-btn #ffffff/#0f172a !important; wykluczenie spod globalnego białego gradientu button:not(.bare):not(.recent-arrow) w src/styles.css + zabezpieczenie .or-free-picker-btn i .free-pick-btn), usunięcie fałszywego żółtego baneru przy installed === server (v3.0.48 === v3.0.48 natychmiast czyści stare flagi sessionStorage, pokazuje zielony baner aktualności i zwija narzędzia ręczne pod Narzędzia diagnostyczne), poprawka komendy Win+R (usunięte ignorowane Start-Process chrome.exe; PowerShell synchronizuje wtyczkę, kopiuje chrome://extensions/?id=dopflpaapgdefijibdlljgiedhpeabpm przez Set-Clipboard i wyświetla zielone potwierdzenie na 2s) oraz nowy lekki moduł ostrych ikon inline SVG src/hq-icons.tsx (bez zewnętrznych paczek npm) wpięty w plakietkę/modal wtyczki, 5 Trybów Bojowych, przyciski widoku (Prosty, Pełny, Widok Telefon, Huby, Reader, Stress-Test, Deep Research), nagłówki 3 kolorowych sekcji (#1 Silniki, #2 Memory HUB, #3 Narzędzia) oraz kompozytor PC i Widok Telefon (Sieć, Auto-Wykresy, Auto-Dopytywacz, Plik/Załącznik, WYŚLIJ). Wersja wtyczki 3.0.48 bez zmian.
 
 ### #173 | 2026-12-20 00:24 | v1.20261220.002426 | commit: `87d3143`
 PROMPT #173: Maszynowy Carbon Feed na /dziennik-prac/ (zakładka 🤖 Carbon Feed — Wersja Maszynowa (.MD) + 1-klikowy Handoff dla nowego okna Carbona bez obrazów, kopiowanie linku RAW GitHub i pobieranie carbon-feed.md) + automatyczny generator scripts/generate-carbon-feed.mjs podpięty pod npm run build z twardym skanem bezpieczeństwa (zero kluczy, haseł, hostów i kodu źródłowego) + automatyczny publiczny mirror tekstowy na GitHubie (hoody1333/hq-carbon-status -> raw.githubusercontent.com). Zachowane w 100% lustrzane skrzydła wideo ASCII palm po obu stronach /dziennik-prac/ oraz pełna responsywność PC i Widoku Telefon.
@@ -99,11 +102,9 @@ PROMPT #148: inteligenty retriever pamięci Huba — koniec ślepego ucinania 22
 ### #147 | 2026-12-18 13:57 | v1.20261218.135728 | commit: `ec69816`
 PROMPT #147: wtyczka 3.0.38 — pytanie z pamięcia Huba zawsze na górze i na końcu promptu, załącznik kontekst-huba.md powyżej 8000 zn., blokada przedwczesnego Team Brain/Odczytywanie, góra Hubów = 1 wybrany Hub + duży przycisk czatu, korekta XField $4.27 i Extreme Pro = XField+OpenRouter, Hydrogen tylko w sekcji 'Tylko ręcznie'.
 
-### #146 | 2026-12-18 13:17 | v1.20261218.131710 | commit: `9f48ab6`
-PROMPT #146: szybki hotfix HTTP 405 przy wysyłce .zip na Google Apps Script (Google Drive 5 TB). W server/api/hubs.php dodano hq_hubs_drive_transmit: KROK 1 POST z FOLLOWLOCATION=false i HEADER=true, KROK 2 czysty GET na Location (bez CURLOPT_POST/POSTFIELDS, bo cURL 8 potrafiło zostawić POST i dawać 405). Jeśli POST od razu zwróci {ok:true}, sukces bez redirectu. hq_hubs_drive_parts dzieli HQ-WSZYSTKIE-HUBY.zip >35 MB hub po hubie; hq_hubs_drive_push przyjmuje do 48 MB i zwraca parts. Test na żywo z serwera produkcyjnego zapisanym URL Apps Script: HUB__HQ_TEST_CONNECTION__2026-12-18_13-16-11.zip -> HTTP 200 {ok:true, bytes:351} po 2.4 s; plik testowy usunięty; config.php 701 B; zero PHP 0 B.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #174 | 2026-12-20 | PROMPT #174: Naprawa kontrastu białego tekstu na jasnym tle w modalu wtyczki Chrome (.hq-ext-primary-btn z background: linear-gradient(180deg, #059669 0...
 - #173 | 2026-12-20 | PROMPT #173: Maszynowy Carbon Feed na /dziennik-prac/ (zakładka 🤖 Carbon Feed — Wersja Maszynowa (.MD) + 1-klikowy Handoff dla nowego okna Carbona bez...
 - #172 | 2026-12-20 | PROMPT #172: Naprawa UX żółtej plakietki wtyczki Chrome (3.0.48, bez zmian w permissions/host_permissions) — weryfikacja HQ_AUTO_RELOAD_ACK + przywrócen...
 - #171 | 2026-12-20 | PROMPT #171: Bezdotykowy auto-reload wtyczki Chrome 3.0.47 (bez zmian w permissions/host_permissions) + synchronizacja na Windows [local-windows-path] W...
