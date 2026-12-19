@@ -1,0 +1,333 @@
+# HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
+
+- **GENERATED_UTC:** 2026-12-19 23:27:42 UTC
+- **GENERATED_WARSAW:** 2026-12-20 00:27:42 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.002426
+- **EXT_VERSION:** 3.0.48
+- **EXT_HASH:** 9c9ba8036dfc6d723f7e497a01e22fec28560001cb6998a2ba7300df3124d7f7
+- **LAST_DEPLOYED_PROMPT:** #173
+- **NEXT_FREE_PROMPT:** #174
+- **TOTAL_WORKLOG_ENTRIES:** 227
+- **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
+
+## CURRENT CORE STACK SUMMARY
+
+1. **UI Design 2026 (3-Section Layout):** Color-coded sections — #1 Engines & Telemetry (pulsing LEDs: green >20%, amber 0.1–20%, red 0%; 4 expanded cards: Antigravity, Grok Bot, Cursor, AI Studio Helium $0 API), #2 Memory HUB (defaults to General chat + Manage Hubs), #3 Google $0 Pack + HQ Verification + merged Auto-Dopytywacz.
+2. **AI Studio Helium ($0 API):** Native `gemini-4-helium` with 3 reasoning tiers (`Low / Med / Hi`) rendered in a single-line nowrap green engine pill on PC; web search toggle strictly disabled on free tier to avoid 429.
+3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
+4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
+5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
+6. **Chrome Extension Auto-Update (v3.0.48):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
+8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
+9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
+10. **Auto-Wykresy & Visualizations:** Interactive charts (Recharts/ECharts/Mermaid/Markmap) rendered automatically from structured assistant responses.
+11. **XField Dual Accounts (CF Worker):** Account #1 and Account #2 with IP isolation via Cloudflare Worker and 1-click switcher + automatic HTTP 402 failover.
+12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
+
+## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #173 | 2026-12-20 00:24 | v1.20261220.002426 | commit: `87d3143`
+PROMPT #173: Maszynowy Carbon Feed na /dziennik-prac/ (zakładka 🤖 Carbon Feed — Wersja Maszynowa (.MD) + 1-klikowy Handoff dla nowego okna Carbona bez obrazów, kopiowanie linku RAW GitHub i pobieranie carbon-feed.md) + automatyczny generator scripts/generate-carbon-feed.mjs podpięty pod npm run build z twardym skanem bezpieczeństwa (zero kluczy, haseł, hostów i kodu źródłowego) + automatyczny publiczny mirror tekstowy na GitHubie (hoody1333/hq-carbon-status -> raw.githubusercontent.com). Zachowane w 100% lustrzane skrzydła wideo ASCII palm po obu stronach /dziennik-prac/ oraz pełna responsywność PC i Widoku Telefon.
+
+### #172 | 2026-12-20 00:17 | v1.20261220.001747 | commit: `d8d546a`
+PROMPT #172: Naprawa UX żółtej plakietki wtyczki Chrome (3.0.48, bez zmian w permissions/host_permissions) — weryfikacja HQ_AUTO_RELOAD_ACK + przywrócenie pełnego menu aktualizacji (chrome://extensions + Win+R). W chrome-extension/ready.js dodany natychmiastowy HQ_AUTO_RELOAD_ACK (z fromVersion) przed przekazaniem HQ_AUTO_RELOAD_EXTENSION do background.js (wsparcie force + HQ_GET_EXT_VERSION). W src/ext-update.tsx wprowadzony twardy zakaz ślepego location.reload() bez ACK (timeout 450 ms, reload po 900 ms z bezpiecznikiem sessionStorage hq_ext_reloaded_for), usunięty mikroskopijny przycisk ? i przywrócony duży, czytelny modal z: (1) zielonym 1-klikowym przyciskiem kopiowania chrome://extensions/?id=dopflpaapgdefijibdlljgiedhpeabpm, (2) 1-linijkową komendą PowerShell Win+R (git fetch/checkout chrome-extension + otwarcie Chrome Extensions bez zamykania chrome.exe), (3) Wymuś sygnał Reload + Odśwież HQ, paczką ZIP v3.0.48 oraz ścieżką folderu [local-windows-path] z przyciskiem kopiowania.
+
+### #171 | 2026-12-20 00:04 | v1.20261220.000433 | commit: `75e68ba`
+PROMPT #171: Bezdotykowy auto-reload wtyczki Chrome 3.0.47 (bez zmian w permissions/host_permissions) + synchronizacja na Windows [local-windows-path] W src/ext-update.tsx dodany jednorazowy guard sessionStorage (hq_ext_reloaded_for) z automatycznym odświeżeniem karty po 1400 ms po HQ_AUTO_RELOAD_EXTENSION oraz natychmiastowy reload (1200 ms) po kliknięciu żółtej plakietki Wtyczka: X → Y! (instrukcja ręczna dostępna pod ikoną ?). W server/api/brain.php dodano natywnie 4 nowe persony Stylu z #164 (🌴 Concierge Podróży & Logistyki, 🔍 Śledczy & Audytor Oferty, 🩺 Konsylium Medyczne & Biohacking, 🇬🇧 Native Copywriter & Tłumacz VIP PL ⇄ EN) i usunięto ich dublowanie po stronie klienta na zapytaniach API w src/chat.tsx (z zachowaniem wstrzykiwania na silnikach Web).
+
+### #170 | 2026-12-19 23:39 | v1.20261219.233936 | commit: `fac32e4`
+PROMPT #170: Pełny wybierak 9 odblokowanych modeli Perplexity Pro ($0.00: Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + przełącznik trybu 🔍 Szukaj | 💻 Computer (z twardą blokadą modeli Max 🔒: Astra, Opus 5.5, Fable 5.2) w UI HQ (pasek nad czatem nowrap + dolny select), w ext-rules.json (2026.12.19.4) i we wtyczce Chrome 3.0.46 (bez zmian w permissions) wraz z zapisem pełnego pod-modelu w metadanych i .md (web/perplexity-pro · ...). 4 poprawki z żywego testu: (1) naprawa fałszywego alarmu SHA-512 Niezgodna po zapisie WebChat (dodany hq_seal_refresh po insercie pytania usera w webchat.php/chat.php + natychmiastowa synchronizacja SealBadge przez hq-seal-updated i hq-history-changed), (2) usunięty zdublowany dolny pasek PRACUJĘ przy zachowaniu LIVE TELEMETRII i STOP, ukryty Auto-Dobór OFF oraz płatne pigułki API pod czatem na silnikach Web, (3) czyszczenie sklejonych cytowań DOM Perplexity (odniesienia:goldenphoenixhotelmanila+2 → [goldenphoenixhotelmanila +2], zachowanie klikalnych linków Markdown), (4) poprawne metadane .md/.docx dla Google AI Studio (Czat HQ · Google AI Studio API ($0.00) zamiast Hydrogen API oraz prawdziwy reasoning/notatka o tokenach zamiast fałszywego Zapisu ekranu silnika Web).
+
+### #169 | 2026-12-19 22:05 | v1.20261219.220535 | commit: `8d9d83c`
+PROMPT #169: Drugie konto XField (Extreme Pro / Uncensored #2) z izolacją IP przez Cloudflare Worker oraz wybierak darmowych modeli OpenRouter (:free $0.00 · 1000/dzień) z podziałem FREE-A / FREE-B / FREE-C i sortowaniem 🏆▼ od najmądrzejszego. Klucz Konta #2 i URL Workera CF zapisane wyłącznie w chronionym config.php na serwerze (po backupie config.php.bak-169, zero kluczy w Git). Backend bootstrap.php + chat.php zwraca osobno xfield_1 i xfield_2, obsługuje parametr xfieldAccount (1|2|auto) z automatycznym przeskokiem przy HTTP 402 na Konto #2 przez Worker CF oraz wspiera /api/models?refresh=1 do żywego odświeżania listy :free. Na kafelku Extreme Pro widoczne XF#1 · XF#2 (z łączną sumą w tooltipie i Statystykach), nad czatem dodany 1-klikowy przełącznik [🔑 Konto #1] | [🧪 Konto #2 (Nowe HQ)], a na OpenRouter dodany 1-klikowy przycisk i zakładka 🆓 Wybierak DARMOWYCH :free z 15 realnymi modelami (FREE-A: 6, FREE-B: 5, FREE-C: 4), badge 🏆 IQ, oknem kontekstu, 1-zdaniową oceną, przyciskiem ⚡ Wybierz i testuj ($0.00) i działającymi wszystkimi 4 trybami sortowania (🏆▼, 🏆▲, $▲, $▼) we wszystkich sekcjach katalogu.
+
+### #168 | 2026-12-19 21:51 | v1.20261219.215118 | commit: `e175407`
+PROMPT #168: Pełna matryca prawdy i kompatybilności wszystkich ustawień HQ (zero mylących zielonych przycisków). Żywy test SSH gemini-4-helium (AI Studio $0 API) wykazał HTTP 200 bez narzędzi i HTTP 429 RESOURCE_EXHAUSTED dla tools:[{google_search:{}}], dlatego 🌐 Sieć jest twardo zablokowana (📴 Brak sieci w darmowym API, opacity 0.45) na AI Studio oraz na OpenRouter :free (plus strażnik w server/api/chat.php blokujący płatny plugin :online na :free). W Sekcji #3 Pakiet Google ($0) (Google AI Pro, Deep Research, NotebookLM, Canvas) jest wyszarzony na innych silnikach (tylko Gemini Web), wzajemnie się wyklucza (max 1 tryb) i 1-klikiem przełącza na Gemini Pro Web. W dolnym pasku Pełny: select modelu zawsze synchronizuje się z aktywnym silnikiem (koniec kłamstwa Gemini 4 Carbon na AI Studio Helium), płatny Failover zmigrowany do OFF i twardo zablokowany na silnikach $0.00, Stress-Test zablokowany na silnikach Web (działa tylko na API), a Reader działa wszędzie ($0.00). Nad polem wpisywania dodany żółty 1-klikowy pasek ratunkowy dla zapytań o ceny/hotele/oferty na silniku Offline ([Genspark] [Gemini Web] [Perplexity]) oraz 1-klikowe [🌴 Podłącz Hub: Wakacje na Filipinach] bez utraty wpisanego tekstu.
+
+### #167 | 2026-12-19 20:26 | v1.20261219.202614 | commit: `ab7953e`
+PROMPT #167: Spłaszczenie zielonego paska silnika nad czatem (AI Studio / Darmowy silnik Web / OpenRouter / Extreme Pro) do jednej smukłej linii nowrap na PC (≥768px): inline-flex, width fit-content, min-height 34px, padding 4px 12px, radius 999px — kolejność ⚡ AI Studio ($0 API): → select modelu → Low/Med/Hi → 📌 bez łamania i bez pustego zielonego ogona; przyczyna 3 pięter: kolumna siatki .float-dock minmax(0,1.15fr) + flex-wrap: wrap/max-width: 100% w .aistudio-banner-row; obok w tej samej linii licznik tokenów, 📊 Szczegóły i 🎭 Styl. Widok Telefon (#165) bez zmian.
+
+### #166 | 2026-12-19 19:52 | v1.20261219.195236 | commit: `24de459`
+PROMPT #166: Ścisła funkcja getModelThinkingTiers(provider, modelId) dla biegów Low/Med/Hi/Max (zwraca [] dla modeli bez konfigurowalnego reasoningu — m.in. flash-lite i zwykłych modeli czatowych; 3 natywne biegi Low/Med/High dla Gemini 4 Helium / Gemini Helium w AI Studio bez zmyślonego Max; 3 lub 4 biegi dla realnych modeli reasoningowych OR/Extreme Pro); naprawa kolizji na zielonym pasku Google AI Studio (krótka etykieta ⚡ AI Studio ($0 API · bez wtyczki):, kontener inline-flex z wrapem i gap 8px, czytelny select ze strzałką ▾ bez nachodzenia biegów) oraz ukrycie zbędnego ⚖️ Auto-Dobór na Google AI Studio przy 100% zachowaniu izolacji Widoku Telefon (#165).
+
+### #165 | 2026-12-19 19:45 | v1.20261219.194531 | commit: `1281898`
+PROMPT #165: 100% izolacja Widoku Telefon od desktopowego UnifiedTopBars (#1/#2/#3 nie renderują się w trybie mobilnym i są zablokowane w CSS), usunięty lewitujący przycisk ⚖️ Auto-Dobór OFF oraz podwójny przycisk WYŚLIJ (dokładnie 1 przycisk 🚀 WYŚLIJ w mobilnym kompozytorze), kompaktowy selektor 🧠 Hub w nagłówku mobilnym + wyśrodkowany podgląd smartfona 430px na szerokim PC z przełącznikiem Pełnej szerokości oraz naprawa niewidocznego napisu 📦 Zarządzaj Hubami (#78350f na #fef3c7 z ramką #d97706).
+
+### #164 | 2026-12-19 18:15 | v1.20261219.181403 | commit: `f249ce3`
+PROMPT #164: Pełna nieucięta nazwa modelu w dolnym selektorze (min-width 320px, bez ellipsis); ✨ Ulepsz prompt (3x) obok 🚀 WYŚLIJ z odstępem 10px bez nachodzenia, kontrastowy (pusty: #eef2ff/#6366f1, gotowy: gradient #4f46e5→#7c3aed); customowy dropdown 🎭 Styl z 9 personami (4 nowe: Concierge Podróży, Śledczy Audytor, Konsylium Medyczne, Native Copywriter) z chmurkami i panelem podglądu, system-prompty wstrzykiwane w Web i API.
+
+### #163 | 2026-12-19 17:58 | v1.20261219.175751 | commit: `16b02b9`
+PROMPT #163: Prawdziwy przełącznik ✨ Prosty | 🎛️ Pełny na każdym silniku — Prosty to jedna zwarta linia pod textarea (📎 Plik, @ Kontekst, 🎤 Głos | ✨ Ulepsz prompt, przełącznik, 🚀 WYŚLIJ) bez pustej dziury; Pełny rozwija pełny arsenał (select modelu API, Reader, Sieć, Stress-Test, Failover OFF z blokadą płatnego przeskoku, Auto-Dobór, biegi Low/Med/Hi/Max, katalog modeli z zakładką 🆓 :free) także na silnikach Web, a klik modelu przełącza czat na API; przejście na silnik API otwiera Pełny; usunięty duplikat 🧠 Memory HUB nad textarea.
+
+### #162 | 2026-12-19 16:10 | v1.20261219.161036 | commit: `3a92a87`
+PROMPT #162: Czysty podział UI Góra vs Dół (usunięte zdublowane dolne przyciski Rada Mędrców, Wyślij na mail, Zapisz na dysk/.md+.docx oraz Batch -50%; pasek parametrów API i katalog OpenRoutera ukrywane na silnikach Web i widoczne tylko w trybie API); uporządkowana Sekcja #2 Memory HUB (jeden select bez pigułek na wierzchu + przycisk 📦 Zarządzaj Hubami obok selecta, po prawej czysta para Auto-Mail + Auto-Zapis); działający renderer SVG/CSS 📊 Auto-Wykresy (bar/line/pie/comparison + przełącznik 📊 Wykres / 📋 Dane, obsługa bloków ```chart i tabel liczbowych także dla silników Web $0) oraz przycisk 👁️ Demo z podglądem na żywo.
+
+### #161 | 2026-12-19 15:53 | v1.20261219.155321 | commit: `c7098d0`
+PROMPT #161: Google AI Studio ($0 API) przełączone na prawdziwy najmądrzejszy darmowy model gemini-4-helium z uczciwym selectem 5 zweryfikowanych modeli $0 (gemini-4-helium, gemini-helium, gemini-3.5-flash-lite, gemini-flash-lite-latest, gemini-3.1-flash-lite) i realnym przekazaniem thinkingConfig (Low/Med/Hi/Max -> thinkingLevel/thinkingBudget); Gemini Pro Web ($0) z wyborem Neon / Hel / Automatyczny oraz 3 biegami Podstawowy / Średni / Rozszerzony w WebBanner + ext-rules.json (2026.12.19.3); OpenRouter z pomarańczowym ostrzeżeniem dla płatnych modeli (💳 PŁATNY Z SALDA OPENROUTER + skrót do darmowego Genspark Chat), pierwszą zieloną zakładką 🆓 DARMOWE :free ($0.00 · 1000 req/dzień po wpłacie $10), domyślnym Failover OFF (allowPaidFailover: false), usuniętym duplikatem selecta Temat pamięci i pełnym sortowaniem.
+
+### #160 | 2026-12-19 14:38 | v1.20261219.143844 | commit: `4ba5f60`
+PROMPT #160: Żelazna 3-stopniowa logika diod LED limitów (🟢 zielona pulsująca hq-led-pulse >20% zostało, 🟠 bursztynowa #f59e0b pulsująca hq-led-pulse-amber 0–20% — niski zapas, ale działa, tekst #d97706 w Zegarze Limitów; 🔴 czerwona #ef4444 bez pulsu wyłącznie przy 0% bez puli zapasowej), ujednolicone pola Cursor Pro+ „Cursor Models — % zużyte (used)” i „Other Models — % zużyte (used)” z podglądem (zostało XX%), szybkimi przyciskami 0/25/50/81/90/100% used, odczytem Ctrl+V „XX% used” z widoku Cursor Models i zgodnością wstecz zapisanych danych; kafelek Cursor: Zostało: XX% (zużyte XX%) · Inne: XX%; poprawna polska odmiana licznika AI Studio · Helium (1 wywołanie / 2–4 wywołania / 5+ wywołań dziś).
+
+### #159 | 2026-12-19 14:19 | v1.20261219.141954 | commit: `7fc82e5`
+PROMPT #159: Nowoczesny design 2026 z wyraźnymi sekcjami #1 (Silniki & Telemetria, symetryczna pigułka Perplexity Pro: Free · Computer: $0.00, pulsujące diody LED hq-led-pulse), #2 (Memory HUB z ciepłym tłem, domyślnie zawsze ⚪ Bez Huba / Ogólny czat na starcie i wyłącznym przyciskiem 📎 Pliki), #3 (3 kolorowe pod-grupy: Pakiet Google $0 z Gemini Canvas, Weryfikacja & Analiza HQ z Trybem Analitycznym HQ bez starego przycisku Zakładka Chrome, oraz scalona kapsuła Auto-Dopytywacza). Ożywione i zweryfikowane darmowe API: OpenRouter :free (nvidia/nemotron-3-ultra-550b-a55b:free + automatyczny fallback openrouter/free) oraz Google AI Studio · Helium ($0 API · gemini-3.5-flash-lite z zieloną pulsującą LED, aktywacją jednym kliknięciem i licznikiem wywołań dziś).
+
+### #158 | 2026-12-19 08:20 | v1.20261219.082014 | commit: `6ac1338`
+PROMPT #158: 100% stały, nieruchomy układ góry niezależnie od silnika (jedna wspólna belka Memory HUB z prawdziwym rozmiarem 00_MASTER_BIBLIA w tys. zn. + Auto-Mail/Auto-Zapis/Huby + wspólny pasek TaskBar dla Genspark, Gemini, Perplexity, OpenRouter i Extreme Pro; usunięty stary skaczący pasek ArchiveBar i zdublowane dolne Memory HUB oraz zielone kafelki Web), 4 osobne na stałe rozwinięte kafelki limitów obok Perplexity Pro (Antigravity, Grok Bot z naprawą floating-point toFixed(1), Cursor, Helium / Free API) zamiast ukrytego dymku w Gemini Pro, aktualizacja modeli Gensparka w UI i ext-rules.json (rulesVersion 2026.12.19.2: Gemini 4 Carbon 0.5x, Argon 0.5x, Neon 0.375x, Gemini Helium 0.188x, Hydrogen 0.188x, 3.8 Flash 0.094x, DeepSeek V4.1 0.037x, Kimi K3 0.375x) oraz brak ucinania tekstu w przyciskach narzędziowych i wyraźnie powiększone przełączniki (13.5px, min-height 36px, select modelu min-width 240px).
+
+### #157 | 2026-12-19 08:01 | v1.20261219.080136 | commit: `cd8c741`
+PROMPT #157: Auto-update wtyczki Chrome Zero-Kliku (v3.0.45, bez zmian permissions/host_permissions) — Warstwa 1: zdalne reguły selektorów, modeli i timeoutów public/ext-rules.json (rulesVersion 2026.12.19.1) pobierane co 15 min i na starcie SW do hqExtRemoteRules z fallbackiem offline; Warstwa 2: automatyczny chrome.runtime.reload() (HQ_AUTO_RELOAD_EXTENSION) z blokadą podczas streamingu (!isStreaming), zabezpieczeniem anty-pętlowym lastAutoReloadTargetVersion, dyskretnym zielonym toastem i auto-reconnectem po 1.5 s; oraz inteligentny tryb bez wtyczki (Firefox/Safari/Mobile) z auto-przełączeniem po 2.5 s na darmowy OpenRouter :free ($0.00, z-ai/glm-5.3:free) + pełny Memory HUB i paskiem statusu.
+
+### #156 | 2026-12-19 07:53 | v1.20261219.075348 | commit: `ac0067b`
+PROMPT #156: 100% symetria kafelków silników (identyczna wysokość/padding, pełna szerokość górnych przycisków width: 100%, 50/50 dla Genspark Chat i Super Agent, kropki limitów wkomponowane w dolny pasek Gemini Pro zamiast osieroconej pigułki, ujednolicone przyciski ↻ Limity po prawej), wszystkie 5 Trybów Bojowych od razu na wierzchu w górnym pasku bez przycisku-pośrednika Tryby Bojowe i bez duplikatu pod-paska na PC, Auto-Zapis (.md + .docx) bezpośrednio obok Auto-Mail bez napisu Archiwum oraz naprawa okna Statystyk rozmowy (z-index: 1200 nad .lines-bar eliminujący biały prostokąt zasłaniający górne kafelki + pełna kwota OpenRouter z fallbackiem /api/credits bez ucinania).
+
+### #155 | 2026-12-19 04:54 | v1.20261219.045439 | commit: `3adfb1f`
+PROMPT #155: Anty-pułapka widoku Telefon — w HQ Pocket stały złoty przycisk 💻 Wróć do widoku PC obok logo HQ i ☰ oraz jako pierwsza pozycja w menu ☰, przełącznik 📱 Telefon ⇄ 💻 PC w prawym rogu paska; jeden klik czyści flagi telefonu (localStorage hq_pocket_view=pc). Start z ?desktop=1 / ?pc=1 resetuje do PC, a podwójne // w ścieżce URL są normalizowane przez history.replaceState.
+
+### #154 | 2026-12-19 04:51 | v1.20261219.045111 | commit: `02d7335`
+PROMPT #154: Funkcjonalna reorganizacja kokpitu HQ — usunięte 3 zdublowane skróty z górnego paska (Szybki Czat, Ergo 1.1T, Kimi K3.1), dwupiętrowe kafelki silników z limitami/saldami w pionie pod przyciskami (Genspark Chat Carbon + Genspark Super Agent, Gemini Pro, Perplexity Pro, OpenRouter, Extreme Pro z naprawą podwójnego XField), twarda blokada Super Agent Ultra we wtyczce 3.0.44 (zero zmian permissions), powiększony czytelny Memory HUB z pigułkami i licznikiem wiedzy, usunięte duplikaty Zassij/Wstrzyknij z paska taksometru, powiększone przyciski robocze oraz rozbudowany dashboard Statystyki rozmowy z wykresami SVG, nasyceniem kontekstu/Huba, oszczędnościami $/PLN i limitami na żywo.
+
+### #153 | 2026-12-19 04:02 | v1.20261219.040110 | commit: `1bb1d25`
+PROMPT #153: Dynamiczny Model Discovery we wtyczce 3.0.43 (Gemini Hel/Helium/Neon PL/EN + Poziom myślenia Rozszerzony, twarda blokada kłódki Carbon, cache TTL 6h Gemini / 24h Genspark, przycisk ↻ Zwiad modeli w UI HQ), sync lustrzanego wideo ASCII /dziennik-prac/ po #152, pełna 00_MASTER_BIBLIA (39 942 zn.) w Hubie Budowa HQ oraz backup ZIP wszystkich Hubów na Google Drive 5 TB (HUB__HQ-WSZYSTKIE-HUBY__2026-12-19_04-00-18.zip, 2 008 634 B).
+
+### #152 | 2026-12-19 00:05 | v1.20261219.000526 | commit: `4fe8b1a`
+PROMPT #152: lustrzane wideo ASCII palm i rowerzysty (public/hero-h-opt.mp4 + ascii-diffusion-bg.js) po obu bokach tabeli /dziennik-prac/ z lewym filmem odbitym w poziomie na zewnątrz oraz usunięcie pustego popupu-ducha [×] w ext-update.tsx i wallets.tsx.
+
+### #148 | 2026-12-18 14:39 | v1.20261218.143938 | commit: `fa1c4cd`
+PROMPT #148: inteligenty retriever pamięci Huba — koniec ślepego ucinania 22k; dobór sekcji z 00_MASTER_BIBLIA i całego Huba po rdzeniach słów pytania (stemmer 4-6 znaków, stop-words PL, Biblia 2x, bonus za różne słowa i nagłówki, pasy wiedzy/rozmów, ogon max 4000). Wtyczka 3.0.39: próg uploadu załącznika podniesiony do 50000 znaków (kontekst do ~38k wklejany bezpośrednio przez insertText/paste), martwy start SEND_STUCK 18s zamiast 65s, prompt web 50k. Frontend: biała lista silnika obok „Sieć ON” steruje tym samym modelem co dolny pasek; wybór Web wyłącza Auto-Dobór i odpina sprzeczną pinezkę; usunięty przycisk „⚡ Hydrogen .00” spod odpowiedzi. Kompaktowy kokpit: 1-linijkowy pasek pamięci Huba (4px 10px), zielony silnik 28px bez pod-wiersza, LIVE TELEMETRIA tylko podczas PRACUJĘ max 70px, textarea min-height 68px z auto-grow. Test retrievera PHP na serwerze (Hub „Wakacje na Filipinach”, pytanie „Przypomnij mi hotele w Manili i który miałem upatrzony”): PASS — kontekst 33987/38000 zn. zawiera sekcje o hotelach w Manili (TOP 6 odpowiedników Wyndham Jakarta, The Alpha Suites, Okada, Dusit Thani, Edsa Shangri-La, New World Makati, I'M Hotel, Discovery Primea) + ogon najnowszych ustaleń.
+
+### #147 | 2026-12-18 13:57 | v1.20261218.135728 | commit: `ec69816`
+PROMPT #147: wtyczka 3.0.38 — pytanie z pamięcia Huba zawsze na górze i na końcu promptu, załącznik kontekst-huba.md powyżej 8000 zn., blokada przedwczesnego Team Brain/Odczytywanie, góra Hubów = 1 wybrany Hub + duży przycisk czatu, korekta XField $4.27 i Extreme Pro = XField+OpenRouter, Hydrogen tylko w sekcji 'Tylko ręcznie'.
+
+### #146 | 2026-12-18 13:17 | v1.20261218.131710 | commit: `9f48ab6`
+PROMPT #146: szybki hotfix HTTP 405 przy wysyłce .zip na Google Apps Script (Google Drive 5 TB). W server/api/hubs.php dodano hq_hubs_drive_transmit: KROK 1 POST z FOLLOWLOCATION=false i HEADER=true, KROK 2 czysty GET na Location (bez CURLOPT_POST/POSTFIELDS, bo cURL 8 potrafiło zostawić POST i dawać 405). Jeśli POST od razu zwróci {ok:true}, sukces bez redirectu. hq_hubs_drive_parts dzieli HQ-WSZYSTKIE-HUBY.zip >35 MB hub po hubie; hq_hubs_drive_push przyjmuje do 48 MB i zwraca parts. Test na żywo z serwera produkcyjnego zapisanym URL Apps Script: HUB__HQ_TEST_CONNECTION__2026-12-18_13-16-11.zip -> HTTP 200 {ok:true, bytes:351} po 2.4 s; plik testowy usunięty; config.php 701 B; zero PHP 0 B.
+
+## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
+
+- #173 | 2026-12-20 | PROMPT #173: Maszynowy Carbon Feed na /dziennik-prac/ (zakładka 🤖 Carbon Feed — Wersja Maszynowa (.MD) + 1-klikowy Handoff dla nowego okna Carbona bez...
+- #172 | 2026-12-20 | PROMPT #172: Naprawa UX żółtej plakietki wtyczki Chrome (3.0.48, bez zmian w permissions/host_permissions) — weryfikacja HQ_AUTO_RELOAD_ACK + przywrócen...
+- #171 | 2026-12-20 | PROMPT #171: Bezdotykowy auto-reload wtyczki Chrome 3.0.47 (bez zmian w permissions/host_permissions) + synchronizacja na Windows [local-windows-path] W...
+- #170 | 2026-12-19 | PROMPT #170: Pełny wybierak 9 odblokowanych modeli Perplexity Pro ($0.00: Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Hel...
+- #169 | 2026-12-19 | PROMPT #169: Drugie konto XField (Extreme Pro / Uncensored #2) z izolacją IP przez Cloudflare Worker oraz wybierak darmowych modeli OpenRouter (:free $0...
+- #168 | 2026-12-19 | PROMPT #168: Pełna matryca prawdy i kompatybilności wszystkich ustawień HQ (zero mylących zielonych przycisków).
+- #167 | 2026-12-19 | PROMPT #167: Spłaszczenie zielonego paska silnika nad czatem (AI Studio / Darmowy silnik Web / OpenRouter / Extreme Pro) do jednej smukłej linii nowrap...
+- #166 | 2026-12-19 | PROMPT #166: Ścisła funkcja getModelThinkingTiers(provider, modelId) dla biegów Low/Med/Hi/Max (zwraca [] dla modeli bez konfigurowalnego reasoningu — m...
+- #165 | 2026-12-19 | PROMPT #165: 100% izolacja Widoku Telefon od desktopowego UnifiedTopBars (#1/#2/#3 nie renderują się w trybie mobilnym i są zablokowane w CSS), usunięty...
+- #164 | 2026-12-19 | PROMPT #164: Pełna nieucięta nazwa modelu w dolnym selektorze (min-width 320px, bez ellipsis); ✨ Ulepsz prompt (3x) obok 🚀 WYŚLIJ z odstępem 10px bez n...
+- #163 | 2026-12-19 | PROMPT #163: Prawdziwy przełącznik ✨ Prosty | 🎛️ Pełny na każdym silniku — Prosty to jedna zwarta linia pod textarea (📎 Plik, @ Kontekst, 🎤 Głos | ✨...
+- #162 | 2026-12-19 | PROMPT #162: Czysty podział UI Góra vs Dół (usunięte zdublowane dolne przyciski Rada Mędrców, Wyślij na mail, Zapisz na dysk/.md+.docx oraz Batch -50%;...
+- #161 | 2026-12-19 | PROMPT #161: Google AI Studio ($0 API) przełączone na prawdziwy najmądrzejszy darmowy model gemini-4-helium z uczciwym selectem 5 zweryfikowanych modeli...
+- #160 | 2026-12-19 | PROMPT #160: Żelazna 3-stopniowa logika diod LED limitów (🟢 zielona pulsująca hq-led-pulse >20% zostało, 🟠 bursztynowa #f59e0b pulsująca hq-led-pulse-...
+- #159 | 2026-12-19 | PROMPT #159: Nowoczesny design 2026 z wyraźnymi sekcjami #1 (Silniki & Telemetria, symetryczna pigułka Perplexity Pro: Free · Computer: $0.00, pulsujące...
+- #158 | 2026-12-19 | PROMPT #158: 100% stały, nieruchomy układ góry niezależnie od silnika (jedna wspólna belka Memory HUB z prawdziwym rozmiarem 00_MASTER_BIBLIA w tys.
+- #157 | 2026-12-19 | PROMPT #157: Auto-update wtyczki Chrome Zero-Kliku (v3.0.45, bez zmian permissions/host_permissions) — Warstwa 1: zdalne reguły selektorów, modeli i tim...
+- #156 | 2026-12-19 | PROMPT #156: 100% symetria kafelków silników (identyczna wysokość/padding, pełna szerokość górnych przycisków width: 100%, 50/50 dla Genspark Chat i Sup...
+- #155 | 2026-12-19 | PROMPT #155: Anty-pułapka widoku Telefon — w HQ Pocket stały złoty przycisk 💻 Wróć do widoku PC obok logo HQ i ☰ oraz jako pierwsza pozycja w menu ☰, p...
+- #154 | 2026-12-19 | PROMPT #154: Funkcjonalna reorganizacja kokpitu HQ — usunięte 3 zdublowane skróty z górnego paska (Szybki Czat, Ergo 1.1T, Kimi K3.1), dwupiętrowe kafel...
+- #153 | 2026-12-19 | PROMPT #153: Dynamiczny Model Discovery we wtyczce 3.0.43 (Gemini Hel/Helium/Neon PL/EN + Poziom myślenia Rozszerzony, twarda blokada kłódki Carbon, cac...
+- #152 | 2026-12-19 | PROMPT #152: lustrzane wideo ASCII palm i rowerzysty (public/hero-h-opt.mp4 + ascii-diffusion-bg.js) po obu bokach tabeli /dziennik-prac/ z lewym filmem...
+- #148 | 2026-12-18 | PROMPT #148: inteligenty retriever pamięci Huba — koniec ślepego ucinania 22k; dobór sekcji z 00_MASTER_BIBLIA i całego Huba po rdzeniach słów pytania (...
+- #147 | 2026-12-18 | PROMPT #147: wtyczka 3.0.38 — pytanie z pamięcia Huba zawsze na górze i na końcu promptu, załącznik kontekst-huba.md powyżej 8000 zn., blokada przedwcze...
+- #146 | 2026-12-18 | PROMPT #146: szybki hotfix HTTP 405 przy wysyłce .zip na Google Apps Script (Google Drive 5 TB).
+- #143 | 2026-12-18 | PROMPT #143 (dokręcenie): publiczny health-check GET /v1/models bramek XField i OpenRouter bez Bearer (HTTP 200), POST chat/completions nadal wymaga klu...
+- #143 | 2026-12-18 | PROMPT #143: szybki snajper — koniec samowolnego Autopilota w Sekcji A (wklejanie bez wyrywania myszki), 1-klik czat z pamięcią Huba, GitHub bez ponowne...
+- #142 | 2026-12-18 | PROMPT #142: szybki snajper — prywatne repozytoria GitHub w Hubach: PAT read-only w [redacted-data-dir], lista repo i import 1-klikiem, głęboki zrzut re...
+- #142 | 2026-12-18 | PROMPT #142: szybki snajper — prywatne repozytoria GitHub w Hubach: PAT read-only w [redacted-data-dir], lista repo i import 1-klikiem, głęboki zrzut re...
+- #141 | 2026-12-18 | PROMPT #141: wtyczka 3.0.36 — jiggle-scroll 5x, strukturalny Markdown, assets i Auto-OCR, GitHub w Sekcji A; autopilot 10 s, selektor silnika i bramka O...
+- #140 | 2026-12-17 | PROMPT #140: szybka delta Master-Biblii, bramka Cursor-XField, backup Google Drive 5 TB, ikona HQ 3.0.35.
+- B196 | 2026-12-17 | Wtyczka 3.0.34: karta robocza w tle, darmowy failover .00, telemetria tokenow i kompozytor.
+- #138 | 2026-12-17 | PROMPT #138: pelny prompt do Biblii, autopilot Sekcji A i kolory 3D przyciskow Huba.
+- #137 | 2026-12-17 | PROMPT #137: Hydrogen wylaczony z automatow Huba, jeden lej linkow, sekcje A-E, karta robocza po kliknieciu, menu 3D.
+- #136 | 2026-12-17 | PROMPT #136: Pulsujący baner PROSZĘ CZEKAĆ na dograniu, Auto-Imporcie, w Biblii i w Czacie.
+- #135 | 2026-12-17 | PROMPT #135: Przełącznik 🛡️ Bez-Google zastąpił pozytywny G Google AI Pro [ON/OFF].
+- #134 | 2026-12-17 | PROMPT #134: Ctrl+F5 na hq.lukjohn.com nie otwiera kart Genspark ani Gemini.
+- #133 | 2026-12-17 | PROMPT #133: Nowa kompilacja nie przeładowuje karty sama.
+- #132 | 2026-12-17 | PROMPT #132: W motywie jasnym pigułka Bez-Google OFF ma ciemny tekst i czytelną plakietkę OFF, a w ciemnym ciemne tło z jasnym tekstem.
+- #131 | 2026-12-17 | PROMPT #131: Ctrl+F5 i F5 na hq.lukjohn.com nie wysyłają żadnego żądania, które otwiera kartę.
+- #130 | 2026-12-17 | PROMPT #130: Kapsuła wtyczki Chrome nad złotą stopką, dokładny znacznik synchronizacji Huba i dogranie nowych danych do Master-Biblii za 0 dolarów, koni...
+- #129 | 2026-12-17 | PROMPT #129: Gemini 4 Argon znika z paskow i cicho przechodzi na Gemini 4 Carbon.
+- #128 | 2026-12-17 | PROMPT #128: Na każdym ekranie, obok Deep Research, jest przycisk G Gemini Deep Research z logo 3D.
+- #127 | 2026-12-17 | PROMPT #127: NotebookLM Pro jest silnikiem #0 Master-Biblii.
+- #126 | 2026-12-17 | PROMPT #126: Finanse i Tokeny bez poziomego przewijania.
+- #125 | 2026-12-17 | PROMPT #125: Kokpit Master-Biblii ma równy CSS Grid — strzałki góra/dół stoją w jednej kolumnie 76 px.
+- #124 | 2026-12-17 | PROMPT #124: Pancerna księga audytu w Finansach i Tokenach.
+- #123 | 2026-12-17 | PROMPT #123: Żelazna blokada 0.00 USD przy wyłączonym Płatnym Zapasie — budowanie Master-Biblii nie woła OpenRoutera ani XFielda, nawet gdy główny czat...
+- #122 | 2026-12-17 | PROMPT #122: Karta Zbuduj / Zaktualizuj Master-Biblie Huba w Hubach Tematycznych.
+- #121 | 2026-12-16 | PROMPT #121: Pancerny auto-scroll Jo-Jo pod sufitem we wtyczce Chrome 3.0.23 (w manifeście wyłącznie version, zero zmian permissions/host_permissions, z...
+- #120 | 2026-12-16 | PROMPT #120: Masowy auto-import wielu linków Genspark i Gemini w Hubie (wtyczka Chrome 3.0.22 — w manifeście wyłącznie version, bez zmian permissions/ho...
+- #119 | 2026-12-16 | PROMPT #119: Dwukierunkowa synchronizacja wyboru Huba między górnym paskiem Archiwum a widokiem 🗂️ Huby Tematyczne (zmiana górnego selectu na dowolny H...
+- #118 | 2026-12-16 | PROMPT #118: Bliźniaczy przełącznik 💾 Zapisz na dysk ON/OFF (zsynchronizowany 1:1 z górnym 💾 Auto-Zapis) bezpośrednio obok „📧 Wyślij na mail ON/OFF”...
+- #117 | 2026-12-16 | PROMPT #117: Globalny pasek archiwizacji nad oknem pracy (Czat HQ: Genspark Web / Hydrogen / Extreme Pro / OpenRouter, Rada Mędrców, 4 Tryby Bojowe, Bat...
+- #116 | 2026-12-16 | PROMPT #116: HQ Pocket włącza się na każdym telefonie — także Android/iPhone w trybie „wersja na komputer” (~980 px, czytelne skalowanie) i przy zainsta...
+- #113 | 2026-12-16 | PROMPT #113: obowiązkowe okno „🔒 Potwierdź wysłanie zlecenia Batch -50%” przed KAŻDĄ wysyłką do kolejki Batch — wspólna bramka w submitBatchJob (jedyna...
+- #112 | 2026-12-16 | PROMPT #112: w ⏳ Kolejce Batch -50% (Tryb A — Pojedynczy Gigant i Tryb B — Rada Mędrców Batch) nad wyborem modelu są te same 4 przyciski sortowania co w...
+- #111 | 2026-12-16 | PROMPT #111: w ⏳ Kolejce Batch -50% lista modeli jest pogrupowana — na górze „⏳ Batch -50% (natywny)”, niżej ewentualnie „❔ Batch: nie sprawdzono” i „⛔...
+- #110 | 2026-12-16 | PROMPT #110: ⚡ Extreme Pro (lewe menu i czerwona pigułka na górnym pasku), 🌐 Wszystkie modele (lewe menu), 🌌 Katalog i złota pigułka OpenRouter nie ot...
+- #109 | 2026-12-16 | PROMPT #109: jeden wspólny kokpit w szablonie Rady Mędrców dla 5 trybów (🏛 Rada Mędrców, ⚖️ Sala Sądowa, 🥊 Turniej Ewolucyjny, 🕶️ Ślepa Arena ELO, 🌪...
+- #108 | 2026-12-16 | PROMPT #108: żelazny standard czytelności przełączników — 7 przełączników kompozytora (Auto-Wykresy, Deep Research, Fact-Check, Auto-Dopytywacz, Sieć, S...
+- B166 | 2026-12-16 | Audyt #104–#107: wszystkie funkcje sprawdzone w dev.
+- #107 | 2026-12-16 | PROMPT #107: 🧰 Arsenał 3.
+- #106 | 2026-12-16 | PROMPT #106: 🎨 Arsenał 2 — Wizualne Studio.
+- #105 | 2026-12-16 | PROMPT #105: ⚔️ Tryby Bojowe — 4 wielorundowe tryby specjalne: ⚖️ Sala Sądowa (Obrońca vs Prokurator + Sędzia, złota karta wyroku), 🥊 Turniej Ewolucyjn...
+- #104 | 2026-12-16 | PROMPT #104: logo HQ w nagłówku mobilnym HQ Pocket (klik = 🏠 Czysty Start), auto-aktualizacja PWA (sw.js v8, SKIP_WAITING, poller /version.json, złoto-...
+- #103 | 2026-12-16 | PROMPT #103: zablokowane biegi Low/Med/Hi/Max przy silnikach Web, wyjaśnienie ⚡ Hydrogen
+- #103 | 2026-12-16 | PROMPT #103: w pojedynczym Czacie HQ biegi Low / Med / Hi / Max są zablokowane (disabled, opacity 0.38, cursor not-allowed, bez pomarańczowego podświetl...
+- #102 | 2026-12-16 | PROMPT #102: automatyczny zapis zużycia Grok Bota (POST /api/coding-limits/ingest) i świeżość danych w ⏱ Limity
+- #102 | 2026-12-16 | PROMPT #102: automatyczna synchronizacja tygodniowego zużycia Grok Bota w ⏱ Limity.
+- #101 | 2026-12-15 | PROMPT #101: przywrócone logo użytkownika w nagłówku, naprawiony select silnika Auto-Dopytywacza, żywa lista modeli Genspark AI Chat, wtyczka 3.0.20
+- #101 | 2026-12-15 | PROMPT #101: przywrócone oryginalne logo użytkownika w lewym górnym rogu (obraz /api/brand/logo → custom-logo, zapasowo /brand/hq-logo.webp „HQ by LukJo...
+- #100 | 2026-12-15 | PROMPT #100: logo HQ = Czysty Start (pusta nowa rozmowa), HQ Pocket: saldo Extreme Pro w szufladzie, Argon i Grok 4.7 w kafelkach
+- #100 | 2026-12-15 | PROMPT #100: logo „HQ by LukJohn.com” w lewym górnym rogu (PC i HQ Pocket) jest przyciskiem „Czysty Start” (cursor: pointer, role=button, obsługa Enter/...
+- #099 | 2026-12-15 | PROMPT #99: nowe złote ikony HQ i favicon, tryb HQ Pocket na telefonie, Grok Bot 38% w Limitach
+- #098 | 2026-12-15 | PROMPT #98: przyklejony pasek akcji ankiety Dopytywacza z przyciskiem Zapytaj ponownie, przycisk Wyślij z ankietą w nagłówku, jednorzędowe karty modeli
+- #097 | 2026-12-15 | PROMPT #97: usunięte karty Centrum Dowodzenia HQ; 7 pigułek szybkich trybów w górnym pasie nagłówka
+- #096 | 2026-12-15 | PROMPT #96: start zawsze w Czat HQ, domyślny darmowy Genspark Carbon z pinezką 📌, 4 karty trybów, przebudowa paska kompozytora
+- #095 | 2026-12-15 | PROMPT #95 korekta: brak duplikatu po Esc/STOP
+- #095 | 2026-12-15 | PROMPT #95: duplikat po STOP, auto-scroll ankiety, Google AI Studio
+- #094 | 2026-12-15 | PROMPT #94 korekta: drugi deploy zatwierdzony przez użytkownika — poprawny version.json, zachowanie zatrzymanej odpowiedzi, stawki XField na paragonie
+- #094 | 2026-12-15 | PROMPT #94: STOP (Esc) i bezpiecznik portfela, auto-scroll po ankiecie, koszt XField, wtyczka 3.0.19
+- #093 | 2026-12-15 | PROMPT #93: naprawa timeoutu wieloliniowego ponownego strzału web, Gemini u/0, duży WYŚLIJ, submodel w ankiecie, otwieranie karty wtyczki, wtyczka 3.0.19.
+- #092 | 2026-12-15 | PROMPT #92: czysty harvester (myślenie/Markdown/koniec strumienia), naprawa zawieszania Auto-Dopytywacza, 5 silników w obu selectach, dymki hover, wtycz...
+- #091 | 2026-12-15 | PROMPT #91: Genspark AI Chat w Auto-Dopytywaczu, mini-selektor modelu Genspark AI Chat, wtyczka 3.0.17 z blokadą ULTRA.
+- #090 | 2026-12-15 | PROMPT #90: darmowe silniki web w natywnym Czat HQ przez wtyczkę 3.0.16, zapis SQLite, modele web w Auto-Dopytywaczu, poprawki #89.
+- #090 | 2026-12-15 | PROMPT #90: darmowe silniki web w natywnym Czat HQ przez wtyczkę 3.0.16, zapis SQLite, modele web w Auto-Dopytywaczu, poprawki #89.
+- B140 | 2026-12-15 | Auto-Dopytywacz: wyraźny przełącznik WŁ/WYŁ; przycisk „🎯 Dopytaj ($0.00)” pod odpowiedziami z paskiem analizy, ponowieniem i przełącznikiem widoczności...
+- B139 | 2026-12-15 | Dymek Limity w 4 wierszach bez zawijania, migracja realnych wartości limitów, auto-cykle resetów, panel z ostatnią aktualizacją i szybką edycją Grok Bota.
+- B138 | 2026-12-15 | Limity: dymek i panel pokazują zużyte % z 100% oraz termin resetu w czasie PL z odliczaniem.
+- B137 | 2026-12-15 | Przycisk „Kopiuj komendę (Win+R)” w pasku aktualizacji wtyczki: nowa etykieta, dymek i toast; kopiowany tekst bez zmian.
+- B136 | 2026-12-15 | Poprawka #87: jedna kompaktowa pigułka Limity z 4 kropkami zamiast długich pigułek zasłaniających pasek, zamykanie popovera Esc/klik poza, jasna zieleń...
+- #087 | 2026-12-15 | PROMPT #87: pigułki i panel Limity Kodowania Live (Antigravity, Grok Bot, Cursor, Hydrogen), odczyt zrzutów Ctrl+V, poprawiona komenda aktualizacji, wty...
+- #086 | 2026-12-15 | PROMPT #86: Code Studio (workspace, edytor, Diff, Live Preview w piaskownicy, Agent Kodujący), klucz Google AI Studio i Gemini 4 Hydrogen, klikalny pase...
+- #085 | 2026-12-15 | PROMPT #85: Auto-Dopytywacz Kontekstu + Doradca Modeli (0.00 USD): przełącznik i silnik w pasku zadań, przycisk pod odpowiedziami i Werdyktem Rady, pane...
+- #084 | 2026-12-15 | PROMPT #84: ostrzeżenie Memory HUB przy koszu rozmowy, trwałe sortowanie modeli (hq_model_sort_pref), kurs USD/PLN z NBP (cache 12 h), podpisane linki P...
+- B131 | 2026-12-15 | Pasek kompozytora: przycisk Szczegóły nie nachodzi już na listę Temat pamięci; kontrolki obok siebie z odstępem, selecty kurczą się z wielokropkiem (cza...
+- B130 | 2026-12-15 | Ostatnie rozmowy przeniesione pod Finanse i Tokeny w lewym panelu; kosz 🗑 przy każdej rozmowie z potwierdzeniem Usunąć? Tak/Nie; pigułki flagowców w ko...
+- B129 | 2026-12-15 | Dymek odznaki myślenia jako mini wykres słupkowy Low/Med/Hi/Max (data-hq-tip-html); pełne widełki kosztu w wierszach mid-tier; wspólny wzór kosztu z prz...
+- #079 | 2026-12-15 | PROMPT #79: odznaka poziomu myślenia (Low–Max / Low–High / Standard) i widełki kosztu typowej odpowiedzi w jednym wierszu każdego modelu w oknach wyboru...
+- #078 | 2026-12-15 | PROMPT #78: 4 przyciski sortowania (🏆▼ 🏆▲ $▼ $▲) w nagłówku każdego okna wyboru modeli: Extreme Pro, Odblokowane A/B, Katalog OpenRouter, Modele średn...
+- #077 | 2026-12-15 | PROMPT #77: dymki podpowiedzi data-hq-tip dla trybów Rady, Składu Rady, poziomów myślenia, dodawania/usuwania agenta, Sędziego i pozostałych przycisków...
+- #076 | 2026-12-15 | PROMPT #76: Brain przeniesiony na sam koniec raportu e-mail, PDF A4 i DOCX (po Werdykcie i raportach Agentów), log Brain osobno dla każdego modelu Rady;...
+- #075 | 2026-12-14 | PROMPT #75: numer rejestrowy HQ-#000XXX i pieczęć SHA-512 + HMAC z weryfikacją, klient SMTP z kartą Poczta wychodząca i fallbackiem mail(), raport e-mai...
+- #074 | 2026-12-14 | PROMPT #74: kontrast OpenRouter/Extreme Pro/Batch -50% na górnym pasku, e-mail po zakończeniu Batcha (email_sent_at, ustawienia adresów), dymki data-hq-...
+- #073 | 2026-12-14 | PROMPT #73: kolejka Batch -50% (OpenRouter Batch API, tryb pojedynczy i Rada Mędrców z automatycznym Sędzią, webhook + poller, tabela batch_jobs), pance...
+- #072 | 2026-12-14 | PROMPT #72: większe okno pisania (124px), duży overlay wyboru modeli (74vh), naprawiony panel Rady Mędrców ze zwijanym składem, akcje wiadomości na boku...
+- B120 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B119 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B118 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B117 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B116 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B115 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B114 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B113 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B112 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B111 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B110 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B109 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B108 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B107 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B106 | 2026-12-14 | Plywajacy kompozytor Czatu HQ: okno rozmowy bierze wiekszosc ekranu, HUD i biegi sa w jednej linii, a cztery kategorie modeli otwieraja sie do gory.
+- B105 | 2026-12-14 | Append-only zapis ekranu w Czacie, Radzie i ramkach 3.0.11.
+- B104 | 2026-12-14 | Append-only zapis ekranu w Czacie, Radzie i ramkach 3.0.11.
+- B103 | 2026-12-14 | Trwaly log myslenia modelu w SQLite i przycisk Log odpowiedzi, takze gdy strumien urwie sie bez content.
+- B102 | 2026-12-14 | Naprawa strumienia XField wg specyfikacji Brutal AI, siedem modeli Extreme Pro, żywa wycena Rady i pastylka Hi.
+- B101 | 2026-12-14 | Testy Playwright dopasowane do logo 50/76 px, ramki Gemini i pola 56 px na S24.
+- B100 | 2026-12-14 | Pole czatu na S24 zostaje przy 56 px, a test wysokosci jest do tego dopasowany.
+- B099 | 2026-12-14 | Pole watku na S24 ma 64 px, zeby zostalo nad dolna nawigacja i spelnico test wysokosci.
+- B098 | 2026-12-14 | Pole czatu na S24 ma 56 px, a reguła Cookie Gemini dotyczy tylko ramki.
+- B097 | 2026-12-14 | Sciagnij odstep czatu na S24, zeby warstwa Unlocked nie wchodzila pod dolna nawigacje przy logo 50 px.
+- B096 | 2026-12-14 | Wtyczka 3.0.10: wieksze logo HQ, czat Extreme Pro bez pustych odpowiedzi, Gemini Pro w ramce oraz zywy taksometr.
+- B095 | 2026-12-14 | Nowe logo HQ siedzi w lewym gornym narozniku na PC i S24, bez drugiego napisu obok znaku.
+- B094 | 2026-12-13 | Wtyczka 3.0.9: jedna próba Gemini 4 Carbon przez pole Szukaj w wirtualizowanej liście Gensparka, bez zamykania menu otwartego przez użytkownika.
+- B093 | 2026-12-13 | Wtyczka 3.0.8: jeden przycisk Optymalizuj, Gemini 4 Carbon w Genspark Chat, natywne okno Gemini Pro bez ramki oraz prawdziwy odczyt polskiego u/0/usage...
+- B092 | 2026-12-13 | Test mostu ciasteczek sprawdza, ze wtyczka 3.0.7 nie klonuje sesji Google i nie wstrzykuje naglowka Cookie do ramki Gemini.
+- B091 | 2026-12-13 | Wtyczka 3.0.7 nie klonuje ciasteczek Google i nie podmienia naglowkow zadania.
+- B090 | 2026-12-13 | Sprawdź portfele Extreme Pro po teście premiery, bez przeładowania czatu.
+- B089 | 2026-12-13 | Zawęź test portfeli Extreme Pro do zakładki Finanse.
+- B088 | 2026-12-13 | Doprecyzuj klik w plakietkę sald Extreme Pro w teście E2E.
+- B087 | 2026-12-13 | Salda Extreme Pro w USD na pasku, w Finansach i w Kluczach, z portfelem tokenów i odczytem na żywo.
+- B086 | 2026-12-13 | Pastylka OpenRouter tylko otwiera Czat HQ.
+- B085 | 2026-12-13 | Flagi SVG Polski i Wielkiej Brytanii zamiast emotek Unicode.
+- B084 | 2026-12-13 | Pusty czat bez bialej dziury, pigulki badania, temat pamieci, karty Extreme Pro, picker Rady i opcje czatu na S24.
+- B083 | 2026-12-13 | Test E2E Extreme Pro sprawdza pasek obok OpenRouter, jedna linie w menu i geometrie S24.
+- B082 | 2026-12-13 | Przycisk Extreme Pro stoi na pasku tuz za OpenRouter, a w lewym menu jest jedna linia.
+- B081 | 2026-12-13 | Test E2E wraca do sortowania od najmocniejszego po sprawdzeniu katalogu External.
+- B080 | 2026-12-13 | Katalog External Open-Weight Pro jest osobna grupa w Radzie, kokpit ma 95% do 1860px, a testy E2E sprawdzaja szerokosc, klucze, sortowanie i Stress-Test.
+- B079 | 2026-12-13 | Szeroki kokpit 95%/1860px, dostawcy XField/NEAR/Chutes/Featherless/Venice/Custom, katalog External Open-Weight Pro, failover HA i Stress-Test.
+- B078 | 2026-12-13 | Sortowanie katalogu zostaje wspolne z Rada w sesji i wraca do najmadrzejszego po odswiezeniu.
+- B077 | 2026-12-13 | Popup plikow zadania otwiera sie w dol, zeby nie zaslaniac Memory HUB.
+- B076 | 2026-12-13 | Szeroki kokpit, Memory HUB, Drive Vault, Deep Research, @mention, graf wiedzy.
+- B075 | 2026-12-13 | Nie spalaj paska premiery na ukrytym czacie, gdy pulpit startuje w Gensparku.
+- B074 | 2026-12-13 | Memory Container, Rada Karpathy, jezyk PL/EN, Live Artifacts i bezpieczne demo portfolio.
+- B073 | 2026-12-13 | Wtyczka 3.0.6 zdejmuje sztywny naglowek Cookie na Gemini, Accounts i www.google.com, klonuje zywe ciasteczka CHIPS i wysyla postMessage tylko do bezposr...
+- B072 | 2026-12-13 | Wtyczka 3.0.5 zasysa 100% rozmow do Drugiego Mozgu, buduje Ksiege Genezy i trzyma potrójna kopie.
+- B071 | 2026-12-13 | Test sortowania Rady klika najpierw pasek od najmadrzejszego, bo wczesniejszy krok zostawia sortowanie po cenie.
+- B070 | 2026-12-13 | Rada Medrcow dostaje Genspark Super Agent i ULTRA, sedziego webowego, pelne Odblokowane A/B, sortowanie po madrosci i cenie oraz bieg Hi przy kazdym slo...
+- B069 | 2026-12-13 | Test scoreboardu czyta OUT zamiast wyj.
+- B068 | 2026-12-13 | Wtyczka 3.0.3 nie nadpisuje Cookie na accounts.google.com ani www.google.com i klonuje sesje Gemini do CHIPS, wiec ramka nie wpada w petle przekierowan.
+- B067 | 2026-12-13 | Test protokolu szkicu czeka na ramke srcdoc.
+- B066 | 2026-12-13 | Przycisk Optymalizuj na pasku obok salda OpenRouter i na taksometrze okna.
+- B065 | 2026-12-13 | Wtyczka 3.0.1 ogranicza naglowek Cookie Google do 6500 znakow i ciasteczek sesji SID/PSID, zdejmuje COOP na accounts.google.com i przeładowuje ramke Gem...
+- B064 | 2026-12-12 | Asercja E2E czyta wtyczke 3.0 na stronie HQ.
+- B063 | 2026-12-12 | Taksometr okna 22 px nad ramka Genspark, Gemini i Perplexity odbiera HQ_IFRAME_TOKEN_METER.
+- B062 | 2026-12-12 | Przytnij poziomy scroll kolumny na S24, żeby pole prompta w wątku zostawało w oknie.
+- B061 | 2026-12-12 | Dopnij scoreboard w źródle czatu i asercję rozwidlenia wątku.
+- B060 | 2026-12-12 | Sportowa plansza tokenów i kasy oraz Drugi Mózg z personami, rozwidlaniem wątków i mostem Google Drive.
+- B059 | 2026-12-12 | Kokpit S24 Ultra mieści się w szerokości ekranu: flagowce w dwóch kolumnach, a chevrony pasków zostają w oknie.
+- B058 | 2026-12-12 | Na S24 Ultra usługi, limity i Rada Mędrców stoją w trzech cienkich rzędach, a saldo OR jest złotą pastylką po prawej.
+- B057 | 2026-12-12 | Mikrofon w polu prompta jest przyklejony do rogu i nie zabiera wysokości wątkowi na S24.
+- B056 | 2026-12-12 | Pasek premiery unosi się nad czatem i nie zgniata wątku na S24.
+- B055 | 2026-12-12 | Taksometr tokenów leży w polu prompta i nie zasłania przycisków na wąskim wątku.
+- B054 | 2026-12-12 | Radar flagowców sam bierze najnowszą wersję z OpenRoutera.
+- B053 | 2026-12-12 | Rada Mędrców łączy subskrypcje web za $0.00 z modelami API i Sędzią.
+- B052 | 2026-12-12 | Nad Odblokowanymi jest pasek różnicy Grupy A i Grupy B.
+- B051 | 2026-12-12 | W wąskim wątku na 384 px opis kafelka Odblokowanych nie zasłania już pierwszego wiersza.
+- B050 | 2026-12-12 | Kafelki Odblokowanych na wąskim wątku S24 są ciaśniejsze, żeby pierwszy wiersz nie chował się pod promptem.
+- B049 | 2026-12-12 | Free API znowu ma cztery biegi myślenia, a okno wszystkich modeli nie zostaje otwarte po wejściu w wątek.
+- B048 | 2026-12-12 | Pasek Gensparka i Gemini odlicza odnowienie w godzinach, a najechanie pokazuje szklany dymek z pełną datą.
+- B047 | 2026-12-12 | Test sortowania zeruje filtr Grupy B, więc Grupa A też zmienia kolejność przy Moc i Cena.
+- B046 | 2026-12-12 | Gemini 4 Argon stoi w rzędzie flagowców między Carbonem a Neonem i ma trzy biegi bez Max.
+- B045 | 2026-12-11 | Filtr czatu odrzuca modele TTS, ASR, obraz i toolcall takze wtedy, gdy token stoi przed spacja w nazwie.
+- B044 | 2026-12-11 | Odblokowane dzieli sie na Grupe A i Grupe B z polskimi opisami i bez Claude, GPT, Gemini oraz Auto Routera.
+- B043 | 2026-12-11 | Pastylka poziomu nad oknem ma ten sam kolor co przycisk Myślenia, a linijka Wej i Wyj nie wchodzi pod pasek.
+- B042 | 2026-12-11 | Test źródła szuka nazw Argon i Hydrogen w katalogu flagowców, tam gdzie są zapisane.
+- B041 | 2026-12-11 | Kliknięcie Gemini 4 Neon przełącza model, bo Neon ma własne ID i nie jest cofany do Carbonu.
+- B040 | 2026-12-11 | Po zwinięciu modeli pod promptem zostaje przycisk Rozwiń modele i poziomy myślenia, a pastylka przy cenie zwija i rozwija ten sam panel.
+- B039 | 2026-12-11 | Przycisk Wyślij siedzi w prawym dolnym rogu pola wiadomości, a nie obok niego.
+- B038 | 2026-12-11 | Na telefonie pięć równych kafelków: GS Chat, Genspark, Gemini, Perplexity i żywe saldo USD.
+- B037 | 2026-12-11 | Test okna aplikacji powtarza pomiar, gdy service worker przeładuje stronę w trakcie odczytu.
+- B036 | 2026-12-11 | Najpopularniejszy Qwen to najnowszy model z katalogu, a nie darmowa siódemka, bo liczba parametrów nie jest wersją.
+- B035 | 2026-12-11 | Myślenie w Czacie HQ idzie od jasnego błękitu do głębokiego granatu, a wybrany poziom ma złotą obwódkę.
+- B034 | 2026-12-11 | Wtyczka 2.8.0 dokłada most ciasteczek Google i Gensparka do ramki HQ i czeka, aż reguły sesji wejdą przed pierwszym żądaniem.
+- B033 | 2026-12-11 | Wtyczka 2.8.0 przenosi sesję Google i Gensparka do ramki HQ tym samym mostem CHIPS i reguł sesji co Perplexity.
+- B032 | 2026-12-11 | Aktywna usługa na pasku świeci złotem, a pole prompta zostaje w oknie: pusty czat ma wycentrowany kokpit, a rozmowa przewija się nad stałym polem.
+- B031 | 2026-12-11 | Czat na telefonie dostaje cienki nagłówek i jeden rząd usług, a tarcze limitów zostają w Finansach.
+- B030 | 2026-12-11 | Usunięto chrome.runtime.reload, bo przy SessionRules zwala cały proces Chrome.
+- B029 | 2026-12-11 | Genspark pokazuje tygodniowy reset i odnowienie kredytów 8.
+- B028 | 2026-12-11 | Reguły Perplexity rozdzielają Cookie od maski Referer i Origin, także dla dokumentu ramki.
+- B027 | 2026-12-11 | Wskaźniki paliwa liczą pozostały bak: 100% to pełne koło, Gemini odejmuje zużycie od 100, kredyty Gensparka mają bak 11 000.
+- B026 | 2026-12-11 | Perplexity w ramce HQ dostaje ciasteczka CHIPS i token hostOnly w nagłówku Cookie, także dla /api/auth/session.
+- B025 | 2026-12-11 | Przycisk Gemini Pro otwiera czat https://gemini.google.com/app w panelu i na telefonie.
+- B024 | 2026-12-11 | Sonda Gemini czyta https://gemini.google.com/usage i rozdziela cykl 0% (15:13) od tygodnia 9%.
+- B023 | 2026-12-11 | Most Cookie w regułach sesji loguje Perplexity Pro w ramce HQ bez ruszania ciasteczek host-only.
+- B022 | 2026-12-11 | Plakietka Gemini czyta polski panel limitów: cykl, godzina resetu i tydzień, i zapisuje je w SQLite także dla telefonu.
+- B021 | 2026-12-11 | Telefon otwiera usługi linkiem, bez szarej ramki, a dolna nawigacja i siatka modeli zostają na S24 Ultra.
+- B020 | 2026-12-11 | Telefon nie otwiera szarej ramki: usługi idą w nową kartę, a Czat HQ zostaje klikalny.
+- B019 | 2026-12-11 | Górny pasek nie ma napisów linii, Higgsfielda ani zegara 5h.
+- B018 | 2026-12-11 | Górny pasek nie ma napisów Linia 1/2/3 ani przycisku Higgsfield.
+- B017 | 2026-12-11 | Plakietka obok Gensparka czyta darmowy limit i kredyty z genspark.ai/credit-usage.
+- B016 | 2026-12-11 | Wtyczka sama porównuje ext_hash katalogu chrome-extension z serwerem i przeładowuje się, gdy pliki na dysku się zmienią.
+- B015 | 2026-12-11 | Sesja HQ trwa 365 dni i wydłuża się przy każdym wejściu.
+- B014 | 2026-12-11 | Linia 1 ma dwa zielone przyciski: Genspark Chat (agents?type=ai_chat) i Genspark (www.genspark.ai).
+- B013 | 2026-12-11 | Genspark, Gemini Pro, Perplexity Pro i Higgsfield są iframe w prawym panelu.
+- B012 | 2026-12-11 | Genspark, Gemini Pro, Perplexity Pro i Higgsfield renderują się jako iframe w prawym panelu.
+- B011 | 2026-12-11 | Skrót pulpitu odpala podpisany Chrome --app na głównym profilu, bez electron.exe.
+- B010 | 2026-12-11 | Service worker nie przeładowuje już karty w trakcie własnej aktywacji, więc strona nie zawiesza się na starcie.
+- B009 | 2026-12-11 | Usługi Genspark, Gemini Pro, Perplexity Pro i Higgsfield otwierają się w prawym panelu HQ, bez nowego okna.
+- B008 | 2026-12-11 | Kliknięcie usługi nie otwiera już dwóch kart.
+- B007 | 2026-12-11 | Kliknięcie usługi nie otwiera już dwóch kart.
+- B006 | 2026-12-10 | Usunięto zakładkę Okno Web w HQ.
+- B005 | 2026-12-10 | Górne przyciski zostają w HQ: Gemini włącza Moje Gemini Free API na Czacie, a Genspark, Perplexity, Higgsfield i Grok otwierają się w Oknie Web.
+- B004 | 2026-12-10 | Oficjalny branding HQ by LukJohn.com z logotypem LukJohn.com w pasku, tytule, logowaniu, manifeście i stopce.
+- B003 | 2026-12-10 | Przebudowa kokpitu: jasny motyw domyślnie i ciemny grafit, przełącznik na górnym pasku.
+- B002 | 2026-12-10 | Wysłano Luk HQ na serwer SSH [redacted-server-path] Archiwum idzie przez scp, bo potok PowerShell psuje plik tar.
+- B001 | 2026-12-10 | Postawiono Luk HQ na hq.lukjohn.com bez Vercela i bez Supabase.
