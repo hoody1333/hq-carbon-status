@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 03:15 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.031234
+- **WYGENEROWANO:** 2026-12-20 05:19 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.051620
 - **EXT_VERSION:** 3.0.49 (wtyczka Chrome nietknięta)
-- **COMMIT:** 20b69fe
-- **WYNIK:** 91/91 kontroli — 100% PASS ✅
+- **COMMIT:** f7fba04
+- **WYNIK:** 97/97 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -13,7 +13,7 @@
 | # | Obszar | Kontrole | Status |
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 8/8 | ✅ ZALICZONE |
-| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 13/13 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
+| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 19/19 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 13/13 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 7/7 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 10/10 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
@@ -69,9 +69,15 @@
 - ✅ Przycisk 📱 Widok Telefon (384px) ma handler
 
 ### 2. Przyciski, ON/OFF i oczka [ Funkcja | 👁️ ]
-- ✅ ≥ 23 podglądy w katalogu
+- ✅ ≥ 31 ujednoliconych podglądów 👁️ w katalogu (23 bazowe + 4 Pakiet Google + 4 Memory HUB)
 - ✅ Katalog = typ FeatureDemoId (zero osieroconych id)
-- ✅ Każde demoId ma bogaty ciemny podgląd (zero pustych ekranów)
+- ✅ Każde demoId ma pełny 3-kartowy szablon (Idea + Zysk + Przed vs Po, zero pustych ekranów)
+- ✅ Wyjaśnienie różnicy Google Deep Research ($0) vs Deep Research HQ obecne
+- ✅ Skaner anty-sklejeniowy 31 podglądów 👁️ (0 sklejonych wyrazów typu aA / )O / %9)
+- ✅ Jasne papierowe tło modala 👁️ i Auto-Wykresy w trybie jasnym (#ffffff, bez czarnej trumny #0b1220)
+- ✅ Baner ⚡ SKRÓT W 2s i żółte zakreślenia .hq-hl obecne we wszystkich 31 podglądach
+- ✅ Jeden górny pasek nawigacji modala 👁️ (zero zdublowanej dolnej stopki, zero scrolla na PC)
+- ✅ Przełącznik ultra-czytelnej czcionki Aa (Inter / Lexend / Atkinson Hyperlegible + A/A+/A++)
 - ✅ Każde oczko 👁️ (SplitEyeButton/openFeatureDemo) wskazuje istniejące demoId
 - ✅ ≥ 25 zintegrowanych oczek w kodzie
 - ✅ Dynamiczne oczka (pasek 7 Aren + kokpit) → istniejące demoId
@@ -155,7 +161,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.031234)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.051620)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°

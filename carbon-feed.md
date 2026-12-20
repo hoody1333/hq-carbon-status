@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 03:55:03 UTC
-- **GENERATED_WARSAW:** 2026-12-20 04:55:03 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.045333
+- **GENERATED_UTC:** 2026-12-20 04:18:58 UTC
+- **GENERATED_WARSAW:** 2026-12-20 05:18:58 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.051620
 - **EXT_VERSION:** 3.0.49
 - **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
-- **LAST_DEPLOYED_PROMPT:** #182
-- **NEXT_FREE_PROMPT:** #183
-- **TOTAL_WORKLOG_ENTRIES:** 236
+- **LAST_DEPLOYED_PROMPT:** #183
+- **NEXT_FREE_PROMPT:** #184
+- **TOTAL_WORKLOG_ENTRIES:** 237
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #183 | 2026-12-20 05:16 | v1.20261220.051620 | commit: `f7fba04`
+PROMPT #183: Przebudowa modali podglądu oczka 👁️ (i Auto-Wykresy HQ) na jasne, papierowe tło w trybie jasnym (#ffffff / #f8fafc z kruczoczarnym tekstem #0f172a; ciemny wariant wyłącznie przy aktywnym html[data-theme="dark"]), likwidacja pionowego scrolla na PC (poszerzenie do min(1040px, 95vw), jeden zwarty górny pasek nawigacji z przyciskiem ⚡ Włącz, selektorem 31 funkcji, strzałkami ←/→, przełącznikiem Aa i ✕ Zamknij — bez zdublowanej stopki), dodanie 1-linijkowego banera ⚡ SKRÓT W 2s oraz żółtego zakreślacza markera Stabilo (.hq-hl) we wszystkich 31 podglądach, twarde oddzielenie lekkiej czcionki czytania (font-weight: 400, letter-spacing: 0.005em, line-height: 1.55) od czcionki przycisków oraz nowy przełącznik Aa Czcionka czytania (Inter / Lexend / Atkinson Hyperlegible + rozmiar A 100% / A+ 112% / A++ 124%, zapis w localStorage, dostępny w modalu 👁️ i na pasku obok Prosty/Pełny). Rozszerzony Audyt Nocny 360° (97/97 PASS, 0 sklejonych słów). Wtyczka Chrome 3.0.49 bez zmian.
 
 ### #182 | 2026-12-20 04:53 | v1.20261220.045333 | commit: `aeec27e`
 PROMPT #182: Całkowita przebudowa wszystkich 31 podglądów oczka 👁️ w src/feature-demos.tsx na jeden żelazny, stały 4-strefowy szablon (stały nagłówek z licznikiem X/31 i stałym paskiem szybkiego wyboru <select> bez skakania wysokości + Blok #1 Niebieska karta „W 1 zdaniu” z sekcją „Czym to się różni od…?” + Blok #2 Szmaragdowa karta z 3 równymi kafelkami liczbowymi: Skutek dla jakości, Wpływ na tokeny i koszt, Kiedy klikać + Blok #3 Dwie równe karty Czerwona vs Zielona „Przed vs Po” + stała stopka z 4 przyciskami) + czarno na białym wyjaśnienie różnicy Google Deep Research ($0.00 · Pakiet Google, 50–150 stron WWW, 2–4 min, 0 tokenów API) vs Deep Research HQ (Silnik Wewnętrzny HQ, 20–45 s, dowolny model + prywatne pliki Memory HUB) + usunięcie podwójnych ikon i emotek oraz dodanie brakujących oczek | 👁️ ] w #3 Pakiet Google ($0) (Google AI Pro, Google Deep Research, Google NotebookLM, Gemini Canvas) i #2 Memory HUB (Zarządzaj Hubami z naprawionym odstępem ikony gap: 6px, Zassij czat, Wstrzyknij kontekst, Pliki) + automatyczny skaner anty-sklejeniowy w scripts/night-audit.mjs (0 trafień sklejonych wyrazów w 31 podglądach, 100% PASS). Wtyczka Chrome 3.0.49 bez zmian.
@@ -99,11 +102,9 @@ PROMPT #160: Żelazna 3-stopniowa logika diod LED limitów (🟢 zielona pulsuj�
 ### #159 | 2026-12-19 14:19 | v1.20261219.141954 | commit: `7fc82e5`
 PROMPT #159: Nowoczesny design 2026 z wyraźnymi sekcjami #1 (Silniki & Telemetria, symetryczna pigułka Perplexity Pro: Free · Computer: $0.00, pulsujące diody LED hq-led-pulse), #2 (Memory HUB z ciepłym tłem, domyślnie zawsze ⚪ Bez Huba / Ogólny czat na starcie i wyłącznym przyciskiem 📎 Pliki), #3 (3 kolorowe pod-grupy: Pakiet Google $0 z Gemini Canvas, Weryfikacja & Analiza HQ z Trybem Analitycznym HQ bez starego przycisku Zakładka Chrome, oraz scalona kapsuła Auto-Dopytywacza). Ożywione i zweryfikowane darmowe API: OpenRouter :free (nvidia/nemotron-3-ultra-550b-a55b:free + automatyczny fallback openrouter/free) oraz Google AI Studio · Helium ($0 API · gemini-3.5-flash-lite z zieloną pulsującą LED, aktywacją jednym kliknięciem i licznikiem wywołań dziś).
 
-### #158 | 2026-12-19 08:20 | v1.20261219.082014 | commit: `6ac1338`
-PROMPT #158: 100% stały, nieruchomy układ góry niezależnie od silnika (jedna wspólna belka Memory HUB z prawdziwym rozmiarem 00_MASTER_BIBLIA w tys. zn. + Auto-Mail/Auto-Zapis/Huby + wspólny pasek TaskBar dla Genspark, Gemini, Perplexity, OpenRouter i Extreme Pro; usunięty stary skaczący pasek ArchiveBar i zdublowane dolne Memory HUB oraz zielone kafelki Web), 4 osobne na stałe rozwinięte kafelki limitów obok Perplexity Pro (Antigravity, Grok Bot z naprawą floating-point toFixed(1), Cursor, Helium / Free API) zamiast ukrytego dymku w Gemini Pro, aktualizacja modeli Gensparka w UI i ext-rules.json (rulesVersion 2026.12.19.2: Gemini 4 Carbon 0.5x, Argon 0.5x, Neon 0.375x, Gemini Helium 0.188x, Hydrogen 0.188x, 3.8 Flash 0.094x, DeepSeek V4.1 0.037x, Kimi K3 0.375x) oraz brak ucinania tekstu w przyciskach narzędziowych i wyraźnie powiększone przełączniki (13.5px, min-height 36px, select modelu min-width 240px).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #183 | 2026-12-20 | PROMPT #183: Przebudowa modali podglądu oczka 👁️ (i Auto-Wykresy HQ) na jasne, papierowe tło w trybie jasnym (#ffffff / #f8fafc z kruczoczarnym tekstem...
 - #182 | 2026-12-20 | PROMPT #182: Całkowita przebudowa wszystkich 31 podglądów oczka 👁️ w src/feature-demos.tsx na jeden żelazny, stały 4-strefowy szablon (stały nagłówek z...
 - #181 | 2026-12-20 | PROMPT #181: Wielki Nocny Audyt 360° całego HQ (czysty Node, 0 przeglądarek, 0 płatnych wywołań API) — nowy harness scripts/night-audit.mjs (8 obszarów,...
 - #180 | 2026-12-20 | PROMPT #180: Naprawa kolizji przycisku [ ✨ Ulepsz prompt (3x) | 👁️ ] z przełącznikiem Prosty / Pełny (usunięcie starego position: absolute z button.cha...
