@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 04:18:58 UTC
-- **GENERATED_WARSAW:** 2026-12-20 05:18:58 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.051620
+- **GENERATED_UTC:** 2026-12-20 09:40:16 UTC
+- **GENERATED_WARSAW:** 2026-12-20 10:40:16 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.103513
 - **EXT_VERSION:** 3.0.49
 - **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
-- **LAST_DEPLOYED_PROMPT:** #183
-- **NEXT_FREE_PROMPT:** #184
-- **TOTAL_WORKLOG_ENTRIES:** 237
+- **LAST_DEPLOYED_PROMPT:** #184
+- **NEXT_FREE_PROMPT:** #185
+- **TOTAL_WORKLOG_ENTRIES:** 238
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #184 | 2026-12-20 10:35 | v1.20261220.103513 | commit: `694803c`
+PROMPT #184: Naprawa kontrastu przycisku [ ✕ Zamknij ] we wszystkich modalach HQ (tryb jasny: jasna kapsuła #ffffff→#fff1f2 z kontrastowym napisem #9f1239 i ramką #fda4af; tryb ciemny: #334155 z napisem #fecdd3 — w oknie podglądu 👁️, Auto-Wykresach i Zegarze Limitów Kodowania), wkomponowanie 11 oczek .sidebar-eye-zone (| 👁️, szer. 28px) wewnątrz wszystkich 11 kapsuł lewego paska bocznego bez poszerzania paska ani o 1px (+ 7 nowych podglądów w feature-demos.tsx — łącznie 38 ujednoliconych podglądów w jasnym szablonie 2s z żółtym zakreślaczem .hq-hl) oraz całkowita przebudowa dropdownu Styl (src/style-dropdown.tsx) na jasny papier (#ffffff), usunięcie zasłaniającego czarnego tooltipa, naprawa hovera (#eef2ff / #1e1b4b), wymiana rozmytych emotek na ostre ikony SVG (9 person + Styl + Dołącz do HUB-a + Statystyki rozmowy) i rozwinięcie prawego panelu wszystkich 9 person w 4-punktowy schemat z żółtym zakreślaczem .hq-hl. Audyt Nocny 360° 100% PASS (0 sklejonych słów). Wtyczka Chrome 3.0.49 bez zmian.
 
 ### #183 | 2026-12-20 05:16 | v1.20261220.051620 | commit: `f7fba04`
 PROMPT #183: Przebudowa modali podglądu oczka 👁️ (i Auto-Wykresy HQ) na jasne, papierowe tło w trybie jasnym (#ffffff / #f8fafc z kruczoczarnym tekstem #0f172a; ciemny wariant wyłącznie przy aktywnym html[data-theme="dark"]), likwidacja pionowego scrolla na PC (poszerzenie do min(1040px, 95vw), jeden zwarty górny pasek nawigacji z przyciskiem ⚡ Włącz, selektorem 31 funkcji, strzałkami ←/→, przełącznikiem Aa i ✕ Zamknij — bez zdublowanej stopki), dodanie 1-linijkowego banera ⚡ SKRÓT W 2s oraz żółtego zakreślacza markera Stabilo (.hq-hl) we wszystkich 31 podglądach, twarde oddzielenie lekkiej czcionki czytania (font-weight: 400, letter-spacing: 0.005em, line-height: 1.55) od czcionki przycisków oraz nowy przełącznik Aa Czcionka czytania (Inter / Lexend / Atkinson Hyperlegible + rozmiar A 100% / A+ 112% / A++ 124%, zapis w localStorage, dostępny w modalu 👁️ i na pasku obok Prosty/Pełny). Rozszerzony Audyt Nocny 360° (97/97 PASS, 0 sklejonych słów). Wtyczka Chrome 3.0.49 bez zmian.
@@ -99,11 +102,9 @@ PROMPT #161: Google AI Studio ($0 API) przełączone na prawdziwy najmądrzejszy
 ### #160 | 2026-12-19 14:38 | v1.20261219.143844 | commit: `4ba5f60`
 PROMPT #160: Żelazna 3-stopniowa logika diod LED limitów (🟢 zielona pulsująca hq-led-pulse >20% zostało, 🟠 bursztynowa #f59e0b pulsująca hq-led-pulse-amber 0–20% — niski zapas, ale działa, tekst #d97706 w Zegarze Limitów; 🔴 czerwona #ef4444 bez pulsu wyłącznie przy 0% bez puli zapasowej), ujednolicone pola Cursor Pro+ „Cursor Models — % zużyte (used)” i „Other Models — % zużyte (used)” z podglądem (zostało XX%), szybkimi przyciskami 0/25/50/81/90/100% used, odczytem Ctrl+V „XX% used” z widoku Cursor Models i zgodnością wstecz zapisanych danych; kafelek Cursor: Zostało: XX% (zużyte XX%) · Inne: XX%; poprawna polska odmiana licznika AI Studio · Helium (1 wywołanie / 2–4 wywołania / 5+ wywołań dziś).
 
-### #159 | 2026-12-19 14:19 | v1.20261219.141954 | commit: `7fc82e5`
-PROMPT #159: Nowoczesny design 2026 z wyraźnymi sekcjami #1 (Silniki & Telemetria, symetryczna pigułka Perplexity Pro: Free · Computer: $0.00, pulsujące diody LED hq-led-pulse), #2 (Memory HUB z ciepłym tłem, domyślnie zawsze ⚪ Bez Huba / Ogólny czat na starcie i wyłącznym przyciskiem 📎 Pliki), #3 (3 kolorowe pod-grupy: Pakiet Google $0 z Gemini Canvas, Weryfikacja & Analiza HQ z Trybem Analitycznym HQ bez starego przycisku Zakładka Chrome, oraz scalona kapsuła Auto-Dopytywacza). Ożywione i zweryfikowane darmowe API: OpenRouter :free (nvidia/nemotron-3-ultra-550b-a55b:free + automatyczny fallback openrouter/free) oraz Google AI Studio · Helium ($0 API · gemini-3.5-flash-lite z zieloną pulsującą LED, aktywacją jednym kliknięciem i licznikiem wywołań dziś).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #184 | 2026-12-20 | PROMPT #184: Naprawa kontrastu przycisku [ ✕ Zamknij ] we wszystkich modalach HQ (tryb jasny: jasna kapsuła #ffffff→#fff1f2 z kontrastowym napisem #9f12...
 - #183 | 2026-12-20 | PROMPT #183: Przebudowa modali podglądu oczka 👁️ (i Auto-Wykresy HQ) na jasne, papierowe tło w trybie jasnym (#ffffff / #f8fafc z kruczoczarnym tekstem...
 - #182 | 2026-12-20 | PROMPT #182: Całkowita przebudowa wszystkich 31 podglądów oczka 👁️ w src/feature-demos.tsx na jeden żelazny, stały 4-strefowy szablon (stały nagłówek z...
 - #181 | 2026-12-20 | PROMPT #181: Wielki Nocny Audyt 360° całego HQ (czysty Node, 0 przeglądarek, 0 płatnych wywołań API) — nowy harness scripts/night-audit.mjs (8 obszarów,...
