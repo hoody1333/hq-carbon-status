@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 19:08 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.190519
-- **EXT_VERSION:** 3.0.52
-- **COMMIT:** 38dbd09
-- **WYNIK:** 131/131 kontroli — 100% PASS ✅
+- **WYGENEROWANO:** 2026-12-20 19:28 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.192303
+- **EXT_VERSION:** 3.0.53
+- **COMMIT:** fad430c
+- **WYNIK:** 135/135 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -13,9 +13,9 @@
 | # | Obszar | Kontrole | Status |
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 8/8 | ✅ ZALICZONE |
-| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 28/28 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
+| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 29/29 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 18/18 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
-| 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
@@ -97,6 +97,7 @@
 - ✅ PROMPT #193: Optyka mlecznej wizytówki PVC (mgiełka 0.18 + blur 22px saturate 185%) na 👁️, Ile PLN, Auto-Wykresy i Styl
 - ✅ PROMPT #193: Półprzezroczyste karty wewnętrzne (rgba 48%–58%) bez pełnego #ffffff zasłaniającego efekt mlecznego PVC
 - ✅ PROMPT #193: Naprawione strzałki nawigacji [ ← ] [ → ] w modalu 👁️ (min-width: 38px, height: 34px, flex-shrink: 0, ostre SVG)
+- ✅ PROMPT #194: Naprawa zdublowanego OFFOFF na pigułce Szukaj najtaniej MAX + ujednolicenie HIGH w Silniku dopytywania
 
 ### 3. Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX
 - ✅ Zero napisów Low/Med/Hi/Medium/Podstawowy/Średni/Rozszerzony w UI (tylko LOW · MED · HIGH · MAX)
@@ -136,6 +137,9 @@
 - ✅ PROMPT #191: Szukaj najtaniej MAX jako czysty przełącznik OFF/ON (ZERO samowolnego wysyłania z pigułki — wysyłka wyłącznie po czerwonym ➤ WYŚLIJ)
 - ✅ PROMPT #191: wszystkie przyciski wysyłające prompt mają styl rubinowo-czerwony .hq-red-send-btn + prefiks ➤ WYŚLIJ, a karta #43 (👁️) tylko uzbraja tryb ON
 - ✅ PROMPT #192: src/ext-update.tsx — retry 3x co 12 s (hq_ext_reload_tries_, próg modala >25 s) + ręczny fallback 400 ms z hq_force_reload_after_refresh i window.location.reload()
+- ✅ PROMPT #194: Wtyczka 3.0.53 + ext-rules.json — CAŁKOWITY zakaz fallbacku body.innerText/main/[class*='response'] w Gemini/Deep Research
+- ✅ PROMPT #194: Symulacja DOM gemini.google.com — pusty model-response zwraca '' + isGenerating:true (ZERO lewego paska i promptu!)
+- ✅ PROMPT #194: Ekstraktor Deep Research Canvas — pobiera pełny raport z deep-research-immersive-panel, odseparowuje model-thoughts i usuwa stopkę
 
 ### 5. Mobilny S24 Ultra (360–384px) + PWA
 - ✅ manifest.webmanifest to poprawny JSON
@@ -174,7 +178,7 @@
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (13)
-- ✅ manifest.json 3.0.52 = version.json ext_version
+- ✅ manifest.json 3.0.53 = version.json ext_version
 - ✅ ext_hash = SHA-256 paczki hq-chrome-extension.zip
 - ✅ cursor-billing.js: 81% of Grok Models → cursorUsedPct=81
 - ✅ cursor-billing.js: 0% of Other Models → otherUsedPct=0
@@ -195,7 +199,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.190519)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.192303)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°

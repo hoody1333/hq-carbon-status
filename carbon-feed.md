@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 18:08:42 UTC
-- **GENERATED_WARSAW:** 2026-12-20 19:08:42 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.190519
-- **EXT_VERSION:** 3.0.52
-- **EXT_HASH:** cc434b06e0d7ef6045f5c6797bef15045d9e377ce57a4bba5c44f3f4a0ff8316
-- **LAST_DEPLOYED_PROMPT:** #193
-- **NEXT_FREE_PROMPT:** #194
-- **TOTAL_WORKLOG_ENTRIES:** 247
+- **GENERATED_UTC:** 2026-12-20 18:27:28 UTC
+- **GENERATED_WARSAW:** 2026-12-20 19:27:28 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.192303
+- **EXT_VERSION:** 3.0.53
+- **EXT_HASH:** bdbd8040a0cd6edef4493d49440badfa95d8e393e4b9a470307d393b6c947176
+- **LAST_DEPLOYED_PROMPT:** #194
+- **NEXT_FREE_PROMPT:** #195
+- **TOTAL_WORKLOG_ENTRIES:** 248
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -17,7 +17,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.52):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.53):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #194 | 2026-12-20 19:23 | v1.20261220.192303 | commit: `fad430c`
+PROMPT #194: Krytyczna naprawa skrobaczki Gemini Web / Google Deep Research (raport HQ-#000021, wtyczka Chrome v3.0.53 — ZERO zmian w permissions/host_permissions) + naprawa UI OFFOFF i HIGH: (1) CAŁKOWITY zakaz fallbacku document.body.innerText, main.innerText i szerokiego [class*='response'] w chrome-extension/content-council.js, chrome-extension/gemini-deep.js, chrome-extension/scrape-thread.js oraz public/ext-rules.json (rulesVersion 2026.12.20.3, forbidBodyFallback: true) — ekstraktor nigdy nie zwraca lewego paska nawigacji (bard-sidenav, side-navigation, nav, aside, Nowy czat/Biblioteka), pytania użytkownika (user-query, Treść Twojej wiadomości, 🎯 MISJA BADAWCZA: ŁOWCA CEN) ani stopki Gemini, (2) ścisłe czytanie wyłącznie nowego model-response (idx >= countBefore oraz po ostatnim user-query), odseparowanie model-thoughts jako telemetrii, a przy pustym model-response zwracanie '' + isGenerating:true, (3) pełny odczyt prawego panelu raportu Google Deep Research Canvas (deep-research-immersive-panel, immersive-editor, report-viewer) oraz auto-klik Rozpocznij badanie/Start research bez przedwczesnego kończenia na karcie planu badania, (4) usunięcie zdublowanego napisu OFFOFF na pigułce Szukaj najtaniej MAX w src/deal-hunter.tsx (hq-onoff-host + puste span.hq-onoff) oraz zamiana „Rozszerzony” na „HIGH” w Silniku dopytywania w src/webchat.tsx. Dodano test symulacyjny DOM gemini.google.com w scripts/night-audit.mjs (100% PASS), pliki PHP nietknięte.
 
 ### #193 | 2026-12-20 19:05 | v1.20261220.190519 | commit: `38dbd09`
 PROMPT #193: Optyka „mlecznej wizytówki PVC przyłożonej do okna” (Frosted Milky PVC Blur) w oknach podglądu oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN (NBP) (src/nbp-pln.tsx), 📊 Auto-Wykresy HQ oraz rozwijanego panelu 🎭 Styl (src/style-dropdown.tsx) + naprawa ściśniętych strzałek nawigacji [ ← ] [ → ]: (1) Warstwa tła (.ac-modal-backdrop, .hq-eye-backdrop, .nbp-modal-backdrop) zamieniona z ciemnej kurtyny na krystaliczną mgiełkę rgba(241,245,249,0.18) + blur(4px) (ciemny motyw: rgba(2,6,23,0.34)), (2) główne tafle modali (.hq-demo-modal-v183, .ac-modal, .nbp-modal-card, .style-dd-pop.style-dd-paper) otrzymały półprzezroczysty gradient mlecznego PVC (rgba 0.72 -> 0.62) + backdrop-filter: blur(22px) saturate(185%) brightness(1.03), matową krawędź ciętego PVC i ciemne dymione PVC w trybie dark, (3) wszystkie wewnętrzne karty (⚡ SKRÓT W 2s, 💡 W 1 ZDANIU, 📈 CO ZYSKUJESZ + 3 kafelki, ❌ BEZ / ✅ Z PRZYCISKIEM, karty NBP, Auto-Wykresy i podgląd Styl) przeszły na półprzezroczyste szkło rgba 48%–58% (zero pełnego #ffffff zasłaniającego efekt PVC) przy zachowaniu kruczoczarnego tekstu #0f172a z mikro-obrysem i ostrego zakreślacza .hq-hl, (4) naprawione przyciski [ ← ] [ → ] (.hq-demo-nav-arrow: min-width 38px, height 34px, flex-shrink: 0, ostre ikony SVG). Audyt Nocny 360° 100% PASS, wtyczka Chrome 3.0.52 i pliki PHP nietknięte.
@@ -99,11 +102,9 @@ PROMPT #171: Bezdotykowy auto-reload wtyczki Chrome 3.0.47 (bez zmian w permissi
 ### #170 | 2026-12-19 23:39 | v1.20261219.233936 | commit: `fac32e4`
 PROMPT #170: Pełny wybierak 9 odblokowanych modeli Perplexity Pro ($0.00: Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + przełącznik trybu 🔍 Szukaj | 💻 Computer (z twardą blokadą modeli Max 🔒: Astra, Opus 5.5, Fable 5.2) w UI HQ (pasek nad czatem nowrap + dolny select), w ext-rules.json (2026.12.19.4) i we wtyczce Chrome 3.0.46 (bez zmian w permissions) wraz z zapisem pełnego pod-modelu w metadanych i .md (web/perplexity-pro · ...). 4 poprawki z żywego testu: (1) naprawa fałszywego alarmu SHA-512 Niezgodna po zapisie WebChat (dodany hq_seal_refresh po insercie pytania usera w webchat.php/chat.php + natychmiastowa synchronizacja SealBadge przez hq-seal-updated i hq-history-changed), (2) usunięty zdublowany dolny pasek PRACUJĘ przy zachowaniu LIVE TELEMETRII i STOP, ukryty Auto-Dobór OFF oraz płatne pigułki API pod czatem na silnikach Web, (3) czyszczenie sklejonych cytowań DOM Perplexity (odniesienia:goldenphoenixhotelmanila+2 → [goldenphoenixhotelmanila +2], zachowanie klikalnych linków Markdown), (4) poprawne metadane .md/.docx dla Google AI Studio (Czat HQ · Google AI Studio API ($0.00) zamiast Hydrogen API oraz prawdziwy reasoning/notatka o tokenach zamiast fałszywego Zapisu ekranu silnika Web).
 
-### #169 | 2026-12-19 22:05 | v1.20261219.220535 | commit: `8d9d83c`
-PROMPT #169: Drugie konto XField (Extreme Pro / Uncensored #2) z izolacją IP przez Cloudflare Worker oraz wybierak darmowych modeli OpenRouter (:free $0.00 · 1000/dzień) z podziałem FREE-A / FREE-B / FREE-C i sortowaniem 🏆▼ od najmądrzejszego. Klucz Konta #2 i URL Workera CF zapisane wyłącznie w chronionym config.php na serwerze (po backupie config.php.bak-169, zero kluczy w Git). Backend bootstrap.php + chat.php zwraca osobno xfield_1 i xfield_2, obsługuje parametr xfieldAccount (1|2|auto) z automatycznym przeskokiem przy HTTP 402 na Konto #2 przez Worker CF oraz wspiera /api/models?refresh=1 do żywego odświeżania listy :free. Na kafelku Extreme Pro widoczne XF#1 · XF#2 (z łączną sumą w tooltipie i Statystykach), nad czatem dodany 1-klikowy przełącznik [🔑 Konto #1] | [🧪 Konto #2 (Nowe HQ)], a na OpenRouter dodany 1-klikowy przycisk i zakładka 🆓 Wybierak DARMOWYCH :free z 15 realnymi modelami (FREE-A: 6, FREE-B: 5, FREE-C: 4), badge 🏆 IQ, oknem kontekstu, 1-zdaniową oceną, przyciskiem ⚡ Wybierz i testuj ($0.00) i działającymi wszystkimi 4 trybami sortowania (🏆▼, 🏆▲, $▲, $▼) we wszystkich sekcjach katalogu.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #194 | 2026-12-20 | PROMPT #194: Krytyczna naprawa skrobaczki Gemini Web / Google Deep Research (raport HQ-#000021, wtyczka Chrome v3.0.53 — ZERO zmian w permissions/host_p...
 - #193 | 2026-12-20 | PROMPT #193: Optyka „mlecznej wizytówki PVC przyłożonej do okna” (Frosted Milky PVC Blur) w oknach podglądu oczka 👁️ (src/feature-demos.tsx), przeliczn...
 - #192 | 2026-12-20 | PROMPT #192: Naprawa kolejności deployu wtyczki („najpierw dysk [local-windows-path], dopiero potem serwer hq.lukjohn.com!”) + autonomiczny self-updater...
 - #191 | 2026-12-20 | PROMPT #191: Żelazne Prawo jednolitego sterowania HQ — (1) wyłącznie rubinowo-czerwone ➤ WYŚLIJ (.hq-red-send-btn) odpala zapytanie: [ Szukaj najtaniej...
