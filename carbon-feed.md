@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 13:27:46 UTC
-- **GENERATED_WARSAW:** 2026-12-20 14:27:46 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.142535
-- **EXT_VERSION:** 3.0.51
-- **EXT_HASH:** 9e34ec760d2123e3f269286b8add6d922cf4471d24eebe4b3b6e2047d1d194a8
-- **LAST_DEPLOYED_PROMPT:** #191
-- **NEXT_FREE_PROMPT:** #192
-- **TOTAL_WORKLOG_ENTRIES:** 245
+- **GENERATED_UTC:** 2026-12-20 17:56:13 UTC
+- **GENERATED_WARSAW:** 2026-12-20 18:56:13 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.185325
+- **EXT_VERSION:** 3.0.52
+- **EXT_HASH:** cc434b06e0d7ef6045f5c6797bef15045d9e377ce57a4bba5c44f3f4a0ff8316
+- **LAST_DEPLOYED_PROMPT:** #192
+- **NEXT_FREE_PROMPT:** #193
+- **TOTAL_WORKLOG_ENTRIES:** 246
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -17,7 +17,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.51):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.52):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #192 | 2026-12-20 18:53 | v1.20261220.185325 | commit: `fbab3e1`
+PROMPT #192: Naprawa kolejności deployu wtyczki („najpierw dysk [local-windows-path], dopiero potem serwer hq.lukjohn.com!”) + autonomiczny self-updater w chrome-extension/background.js (v3.0.52, ZERO zmian w permissions/host_permissions): (1) po starcie nowej wersji w chrome.runtime.onInstalled (update/install) background.js z bezpiecznikiem lastReloadedTabForVer i opóźnieniem 600 ms automatycznie przeładowuje otwarte karty https://hq.lukjohn.com/* (koniec Extension context invalidated), (2) okresowy (co 60 s przez alarm hq-ext-self-update) i zdarzeniowy (boot, tabs.onActivated, tabs.onUpdated) check version.json bezpośrednio z background.js z licznikiem retry reloadAttemptsFor (do 4 prób co 15 s) i chrome.runtime.reload(), (3) przebudowa src/ext-update.tsx: koniec wiecznej blokady sessionStorage po 1 próbie — zamiast niej do 3 automatycznych prób w odstępach 12 s (hq_ext_reload_tries_<ver>, modal diagnostyczny dopiero po >25 s i 3 nieudanych próbach), a przycisk ręczny „🔄 Wymuś sygnał Reload + Odśwież HQ” zeruje licznik, wysyła HQ_AUTO_RELOAD_EXTENSION i przy braku ACK w 400 ms zapisuje hq_force_reload_after_refresh='1' + natychmiast odświeża kartę. Wdrożenie wykonane w ścisłej kolejności: 1. Git Push -> 2. Sync i weryfikacja 3.0.52 na dysku C: -> 3. Deploy dist/version.json na serwer. Audyt Nocny 360° 100% PASS, pliki PHP nietknięte.
 
 ### #191 | 2026-12-20 14:25 | v1.20261220.142535 | commit: `6bacab7`
 PROMPT #191: Żelazne Prawo jednolitego sterowania HQ — (1) wyłącznie rubinowo-czerwone ➤ WYŚLIJ (.hq-red-send-btn) odpala zapytanie: [ Szukaj najtaniej MAX OFF/ON | 👁️ ] w src/deal-hunter.tsx, src/chat.tsx i src/webchat.tsx (PC, pasek wątku, kompozytor, HQ Pocket S24 Ultra, pod odpowiedziami) przerobiony na w 100% zsynchronizowany, czysty przełącznik stanu OFF ⇄ ON (ZERO samowolnego wysyłania z pigułki — automatycznie uzbraja Auto-Wykresy ON + bieg MAX, pokazuje plakietkę gotowości nad polem wpisywania, a pod odpowiedzią AI wyświetla jednoznaczny czerwony przycisk [ ➤ WYŚLIJ: Szukaj najtaniej MAX ] + [ ✕ Anuluj ]). Wszystkie przyciski realnie wysyłające prompt (główny WYŚLIJ, Tryb Bojowy, Pocket, szybki zwiad równoległy Genspark Carbon / Perplexity Pro, fallback mobilny) ujednolicone klasą .hq-red-send-btn z przedrostkiem ➤ WYŚLIJ; karta #43 podglądu 👁️ (src/feature-demos.tsx) tylko uzbraja tryb ON. (2) Globalnie zsynchronizowany stan pracy silnika (setGlobalEngineRunning / useGlobalEngineRunning / stopAllRunningJobs / SyncedStopCluster): gdy dowolny silnik pracuje, jednocześnie pulsuje ten sam rubinowo-czerwony przycisk ■ STOP (Esc) · Xs wraz z zielono-bursztynową plakietką PRACUJE na górze ekranu (app.tsx), na lewym pasku bocznym przy aktywnej karcie, na pasku wątku, w WebChat i na dole w kompozytorze (kliknięcie dowolnego STOP lub Esc natychmiast przerywa zadanie i zeruje wszystkie wskaźniki). Audyt Nocny 360° 100% PASS, wtyczka Chrome 3.0.51 i pliki PHP nietknięte.
@@ -99,11 +102,9 @@ PROMPT #169: Drugie konto XField (Extreme Pro / Uncensored #2) z izolacją IP pr
 ### #168 | 2026-12-19 21:51 | v1.20261219.215118 | commit: `e175407`
 PROMPT #168: Pełna matryca prawdy i kompatybilności wszystkich ustawień HQ (zero mylących zielonych przycisków). Żywy test SSH gemini-4-helium (AI Studio $0 API) wykazał HTTP 200 bez narzędzi i HTTP 429 RESOURCE_EXHAUSTED dla tools:[{google_search:{}}], dlatego 🌐 Sieć jest twardo zablokowana (📴 Brak sieci w darmowym API, opacity 0.45) na AI Studio oraz na OpenRouter :free (plus strażnik w server/api/chat.php blokujący płatny plugin :online na :free). W Sekcji #3 Pakiet Google ($0) (Google AI Pro, Deep Research, NotebookLM, Canvas) jest wyszarzony na innych silnikach (tylko Gemini Web), wzajemnie się wyklucza (max 1 tryb) i 1-klikiem przełącza na Gemini Pro Web. W dolnym pasku Pełny: select modelu zawsze synchronizuje się z aktywnym silnikiem (koniec kłamstwa Gemini 4 Carbon na AI Studio Helium), płatny Failover zmigrowany do OFF i twardo zablokowany na silnikach $0.00, Stress-Test zablokowany na silnikach Web (działa tylko na API), a Reader działa wszędzie ($0.00). Nad polem wpisywania dodany żółty 1-klikowy pasek ratunkowy dla zapytań o ceny/hotele/oferty na silniku Offline ([Genspark] [Gemini Web] [Perplexity]) oraz 1-klikowe [🌴 Podłącz Hub: Wakacje na Filipinach] bez utraty wpisanego tekstu.
 
-### #167 | 2026-12-19 20:26 | v1.20261219.202614 | commit: `ab7953e`
-PROMPT #167: Spłaszczenie zielonego paska silnika nad czatem (AI Studio / Darmowy silnik Web / OpenRouter / Extreme Pro) do jednej smukłej linii nowrap na PC (≥768px): inline-flex, width fit-content, min-height 34px, padding 4px 12px, radius 999px — kolejność ⚡ AI Studio ($0 API): → select modelu → Low/Med/Hi → 📌 bez łamania i bez pustego zielonego ogona; przyczyna 3 pięter: kolumna siatki .float-dock minmax(0,1.15fr) + flex-wrap: wrap/max-width: 100% w .aistudio-banner-row; obok w tej samej linii licznik tokenów, 📊 Szczegóły i 🎭 Styl. Widok Telefon (#165) bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #192 | 2026-12-20 | PROMPT #192: Naprawa kolejności deployu wtyczki („najpierw dysk [local-windows-path], dopiero potem serwer hq.lukjohn.com!”) + autonomiczny self-updater...
 - #191 | 2026-12-20 | PROMPT #191: Żelazne Prawo jednolitego sterowania HQ — (1) wyłącznie rubinowo-czerwone ➤ WYŚLIJ (.hq-red-send-btn) odpala zapytanie: [ Szukaj najtaniej...
 - #190 | 2026-12-20 | PROMPT #190: Naprawa 4 błędów wykrytych w raporcie HQ-#000020 + wtyczka Chrome v3.0.51 (bez zmian permissions/host_permissions): (1) Ekstraktor Genspark...
 - #189 | 2026-12-20 | PROMPT #189: Naprawa błędu „Nie udało się wysłać pytania do Gemini.” w [ Szukaj najtaniej MAX | 👁️ ] + wtyczka Chrome v3.0.50 (bez zmian permissions/ho...

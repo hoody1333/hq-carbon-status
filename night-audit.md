@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 14:28 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.142535
-- **EXT_VERSION:** 3.0.51
-- **COMMIT:** 6bacab7
-- **WYNIK:** 126/126 kontroli — 100% PASS ✅
+- **WYGENEROWANO:** 2026-12-20 18:56 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.185325
+- **EXT_VERSION:** 3.0.52
+- **COMMIT:** fbab3e1
+- **WYNIK:** 128/128 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -14,8 +14,8 @@
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 8/8 | ✅ ZALICZONE |
 | 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 25/25 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
-| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
-| 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 16/16 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 18/18 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
+| 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
@@ -113,6 +113,7 @@
 - ✅ PROMPT #189: gemini-deep.js + background.js (v3.0.50) — 15s waitForEditor, ClipboardEvent paste, 45s MutationObserver auto-klik Start Research/Confirm i 6-min timeout
 - ✅ PROMPT #190: wtyczka Chrome podbita na 3.0.51 w manifest.json i public/version.json (bez zmian permissions)
 - ✅ PROMPT #190: ekstraktor Gensparka (v3.0.51) — Wyszukiwanie równoległe idzie do thinking/telemetrii, querySelectorAll zbiera wszystkie bloki Markdown pod wyszukiwaniem i nie zamyka streamu przedwcześnie
+- ✅ PROMPT #192: background.js (v3.0.52) — onInstalled auto-reload kart HQ (lastReloadedTabForVer, 600 ms) + okresowy/zdarzeniowy self-check version.json z retry 4x co 15 s
 
 ### 4. Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty
 - ✅ Czerwony WYŚLIJ = rubinowo-karmazynowe szkło (#f43f5e → #e11d48 → #be123c) + #ffffff !important
@@ -131,6 +132,7 @@
 - ✅ PROMPT #190: zapis pytania użytkownika w SQLite i raportach Mail/PDF/DOCX/.md przechowuje czyste pytanie + 1-linijkowy nagłówek (bez 70-linijkowej ściany KROK 1..5)
 - ✅ PROMPT #191: Szukaj najtaniej MAX jako czysty przełącznik OFF/ON (ZERO samowolnego wysyłania z pigułki — wysyłka wyłącznie po czerwonym ➤ WYŚLIJ)
 - ✅ PROMPT #191: wszystkie przyciski wysyłające prompt mają styl rubinowo-czerwony .hq-red-send-btn + prefiks ➤ WYŚLIJ, a karta #43 (👁️) tylko uzbraja tryb ON
+- ✅ PROMPT #192: src/ext-update.tsx — retry 3x co 12 s (hq_ext_reload_tries_, próg modala >25 s) + ręczny fallback 400 ms z hq_force_reload_after_refresh i window.location.reload()
 
 ### 5. Mobilny S24 Ultra (360–384px) + PWA
 - ✅ manifest.webmanifest to poprawny JSON
@@ -169,7 +171,7 @@
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (13)
-- ✅ manifest.json 3.0.51 = version.json ext_version
+- ✅ manifest.json 3.0.52 = version.json ext_version
 - ✅ ext_hash = SHA-256 paczki hq-chrome-extension.zip
 - ✅ cursor-billing.js: 81% of Grok Models → cursorUsedPct=81
 - ✅ cursor-billing.js: 0% of Other Models → otherUsedPct=0
@@ -190,7 +192,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.142535)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.185325)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
