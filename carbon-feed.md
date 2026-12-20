@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 00:06:16 UTC
-- **GENERATED_WARSAW:** 2026-12-20 01:06:16 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.010438
+- **GENERATED_UTC:** 2026-12-20 00:19:23 UTC
+- **GENERATED_WARSAW:** 2026-12-20 01:19:23 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.011726
 - **EXT_VERSION:** 3.0.49
 - **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
-- **LAST_DEPLOYED_PROMPT:** #175
-- **NEXT_FREE_PROMPT:** #176
-- **TOTAL_WORKLOG_ENTRIES:** 229
+- **LAST_DEPLOYED_PROMPT:** #176
+- **NEXT_FREE_PROMPT:** #177
+- **TOTAL_WORKLOG_ENTRIES:** 230
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #176 | 2026-12-20 01:17 | v1.20261220.011726 | commit: `17e3e92`
+PROMPT #176: Jednolity dzienny tracker wywołań wszystkich silników HQ (hq_daily_engine_calls_v1 w src/coding-limits.tsx z live zdarzeniem hq-daily-calls-updated: AI Studio · Helium z resetem 09:00 PL, OpenRouter :free w formacie X / 1000 dziś · ⟳ 01:00, silniki Web $0 i API z resetem 00:00 PL na kafelkach Sekcji #1, w Sekcji #3 Pakiet Google, na aktywnej pigułce silnika nad czatem oraz w nowej sekcji Dzisiejsza aktywność silników HQ w Zegarze Limitów Kodowania Live) + nowy ciemny moduł interaktywnych podglądów wyniku Demo (src/feature-demos.tsx w stylu Auto-Wykresów #0b1220 z ostrymi ikonami SVG, przyciskami Demo bez przełączania ON/OFF przy Fact-Check, Trybie Analitycznym HQ, Auto-Dopytywaczu i pasku 5 Trybów Bojowych oraz zielonym przyciskiem Włącz tę funkcję teraz i zamknij podgląd) + poprawka formatowania Auto-Wykresów ($0,00 z paskiem 2px dla 3 darmowych silników oraz pełne $2,40 dla Gemini 4 Carbon API). Wtyczka Chrome 3.0.49 bez zmian.
 
 ### #175 | 2026-12-20 01:04 | v1.20261220.010438 | commit: `7078878`
 PROMPT #175: Chirurgiczny scraper cursor.com/dashboard/billing (nowy content script chrome-extension/cursor-billing.js + twardy wzorzec priorytetu #1 dla X% of Grok/Cursor/Included/Fast/Premium Models, Y% of Other Models i daty Resets/Renews; absolutny zakaz nadpisywania luźnymi procentami typu save 20% lub 97% z tabel Usage/Cache), obsługa nawigacji SPA Next.js (debounced MutationObserver + 1500ms pathname poll + visibilitychange/focus + webNavigation.onHistoryStateUpdated), przycisk live sync Odśwież teraz z karty cursor.com/dashboard/billing w modalu limitów i na kafelku Cursor (mostek HQ_POLL_CURSOR_BILLING_NOW -> HQ_CURSOR_BILLING_RESULT z fallbackiem karty w tle), aktualizacja public/ext-rules.json (2026.12.20.1) oraz podbicie wtyczki Chrome na 3.0.49 (ZERO zmian w permissions i host_permissions).
@@ -99,11 +102,9 @@ PROMPT #153: Dynamiczny Model Discovery we wtyczce 3.0.43 (Gemini Hel/Helium/Neo
 ### #152 | 2026-12-19 00:05 | v1.20261219.000526 | commit: `4fe8b1a`
 PROMPT #152: lustrzane wideo ASCII palm i rowerzysty (public/hero-h-opt.mp4 + ascii-diffusion-bg.js) po obu bokach tabeli /dziennik-prac/ z lewym filmem odbitym w poziomie na zewnątrz oraz usunięcie pustego popupu-ducha [×] w ext-update.tsx i wallets.tsx.
 
-### #148 | 2026-12-18 14:39 | v1.20261218.143938 | commit: `fa1c4cd`
-PROMPT #148: inteligenty retriever pamięci Huba — koniec ślepego ucinania 22k; dobór sekcji z 00_MASTER_BIBLIA i całego Huba po rdzeniach słów pytania (stemmer 4-6 znaków, stop-words PL, Biblia 2x, bonus za różne słowa i nagłówki, pasy wiedzy/rozmów, ogon max 4000). Wtyczka 3.0.39: próg uploadu załącznika podniesiony do 50000 znaków (kontekst do ~38k wklejany bezpośrednio przez insertText/paste), martwy start SEND_STUCK 18s zamiast 65s, prompt web 50k. Frontend: biała lista silnika obok „Sieć ON” steruje tym samym modelem co dolny pasek; wybór Web wyłącza Auto-Dobór i odpina sprzeczną pinezkę; usunięty przycisk „⚡ Hydrogen .00” spod odpowiedzi. Kompaktowy kokpit: 1-linijkowy pasek pamięci Huba (4px 10px), zielony silnik 28px bez pod-wiersza, LIVE TELEMETRIA tylko podczas PRACUJĘ max 70px, textarea min-height 68px z auto-grow. Test retrievera PHP na serwerze (Hub „Wakacje na Filipinach”, pytanie „Przypomnij mi hotele w Manili i który miałem upatrzony”): PASS — kontekst 33987/38000 zn. zawiera sekcje o hotelach w Manili (TOP 6 odpowiedników Wyndham Jakarta, The Alpha Suites, Okada, Dusit Thani, Edsa Shangri-La, New World Makati, I'M Hotel, Discovery Primea) + ogon najnowszych ustaleń.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #176 | 2026-12-20 | PROMPT #176: Jednolity dzienny tracker wywołań wszystkich silników HQ (hq_daily_engine_calls_v1 w src/coding-limits.tsx z live zdarzeniem hq-daily-calls...
 - #175 | 2026-12-20 | PROMPT #175: Chirurgiczny scraper cursor.com/dashboard/billing (nowy content script chrome-extension/cursor-billing.js + twardy wzorzec priorytetu #1 dl...
 - #174 | 2026-12-20 | PROMPT #174: Naprawa kontrastu białego tekstu na jasnym tle w modalu wtyczki Chrome (.hq-ext-primary-btn z background: linear-gradient(180deg, #059669 0...
 - #173 | 2026-12-20 | PROMPT #173: Maszynowy Carbon Feed na /dziennik-prac/ (zakładka 🤖 Carbon Feed — Wersja Maszynowa (.MD) + 1-klikowy Handoff dla nowego okna Carbona bez...
