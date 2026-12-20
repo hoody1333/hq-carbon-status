@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 13:15:19 UTC
-- **GENERATED_WARSAW:** 2026-12-20 14:15:19 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.141040
+- **GENERATED_UTC:** 2026-12-20 13:27:46 UTC
+- **GENERATED_WARSAW:** 2026-12-20 14:27:46 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.142535
 - **EXT_VERSION:** 3.0.51
 - **EXT_HASH:** 9e34ec760d2123e3f269286b8add6d922cf4471d24eebe4b3b6e2047d1d194a8
-- **LAST_DEPLOYED_PROMPT:** #190
-- **NEXT_FREE_PROMPT:** #191
-- **TOTAL_WORKLOG_ENTRIES:** 244
+- **LAST_DEPLOYED_PROMPT:** #191
+- **NEXT_FREE_PROMPT:** #192
+- **TOTAL_WORKLOG_ENTRIES:** 245
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #191 | 2026-12-20 14:25 | v1.20261220.142535 | commit: `6bacab7`
+PROMPT #191: Żelazne Prawo jednolitego sterowania HQ — (1) wyłącznie rubinowo-czerwone ➤ WYŚLIJ (.hq-red-send-btn) odpala zapytanie: [ Szukaj najtaniej MAX OFF/ON | 👁️ ] w src/deal-hunter.tsx, src/chat.tsx i src/webchat.tsx (PC, pasek wątku, kompozytor, HQ Pocket S24 Ultra, pod odpowiedziami) przerobiony na w 100% zsynchronizowany, czysty przełącznik stanu OFF ⇄ ON (ZERO samowolnego wysyłania z pigułki — automatycznie uzbraja Auto-Wykresy ON + bieg MAX, pokazuje plakietkę gotowości nad polem wpisywania, a pod odpowiedzią AI wyświetla jednoznaczny czerwony przycisk [ ➤ WYŚLIJ: Szukaj najtaniej MAX ] + [ ✕ Anuluj ]). Wszystkie przyciski realnie wysyłające prompt (główny WYŚLIJ, Tryb Bojowy, Pocket, szybki zwiad równoległy Genspark Carbon / Perplexity Pro, fallback mobilny) ujednolicone klasą .hq-red-send-btn z przedrostkiem ➤ WYŚLIJ; karta #43 podglądu 👁️ (src/feature-demos.tsx) tylko uzbraja tryb ON. (2) Globalnie zsynchronizowany stan pracy silnika (setGlobalEngineRunning / useGlobalEngineRunning / stopAllRunningJobs / SyncedStopCluster): gdy dowolny silnik pracuje, jednocześnie pulsuje ten sam rubinowo-czerwony przycisk ■ STOP (Esc) · Xs wraz z zielono-bursztynową plakietką PRACUJE na górze ekranu (app.tsx), na lewym pasku bocznym przy aktywnej karcie, na pasku wątku, w WebChat i na dole w kompozytorze (kliknięcie dowolnego STOP lub Esc natychmiast przerywa zadanie i zeruje wszystkie wskaźniki). Audyt Nocny 360° 100% PASS, wtyczka Chrome 3.0.51 i pliki PHP nietknięte.
 
 ### #190 | 2026-12-20 14:10 | v1.20261220.141040 | commit: `94a8df9`
 PROMPT #190: Naprawa 4 błędów wykrytych w raporcie HQ-#000020 + wtyczka Chrome v3.0.51 (bez zmian permissions/host_permissions): (1) Ekstraktor Gensparka w chrome-extension/content-council.js i public/ext-rules.json oddziela karty narzędziowe „Wyszukiwanie równoległe / Parallel search / Searching…” jako thinking + telemetrię live („Carbon przeszukuje żywe portale (X zapytań)…”), zbiera WSZYSTKIE właściwe bloki Markdown odpowiedzi asystenta pod kartami wyszukiwania przez querySelectorAll (hq190GensparkLatestTurnParts) oraz utrzymuje bezpieczne okno oczekiwania (postSearchGraceMs 12 s + detekcja spinnera), nie zamykając streamu przedwcześnie. (2) src/nbp-pln.tsx eksportuje asynchroniczne ensureLiveNbpRates(timeoutMs = 3500) + lekki prefetch przy starcie HQ, a src/chat.tsx zawsze wykonuje await ensureLiveNbpRates(3500) przed buildDealHunterMaxPrompt, eliminując fałszywą tabelę REZERWA-OFFLINE/NBP przy dostępnym api.nbp.pl. (3) src/webchat.tsx i src/chat.tsx wprowadzają twardą straż shouldAllowAutoMail blokującą automatyczną wysyłkę Auto-Mail po ręcznym kliknięciu STOP (stoppedByUser), przy błędzie lub gdy oczyszczona realna odpowiedź ma mniej niż 200 znaków (ręczny przycisk wysyłki nadal aktywny). (4) src/deal-hunter.tsx zapisuje do historii SQLite i raportów E-mail / PDF / DOCX / .md wyłącznie czyste pytanie Luka z 1-linijkowym nagłówkiem [🎯 Tryb: Szukaj najtaniej MAX — Portale, Daty ±3 dni, Kupony, ALL-IN PLN + Wykresy] (zero 70-linijkowej ściany KROK 1..5 w raportach, pełny prompt idzie wyłącznie pod maską do modelu AI). Audyt Nocny 360° 100% PASS, pliki PHP nietknięte.
@@ -99,11 +102,9 @@ PROMPT #168: Pełna matryca prawdy i kompatybilności wszystkich ustawień HQ (z
 ### #167 | 2026-12-19 20:26 | v1.20261219.202614 | commit: `ab7953e`
 PROMPT #167: Spłaszczenie zielonego paska silnika nad czatem (AI Studio / Darmowy silnik Web / OpenRouter / Extreme Pro) do jednej smukłej linii nowrap na PC (≥768px): inline-flex, width fit-content, min-height 34px, padding 4px 12px, radius 999px — kolejność ⚡ AI Studio ($0 API): → select modelu → Low/Med/Hi → 📌 bez łamania i bez pustego zielonego ogona; przyczyna 3 pięter: kolumna siatki .float-dock minmax(0,1.15fr) + flex-wrap: wrap/max-width: 100% w .aistudio-banner-row; obok w tej samej linii licznik tokenów, 📊 Szczegóły i 🎭 Styl. Widok Telefon (#165) bez zmian.
 
-### #166 | 2026-12-19 19:52 | v1.20261219.195236 | commit: `24de459`
-PROMPT #166: Ścisła funkcja getModelThinkingTiers(provider, modelId) dla biegów Low/Med/Hi/Max (zwraca [] dla modeli bez konfigurowalnego reasoningu — m.in. flash-lite i zwykłych modeli czatowych; 3 natywne biegi Low/Med/High dla Gemini 4 Helium / Gemini Helium w AI Studio bez zmyślonego Max; 3 lub 4 biegi dla realnych modeli reasoningowych OR/Extreme Pro); naprawa kolizji na zielonym pasku Google AI Studio (krótka etykieta ⚡ AI Studio ($0 API · bez wtyczki):, kontener inline-flex z wrapem i gap 8px, czytelny select ze strzałką ▾ bez nachodzenia biegów) oraz ukrycie zbędnego ⚖️ Auto-Dobór na Google AI Studio przy 100% zachowaniu izolacji Widoku Telefon (#165).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #191 | 2026-12-20 | PROMPT #191: Żelazne Prawo jednolitego sterowania HQ — (1) wyłącznie rubinowo-czerwone ➤ WYŚLIJ (.hq-red-send-btn) odpala zapytanie: [ Szukaj najtaniej...
 - #190 | 2026-12-20 | PROMPT #190: Naprawa 4 błędów wykrytych w raporcie HQ-#000020 + wtyczka Chrome v3.0.51 (bez zmian permissions/host_permissions): (1) Ekstraktor Genspark...
 - #189 | 2026-12-20 | PROMPT #189: Naprawa błędu „Nie udało się wysłać pytania do Gemini.” w [ Szukaj najtaniej MAX | 👁️ ] + wtyczka Chrome v3.0.50 (bez zmian permissions/ho...
 - #188 | 2026-12-20 | PROMPT #188: Dodano przycisk [ Szukaj najtaniej MAX | 👁️ ] (szmaragdowo-złote chromowane szkło 3D z ostrą ikoną SVG IconTargetRadar) bezpośrednio obok...
