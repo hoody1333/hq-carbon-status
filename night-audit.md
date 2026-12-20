@@ -1,11 +1,11 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 22:46 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.224240
+- **WYGENEROWANO:** 2026-12-21 00:09 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.235323
 - **EXT_VERSION:** 3.0.55
-- **COMMIT:** f82df7e
-- **WYNIK:** 153/153 kontroli — 100% PASS ✅
-- **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
+- **COMMIT:** 1f0ba4c
+- **WYNIK:** 156/156 kontroli — 100% PASS ✅
+- **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
 ## TABELA WYNIKÓW 8 OBSZARÓW
@@ -19,7 +19,32 @@
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
-| 8 | Dziennik Prac + Carbon Feed | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 8 | Dziennik Prac + Carbon Feed | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+
+## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
+
+- **WYNIK:** ✔ 100% REAL BROWSER PASS — 0 błędów
+- **REALNE KLIKNIĘCIA:** 2672
+- **OCZKA 👁️:** 259 otwarć (40 unikalnych), 1720 odwiedzonych kart
+- **PC 1440x900:** 327 skanów, 13463 elementów, 0 usterek wizualnych
+- **S24 Ultra 384x854:** 56 skanów, 1129 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
+- **BŁĘDY KONSOLI / pageerror / unhandledrejection:** 0
+- **SAMOWOLNE WYSYŁKI PROMPTÓW:** 0
+- **CZAS BIEGU:** 699 s
+
+### Usterki złapane przez Chromium i naprawione w #201
+- 🔧 Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits)
+- 🔧 Finanse i Tokeny wywracały się do ViewErrorBoundary — „reading 'engines'” przy odpowiedzi /api/telemetry/viz bez sekcji saved (src/viz-studio.tsx: normalizeViz)
+- 🔧 Obraz AI wywracał się — „reading 'map'” gdy /api/images lub /api/models nie zwróciły tablicy (src/images.tsx)
+- 🔧 Menu 🎭 Styl otwierało się w górę wewnątrz .chat-stage (overflow: hidden) — 9 person przyciętych i zasłoniętych przez górne paski; teraz portal position: fixed z automatycznym kierunkiem (src/style-dropdown.tsx)
+- 🔧 Modal wtyczki Chrome nie zamykał się klawiszem Escape, a jego tło blokowało kliknięcia (src/ext-update.tsx)
+- 🔧 S24 Ultra: pasek [lista ▾ | ← | →] w oknie oczka miał 390 px przy oknie 356 px — treść 43 kart uciekała w bok o 35 px
+- 🔧 Katalog Wszystkie modele na 1440x900 dostawał ~80 px wysokości — zakładki grup, sortowanie i 144 wiersze były nieklikalne (zasłaniał je pasek „Nowa premiera”); pełnoekranowy katalog chowa teraz paski #2/#3 i sam się przewija
+- 🔧 Kafelek Cursor: przycisk karty leżał pod okrągłym ↻ (nachodzenie 22x22 px)
+- 🔧 Historia i Linki: pola dat Od/Do nachodziły na siebie o 25 px
+- 🔧 „🆓 Wybierak DARMOWYCH” wpadał w 26-px komórkę siatki kompozytora i nachodził na „🟢 Przełącz na darmowy Genspark Chat”
+- 🔧 Regresja po #200: aktywne zakładki kokpitu (Rada Mędrców / Sala Sądowa) — biały tekst na perłowym tle 1,05:1 na S24 Ultra → Królewski Szafir
+- 🔧 Kontrast WCAG poniżej progu: #1 SILNIKI 3,81, Genspark Chat/Super Agent 3,35, aktywna kapsuła Rada Mędrców 3,22, stopka wersji 2,44, „0 dziś” na czerwonym kafelku 1,03, opisy grup Uncensored 4,31, SEKCJA A 2,80, licznik oszczędności Finansów 2,99, „NOWY” w Stylu 3,30, Szukaj najtaniej MAX ON 2,97, Zegar Limitów zielone wiersze 3,04 i licznik dzienny 4,41, „0 / 1000 dziś” w Wybieraku 3,16, plakietki FREE-A 3,77 / FREE-B 3,19 i „Wybierz ($0)” 3,07
 
 ## WYKRYTE I NAPRAWIONE USTERKI
 
@@ -217,7 +242,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.224240)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.235323)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -226,3 +251,6 @@
 - ✅ carbon-feed.md: 0 trafień bezpieczeństwa
 - ✅ night-audit.md: 0 trafień bezpieczeństwa i zero kodu źródłowego
 - ✅ night-audit.md: obie kopie identyczne
+- ✅ PROMPT #201: package.json ma bramkę verify:browser (scripts/e2e-real-browser.mjs) oraz predeploy-gate (tsc + build + verify:browser + night-audit)
+- ✅ PROMPT #201: Ostatni pełny bieg headless Chromium (PC 1440x900 + S24 Ultra 384x854) — 0 błędów konsoli, 0 porażek, 0 baboli wizualnych, 0 samowolnych wysyłek, > 1000 realnych kliknięć
+- ✅ PROMPT #201: Harness E2E nigdy nie wskazuje na chrome.exe / msedge.exe (Chromium wyłącznie w kontenerze Linux)
