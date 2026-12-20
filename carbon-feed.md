@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 00:49:46 UTC
-- **GENERATED_WARSAW:** 2026-12-20 01:49:46 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.014833
+- **GENERATED_UTC:** 2026-12-20 01:05:43 UTC
+- **GENERATED_WARSAW:** 2026-12-20 02:05:43 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.020425
 - **EXT_VERSION:** 3.0.49
 - **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
-- **LAST_DEPLOYED_PROMPT:** #178
-- **NEXT_FREE_PROMPT:** #179
-- **TOTAL_WORKLOG_ENTRIES:** 232
+- **LAST_DEPLOYED_PROMPT:** #179
+- **NEXT_FREE_PROMPT:** #180
+- **TOTAL_WORKLOG_ENTRIES:** 233
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #179 | unknown-date  | v1.20261220.020425 | commit: `n/a`
+PROMPT #179: Design system klasy "$10,000 UI Studio" — wypukłe szkło 3D Pro dla wszystkich przycisków, pigułek dzielonych .hq-split-pill oraz lewego paska nawigacji HQ (anodyzowane tafle 3D z górnym blikiem, dolnym rantem, stanem aktywnym i dużymi ostrymi ikonami SVG) + umiarkowana harmonia kolorystyczna wg sekcji (#1 Silniki platyna-szmaragd, #2 Memory HUB błękit-indygo, #3 Pakiet Google mięta-szmaragd, Weryfikacja ametyst-fiolet, Auto-Dopytywacz i Przejmij wątek złoto-bursztyn, 7 Aren w szlachetnych barwach tematycznych) + zachowany rubinowo-czerwony 3D przycisk WYŚLIJ (PC oraz S24 Ultra 384px) + domknięte brakujące oczka [ ✨ Ulepsz prompt (3x) | 👁️ ] (czysty SVG IconSparkles, zero przycinania w kompozytorze) oraz [ ⚡ Przejmij wątek | 👁️ ] (chat.tsx + webchat.tsx) wraz z ciemnym podglądem #22 (płynny handoff Perplexity/Web $0 -> HQ). Wtyczka Chrome 3.0.49 bez zmian.
 
 ### #178 | 2026-12-20 01:48 | v1.20261220.014833 | commit: `2205a60`
 PROMPT #178: Zintegrowane przyciski dzielone z oczkiem [ Funkcja | 👁️ ] (.hq-split-pill + SplitEyeButton z ostrą ikoną SVG IconEye, zero napisu Demo i zero osobnych przycisków Demo / Demo trybów) dla wszystkich narzędzi HQ, Trybów Bojowych i 7 Aren/Studio (21 bogatych ciemnych podglądów wyniku #0b1220 w src/feature-demos.tsx z kategoriami, nawigacją Poprzedni/Następny oraz zielonym przyciskiem uruchomienia funkcji: Fact-Check, Tryb Analityczny HQ, Auto-Wykresy, Porównaj karty/Link, Auto-Dopytywacz, Auto-Dobór, Reader, Sieć, Stress-Test, Failover, Ulepsz prompt 3x, Deep Research, Porównaj, Debata, Rada Mędrców, Sala Sądowa, Turniej Ewolucyjny, Ślepa Arena ELO, Biała Księga STORM, Batch -50%, Code Studio) + naprawa zdublowanych etykiet w sekcji Weryfikacja & Analiza HQ (konflikt .hq-btn-inline vs .task-short). Wtyczka Chrome 3.0.49 bez zmian.
@@ -99,11 +102,9 @@ PROMPT #156: 100% symetria kafelków silników (identyczna wysokość/padding, p
 ### #155 | 2026-12-19 04:54 | v1.20261219.045439 | commit: `3adfb1f`
 PROMPT #155: Anty-pułapka widoku Telefon — w HQ Pocket stały złoty przycisk 💻 Wróć do widoku PC obok logo HQ i ☰ oraz jako pierwsza pozycja w menu ☰, przełącznik 📱 Telefon ⇄ 💻 PC w prawym rogu paska; jeden klik czyści flagi telefonu (localStorage hq_pocket_view=pc). Start z ?desktop=1 / ?pc=1 resetuje do PC, a podwójne // w ścieżce URL są normalizowane przez history.replaceState.
 
-### #154 | 2026-12-19 04:51 | v1.20261219.045111 | commit: `02d7335`
-PROMPT #154: Funkcjonalna reorganizacja kokpitu HQ — usunięte 3 zdublowane skróty z górnego paska (Szybki Czat, Ergo 1.1T, Kimi K3.1), dwupiętrowe kafelki silników z limitami/saldami w pionie pod przyciskami (Genspark Chat Carbon + Genspark Super Agent, Gemini Pro, Perplexity Pro, OpenRouter, Extreme Pro z naprawą podwójnego XField), twarda blokada Super Agent Ultra we wtyczce 3.0.44 (zero zmian permissions), powiększony czytelny Memory HUB z pigułkami i licznikiem wiedzy, usunięte duplikaty Zassij/Wstrzyknij z paska taksometru, powiększone przyciski robocze oraz rozbudowany dashboard Statystyki rozmowy z wykresami SVG, nasyceniem kontekstu/Huba, oszczędnościami $/PLN i limitami na żywo.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #179 | unknown-date | PROMPT #179: Design system klasy "$10,000 UI Studio" — wypukłe szkło 3D Pro dla wszystkich przycisków, pigułek dzielonych .hq-split-pill oraz lewego pas...
 - #178 | 2026-12-20 | PROMPT #178: Zintegrowane przyciski dzielone z oczkiem [ Funkcja | 👁️ ] (.hq-split-pill + SplitEyeButton z ostrą ikoną SVG IconEye, zero napisu Demo i...
 - #177 | 2026-12-20 | PROMPT #177: Przebudowa mobilnego HQ pod Samsung Galaxy S24 Ultra (360px–384px) i tryb PWA Standalone — realny podgląd 384px na PC (zamiast 440px), twar...
 - #176 | 2026-12-20 | PROMPT #176: Jednolity dzienny tracker wywołań wszystkich silników HQ (hq_daily_engine_calls_v1 w src/coding-limits.tsx z live zdarzeniem hq-daily-calls...
