@@ -1,0 +1,166 @@
+# 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
+
+- **WYGENEROWANO:** 2026-12-20 03:15 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.031234
+- **EXT_VERSION:** 3.0.49 (wtyczka Chrome nietknięta)
+- **COMMIT:** 20b69fe
+- **WYNIK:** 91/91 kontroli — 100% PASS ✅
+- **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
+- **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
+
+## TABELA WYNIKÓW 8 OBSZARÓW
+
+| # | Obszar | Kontrole | Status |
+|---|---|---|---|
+| 1 | Lewy pasek boczny i widoki główne | 8/8 | ✅ ZALICZONE |
+| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 13/13 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
+| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 13/13 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
+| 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 7/7 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 5 | Mobilny S24 Ultra (360–384px) + PWA | 10/10 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
+| 8 | Dziennik Prac + Carbon Feed | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+
+## WYKRYTE I NAPRAWIONE USTERKI
+
+### 1. Lewy pasek boczny i widoki główne
+- ✅ Bez usterek — wszystkie kontrole zaliczone.
+
+### 2. Przyciski, ON/OFF i oczka [ Funkcja | 👁️ ]
+- 🔧 Zielony przycisk „⚡ Uruchom” w podglądzie „Ulepsz prompt (3x)” oraz przycisk Ulepsz w HQ Pocket nic nie robiły — nasłuchiwacze miały zamrożony pusty tekst promptu z pierwszego renderu. Teraz czytają żywy stan (prompt, status, trwający turniej) i odpalają 3 warianty.
+- 🔧 Zielony przycisk „⚡ Uruchom” w podglądzie „Przejmij wątek” działał tylko w karcie WebChat — w Czacie HQ (PC i telefon) brakowało znacznika przycisku. Oba przyciski Przejmij wątek w Czacie HQ są teraz podpięte.
+- 🔧 5 pigułek [ Funkcja | 👁️ ] miało systemowe emotki zamiast wektorów: Porównaj karty / Link, Failover (PC), Rada Mędrców, Code Studio i Auto-Dobór w HQ Pocket — wymienione na ostre ikony SVG z hq-icons.
+
+### 3. Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX
+- 🔧 Uchowane napisy biegów Low / Med / Hi / Max w 12 miejscach (pasek odpowiedzi, licznik kosztu, potwierdzenie Batch, Tryby Bojowe, kolejka Batch, archiwum, Dopytywacz, Code Studio, Finanse, Rada Mędrców, Auto-Dobór) oraz Podstawowy / Średni / Rozszerzony w Biblii Hubów — wszędzie teraz LOW · MED · HIGH · MAX (wewnętrzne mapowanie DOM Gemini Web bez zmian).
+- 🔧 Matryca prawdy #168: zielony przycisk z podglądu „Sieć” i „Failover” potrafił włączyć Sieć / płatny Failover na AI Studio · Helium ($0), OpenRouter :free i silnikach Web, omijając blokadę. Dodane strażniki — blokady obowiązują też z poziomu podglądu.
+
+### 4. Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty
+- 🔧 Zakrzywiony łuk szkła ::before przykrywał tekst bez opakowania (np. etykieta startu Trybów Bojowych na czerwonym WYŚLIJ). Łuk przeniesiony pod treść (izolowana warstwa + z-index -1), tekst i SVG zawsze nad szkłem.
+- 🔧 Reguła „tekst nad łukiem” odkrywała ukryte radio biegów (.sr-only) — przywrócone pozycjonowanie absolutne.
+- 🔧 17 kolizji kontrastu biały-na-jasnym naprawionych: aktywny ✨ Prosty (miętowa góra), LOW, Sieć ON, Wykresy ON, Deep Research ON, Notatka ON, Auto-Dobór ON, Rada ON, pastylka Gemini Web, przycisk OpenRouter, potwierdzenie Batch (aktywny i wyłączony), bieg w Trybach Bojowych, odznaka Archiwum OFF, bursztynowe przyciski Hubów, tryb samochodowy, pusty WYŚLIJ (nadal rubinowy), szary napis pustego Ulepsz prompt.
+- 🔧 Procenty: „Pozostało: X% (zużyto Y%)” w pasku limitów i „(Zostało: X%, zużyte: Y%)” w Zegarze Limitów ujednolicone do „Zostało: X% (zużyte Y%)”.
+
+### 5. Mobilny S24 Ultra (360–384px) + PWA
+- 🔧 4 kafelki szybkiego startu HQ Pocket (S24 Ultra) używały emotek 🌴 🏗️ 🆓 🩺 — zamienione na ostre ikony SVG (Globus, Kod, Błyskawica, Aktywność).
+
+### 6. Backend PHP + SQLite (read-only SSH)
+- 🔧 Znaki backtick (markdown w napisach) w 3 plikach API: chat.php, hubs.php, viz.php (łącznie 41 znaków na produkcji) — zamienione na bezpieczne sekwencje \x60. php -l przez SSH: 0 błędów; 0 zakazanych wywołań Imunify360; SQLite integrity_check = ok (tylko odczyt); 9 person; pieczęć SHA-512 i backup Hubów poprawne.
+
+### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
+- ✅ Bez usterek — wszystkie kontrole zaliczone.
+
+### 8. Dziennik Prac + Carbon Feed
+- 🔧 Wpis #177 miał zły czas (02:33 zamiast 01:32) w timeline.json, CHANGELOG i Tabeli Luka — poprawiony.
+- 🔧 CHANGELOG.md nie był chronologiczny (#178 nad #180 i #179) — uporządkowany malejąco.
+- 🔧 Kopia public/dziennik-prac/index.html (ta, która trafia do dist/) nie miała wpisów #178–#180 — wdrożenie samego dist/ cofnęłoby dziennik. Obie kopie zsynchronizowane i pilnowane przez audyt.
+- 🔧 Nagłówek („Wersja …”) i stopka dziennika wskazywały stare wersje — teraz bieżąca wersja; dodana trzecia zakładka 🛡️ Audyt Nocny 360°.
+
+## PEŁNA LISTA KONTROLI
+
+### 1. Lewy pasek boczny i widoki główne
+- ✅ Pasek boczny ma ≥ 8 kart nawigacji
+- ✅ Każda karta paska bocznego ma realny handler onClick
+- ✅ Każdy go("/?widok=X") ma swój widok w app.tsx
+- ✅ Karty widoków podświetlają stan aktywny (is-active)
+- ✅ Każda karta paska bocznego ma ostrą ikonę SVG
+- ✅ NAV.map używa stabilnego key
+- ✅ Przełącznik ✨ Prosty ⇄ 🎛️ Pełny (aria-pressed + onClick)
+- ✅ Przycisk 📱 Widok Telefon (384px) ma handler
+
+### 2. Przyciski, ON/OFF i oczka [ Funkcja | 👁️ ]
+- ✅ ≥ 23 podglądy w katalogu
+- ✅ Katalog = typ FeatureDemoId (zero osieroconych id)
+- ✅ Każde demoId ma bogaty ciemny podgląd (zero pustych ekranów)
+- ✅ Każde oczko 👁️ (SplitEyeButton/openFeatureDemo) wskazuje istniejące demoId
+- ✅ ≥ 25 zintegrowanych oczek w kodzie
+- ✅ Dynamiczne oczka (pasek 7 Aren + kokpit) → istniejące demoId
+- ✅ Zielony CTA ⚡ Uruchom ma realną akcję dla każdego demoId i zamyka modal
+- ✅ Każde zdarzenie wysyłane przez CTA ma nasłuchiwacz
+- ✅ Selektory CTA (Przejmij wątek / Szczegóły) istnieją w UI
+- ✅ CTA Przejmij wątek działa w Czacie HQ (PC + telefon), nie tylko w WebChat
+- ✅ CTA/Pocket „Ulepsz prompt” bez stale closure (żywy promptText przez ref)
+- ✅ Zero osobnych przycisków „Demo” / „Demo trybów”
+- ✅ Każda pigułka [ Funkcja | 👁️ ] ma ostrą ikonę SVG zamiast emotki
+
+### 3. Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX
+- ✅ Zero napisów Low/Med/Hi/Medium/Podstawowy/Średni/Rozszerzony w UI (tylko LOW · MED · HIGH · MAX)
+- ✅ Gemini Web: LOW/MED/HIGH przy zachowanym mapowaniu DOM (basic/medium/extended)
+- ✅ Skala błękit → granat (#7dd3fc → #3b82f6 → #1d4ed8 → #172554) w modelrow
+- ✅ Skala błękit → granat obecna w CSS biegów
+- ✅ #168: 🌐 Sieć zablokowana na AI Studio · Helium ($0) i OpenRouter :free
+- ✅ #168: Sieć odcięta także przy wysyłce (webSearch guard)
+- ✅ #168: płatny Failover zablokowany na Helium $0 / Web / :free
+- ✅ #168: Stress-Test zablokowany na silnikach Web
+- ✅ #168: CTA z podglądu nie omija blokad Sieci i Failover
+- ✅ #168: Perplexity Pro ($0) — 9 modeli
+- ✅ #168: Perplexity — tryby 🔍 Szukaj / 💻 Computer + blokada Max 🔒
+- ✅ #168: OpenRouter :free — klasyfikacja FREE-A / FREE-B / FREE-C
+- ✅ #168: wybierak :free grupuje FREE-A/B/C w UI
+
+### 4. Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty
+- ✅ Czerwony WYŚLIJ = rubinowo-karmazynowe szkło (#f43f5e → #e11d48 → #be123c) + #ffffff !important
+- ✅ WYŚLIJ: kontrast bieli na najjaśniejszym przystanku ≥ 3.5:1
+- ✅ Łuk szkła ::before pod tekstem (z-index: -1 + isolation: isolate) — także dla gołych węzłów tekstu
+- ✅ Tekst i SVG nad łukiem (z-index: 2)
+- ✅ Ukryte radio .sr-only w kapsułach pozostaje absolute
+- ✅ Zero kolizji kolor tekstu vs tło (biały na jasnym / ciemny na ciemnym: ≥ 3:1 średnio i ≥ 2.2:1 na każdym przystanku gradientu)
+- ✅ Procenty zawsze jako „Zostało: X% (zużyte Y%)”
+
+### 5. Mobilny S24 Ultra (360–384px) + PWA
+- ✅ manifest.webmanifest to poprawny JSON
+- ✅ PWA display: standalone + theme_color #0f172a
+- ✅ Ikony PWA istnieją w public/ (192, 512, maskable)
+- ✅ viewport z viewport-fit=cover (safe-area S24 Ultra)
+- ✅ manifest podpięty w index.html
+- ✅ Zero poziomego scrolla na telefonie (html, body overflow-x: hidden)
+- ✅ Reguły dla 360–400px (S24 Ultra) obecne
+- ✅ 4 kafelki szybkiego startu z działającym onClick
+- ✅ Kafelki startowe mają ostre ikony SVG (zero emotek)
+- ✅ 2-warstwowy kompozytor bez absolutnego pozycjonowania Ulepsz prompt
+
+### 6. Backend PHP + SQLite (read-only SSH)
+- ✅ Lokalne server/api/*.php: zero zakazanych wywołań Imunify360
+- ✅ Lokalne server/api/*.php: zero znaków backtick
+- ✅ brain.php: 9 wbudowanych person
+- ✅ Pieczęć SHA-512 (hash + HMAC + porównanie)
+- ✅ Backup Hubów do hub-backups (nowy plik, bez kasowania)
+- ✅ SSH: php -l na WSZYSTKICH api/*.php
+- ✅ SSH: zero backticków w api/*.php na produkcji
+- ✅ SSH: produkcyjne api/*.php = repo (zero dryfu) i zero zakazanych słów
+- ✅ SSH: SQLite PRAGMA integrity_check (read-only) = ok
+- ✅ SSH: 9 wbudowanych person w bazie
+- ✅ SSH: katalog hub-backups istnieje
+
+### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
+- ✅ node --check na wszystkich chrome-extension/*.js (13)
+- ✅ manifest.json 3.0.49 = version.json ext_version
+- ✅ ext_hash = SHA-256 paczki hq-chrome-extension.zip
+- ✅ cursor-billing.js: 81% of Grok Models → cursorUsedPct=81
+- ✅ cursor-billing.js: 0% of Other Models → otherUsedPct=0
+- ✅ cursor-billing.js: resetDate = 6 Jan 2027, ignoruje „save 20%”
+- ✅ cursor-billing.js: strona Usage (97% cache) → odmowa nadpisania
+- ✅ public/ext-rules.json to poprawny JSON z rulesVersion
+- ✅ ext-rules.json cursor.strictPatterns = regexy wtyczki
+- ✅ HQ_AUTO_RELOAD_ACK: ready.js odsyła ACK, background.js obsługuje reload, HQ czeka na ACK
+- ✅ Scraper limitów Grok Bot/Cursor przekazuje grokLeft do HQ
+- ✅ Uprawnienia wtyczki niezmienione (permissions/host_permissions obecne)
+
+### 8. Dziennik Prac + Carbon Feed
+- ✅ timeline.json: komplet pól (zero unknown-date; pending tylko w bieżącym wpisie przed commitem)
+- ✅ timeline.json: chronologia malejąca po polu at
+- ✅ timeline.json: at/clock zgodne z numerem wersji ±5 min (40 ostatnich)
+- ✅ CHANGELOG.md: chronologia malejąca
+- ✅ CHANGELOG.md: godzina nagłówka = timeline.json
+- ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
+- ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
+- ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.031234)
+- ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
+- ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
+- ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
+- ✅ carbon-feed.md: obie kopie identyczne
+- ✅ carbon-feed.md: zero unknown-date w nagłówkach wpisów
+- ✅ carbon-feed.md: 0 trafień bezpieczeństwa
+- ✅ night-audit.md: 0 trafień bezpieczeństwa i zero kodu źródłowego
+- ✅ night-audit.md: obie kopie identyczne

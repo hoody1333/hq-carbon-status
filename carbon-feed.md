@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 01:35:32 UTC
-- **GENERATED_WARSAW:** 2026-12-20 02:35:32 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.023338
+- **GENERATED_UTC:** 2026-12-20 02:15:22 UTC
+- **GENERATED_WARSAW:** 2026-12-20 03:15:22 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.031234
 - **EXT_VERSION:** 3.0.49
 - **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
-- **LAST_DEPLOYED_PROMPT:** #180
-- **NEXT_FREE_PROMPT:** #181
-- **TOTAL_WORKLOG_ENTRIES:** 234
+- **LAST_DEPLOYED_PROMPT:** #181
+- **NEXT_FREE_PROMPT:** #182
+- **TOTAL_WORKLOG_ENTRIES:** 235
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -27,6 +27,9 @@
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
 
+### #181 | 2026-12-20 03:12 | v1.20261220.031234 | commit: `20b69fe`
+PROMPT #181: Wielki Nocny Audyt 360° całego HQ (czysty Node, 0 przeglądarek, 0 płatnych wywołań API) — nowy harness scripts/night-audit.mjs (8 obszarów, 91 kontroli, wynik 100% PASS) + automatyczna samonaprawa: martwe CTA Ulepsz prompt (3x) i Ulepsz w HQ Pocket (stale closure) oraz Przejmij wątek w Czacie HQ (brak znacznika na PC i telefonie) naprawione; strażniki matrycy #168 dla CTA Sieć/Failover na Helium $0, :free i Web; ostatnie Low/Med/Hi/Max i Podstawowy/Średni/Rozszerzony w 13 plikach zamienione na LOW · MED · HIGH · MAX; format Zostało: X% (zużyte Y%) w paskach limitów; łuk szkła ::before przeniesiony pod goły tekst (izolacja + z-index -1) i przywrócone ukryte radio biegów; 17 kolizji kontrastu biały-na-jasnym (m.in. aktywny Prosty, LOW, Sieć ON, Auto-Dobór ON, potwierdzenie Batch, pusty WYŚLIJ — nadal rubinowy); ostre ikony SVG zamiast emotek na 5 pigułkach z oczkiem i 4 kafelkach startowych S24 Ultra; backtick w 3 plikach API zamieniony na \x60 (php -l OK, SQLite integrity ok, 9 person, pieczęć SHA-512); dziennik: czas #177, kolejność CHANGELOG, zsynchronizowana publiczna kopia dziennika + nowa zakładka 🛡️ Audyt Nocny 360° z raportem night-audit.md (mirror RAW GitHub). Wtyczka Chrome 3.0.49 bez zmian.
+
 ### #180 | 2026-12-20 02:33 | v1.20261220.023338 | commit: `bb3e157`
 PROMPT #180: Naprawa kolizji przycisku [ ✨ Ulepsz prompt (3x) | 👁️ ] z przełącznikiem Prosty / Pełny (usunięcie starego position: absolute z button.chat-optimize, czysty układ flex-wrap w .composer-io) + zintegrowane oczko [ 📊 Szczegóły | 👁️ ] w src/scoreboard.tsx z ciemnym podglądem #23 (Szczegóły Tokenów & Kosztu Sesji Live + naprawiony podgląd #22 Przejmij wątek w src/feature-demos.tsx) + poprawa kontrastu licznika 0 / 1000 dziś na zielonym przycisku :free (śnieżnobiała pigułka #ffffff) + format procentów Zostało: X% (zużyte Y%) w src/lines.tsx + 100% ujednolicenia biegów myślenia LOW · MED · HIGH · MAX w identycznej skali błękit -> granat wszędzie (Gemini Web, AI Studio Helium $0, API, plakietki modeli i HQ Pocket, z zachowaniem wewnętrznego mapowania DOM Gemini Web) + prawdziwe kapsuły "Perfect Chrome-Bezel Curved Glass Buttons" (metaliczno-chromowana ramka, kolorowa soczewka szkła, zakrzywiony łuk odblasku ::before z z-index: 2 na tekście i SVG, głębszy wariant podwójnej oprawy na lewym pasku bocznym i rubinowo-czerwony WYŚLIJ na PC i S24 Ultra 384px) + naprawa pól at/git wpisu #179 w dziennik/timeline.json (zero unknown-date w carbon-feed.md). Wtyczka Chrome 3.0.49 bez zmian.
 
@@ -36,7 +39,7 @@ PROMPT #179: Design system klasy "$10,000 UI Studio" — wypukłe szkło 3D Pro 
 ### #178 | 2026-12-20 01:48 | v1.20261220.014833 | commit: `2205a60`
 PROMPT #178: Zintegrowane przyciski dzielone z oczkiem [ Funkcja | 👁️ ] (.hq-split-pill + SplitEyeButton z ostrą ikoną SVG IconEye, zero napisu Demo i zero osobnych przycisków Demo / Demo trybów) dla wszystkich narzędzi HQ, Trybów Bojowych i 7 Aren/Studio (21 bogatych ciemnych podglądów wyniku #0b1220 w src/feature-demos.tsx z kategoriami, nawigacją Poprzedni/Następny oraz zielonym przyciskiem uruchomienia funkcji: Fact-Check, Tryb Analityczny HQ, Auto-Wykresy, Porównaj karty/Link, Auto-Dopytywacz, Auto-Dobór, Reader, Sieć, Stress-Test, Failover, Ulepsz prompt 3x, Deep Research, Porównaj, Debata, Rada Mędrców, Sala Sądowa, Turniej Ewolucyjny, Ślepa Arena ELO, Biała Księga STORM, Batch -50%, Code Studio) + naprawa zdublowanych etykiet w sekcji Weryfikacja & Analiza HQ (konflikt .hq-btn-inline vs .task-short). Wtyczka Chrome 3.0.49 bez zmian.
 
-### #177 | 2026-12-20 02:33 | v1.20261220.013225 | commit: `d8696d8`
+### #177 | 2026-12-20 01:32 | v1.20261220.013225 | commit: `d8696d8`
 PROMPT #177: Przebudowa mobilnego HQ pod Samsung Galaxy S24 Ultra (360px–384px) i tryb PWA Standalone — realny podgląd 384px na PC (zamiast 440px), twardy zakaz wycieków bocznych (overflow-x: hidden + ukrycie elementów PC, zero fioletowego paska z prawej), safe-area-inset-top/bottom i zaktualizowany manifest.webmanifest (display: standalone, theme_color #0f172a), przebudowany 2-rzędowy nagłówek mobilny (pełna czytelna pigułka silnika np. ⚡ Helium $0 · Hi bez ucinania na Gemin..., brak zbędnego klocka Auto w 1. rzędzie, pełna szerokość Memory HUB + 🎭 Styl w 2. rzędzie, Widok PC w menu ☰), uczciwe silniki mobilne $0 (Helium $0 + 15x OpenRouter :free, silniki Web oznaczone 🖥️ Tylko PC i zablokowane bez wtyczki), nowy 2-warstwowy kompozytor mobilny bez uciętych napisów (górny pasek: Sieć z twardą blokadą i 1-klikowym przełączeniem na API w trybie $0, Dopytywacz, Wykresy, Opcje z Trybami Bojowymi i Demo; dolny rząd: 📎 + 🎙️ + textarea + ➤ WYŚLIJ) oraz Mobilny Ekran Startowy HQ z 4 kafelkami szybkiego startu (Hub Filipiny, Hub Budowa HQ, Silniki $0, Tłumacz VIP PL ⇄ EN) znikający po pierwszej wiadomości. Wtyczka Chrome 3.0.49 bez zmian.
 
 ### #176 | 2026-12-20 01:17 | v1.20261220.011726 | commit: `17e3e92`
@@ -99,11 +102,9 @@ PROMPT #158: 100% stały, nieruchomy układ góry niezależnie od silnika (jedna
 ### #157 | 2026-12-19 08:01 | v1.20261219.080136 | commit: `cd8c741`
 PROMPT #157: Auto-update wtyczki Chrome Zero-Kliku (v3.0.45, bez zmian permissions/host_permissions) — Warstwa 1: zdalne reguły selektorów, modeli i timeoutów public/ext-rules.json (rulesVersion 2026.12.19.1) pobierane co 15 min i na starcie SW do hqExtRemoteRules z fallbackiem offline; Warstwa 2: automatyczny chrome.runtime.reload() (HQ_AUTO_RELOAD_EXTENSION) z blokadą podczas streamingu (!isStreaming), zabezpieczeniem anty-pętlowym lastAutoReloadTargetVersion, dyskretnym zielonym toastem i auto-reconnectem po 1.5 s; oraz inteligentny tryb bez wtyczki (Firefox/Safari/Mobile) z auto-przełączeniem po 2.5 s na darmowy OpenRouter :free ($0.00, z-ai/glm-5.3:free) + pełny Memory HUB i paskiem statusu.
 
-### #156 | 2026-12-19 07:53 | v1.20261219.075348 | commit: `ac0067b`
-PROMPT #156: 100% symetria kafelków silników (identyczna wysokość/padding, pełna szerokość górnych przycisków width: 100%, 50/50 dla Genspark Chat i Super Agent, kropki limitów wkomponowane w dolny pasek Gemini Pro zamiast osieroconej pigułki, ujednolicone przyciski ↻ Limity po prawej), wszystkie 5 Trybów Bojowych od razu na wierzchu w górnym pasku bez przycisku-pośrednika Tryby Bojowe i bez duplikatu pod-paska na PC, Auto-Zapis (.md + .docx) bezpośrednio obok Auto-Mail bez napisu Archiwum oraz naprawa okna Statystyk rozmowy (z-index: 1200 nad .lines-bar eliminujący biały prostokąt zasłaniający górne kafelki + pełna kwota OpenRouter z fallbackiem /api/credits bez ucinania).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #181 | 2026-12-20 | PROMPT #181: Wielki Nocny Audyt 360° całego HQ (czysty Node, 0 przeglądarek, 0 płatnych wywołań API) — nowy harness scripts/night-audit.mjs (8 obszarów,...
 - #180 | 2026-12-20 | PROMPT #180: Naprawa kolizji przycisku [ ✨ Ulepsz prompt (3x) | 👁️ ] z przełącznikiem Prosty / Pełny (usunięcie starego position: absolute z button.cha...
 - #179 | 2026-12-20 | PROMPT #179: Design system klasy "$10,000 UI Studio" — wypukłe szkło 3D Pro dla wszystkich przycisków, pigułek dzielonych .hq-split-pill oraz lewego pas...
 - #178 | 2026-12-20 | PROMPT #178: Zintegrowane przyciski dzielone z oczkiem [ Funkcja | 👁️ ] (.hq-split-pill + SplitEyeButton z ostrą ikoną SVG IconEye, zero napisu Demo i...
