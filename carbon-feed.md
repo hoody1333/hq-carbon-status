@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 18:47:57 UTC
-- **GENERATED_WARSAW:** 2026-12-20 19:47:57 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.194512
-- **EXT_VERSION:** 3.0.53
-- **EXT_HASH:** bdbd8040a0cd6edef4493d49440badfa95d8e393e4b9a470307d393b6c947176
-- **LAST_DEPLOYED_PROMPT:** #196
-- **NEXT_FREE_PROMPT:** #197
-- **TOTAL_WORKLOG_ENTRIES:** 250
+- **GENERATED_UTC:** 2026-12-20 19:03:41 UTC
+- **GENERATED_WARSAW:** 2026-12-20 20:03:41 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.200019
+- **EXT_VERSION:** 3.0.54
+- **EXT_HASH:** 902c007215836395a0abfaae18f33bec57ae00244867a409ef1e786d82db757a
+- **LAST_DEPLOYED_PROMPT:** #197
+- **NEXT_FREE_PROMPT:** #198
+- **TOTAL_WORKLOG_ENTRIES:** 251
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -17,7 +17,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.53):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.54):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #197 | 2026-12-20 20:00 | v1.20261220.200019 | commit: `732a21a`
+PROMPT #197: 3 kluczowe ulepszenia z analizy HQ-#000019 + wtyczka Chrome v3.0.54 (ZERO zmian permissions): (1) podniesienie limitu oczekiwania dla aktywnie pracujących silników (Genspark Super Agent / Carbon, Gemini Deep Research, Perplexity Pro, Szukaj najtaniej MAX) ze 185 s do 420 s (420 000 ms = 7 minut) w src/webchat.tsx, chrome-extension/background.js, chrome-extension/content-council.js i public/ext-rules.json (rulesVersion 2026.12.20.4), (2) twardy nakaz w buildDealHunterMaxPrompt (src/deal-hunter.tsx) odpytywania Google Hotels / Google Flights SERP (google.com/travel/hotels i google.com/travel/flights w PLN) oraz hurtowni meta-search (Agoda z przekierowania Google Hotels, Vio.com, Super.com, Trip.com via Google, Stayforlong, Axel, Booking.com, strona direct) + analiza płatności kartą wielowalutową (Curve Pay / Revolut, PLN vs PHP/USD, ostrzeżenie o prowizjach weekendowych) + 1-klikowy przełącznik silnika $0 w pasku uzbrojenia (domyślnie Genspark AI Chat · Carbon $0, Google Deep Research $0, Perplexity Pro $0, bieżący silnik — ZERO auto-wysyłki, wysyła wyłącznie czerwone ➤ WYŚLIJ), (3) 1-klikowe przyciski weryfikacji na żywo Google Hotels (PLN) i Google Flights (PLN) (0 tokenów, nowa karta) na pasku Łowcy Cen MAX i pod odpowiedziami dot. hoteli/lotów. Audyt scripts/night-audit.mjs 100% PASS.
 
 ### #196 | 2026-12-20 19:45 | v1.20261220.194512 | commit: `3233868`
 PROMPT #196: Naprawa błędu Chrome Backdrop Root + prawdziwy gęsty mleczny Bokeh blur(58px) saturate(250%) contrast(96%) z miękkimi kolorowymi plamami (radial-gradient: szmaragd, błękit, róż, bursztyn) dla okien 👁️ (src/feature-demos.tsx), 💱 Ile PLN NBP (src/nbp-pln.tsx), 📊 Auto-Wykresy HQ i 🎭 Styl (src/style-dropdown.tsx): (1) zewnętrzne kontenery (.ac-modal-backdrop, .hq-eye-backdrop, .hq-floating-wrap, .hq-demo-backdrop, .nbp-modal-backdrop) z twardym backdrop-filter: none !important; filter: none !important; opacity: 1 !important — zero zagnieżdżonego Backdrop Roota blokującego rozmycie karty w Blink/Chrome, (2) na kartach wewnętrznych wyłączono wtórny backdrop-filter i ustawiono matową półprzezroczystość rgba(..., 0.62) przy kruczoczarnym tekście #0f172a i zakreślaczu .hq-hl #fef08a (w trybie ciemnym blur(58px) saturate(220%) na rgba(15,23,42,0.80)), (3) transform: translate3d z #195 siedzi na tym samym elemencie DOM co blur(58px). Dopisano anty-regresję Chrome Backdrop Root + 58px Bokeh w scripts/night-audit.mjs (100% PASS); wtyczka Chrome 3.0.53 i pliki PHP nietknięte.
@@ -99,11 +102,9 @@ PROMPT #174: Naprawa kontrastu białego tekstu na jasnym tle w modalu wtyczki Ch
 ### #173 | 2026-12-20 00:24 | v1.20261220.002426 | commit: `87d3143`
 PROMPT #173: Maszynowy Carbon Feed na /dziennik-prac/ (zakładka 🤖 Carbon Feed — Wersja Maszynowa (.MD) + 1-klikowy Handoff dla nowego okna Carbona bez obrazów, kopiowanie linku RAW GitHub i pobieranie carbon-feed.md) + automatyczny generator scripts/generate-carbon-feed.mjs podpięty pod npm run build z twardym skanem bezpieczeństwa (zero kluczy, haseł, hostów i kodu źródłowego) + automatyczny publiczny mirror tekstowy na GitHubie (hoody1333/hq-carbon-status -> raw.githubusercontent.com). Zachowane w 100% lustrzane skrzydła wideo ASCII palm po obu stronach /dziennik-prac/ oraz pełna responsywność PC i Widoku Telefon.
 
-### #172 | 2026-12-20 00:17 | v1.20261220.001747 | commit: `d8d546a`
-PROMPT #172: Naprawa UX żółtej plakietki wtyczki Chrome (3.0.48, bez zmian w permissions/host_permissions) — weryfikacja HQ_AUTO_RELOAD_ACK + przywrócenie pełnego menu aktualizacji (chrome://extensions + Win+R). W chrome-extension/ready.js dodany natychmiastowy HQ_AUTO_RELOAD_ACK (z fromVersion) przed przekazaniem HQ_AUTO_RELOAD_EXTENSION do background.js (wsparcie force + HQ_GET_EXT_VERSION). W src/ext-update.tsx wprowadzony twardy zakaz ślepego location.reload() bez ACK (timeout 450 ms, reload po 900 ms z bezpiecznikiem sessionStorage hq_ext_reloaded_for), usunięty mikroskopijny przycisk ? i przywrócony duży, czytelny modal z: (1) zielonym 1-klikowym przyciskiem kopiowania chrome://extensions/?id=dopflpaapgdefijibdlljgiedhpeabpm, (2) 1-linijkową komendą PowerShell Win+R (git fetch/checkout chrome-extension + otwarcie Chrome Extensions bez zamykania chrome.exe), (3) Wymuś sygnał Reload + Odśwież HQ, paczką ZIP v3.0.48 oraz ścieżką folderu [local-windows-path] z przyciskiem kopiowania.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #197 | 2026-12-20 | PROMPT #197: 3 kluczowe ulepszenia z analizy HQ-#000019 + wtyczka Chrome v3.0.54 (ZERO zmian permissions): (1) podniesienie limitu oczekiwania dla aktyw...
 - #196 | 2026-12-20 | PROMPT #196: Naprawa błędu Chrome Backdrop Root + prawdziwy gęsty mleczny Bokeh blur(58px) saturate(250%) contrast(96%) z miękkimi kolorowymi plamami (r...
 - #195 | 2026-12-20 | PROMPT #195: Pływające, przesuwane myszką okna PVC (60 FPS Drag & Drop) dla podglądów oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN NBP (sr...
 - #194 | 2026-12-20 | PROMPT #194: Krytyczna naprawa skrobaczki Gemini Web / Google Deep Research (raport HQ-#000021, wtyczka Chrome v3.0.53 — ZERO zmian w permissions/host_p...
