@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 00:19:23 UTC
-- **GENERATED_WARSAW:** 2026-12-20 01:19:23 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.011726
+- **GENERATED_UTC:** 2026-12-20 00:34:03 UTC
+- **GENERATED_WARSAW:** 2026-12-20 01:34:03 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.013225
 - **EXT_VERSION:** 3.0.49
 - **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
-- **LAST_DEPLOYED_PROMPT:** #176
-- **NEXT_FREE_PROMPT:** #177
-- **TOTAL_WORKLOG_ENTRIES:** 230
+- **LAST_DEPLOYED_PROMPT:** #177
+- **NEXT_FREE_PROMPT:** #178
+- **TOTAL_WORKLOG_ENTRIES:** 231
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #177 | 2026-12-20 01:32 | v1.20261220.013225 | commit: `d8696d8`
+PROMPT #177: Przebudowa mobilnego HQ pod Samsung Galaxy S24 Ultra (360px–384px) i tryb PWA Standalone — realny podgląd 384px na PC (zamiast 440px), twardy zakaz wycieków bocznych (overflow-x: hidden + ukrycie elementów PC, zero fioletowego paska z prawej), safe-area-inset-top/bottom i zaktualizowany manifest.webmanifest (display: standalone, theme_color #0f172a), przebudowany 2-rzędowy nagłówek mobilny (pełna czytelna pigułka silnika np. ⚡ Helium $0 · Hi bez ucinania na Gemin..., brak zbędnego klocka Auto w 1. rzędzie, pełna szerokość Memory HUB + 🎭 Styl w 2. rzędzie, Widok PC w menu ☰), uczciwe silniki mobilne $0 (Helium $0 + 15x OpenRouter :free, silniki Web oznaczone 🖥️ Tylko PC i zablokowane bez wtyczki), nowy 2-warstwowy kompozytor mobilny bez uciętych napisów (górny pasek: Sieć z twardą blokadą i 1-klikowym przełączeniem na API w trybie $0, Dopytywacz, Wykresy, Opcje z Trybami Bojowymi i Demo; dolny rząd: 📎 + 🎙️ + textarea + ➤ WYŚLIJ) oraz Mobilny Ekran Startowy HQ z 4 kafelkami szybkiego startu (Hub Filipiny, Hub Budowa HQ, Silniki $0, Tłumacz VIP PL ⇄ EN) znikający po pierwszej wiadomości. Wtyczka Chrome 3.0.49 bez zmian.
 
 ### #176 | 2026-12-20 01:17 | v1.20261220.011726 | commit: `17e3e92`
 PROMPT #176: Jednolity dzienny tracker wywołań wszystkich silników HQ (hq_daily_engine_calls_v1 w src/coding-limits.tsx z live zdarzeniem hq-daily-calls-updated: AI Studio · Helium z resetem 09:00 PL, OpenRouter :free w formacie X / 1000 dziś · ⟳ 01:00, silniki Web $0 i API z resetem 00:00 PL na kafelkach Sekcji #1, w Sekcji #3 Pakiet Google, na aktywnej pigułce silnika nad czatem oraz w nowej sekcji Dzisiejsza aktywność silników HQ w Zegarze Limitów Kodowania Live) + nowy ciemny moduł interaktywnych podglądów wyniku Demo (src/feature-demos.tsx w stylu Auto-Wykresów #0b1220 z ostrymi ikonami SVG, przyciskami Demo bez przełączania ON/OFF przy Fact-Check, Trybie Analitycznym HQ, Auto-Dopytywaczu i pasku 5 Trybów Bojowych oraz zielonym przyciskiem Włącz tę funkcję teraz i zamknij podgląd) + poprawka formatowania Auto-Wykresów ($0,00 z paskiem 2px dla 3 darmowych silników oraz pełne $2,40 dla Gemini 4 Carbon API). Wtyczka Chrome 3.0.49 bez zmian.
@@ -99,11 +102,9 @@ PROMPT #154: Funkcjonalna reorganizacja kokpitu HQ — usunięte 3 zdublowane sk
 ### #153 | 2026-12-19 04:02 | v1.20261219.040110 | commit: `1bb1d25`
 PROMPT #153: Dynamiczny Model Discovery we wtyczce 3.0.43 (Gemini Hel/Helium/Neon PL/EN + Poziom myślenia Rozszerzony, twarda blokada kłódki Carbon, cache TTL 6h Gemini / 24h Genspark, przycisk ↻ Zwiad modeli w UI HQ), sync lustrzanego wideo ASCII /dziennik-prac/ po #152, pełna 00_MASTER_BIBLIA (39 942 zn.) w Hubie Budowa HQ oraz backup ZIP wszystkich Hubów na Google Drive 5 TB (HUB__HQ-WSZYSTKIE-HUBY__2026-12-19_04-00-18.zip, 2 008 634 B).
 
-### #152 | 2026-12-19 00:05 | v1.20261219.000526 | commit: `4fe8b1a`
-PROMPT #152: lustrzane wideo ASCII palm i rowerzysty (public/hero-h-opt.mp4 + ascii-diffusion-bg.js) po obu bokach tabeli /dziennik-prac/ z lewym filmem odbitym w poziomie na zewnątrz oraz usunięcie pustego popupu-ducha [×] w ext-update.tsx i wallets.tsx.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #177 | 2026-12-20 | PROMPT #177: Przebudowa mobilnego HQ pod Samsung Galaxy S24 Ultra (360px–384px) i tryb PWA Standalone — realny podgląd 384px na PC (zamiast 440px), twar...
 - #176 | 2026-12-20 | PROMPT #176: Jednolity dzienny tracker wywołań wszystkich silników HQ (hq_daily_engine_calls_v1 w src/coding-limits.tsx z live zdarzeniem hq-daily-calls...
 - #175 | 2026-12-20 | PROMPT #175: Chirurgiczny scraper cursor.com/dashboard/billing (nowy content script chrome-extension/cursor-billing.js + twardy wzorzec priorytetu #1 dl...
 - #174 | 2026-12-20 | PROMPT #174: Naprawa kontrastu białego tekstu na jasnym tle w modalu wtyczki Chrome (.hq-ext-primary-btn z background: linear-gradient(180deg, #059669 0...
