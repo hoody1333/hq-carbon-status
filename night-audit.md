@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 20:04 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.200019
-- **EXT_VERSION:** 3.0.54
-- **COMMIT:** 732a21a
-- **WYNIK:** 143/143 kontroli — 100% PASS ✅
+- **WYGENEROWANO:** 2026-12-20 22:17 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.221218
+- **EXT_VERSION:** 3.0.55
+- **COMMIT:** 50700c7
+- **WYNIK:** 146/146 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -13,8 +13,8 @@
 | # | Obszar | Kontrole | Status |
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 8/8 | ✅ ZALICZONE |
-| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 37/37 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
-| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 18/18 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
+| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 39/39 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
+| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 19/19 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
@@ -106,6 +106,8 @@
 - ✅ PROMPT #197: buildDealHunterMaxPrompt nakazuje Google Hotels/Flights SERP (Vio.com, Agoda-via-Google, Super.com, Stayforlong, Axel) + analizę Curve Pay / Revolut
 - ✅ PROMPT #197: Selektor silnika $0 (Genspark Carbon domyślny / Deep Research / Perplexity Pro / Bieżący) na pasku uzbrojenia bez auto-wysyłki (wysyła tylko ➤ WYŚLIJ)
 - ✅ PROMPT #197: 1-klikowe przyciski weryfikacji na żywo Google Hotels (PLN) i Google Flights (PLN) na pasku Łowcy Cen i pod odpowiedziami
+- ✅ PROMPT #198: Auto-Dopytywacz dołącza pod maską ostatnie 2–4 wiadomości wątku ([KONTEKST POPRZEDNIEJ ROZMOWY W TYM WĄTKU]) przy ponownym strzale
+- ✅ PROMPT #198: Domyślny silnik w ankiecie Auto-Dopytywacza to darmowy Genspark AI Chat · Gemini 4 Carbon ($0.00), bez wpychania płatnego Kimi XField
 
 ### 3. Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX
 - ✅ Zero napisów Low/Med/Hi/Medium/Podstawowy/Średni/Rozszerzony w UI (tylko LOW · MED · HIGH · MAX)
@@ -126,6 +128,7 @@
 - ✅ PROMPT #190: wtyczka Chrome podbita na 3.0.51 w manifest.json i public/version.json (bez zmian permissions)
 - ✅ PROMPT #190: ekstraktor Gensparka (v3.0.51) — Wyszukiwanie równoległe idzie do thinking/telemetrii, querySelectorAll zbiera wszystkie bloki Markdown pod wyszukiwaniem i nie zamyka streamu przedwcześnie
 - ✅ PROMPT #192: background.js (v3.0.52) — onInstalled auto-reload kart HQ (lastReloadedTabForVer, 600 ms) + okresowy/zdarzeniowy self-check version.json z retry 4x co 15 s
+- ✅ PROMPT #198: Wtyczka v3.0.55 (permissions bez zmian) śledzi openedByHqTempTabIds i automatycznie zamyka wyłącznie tymczasowe karty otwarte przez HQ
 
 ### 4. Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty
 - ✅ Czerwony WYŚLIJ = rubinowo-karmazynowe szkło (#f43f5e → #e11d48 → #be123c) + #ffffff !important
@@ -186,7 +189,7 @@
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (13)
-- ✅ manifest.json 3.0.54 = version.json ext_version
+- ✅ manifest.json 3.0.55 = version.json ext_version
 - ✅ ext_hash = SHA-256 paczki hq-chrome-extension.zip
 - ✅ cursor-billing.js: 81% of Grok Models → cursorUsedPct=81
 - ✅ cursor-billing.js: 0% of Other Models → otherUsedPct=0
@@ -207,7 +210,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.200019)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.221218)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°

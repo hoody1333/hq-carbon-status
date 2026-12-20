@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 19:03:41 UTC
-- **GENERATED_WARSAW:** 2026-12-20 20:03:41 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.200019
-- **EXT_VERSION:** 3.0.54
-- **EXT_HASH:** 902c007215836395a0abfaae18f33bec57ae00244867a409ef1e786d82db757a
-- **LAST_DEPLOYED_PROMPT:** #197
-- **NEXT_FREE_PROMPT:** #198
-- **TOTAL_WORKLOG_ENTRIES:** 251
+- **GENERATED_UTC:** 2026-12-20 21:16:28 UTC
+- **GENERATED_WARSAW:** 2026-12-20 22:16:28 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.221218
+- **EXT_VERSION:** 3.0.55
+- **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
+- **LAST_DEPLOYED_PROMPT:** #198
+- **NEXT_FREE_PROMPT:** #199
+- **TOTAL_WORKLOG_ENTRIES:** 252
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -17,7 +17,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.54):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.55):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #198 | 2026-12-20 22:12 | v1.20261220.221218 | commit: `50700c7`
+PROMPT #198: Naprawa 3 wkurwiaczy z testu Luka + wtyczka Chrome v3.0.55 (ZERO zmian permissions): (1) Auto-Dopytywacz (src/interrogator.tsx + src/chat.tsx) dołącza pod maską ostatnie 2–4 wiadomości bieżącego wątku ([KONTEKST POPRZEDNIEJ ROZMOWY W TYM WĄTKU] + [PIERWOTNE PYTANIE UŻYTKOWNIKA] + [ODPOWIEDZI UŻYTKOWNIKA Z ANKIETY AUTO-DOPYTYWACZA]) przy ponownym strzale (zarówno dla silników Web $0, jak i API), z twardą instrukcją wykorzystania wszystkich kwot i tabel z wątku (koniec komunikatów 'w tym wątku nie ma wcześniejszej wiadomości'), przy czystym dymku widocznym w czacie, (2) domyślny rekomendowany silnik #1 w ankiecie Auto-Dopytywacza to darmowy Genspark AI Chat · Gemini 4 Carbon ($0.00 — żywy Google Hotels & SERP) zamiast płatnego Kimi K3.1 Pro Uncensored (XField) — płatne modele API wybierane wyłącznie ręcznie z listy, (3) automatyczne sprzątanie tymczasowych kart roboczych w chrome-extension/background.js (v3.0.55): zbiór openedByHqTempTabIds (z persystencją w chrome.storage.session i czyszczeniem w chrome.tabs.onRemoved) + closeHqTempTab zamykający wyłącznie karty otwarte przez HQ (NIGDY kart otwartych ręcznie przez użytkownika!). Audyt scripts/night-audit.mjs 100% PASS; pliki PHP nietknięte.
 
 ### #197 | 2026-12-20 20:00 | v1.20261220.200019 | commit: `732a21a`
 PROMPT #197: 3 kluczowe ulepszenia z analizy HQ-#000019 + wtyczka Chrome v3.0.54 (ZERO zmian permissions): (1) podniesienie limitu oczekiwania dla aktywnie pracujących silników (Genspark Super Agent / Carbon, Gemini Deep Research, Perplexity Pro, Szukaj najtaniej MAX) ze 185 s do 420 s (420 000 ms = 7 minut) w src/webchat.tsx, chrome-extension/background.js, chrome-extension/content-council.js i public/ext-rules.json (rulesVersion 2026.12.20.4), (2) twardy nakaz w buildDealHunterMaxPrompt (src/deal-hunter.tsx) odpytywania Google Hotels / Google Flights SERP (google.com/travel/hotels i google.com/travel/flights w PLN) oraz hurtowni meta-search (Agoda z przekierowania Google Hotels, Vio.com, Super.com, Trip.com via Google, Stayforlong, Axel, Booking.com, strona direct) + analiza płatności kartą wielowalutową (Curve Pay / Revolut, PLN vs PHP/USD, ostrzeżenie o prowizjach weekendowych) + 1-klikowy przełącznik silnika $0 w pasku uzbrojenia (domyślnie Genspark AI Chat · Carbon $0, Google Deep Research $0, Perplexity Pro $0, bieżący silnik — ZERO auto-wysyłki, wysyła wyłącznie czerwone ➤ WYŚLIJ), (3) 1-klikowe przyciski weryfikacji na żywo Google Hotels (PLN) i Google Flights (PLN) (0 tokenów, nowa karta) na pasku Łowcy Cen MAX i pod odpowiedziami dot. hoteli/lotów. Audyt scripts/night-audit.mjs 100% PASS.
@@ -99,11 +102,9 @@ PROMPT #175: Chirurgiczny scraper cursor.com/dashboard/billing (nowy content scr
 ### #174 | 2026-12-20 00:55 | v1.20261220.005544 | commit: `91ad7d2`
 PROMPT #174: Naprawa kontrastu białego tekstu na jasnym tle w modalu wtyczki Chrome (.hq-ext-primary-btn z background: linear-gradient(180deg, #059669 0%, #047857 100%) !important i color: #ffffff !important oraz .hq-ext-secondary-btn #ffffff/#0f172a !important; wykluczenie spod globalnego białego gradientu button:not(.bare):not(.recent-arrow) w src/styles.css + zabezpieczenie .or-free-picker-btn i .free-pick-btn), usunięcie fałszywego żółtego baneru przy installed === server (v3.0.48 === v3.0.48 natychmiast czyści stare flagi sessionStorage, pokazuje zielony baner aktualności i zwija narzędzia ręczne pod Narzędzia diagnostyczne), poprawka komendy Win+R (usunięte ignorowane Start-Process chrome.exe; PowerShell synchronizuje wtyczkę, kopiuje chrome://extensions/?id=dopflpaapgdefijibdlljgiedhpeabpm przez Set-Clipboard i wyświetla zielone potwierdzenie na 2s) oraz nowy lekki moduł ostrych ikon inline SVG src/hq-icons.tsx (bez zewnętrznych paczek npm) wpięty w plakietkę/modal wtyczki, 5 Trybów Bojowych, przyciski widoku (Prosty, Pełny, Widok Telefon, Huby, Reader, Stress-Test, Deep Research), nagłówki 3 kolorowych sekcji (#1 Silniki, #2 Memory HUB, #3 Narzędzia) oraz kompozytor PC i Widok Telefon (Sieć, Auto-Wykresy, Auto-Dopytywacz, Plik/Załącznik, WYŚLIJ). Wersja wtyczki 3.0.48 bez zmian.
 
-### #173 | 2026-12-20 00:24 | v1.20261220.002426 | commit: `87d3143`
-PROMPT #173: Maszynowy Carbon Feed na /dziennik-prac/ (zakładka 🤖 Carbon Feed — Wersja Maszynowa (.MD) + 1-klikowy Handoff dla nowego okna Carbona bez obrazów, kopiowanie linku RAW GitHub i pobieranie carbon-feed.md) + automatyczny generator scripts/generate-carbon-feed.mjs podpięty pod npm run build z twardym skanem bezpieczeństwa (zero kluczy, haseł, hostów i kodu źródłowego) + automatyczny publiczny mirror tekstowy na GitHubie (hoody1333/hq-carbon-status -> raw.githubusercontent.com). Zachowane w 100% lustrzane skrzydła wideo ASCII palm po obu stronach /dziennik-prac/ oraz pełna responsywność PC i Widoku Telefon.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #198 | 2026-12-20 | PROMPT #198: Naprawa 3 wkurwiaczy z testu Luka + wtyczka Chrome v3.0.55 (ZERO zmian permissions): (1) Auto-Dopytywacz (src/interrogator.tsx + src/chat.t...
 - #197 | 2026-12-20 | PROMPT #197: 3 kluczowe ulepszenia z analizy HQ-#000019 + wtyczka Chrome v3.0.54 (ZERO zmian permissions): (1) podniesienie limitu oczekiwania dla aktyw...
 - #196 | 2026-12-20 | PROMPT #196: Naprawa błędu Chrome Backdrop Root + prawdziwy gęsty mleczny Bokeh blur(58px) saturate(250%) contrast(96%) z miękkimi kolorowymi plamami (r...
 - #195 | 2026-12-20 | PROMPT #195: Pływające, przesuwane myszką okna PVC (60 FPS Drag & Drop) dla podglądów oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN NBP (sr...
