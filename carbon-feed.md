@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 18:39:57 UTC
-- **GENERATED_WARSAW:** 2026-12-20 19:39:57 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.193719
+- **GENERATED_UTC:** 2026-12-20 18:47:57 UTC
+- **GENERATED_WARSAW:** 2026-12-20 19:47:57 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.194512
 - **EXT_VERSION:** 3.0.53
 - **EXT_HASH:** bdbd8040a0cd6edef4493d49440badfa95d8e393e4b9a470307d393b6c947176
-- **LAST_DEPLOYED_PROMPT:** #195
-- **NEXT_FREE_PROMPT:** #196
-- **TOTAL_WORKLOG_ENTRIES:** 249
+- **LAST_DEPLOYED_PROMPT:** #196
+- **NEXT_FREE_PROMPT:** #197
+- **TOTAL_WORKLOG_ENTRIES:** 250
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #196 | 2026-12-20 19:45 | v1.20261220.194512 | commit: `3233868`
+PROMPT #196: Naprawa błędu Chrome Backdrop Root + prawdziwy gęsty mleczny Bokeh blur(58px) saturate(250%) contrast(96%) z miękkimi kolorowymi plamami (radial-gradient: szmaragd, błękit, róż, bursztyn) dla okien 👁️ (src/feature-demos.tsx), 💱 Ile PLN NBP (src/nbp-pln.tsx), 📊 Auto-Wykresy HQ i 🎭 Styl (src/style-dropdown.tsx): (1) zewnętrzne kontenery (.ac-modal-backdrop, .hq-eye-backdrop, .hq-floating-wrap, .hq-demo-backdrop, .nbp-modal-backdrop) z twardym backdrop-filter: none !important; filter: none !important; opacity: 1 !important — zero zagnieżdżonego Backdrop Roota blokującego rozmycie karty w Blink/Chrome, (2) na kartach wewnętrznych wyłączono wtórny backdrop-filter i ustawiono matową półprzezroczystość rgba(..., 0.62) przy kruczoczarnym tekście #0f172a i zakreślaczu .hq-hl #fef08a (w trybie ciemnym blur(58px) saturate(220%) na rgba(15,23,42,0.80)), (3) transform: translate3d z #195 siedzi na tym samym elemencie DOM co blur(58px). Dopisano anty-regresję Chrome Backdrop Root + 58px Bokeh w scripts/night-audit.mjs (100% PASS); wtyczka Chrome 3.0.53 i pliki PHP nietknięte.
 
 ### #195 | 2026-12-20 19:37 | v1.20261220.193719 | commit: `7ab7560`
 PROMPT #195: Pływające, przesuwane myszką okna PVC (60 FPS Drag & Drop) dla podglądów oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN NBP (src/nbp-pln.tsx) oraz 📊 Auto-Wykresy HQ (src/auto-charts.tsx): (1) nowy lekki hook src/use-draggable-modal.ts oparty na Pointer Events z uchwytem 6 kropek IconGrip, kursorem grab/grabbing, bezpiecznikiem krawędzi viewportu (min. 60px górnego paska i 120px szerokości), wyłączeniem przeciągania na wąskich ekranach S24 Ultra (<=520px), dwuklikiem na nagłówku i przyciskiem ⌖ Wyśrodkuj, (2) tryb pływający bez blokowania czatu pod spodem — pointer-events: none i background: transparent na zewnętrznym kontenerze (.hq-floating-wrap / .hq-eye-backdrop / .nbp-modal-backdrop / .ac-modal-backdrop) oraz pointer-events: auto na samej karcie okna, dzięki czemu można swobodnie przewijać i czytać tabele/wykresy w czacie bez zamykania okna, (3) mocniejsze matowe rozmycie PVC bezpośrednio na karcie okna: backdrop-filter: blur(28px) saturate(180%) z mlecznym kryciem rgba(255, 255, 255, 0.82) i kartami wewnętrznymi 0.65 (w trybie ciemnym analogiczne dymione PVC). Dopisano kontrole w scripts/night-audit.mjs (100% PASS); wtyczka Chrome 3.0.53 oraz pliki PHP nietknięte.
@@ -99,11 +102,9 @@ PROMPT #173: Maszynowy Carbon Feed na /dziennik-prac/ (zakładka 🤖 Carbon Fee
 ### #172 | 2026-12-20 00:17 | v1.20261220.001747 | commit: `d8d546a`
 PROMPT #172: Naprawa UX żółtej plakietki wtyczki Chrome (3.0.48, bez zmian w permissions/host_permissions) — weryfikacja HQ_AUTO_RELOAD_ACK + przywrócenie pełnego menu aktualizacji (chrome://extensions + Win+R). W chrome-extension/ready.js dodany natychmiastowy HQ_AUTO_RELOAD_ACK (z fromVersion) przed przekazaniem HQ_AUTO_RELOAD_EXTENSION do background.js (wsparcie force + HQ_GET_EXT_VERSION). W src/ext-update.tsx wprowadzony twardy zakaz ślepego location.reload() bez ACK (timeout 450 ms, reload po 900 ms z bezpiecznikiem sessionStorage hq_ext_reloaded_for), usunięty mikroskopijny przycisk ? i przywrócony duży, czytelny modal z: (1) zielonym 1-klikowym przyciskiem kopiowania chrome://extensions/?id=dopflpaapgdefijibdlljgiedhpeabpm, (2) 1-linijkową komendą PowerShell Win+R (git fetch/checkout chrome-extension + otwarcie Chrome Extensions bez zamykania chrome.exe), (3) Wymuś sygnał Reload + Odśwież HQ, paczką ZIP v3.0.48 oraz ścieżką folderu [local-windows-path] z przyciskiem kopiowania.
 
-### #171 | 2026-12-20 00:04 | v1.20261220.000433 | commit: `75e68ba`
-PROMPT #171: Bezdotykowy auto-reload wtyczki Chrome 3.0.47 (bez zmian w permissions/host_permissions) + synchronizacja na Windows [local-windows-path] W src/ext-update.tsx dodany jednorazowy guard sessionStorage (hq_ext_reloaded_for) z automatycznym odświeżeniem karty po 1400 ms po HQ_AUTO_RELOAD_EXTENSION oraz natychmiastowy reload (1200 ms) po kliknięciu żółtej plakietki Wtyczka: X → Y! (instrukcja ręczna dostępna pod ikoną ?). W server/api/brain.php dodano natywnie 4 nowe persony Stylu z #164 (🌴 Concierge Podróży & Logistyki, 🔍 Śledczy & Audytor Oferty, 🩺 Konsylium Medyczne & Biohacking, 🇬🇧 Native Copywriter & Tłumacz VIP PL ⇄ EN) i usunięto ich dublowanie po stronie klienta na zapytaniach API w src/chat.tsx (z zachowaniem wstrzykiwania na silnikach Web).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #196 | 2026-12-20 | PROMPT #196: Naprawa błędu Chrome Backdrop Root + prawdziwy gęsty mleczny Bokeh blur(58px) saturate(250%) contrast(96%) z miękkimi kolorowymi plamami (r...
 - #195 | 2026-12-20 | PROMPT #195: Pływające, przesuwane myszką okna PVC (60 FPS Drag & Drop) dla podglądów oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN NBP (sr...
 - #194 | 2026-12-20 | PROMPT #194: Krytyczna naprawa skrobaczki Gemini Web / Google Deep Research (raport HQ-#000021, wtyczka Chrome v3.0.53 — ZERO zmian w permissions/host_p...
 - #193 | 2026-12-20 | PROMPT #193: Optyka „mlecznej wizytówki PVC przyłożonej do okna” (Frosted Milky PVC Blur) w oknach podglądu oczka 👁️ (src/feature-demos.tsx), przeliczn...
