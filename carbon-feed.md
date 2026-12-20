@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-19 23:57:07 UTC
-- **GENERATED_WARSAW:** 2026-12-20 00:57:07 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.005544
-- **EXT_VERSION:** 3.0.48
-- **EXT_HASH:** 9c9ba8036dfc6d723f7e497a01e22fec28560001cb6998a2ba7300df3124d7f7
-- **LAST_DEPLOYED_PROMPT:** #174
-- **NEXT_FREE_PROMPT:** #175
-- **TOTAL_WORKLOG_ENTRIES:** 228
+- **GENERATED_UTC:** 2026-12-20 00:06:16 UTC
+- **GENERATED_WARSAW:** 2026-12-20 01:06:16 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.010438
+- **EXT_VERSION:** 3.0.49
+- **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
+- **LAST_DEPLOYED_PROMPT:** #175
+- **NEXT_FREE_PROMPT:** #176
+- **TOTAL_WORKLOG_ENTRIES:** 229
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -17,7 +17,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.48):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.49):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #175 | 2026-12-20 01:04 | v1.20261220.010438 | commit: `7078878`
+PROMPT #175: Chirurgiczny scraper cursor.com/dashboard/billing (nowy content script chrome-extension/cursor-billing.js + twardy wzorzec priorytetu #1 dla X% of Grok/Cursor/Included/Fast/Premium Models, Y% of Other Models i daty Resets/Renews; absolutny zakaz nadpisywania luźnymi procentami typu save 20% lub 97% z tabel Usage/Cache), obsługa nawigacji SPA Next.js (debounced MutationObserver + 1500ms pathname poll + visibilitychange/focus + webNavigation.onHistoryStateUpdated), przycisk live sync Odśwież teraz z karty cursor.com/dashboard/billing w modalu limitów i na kafelku Cursor (mostek HQ_POLL_CURSOR_BILLING_NOW -> HQ_CURSOR_BILLING_RESULT z fallbackiem karty w tle), aktualizacja public/ext-rules.json (2026.12.20.1) oraz podbicie wtyczki Chrome na 3.0.49 (ZERO zmian w permissions i host_permissions).
 
 ### #174 | 2026-12-20 00:55 | v1.20261220.005544 | commit: `91ad7d2`
 PROMPT #174: Naprawa kontrastu białego tekstu na jasnym tle w modalu wtyczki Chrome (.hq-ext-primary-btn z background: linear-gradient(180deg, #059669 0%, #047857 100%) !important i color: #ffffff !important oraz .hq-ext-secondary-btn #ffffff/#0f172a !important; wykluczenie spod globalnego białego gradientu button:not(.bare):not(.recent-arrow) w src/styles.css + zabezpieczenie .or-free-picker-btn i .free-pick-btn), usunięcie fałszywego żółtego baneru przy installed === server (v3.0.48 === v3.0.48 natychmiast czyści stare flagi sessionStorage, pokazuje zielony baner aktualności i zwija narzędzia ręczne pod Narzędzia diagnostyczne), poprawka komendy Win+R (usunięte ignorowane Start-Process chrome.exe; PowerShell synchronizuje wtyczkę, kopiuje chrome://extensions/?id=dopflpaapgdefijibdlljgiedhpeabpm przez Set-Clipboard i wyświetla zielone potwierdzenie na 2s) oraz nowy lekki moduł ostrych ikon inline SVG src/hq-icons.tsx (bez zewnętrznych paczek npm) wpięty w plakietkę/modal wtyczki, 5 Trybów Bojowych, przyciski widoku (Prosty, Pełny, Widok Telefon, Huby, Reader, Stress-Test, Deep Research), nagłówki 3 kolorowych sekcji (#1 Silniki, #2 Memory HUB, #3 Narzędzia) oraz kompozytor PC i Widok Telefon (Sieć, Auto-Wykresy, Auto-Dopytywacz, Plik/Załącznik, WYŚLIJ). Wersja wtyczki 3.0.48 bez zmian.
@@ -99,11 +102,9 @@ PROMPT #152: lustrzane wideo ASCII palm i rowerzysty (public/hero-h-opt.mp4 + as
 ### #148 | 2026-12-18 14:39 | v1.20261218.143938 | commit: `fa1c4cd`
 PROMPT #148: inteligenty retriever pamięci Huba — koniec ślepego ucinania 22k; dobór sekcji z 00_MASTER_BIBLIA i całego Huba po rdzeniach słów pytania (stemmer 4-6 znaków, stop-words PL, Biblia 2x, bonus za różne słowa i nagłówki, pasy wiedzy/rozmów, ogon max 4000). Wtyczka 3.0.39: próg uploadu załącznika podniesiony do 50000 znaków (kontekst do ~38k wklejany bezpośrednio przez insertText/paste), martwy start SEND_STUCK 18s zamiast 65s, prompt web 50k. Frontend: biała lista silnika obok „Sieć ON” steruje tym samym modelem co dolny pasek; wybór Web wyłącza Auto-Dobór i odpina sprzeczną pinezkę; usunięty przycisk „⚡ Hydrogen .00” spod odpowiedzi. Kompaktowy kokpit: 1-linijkowy pasek pamięci Huba (4px 10px), zielony silnik 28px bez pod-wiersza, LIVE TELEMETRIA tylko podczas PRACUJĘ max 70px, textarea min-height 68px z auto-grow. Test retrievera PHP na serwerze (Hub „Wakacje na Filipinach”, pytanie „Przypomnij mi hotele w Manili i który miałem upatrzony”): PASS — kontekst 33987/38000 zn. zawiera sekcje o hotelach w Manili (TOP 6 odpowiedników Wyndham Jakarta, The Alpha Suites, Okada, Dusit Thani, Edsa Shangri-La, New World Makati, I'M Hotel, Discovery Primea) + ogon najnowszych ustaleń.
 
-### #147 | 2026-12-18 13:57 | v1.20261218.135728 | commit: `ec69816`
-PROMPT #147: wtyczka 3.0.38 — pytanie z pamięcia Huba zawsze na górze i na końcu promptu, załącznik kontekst-huba.md powyżej 8000 zn., blokada przedwczesnego Team Brain/Odczytywanie, góra Hubów = 1 wybrany Hub + duży przycisk czatu, korekta XField $4.27 i Extreme Pro = XField+OpenRouter, Hydrogen tylko w sekcji 'Tylko ręcznie'.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #175 | 2026-12-20 | PROMPT #175: Chirurgiczny scraper cursor.com/dashboard/billing (nowy content script chrome-extension/cursor-billing.js + twardy wzorzec priorytetu #1 dl...
 - #174 | 2026-12-20 | PROMPT #174: Naprawa kontrastu białego tekstu na jasnym tle w modalu wtyczki Chrome (.hq-ext-primary-btn z background: linear-gradient(180deg, #059669 0...
 - #173 | 2026-12-20 | PROMPT #173: Maszynowy Carbon Feed na /dziennik-prac/ (zakładka 🤖 Carbon Feed — Wersja Maszynowa (.MD) + 1-klikowy Handoff dla nowego okna Carbona bez...
 - #172 | 2026-12-20 | PROMPT #172: Naprawa UX żółtej plakietki wtyczki Chrome (3.0.48, bez zmian w permissions/host_permissions) — weryfikacja HQ_AUTO_RELOAD_ACK + przywrócen...
