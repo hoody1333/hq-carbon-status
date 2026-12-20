@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 10:40 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.103513
+- **WYGENEROWANO:** 2026-12-20 12:07 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.120551
 - **EXT_VERSION:** 3.0.49 (wtyczka Chrome nietknięta)
-- **COMMIT:** 694803c
-- **WYNIK:** 90/90 kontroli — 100% PASS ✅
+- **COMMIT:** c79ec51
+- **WYNIK:** 98/98 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -13,7 +13,7 @@
 | # | Obszar | Kontrole | Status |
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 8/8 | ✅ ZALICZONE |
-| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 12/12 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
+| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 13/13 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 7/7 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 10/10 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
@@ -81,6 +81,14 @@
 - ✅ Jasny, hiper-czytelny przycisk [ ✕ Zamknij ] we wszystkich modalach (Eye, Auto-Wykresy, Zegar Limitów)
 - ✅ 11 wkomponowanych oczek .sidebar-eye-zone na lewym pasku (0px poszerzania) + 38 podglądów 👁️
 - ✅ Dropdown Styl: jasny papier, zero czarnego tooltipa, ostre SVG, 9 opisów .hq-hl i 0 sklejonych słów
+- ✅ PROMPT #185: src/nbp-pln.tsx pobiera oficjalne tabele NBP A i B Live + cache localStorage
+- ✅ PROMPT #185: [ Ile PLN | 👁️ ] podpięty w chat.tsx i webchat.tsx + karta #39 ile-pln-nbp
+- ✅ NBP parser: $149 → 605,12 zł
+- ✅ NBP parser: 3 500 PHP → 242,90 zł oraz ₱800 → 55,52 zł
+- ✅ NBP parser: przedział $120–$160 → 487,34 – 649,79 zł
+- ✅ NBP parser: €89.90 → 386,44 zł oraz mikrostawka $0.0025 → 0,0102 zł
+- ✅ NBP parser: nietknięte 27.01.2027, 4200 zł, v1.20261220.103513, 80%, 10:20
+- ✅ NBP parser: tryb pln-with-orig zachowuje oryginał w nawiasie
 
 ### 3. Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX
 - ✅ Zero napisów Low/Med/Hi/Medium/Podstawowy/Średni/Rozszerzony w UI (tylko LOW · MED · HIGH · MAX)
@@ -154,7 +162,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.103513)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.120551)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°

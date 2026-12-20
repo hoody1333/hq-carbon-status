@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 09:40:16 UTC
-- **GENERATED_WARSAW:** 2026-12-20 10:40:16 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.103513
+- **GENERATED_UTC:** 2026-12-20 11:07:34 UTC
+- **GENERATED_WARSAW:** 2026-12-20 12:07:34 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.120551
 - **EXT_VERSION:** 3.0.49
 - **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
-- **LAST_DEPLOYED_PROMPT:** #184
-- **NEXT_FREE_PROMPT:** #185
-- **TOTAL_WORKLOG_ENTRIES:** 238
+- **LAST_DEPLOYED_PROMPT:** #185
+- **NEXT_FREE_PROMPT:** #186
+- **TOTAL_WORKLOG_ENTRIES:** 239
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #185 | 2026-12-20 12:05 | v1.20261220.120551 | commit: `c79ec51`
+PROMPT #185: Dodano przycisk [ Ile PLN | 👁️ ] (chromowane szkło 3D z ostrą ikoną SVG IconPlnExchange) pod każdą odpowiedzią w Czacie HQ (src/chat.tsx — API, Areny, Deep Research, S24 Ultra), na pasku wątku oraz w WebChat $0 (src/webchat.tsx — Genspark, Gemini Web, Perplexity Pro, NotebookLM). Nowy moduł src/nbp-pln.tsx pobiera oficjalne średnie kursy NBP Live (Tabela A + Tabela B, cache localStorage 4h + ręczne odświeżanie + tryb offline), precyzyjnie przelicza kwoty i przedziały cenowe ($, €, £, PHP, ₱, THB, CHF, AED, JPY, mikrostawki <1 PLN) z ochroną dat, wersji, godzin, procentów i kwot już w zł, otwierając jasny papierowy modal z żółtym zakreślaczem .hq-hl, przełącznikiem Tylko PLN / PLN + oryginał, szybkim kalkulatorem 1-linijkowym oraz przyciskiem Kopiuj całą treść w PLN (0 tokenów, $0.00). Dodano 39. podgląd 👁️ (ile-pln-nbp) w src/feature-demos.tsx oraz testy jednostkowe parsera NBP w scripts/night-audit.mjs (100% PASS, 0 sklejonych słów). Wtyczka Chrome 3.0.49 bez zmian.
 
 ### #184 | 2026-12-20 10:35 | v1.20261220.103513 | commit: `694803c`
 PROMPT #184: Naprawa kontrastu przycisku [ ✕ Zamknij ] we wszystkich modalach HQ (tryb jasny: jasna kapsuła #ffffff→#fff1f2 z kontrastowym napisem #9f1239 i ramką #fda4af; tryb ciemny: #334155 z napisem #fecdd3 — w oknie podglądu 👁️, Auto-Wykresach i Zegarze Limitów Kodowania), wkomponowanie 11 oczek .sidebar-eye-zone (| 👁️, szer. 28px) wewnątrz wszystkich 11 kapsuł lewego paska bocznego bez poszerzania paska ani o 1px (+ 7 nowych podglądów w feature-demos.tsx — łącznie 38 ujednoliconych podglądów w jasnym szablonie 2s z żółtym zakreślaczem .hq-hl) oraz całkowita przebudowa dropdownu Styl (src/style-dropdown.tsx) na jasny papier (#ffffff), usunięcie zasłaniającego czarnego tooltipa, naprawa hovera (#eef2ff / #1e1b4b), wymiana rozmytych emotek na ostre ikony SVG (9 person + Styl + Dołącz do HUB-a + Statystyki rozmowy) i rozwinięcie prawego panelu wszystkich 9 person w 4-punktowy schemat z żółtym zakreślaczem .hq-hl. Audyt Nocny 360° 100% PASS (0 sklejonych słów). Wtyczka Chrome 3.0.49 bez zmian.
@@ -99,11 +102,9 @@ PROMPT #162: Czysty podział UI Góra vs Dół (usunięte zdublowane dolne przyc
 ### #161 | 2026-12-19 15:53 | v1.20261219.155321 | commit: `c7098d0`
 PROMPT #161: Google AI Studio ($0 API) przełączone na prawdziwy najmądrzejszy darmowy model gemini-4-helium z uczciwym selectem 5 zweryfikowanych modeli $0 (gemini-4-helium, gemini-helium, gemini-3.5-flash-lite, gemini-flash-lite-latest, gemini-3.1-flash-lite) i realnym przekazaniem thinkingConfig (Low/Med/Hi/Max -> thinkingLevel/thinkingBudget); Gemini Pro Web ($0) z wyborem Neon / Hel / Automatyczny oraz 3 biegami Podstawowy / Średni / Rozszerzony w WebBanner + ext-rules.json (2026.12.19.3); OpenRouter z pomarańczowym ostrzeżeniem dla płatnych modeli (💳 PŁATNY Z SALDA OPENROUTER + skrót do darmowego Genspark Chat), pierwszą zieloną zakładką 🆓 DARMOWE :free ($0.00 · 1000 req/dzień po wpłacie $10), domyślnym Failover OFF (allowPaidFailover: false), usuniętym duplikatem selecta Temat pamięci i pełnym sortowaniem.
 
-### #160 | 2026-12-19 14:38 | v1.20261219.143844 | commit: `4ba5f60`
-PROMPT #160: Żelazna 3-stopniowa logika diod LED limitów (🟢 zielona pulsująca hq-led-pulse >20% zostało, 🟠 bursztynowa #f59e0b pulsująca hq-led-pulse-amber 0–20% — niski zapas, ale działa, tekst #d97706 w Zegarze Limitów; 🔴 czerwona #ef4444 bez pulsu wyłącznie przy 0% bez puli zapasowej), ujednolicone pola Cursor Pro+ „Cursor Models — % zużyte (used)” i „Other Models — % zużyte (used)” z podglądem (zostało XX%), szybkimi przyciskami 0/25/50/81/90/100% used, odczytem Ctrl+V „XX% used” z widoku Cursor Models i zgodnością wstecz zapisanych danych; kafelek Cursor: Zostało: XX% (zużyte XX%) · Inne: XX%; poprawna polska odmiana licznika AI Studio · Helium (1 wywołanie / 2–4 wywołania / 5+ wywołań dziś).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #185 | 2026-12-20 | PROMPT #185: Dodano przycisk [ Ile PLN | 👁️ ] (chromowane szkło 3D z ostrą ikoną SVG IconPlnExchange) pod każdą odpowiedzią w Czacie HQ (src/chat.tsx —...
 - #184 | 2026-12-20 | PROMPT #184: Naprawa kontrastu przycisku [ ✕ Zamknij ] we wszystkich modalach HQ (tryb jasny: jasna kapsuła #ffffff→#fff1f2 z kontrastowym napisem #9f12...
 - #183 | 2026-12-20 | PROMPT #183: Przebudowa modali podglądu oczka 👁️ (i Auto-Wykresy HQ) na jasne, papierowe tło w trybie jasnym (#ffffff / #f8fafc z kruczoczarnym tekstem...
 - #182 | 2026-12-20 | PROMPT #182: Całkowita przebudowa wszystkich 31 podglądów oczka 👁️ w src/feature-demos.tsx na jeden żelazny, stały 4-strefowy szablon (stały nagłówek z...
