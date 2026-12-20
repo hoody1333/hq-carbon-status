@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 11:23:50 UTC
-- **GENERATED_WARSAW:** 2026-12-20 12:23:50 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.121730
+- **GENERATED_UTC:** 2026-12-20 11:39:27 UTC
+- **GENERATED_WARSAW:** 2026-12-20 12:39:27 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.123433
 - **EXT_VERSION:** 3.0.49
 - **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
-- **LAST_DEPLOYED_PROMPT:** #186
-- **NEXT_FREE_PROMPT:** #187
-- **TOTAL_WORKLOG_ENTRIES:** 240
+- **LAST_DEPLOYED_PROMPT:** #187
+- **NEXT_FREE_PROMPT:** #188
+- **TOTAL_WORKLOG_ENTRIES:** 241
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #187 | 2026-12-20 12:34 | v1.20261220.123433 | commit: `f68b816`
+PROMPT #187: Pilna naprawa białego ekranu śmierci na /finanse (Finanse i Tokeny) — usunięcie naruszenia kolejności hooków React Error #310 w ExtremeWalletBoard (src/wallets.tsx: przeniesienie useEffect przed early return), pełne zabezpieczenie obliczeń liczbowych/tablicowych (safeNum, Array.isArray) w src/wallets.tsx i src/finance.tsx, dodanie odpornej granicy ViewErrorBoundary (src/app.tsx) wokół głównego widoku + obsługa ścieżki /modele oraz pełna przebudowa widoku Wszystkie modele (src/atlas.tsx, src/chat.tsx, src/styles.css) na 100% szerokości okna roboczego (ukrycie dolnego paska czatu pod katalogiem), układ 1 model = 1 zgrabna linijka (siatka 7 kolumn bez surowych slugów vendor/model:free), zwijane grupy jednym klikiem, przełącznik Grupuj/Płaska lista, naprawione sortowanie IQ/Cena (src/flagships.ts) z czytelną etykietą oraz ostre ikony SVG. Rozszerzenie scripts/night-audit.mjs o prawdziwy test renderowania runtime ReactDOMServer.renderToString dla FinancePage, ExtremeWalletBoard (null/empty/malformed/valid) i ModelAtlas (0 surowych slugów). Wtyczka Chrome 3.0.49 bez zmian.
 
 ### #186 | 2026-12-20 12:17 | v1.20261220.121730 | commit: `4fa319a`
 PROMPT #186: Naprawa wystającego popovera Dołącz do HUB-a (width min(400px, calc(100vw - 24px)), box-sizing:border-box, max-width:100% na select i przycisku), usunięcie zdublowanego napisu Statystyki rozmowy · Stat. (.talk-label-short.hq-btn-inline), dodanie 3 kapsuł z oczkiem [ Funkcja | 👁️ ] i ostrymi ikonami SVG na pasku rozmowy (Log ostatniej odpowiedzi, Dołącz do HUB-a, Statystyki rozmowy — łącznie 42 podglądy 👁️) oraz pełna przebudowa panelu Statystyki rozmowy na nowoczesny kokpit telemetrii SVG 2026 (ujednolicona plakietka HIGH zamiast (Rozszerzony), 3 karty KPI z przelicznikiem PLN wg NBP i iskierką oszczędności, interaktywny wykres słupkowy IN/OUT oraz Live Daily HQ Engines przy 0 zapytań, 2 zegary kołowe Donut SVG nasycenia pamięci oraz 4 kafelki limitów i portfeli z diodami LED i paskami paliwa).
@@ -99,11 +102,9 @@ PROMPT #164: Pełna nieucięta nazwa modelu w dolnym selektorze (min-width 320px
 ### #163 | 2026-12-19 17:58 | v1.20261219.175751 | commit: `16b02b9`
 PROMPT #163: Prawdziwy przełącznik ✨ Prosty | 🎛️ Pełny na każdym silniku — Prosty to jedna zwarta linia pod textarea (📎 Plik, @ Kontekst, 🎤 Głos | ✨ Ulepsz prompt, przełącznik, 🚀 WYŚLIJ) bez pustej dziury; Pełny rozwija pełny arsenał (select modelu API, Reader, Sieć, Stress-Test, Failover OFF z blokadą płatnego przeskoku, Auto-Dobór, biegi Low/Med/Hi/Max, katalog modeli z zakładką 🆓 :free) także na silnikach Web, a klik modelu przełącza czat na API; przejście na silnik API otwiera Pełny; usunięty duplikat 🧠 Memory HUB nad textarea.
 
-### #162 | 2026-12-19 16:10 | v1.20261219.161036 | commit: `3a92a87`
-PROMPT #162: Czysty podział UI Góra vs Dół (usunięte zdublowane dolne przyciski Rada Mędrców, Wyślij na mail, Zapisz na dysk/.md+.docx oraz Batch -50%; pasek parametrów API i katalog OpenRoutera ukrywane na silnikach Web i widoczne tylko w trybie API); uporządkowana Sekcja #2 Memory HUB (jeden select bez pigułek na wierzchu + przycisk 📦 Zarządzaj Hubami obok selecta, po prawej czysta para Auto-Mail + Auto-Zapis); działający renderer SVG/CSS 📊 Auto-Wykresy (bar/line/pie/comparison + przełącznik 📊 Wykres / 📋 Dane, obsługa bloków ```chart i tabel liczbowych także dla silników Web $0) oraz przycisk 👁️ Demo z podglądem na żywo.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #187 | 2026-12-20 | PROMPT #187: Pilna naprawa białego ekranu śmierci na /finanse (Finanse i Tokeny) — usunięcie naruszenia kolejności hooków React Error #310 w ExtremeWall...
 - #186 | 2026-12-20 | PROMPT #186: Naprawa wystającego popovera Dołącz do HUB-a (width min(400px, calc(100vw - 24px)), box-sizing:border-box, max-width:100% na select i przyc...
 - #185 | 2026-12-20 | PROMPT #185: Dodano przycisk [ Ile PLN | 👁️ ] (chromowane szkło 3D z ostrą ikoną SVG IconPlnExchange) pod każdą odpowiedzią w Czacie HQ (src/chat.tsx —...
 - #184 | 2026-12-20 | PROMPT #184: Naprawa kontrastu przycisku [ ✕ Zamknij ] we wszystkich modalach HQ (tryb jasny: jasna kapsuła #ffffff→#fff1f2 z kontrastowym napisem #9f12...

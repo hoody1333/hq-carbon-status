@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 12:23 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.121730
+- **WYGENEROWANO:** 2026-12-20 12:39 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.123433
 - **EXT_VERSION:** 3.0.49 (wtyczka Chrome nietknięta)
-- **COMMIT:** 4fa319a
-- **WYNIK:** 103/103 kontroli — 100% PASS ✅
+- **COMMIT:** f68b816
+- **WYNIK:** 110/110 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -16,7 +16,7 @@
 | 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 25/25 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 13/13 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 7/7 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
-| 5 | Mobilny S24 Ultra (360–384px) + PWA | 10/10 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 5 | Mobilny S24 Ultra (360–384px) + PWA | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
 | 8 | Dziennik Prac + Carbon Feed | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
@@ -130,6 +130,13 @@
 - ✅ 4 kafelki szybkiego startu z działającym onClick
 - ✅ Kafelki startowe mają ostre ikony SVG (zero emotek)
 - ✅ 2-warstwowy kompozytor bez absolutnego pozycjonowania Ulepsz prompt
+- ✅ PROMPT #187: ViewErrorBoundary obecny w src/app.tsx i owija <main>
+- ✅ PROMPT #187: brak hooka po early return w ExtremeWalletBoard (eliminacja React Error #310)
+- ✅ PROMPT #187: public/.htaccess zachowuje SPA fallback dla /finanse przy ochronie /api/ i /dziennik-prac/
+- ✅ PROMPT #187: Wszystkie modele 100% szerokości (is-fullwidth) i ukryty pasek czatu (data-catalog-fullscreen)
+- ✅ PROMPT #187: Wszystkie modele — zwijane grupy, przełącznik Płaska lista i aktywna etykieta sortowania
+- ✅ PROMPT #187: runtime SSR ReactDOMServer.renderToString(FinancePage + ExtremeWalletBoard null/empty/malformed/valid + ModelAtlas)
+- ✅ PROMPT #187: runtime SSR ModelAtlas — ZERO surowych slugów vendor/model:free w wyrenderowanych wierszach
 
 ### 6. Backend PHP + SQLite (read-only SSH)
 - ✅ Lokalne server/api/*.php: zero zakazanych wywołań Imunify360
@@ -167,7 +174,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.121730)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.123433)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
