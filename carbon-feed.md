@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 18:27:28 UTC
-- **GENERATED_WARSAW:** 2026-12-20 19:27:28 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.192303
+- **GENERATED_UTC:** 2026-12-20 18:39:57 UTC
+- **GENERATED_WARSAW:** 2026-12-20 19:39:57 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.193719
 - **EXT_VERSION:** 3.0.53
 - **EXT_HASH:** bdbd8040a0cd6edef4493d49440badfa95d8e393e4b9a470307d393b6c947176
-- **LAST_DEPLOYED_PROMPT:** #194
-- **NEXT_FREE_PROMPT:** #195
-- **TOTAL_WORKLOG_ENTRIES:** 248
+- **LAST_DEPLOYED_PROMPT:** #195
+- **NEXT_FREE_PROMPT:** #196
+- **TOTAL_WORKLOG_ENTRIES:** 249
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #195 | 2026-12-20 19:37 | v1.20261220.193719 | commit: `7ab7560`
+PROMPT #195: Pływające, przesuwane myszką okna PVC (60 FPS Drag & Drop) dla podglądów oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN NBP (src/nbp-pln.tsx) oraz 📊 Auto-Wykresy HQ (src/auto-charts.tsx): (1) nowy lekki hook src/use-draggable-modal.ts oparty na Pointer Events z uchwytem 6 kropek IconGrip, kursorem grab/grabbing, bezpiecznikiem krawędzi viewportu (min. 60px górnego paska i 120px szerokości), wyłączeniem przeciągania na wąskich ekranach S24 Ultra (<=520px), dwuklikiem na nagłówku i przyciskiem ⌖ Wyśrodkuj, (2) tryb pływający bez blokowania czatu pod spodem — pointer-events: none i background: transparent na zewnętrznym kontenerze (.hq-floating-wrap / .hq-eye-backdrop / .nbp-modal-backdrop / .ac-modal-backdrop) oraz pointer-events: auto na samej karcie okna, dzięki czemu można swobodnie przewijać i czytać tabele/wykresy w czacie bez zamykania okna, (3) mocniejsze matowe rozmycie PVC bezpośrednio na karcie okna: backdrop-filter: blur(28px) saturate(180%) z mlecznym kryciem rgba(255, 255, 255, 0.82) i kartami wewnętrznymi 0.65 (w trybie ciemnym analogiczne dymione PVC). Dopisano kontrole w scripts/night-audit.mjs (100% PASS); wtyczka Chrome 3.0.53 oraz pliki PHP nietknięte.
 
 ### #194 | 2026-12-20 19:23 | v1.20261220.192303 | commit: `fad430c`
 PROMPT #194: Krytyczna naprawa skrobaczki Gemini Web / Google Deep Research (raport HQ-#000021, wtyczka Chrome v3.0.53 — ZERO zmian w permissions/host_permissions) + naprawa UI OFFOFF i HIGH: (1) CAŁKOWITY zakaz fallbacku document.body.innerText, main.innerText i szerokiego [class*='response'] w chrome-extension/content-council.js, chrome-extension/gemini-deep.js, chrome-extension/scrape-thread.js oraz public/ext-rules.json (rulesVersion 2026.12.20.3, forbidBodyFallback: true) — ekstraktor nigdy nie zwraca lewego paska nawigacji (bard-sidenav, side-navigation, nav, aside, Nowy czat/Biblioteka), pytania użytkownika (user-query, Treść Twojej wiadomości, 🎯 MISJA BADAWCZA: ŁOWCA CEN) ani stopki Gemini, (2) ścisłe czytanie wyłącznie nowego model-response (idx >= countBefore oraz po ostatnim user-query), odseparowanie model-thoughts jako telemetrii, a przy pustym model-response zwracanie '' + isGenerating:true, (3) pełny odczyt prawego panelu raportu Google Deep Research Canvas (deep-research-immersive-panel, immersive-editor, report-viewer) oraz auto-klik Rozpocznij badanie/Start research bez przedwczesnego kończenia na karcie planu badania, (4) usunięcie zdublowanego napisu OFFOFF na pigułce Szukaj najtaniej MAX w src/deal-hunter.tsx (hq-onoff-host + puste span.hq-onoff) oraz zamiana „Rozszerzony” na „HIGH” w Silniku dopytywania w src/webchat.tsx. Dodano test symulacyjny DOM gemini.google.com w scripts/night-audit.mjs (100% PASS), pliki PHP nietknięte.
@@ -99,11 +102,9 @@ PROMPT #172: Naprawa UX żółtej plakietki wtyczki Chrome (3.0.48, bez zmian w 
 ### #171 | 2026-12-20 00:04 | v1.20261220.000433 | commit: `75e68ba`
 PROMPT #171: Bezdotykowy auto-reload wtyczki Chrome 3.0.47 (bez zmian w permissions/host_permissions) + synchronizacja na Windows [local-windows-path] W src/ext-update.tsx dodany jednorazowy guard sessionStorage (hq_ext_reloaded_for) z automatycznym odświeżeniem karty po 1400 ms po HQ_AUTO_RELOAD_EXTENSION oraz natychmiastowy reload (1200 ms) po kliknięciu żółtej plakietki Wtyczka: X → Y! (instrukcja ręczna dostępna pod ikoną ?). W server/api/brain.php dodano natywnie 4 nowe persony Stylu z #164 (🌴 Concierge Podróży & Logistyki, 🔍 Śledczy & Audytor Oferty, 🩺 Konsylium Medyczne & Biohacking, 🇬🇧 Native Copywriter & Tłumacz VIP PL ⇄ EN) i usunięto ich dublowanie po stronie klienta na zapytaniach API w src/chat.tsx (z zachowaniem wstrzykiwania na silnikach Web).
 
-### #170 | 2026-12-19 23:39 | v1.20261219.233936 | commit: `fac32e4`
-PROMPT #170: Pełny wybierak 9 odblokowanych modeli Perplexity Pro ($0.00: Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + przełącznik trybu 🔍 Szukaj | 💻 Computer (z twardą blokadą modeli Max 🔒: Astra, Opus 5.5, Fable 5.2) w UI HQ (pasek nad czatem nowrap + dolny select), w ext-rules.json (2026.12.19.4) i we wtyczce Chrome 3.0.46 (bez zmian w permissions) wraz z zapisem pełnego pod-modelu w metadanych i .md (web/perplexity-pro · ...). 4 poprawki z żywego testu: (1) naprawa fałszywego alarmu SHA-512 Niezgodna po zapisie WebChat (dodany hq_seal_refresh po insercie pytania usera w webchat.php/chat.php + natychmiastowa synchronizacja SealBadge przez hq-seal-updated i hq-history-changed), (2) usunięty zdublowany dolny pasek PRACUJĘ przy zachowaniu LIVE TELEMETRII i STOP, ukryty Auto-Dobór OFF oraz płatne pigułki API pod czatem na silnikach Web, (3) czyszczenie sklejonych cytowań DOM Perplexity (odniesienia:goldenphoenixhotelmanila+2 → [goldenphoenixhotelmanila +2], zachowanie klikalnych linków Markdown), (4) poprawne metadane .md/.docx dla Google AI Studio (Czat HQ · Google AI Studio API ($0.00) zamiast Hydrogen API oraz prawdziwy reasoning/notatka o tokenach zamiast fałszywego Zapisu ekranu silnika Web).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #195 | 2026-12-20 | PROMPT #195: Pływające, przesuwane myszką okna PVC (60 FPS Drag & Drop) dla podglądów oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN NBP (sr...
 - #194 | 2026-12-20 | PROMPT #194: Krytyczna naprawa skrobaczki Gemini Web / Google Deep Research (raport HQ-#000021, wtyczka Chrome v3.0.53 — ZERO zmian w permissions/host_p...
 - #193 | 2026-12-20 | PROMPT #193: Optyka „mlecznej wizytówki PVC przyłożonej do okna” (Frosted Milky PVC Blur) w oknach podglądu oczka 👁️ (src/feature-demos.tsx), przeliczn...
 - #192 | 2026-12-20 | PROMPT #192: Naprawa kolejności deployu wtyczki („najpierw dysk [local-windows-path], dopiero potem serwer hq.lukjohn.com!”) + autonomiczny self-updater...
