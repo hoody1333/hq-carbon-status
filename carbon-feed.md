@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 13:00:48 UTC
-- **GENERATED_WARSAW:** 2026-12-20 14:00:48 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.135746
-- **EXT_VERSION:** 3.0.50
-- **EXT_HASH:** bc2c116d5ed7a654c40368571e5101c048033ae03601d55b37d7fb91bbd18091
-- **LAST_DEPLOYED_PROMPT:** #189
-- **NEXT_FREE_PROMPT:** #190
-- **TOTAL_WORKLOG_ENTRIES:** 243
+- **GENERATED_UTC:** 2026-12-20 13:15:19 UTC
+- **GENERATED_WARSAW:** 2026-12-20 14:15:19 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.141040
+- **EXT_VERSION:** 3.0.51
+- **EXT_HASH:** 9e34ec760d2123e3f269286b8add6d922cf4471d24eebe4b3b6e2047d1d194a8
+- **LAST_DEPLOYED_PROMPT:** #190
+- **NEXT_FREE_PROMPT:** #191
+- **TOTAL_WORKLOG_ENTRIES:** 244
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -17,7 +17,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.50):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.51):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #190 | 2026-12-20 14:10 | v1.20261220.141040 | commit: `94a8df9`
+PROMPT #190: Naprawa 4 błędów wykrytych w raporcie HQ-#000020 + wtyczka Chrome v3.0.51 (bez zmian permissions/host_permissions): (1) Ekstraktor Gensparka w chrome-extension/content-council.js i public/ext-rules.json oddziela karty narzędziowe „Wyszukiwanie równoległe / Parallel search / Searching…” jako thinking + telemetrię live („Carbon przeszukuje żywe portale (X zapytań)…”), zbiera WSZYSTKIE właściwe bloki Markdown odpowiedzi asystenta pod kartami wyszukiwania przez querySelectorAll (hq190GensparkLatestTurnParts) oraz utrzymuje bezpieczne okno oczekiwania (postSearchGraceMs 12 s + detekcja spinnera), nie zamykając streamu przedwcześnie. (2) src/nbp-pln.tsx eksportuje asynchroniczne ensureLiveNbpRates(timeoutMs = 3500) + lekki prefetch przy starcie HQ, a src/chat.tsx zawsze wykonuje await ensureLiveNbpRates(3500) przed buildDealHunterMaxPrompt, eliminując fałszywą tabelę REZERWA-OFFLINE/NBP przy dostępnym api.nbp.pl. (3) src/webchat.tsx i src/chat.tsx wprowadzają twardą straż shouldAllowAutoMail blokującą automatyczną wysyłkę Auto-Mail po ręcznym kliknięciu STOP (stoppedByUser), przy błędzie lub gdy oczyszczona realna odpowiedź ma mniej niż 200 znaków (ręczny przycisk wysyłki nadal aktywny). (4) src/deal-hunter.tsx zapisuje do historii SQLite i raportów E-mail / PDF / DOCX / .md wyłącznie czyste pytanie Luka z 1-linijkowym nagłówkiem [🎯 Tryb: Szukaj najtaniej MAX — Portale, Daty ±3 dni, Kupony, ALL-IN PLN + Wykresy] (zero 70-linijkowej ściany KROK 1..5 w raportach, pełny prompt idzie wyłącznie pod maską do modelu AI). Audyt Nocny 360° 100% PASS, pliki PHP nietknięte.
 
 ### #189 | 2026-12-20 13:57 | v1.20261220.135746 | commit: `2988f17`
 PROMPT #189: Naprawa błędu „Nie udało się wysłać pytania do Gemini.” w [ Szukaj najtaniej MAX | 👁️ ] + wtyczka Chrome v3.0.50 (bez zmian permissions/host_permissions): background.js automatycznie otwiera/budzi kartę https://gemini.google.com/app i weryfikuje gotowość przez HQ_GEMINI_DEEP_PING (do 12 s), gemini-deep.js czeka do 15 s na prawdziwy wewnętrzny edytor rich-textarea [contenteditable='true'] / .ql-editor (nigdy zewnętrzny wrapper <rich-textarea>), wkleja długi prompt przez ClipboardEvent/DataTransfer + execCommand fallback, używa szerokich selektorów przycisku Wyślij z fallbackiem Enter oraz uruchamia 45-sekundowy MutationObserver automatycznie klikający przycisk potwierdzenia planu badania (Rozpocznij badanie / Rozpocznij analizę / Start research / Confirm) z 6-minutowym timeoutem i strumieniowaniem statusu. Zaktualizowano public/ext-rules.json o selektory Gemini 2026. W UI (src/deal-hunter.tsx, src/chat.tsx, src/webchat.tsx, src/styles.css): usunięto fałszywy zielony pasek sukcesu (realne stany sending/researching/failover/done/error z pulsującym wskaźnikiem), dodano automatyczny failover $0.00 na Perplexity Pro / Genspark Carbon przy błędzie Gemini Web, ukryto 35-linijkową ścianę instrukcji KROK 1–3 z dymka użytkownika pod zwijanym przyciskiem [ Pokaż pełną instrukcję wysłaną do silnika ] i wyłączono dublowanie prefiksów Fact-Check / Tryb Analityczny dla misji Łowcy Cen MAX. Audyt Nocny 360° 100% PASS, pliki PHP nietknięte.
@@ -99,11 +102,9 @@ PROMPT #167: Spłaszczenie zielonego paska silnika nad czatem (AI Studio / Darmo
 ### #166 | 2026-12-19 19:52 | v1.20261219.195236 | commit: `24de459`
 PROMPT #166: Ścisła funkcja getModelThinkingTiers(provider, modelId) dla biegów Low/Med/Hi/Max (zwraca [] dla modeli bez konfigurowalnego reasoningu — m.in. flash-lite i zwykłych modeli czatowych; 3 natywne biegi Low/Med/High dla Gemini 4 Helium / Gemini Helium w AI Studio bez zmyślonego Max; 3 lub 4 biegi dla realnych modeli reasoningowych OR/Extreme Pro); naprawa kolizji na zielonym pasku Google AI Studio (krótka etykieta ⚡ AI Studio ($0 API · bez wtyczki):, kontener inline-flex z wrapem i gap 8px, czytelny select ze strzałką ▾ bez nachodzenia biegów) oraz ukrycie zbędnego ⚖️ Auto-Dobór na Google AI Studio przy 100% zachowaniu izolacji Widoku Telefon (#165).
 
-### #165 | 2026-12-19 19:45 | v1.20261219.194531 | commit: `1281898`
-PROMPT #165: 100% izolacja Widoku Telefon od desktopowego UnifiedTopBars (#1/#2/#3 nie renderują się w trybie mobilnym i są zablokowane w CSS), usunięty lewitujący przycisk ⚖️ Auto-Dobór OFF oraz podwójny przycisk WYŚLIJ (dokładnie 1 przycisk 🚀 WYŚLIJ w mobilnym kompozytorze), kompaktowy selektor 🧠 Hub w nagłówku mobilnym + wyśrodkowany podgląd smartfona 430px na szerokim PC z przełącznikiem Pełnej szerokości oraz naprawa niewidocznego napisu 📦 Zarządzaj Hubami (#78350f na #fef3c7 z ramką #d97706).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #190 | 2026-12-20 | PROMPT #190: Naprawa 4 błędów wykrytych w raporcie HQ-#000020 + wtyczka Chrome v3.0.51 (bez zmian permissions/host_permissions): (1) Ekstraktor Genspark...
 - #189 | 2026-12-20 | PROMPT #189: Naprawa błędu „Nie udało się wysłać pytania do Gemini.” w [ Szukaj najtaniej MAX | 👁️ ] + wtyczka Chrome v3.0.50 (bez zmian permissions/ho...
 - #188 | 2026-12-20 | PROMPT #188: Dodano przycisk [ Szukaj najtaniej MAX | 👁️ ] (szmaragdowo-złote chromowane szkło 3D z ostrą ikoną SVG IconTargetRadar) bezpośrednio obok...
 - #187 | 2026-12-20 | PROMPT #187: Pilna naprawa białego ekranu śmierci na /finanse (Finanse i Tokeny) — usunięcie naruszenia kolejności hooków React Error #310 w ExtremeWall...

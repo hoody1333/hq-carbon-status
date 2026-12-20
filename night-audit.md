@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 14:01 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.135746
-- **EXT_VERSION:** 3.0.50
-- **COMMIT:** 2988f17
-- **WYNIK:** 118/118 kontroli — 100% PASS ✅
+- **WYGENEROWANO:** 2026-12-20 14:15 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.141040
+- **EXT_VERSION:** 3.0.51
+- **COMMIT:** 94a8df9
+- **WYNIK:** 123/123 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -14,8 +14,8 @@
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 8/8 | ✅ ZALICZONE |
 | 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 25/25 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
-| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 15/15 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
-| 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
+| 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 14/14 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 19/19 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
@@ -111,6 +111,8 @@
 - ✅ #168: wybierak :free grupuje FREE-A/B/C w UI
 - ✅ PROMPT #189: wtyczka Chrome podbita na 3.0.50 w manifest.json i public/version.json (bez zmian permissions)
 - ✅ PROMPT #189: gemini-deep.js + background.js (v3.0.50) — 15s waitForEditor, ClipboardEvent paste, 45s MutationObserver auto-klik Start Research/Confirm i 6-min timeout
+- ✅ PROMPT #190: wtyczka Chrome podbita na 3.0.51 w manifest.json i public/version.json (bez zmian permissions)
+- ✅ PROMPT #190: ekstraktor Gensparka (v3.0.51) — Wyszukiwanie równoległe idzie do thinking/telemetrii, querySelectorAll zbiera wszystkie bloki Markdown pod wyszukiwaniem i nie zamyka streamu przedwcześnie
 
 ### 4. Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty
 - ✅ Czerwony WYŚLIJ = rubinowo-karmazynowe szkło (#f43f5e → #e11d48 → #be123c) + #ffffff !important
@@ -124,6 +126,9 @@
 - ✅ PROMPT #188: 43. karta podglądu 👁️ (deal-hunter-max) w src/feature-demos.tsx z zakreśleniami .hq-hl i 0 sklejonych słów
 - ✅ PROMPT #189: czysty dymek pytania użytkownika w czacie (bez surowej ściany KROK 1) + zwijany przycisk pełnej instrukcji
 - ✅ PROMPT #189: prawdziwy status live paska Łowcy Cen (zero fałszywego zielonego sukcesu) + automatyczny failover $0.00 (Perplexity / Genspark Carbon) + brak dublowania Fact-Check
+- ✅ PROMPT #190: obowiązkowe await ensureLiveNbpRates() przed buildDealHunterMaxPrompt + prefetch tabeli NBP przy starcie HQ
+- ✅ PROMPT #190: twarda straż Auto-Mail blokuje wysyłkę przy ręcznym STOP (stoppedByUser), błędzie lub odpowiedzi <200 realnych znaków
+- ✅ PROMPT #190: zapis pytania użytkownika w SQLite i raportach Mail/PDF/DOCX/.md przechowuje czyste pytanie + 1-linijkowy nagłówek (bez 70-linijkowej ściany KROK 1..5)
 
 ### 5. Mobilny S24 Ultra (360–384px) + PWA
 - ✅ manifest.webmanifest to poprawny JSON
@@ -161,7 +166,7 @@
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (13)
-- ✅ manifest.json 3.0.50 = version.json ext_version
+- ✅ manifest.json 3.0.51 = version.json ext_version
 - ✅ ext_hash = SHA-256 paczki hq-chrome-extension.zip
 - ✅ cursor-billing.js: 81% of Grok Models → cursorUsedPct=81
 - ✅ cursor-billing.js: 0% of Other Models → otherUsedPct=0
@@ -182,7 +187,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.135746)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.141040)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
