@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 17:56:13 UTC
-- **GENERATED_WARSAW:** 2026-12-20 18:56:13 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.185325
+- **GENERATED_UTC:** 2026-12-20 18:08:42 UTC
+- **GENERATED_WARSAW:** 2026-12-20 19:08:42 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.190519
 - **EXT_VERSION:** 3.0.52
 - **EXT_HASH:** cc434b06e0d7ef6045f5c6797bef15045d9e377ce57a4bba5c44f3f4a0ff8316
-- **LAST_DEPLOYED_PROMPT:** #192
-- **NEXT_FREE_PROMPT:** #193
-- **TOTAL_WORKLOG_ENTRIES:** 246
+- **LAST_DEPLOYED_PROMPT:** #193
+- **NEXT_FREE_PROMPT:** #194
+- **TOTAL_WORKLOG_ENTRIES:** 247
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #193 | 2026-12-20 19:05 | v1.20261220.190519 | commit: `38dbd09`
+PROMPT #193: Optyka „mlecznej wizytówki PVC przyłożonej do okna” (Frosted Milky PVC Blur) w oknach podglądu oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN (NBP) (src/nbp-pln.tsx), 📊 Auto-Wykresy HQ oraz rozwijanego panelu 🎭 Styl (src/style-dropdown.tsx) + naprawa ściśniętych strzałek nawigacji [ ← ] [ → ]: (1) Warstwa tła (.ac-modal-backdrop, .hq-eye-backdrop, .nbp-modal-backdrop) zamieniona z ciemnej kurtyny na krystaliczną mgiełkę rgba(241,245,249,0.18) + blur(4px) (ciemny motyw: rgba(2,6,23,0.34)), (2) główne tafle modali (.hq-demo-modal-v183, .ac-modal, .nbp-modal-card, .style-dd-pop.style-dd-paper) otrzymały półprzezroczysty gradient mlecznego PVC (rgba 0.72 -> 0.62) + backdrop-filter: blur(22px) saturate(185%) brightness(1.03), matową krawędź ciętego PVC i ciemne dymione PVC w trybie dark, (3) wszystkie wewnętrzne karty (⚡ SKRÓT W 2s, 💡 W 1 ZDANIU, 📈 CO ZYSKUJESZ + 3 kafelki, ❌ BEZ / ✅ Z PRZYCISKIEM, karty NBP, Auto-Wykresy i podgląd Styl) przeszły na półprzezroczyste szkło rgba 48%–58% (zero pełnego #ffffff zasłaniającego efekt PVC) przy zachowaniu kruczoczarnego tekstu #0f172a z mikro-obrysem i ostrego zakreślacza .hq-hl, (4) naprawione przyciski [ ← ] [ → ] (.hq-demo-nav-arrow: min-width 38px, height 34px, flex-shrink: 0, ostre ikony SVG). Audyt Nocny 360° 100% PASS, wtyczka Chrome 3.0.52 i pliki PHP nietknięte.
 
 ### #192 | 2026-12-20 18:53 | v1.20261220.185325 | commit: `fbab3e1`
 PROMPT #192: Naprawa kolejności deployu wtyczki („najpierw dysk [local-windows-path], dopiero potem serwer hq.lukjohn.com!”) + autonomiczny self-updater w chrome-extension/background.js (v3.0.52, ZERO zmian w permissions/host_permissions): (1) po starcie nowej wersji w chrome.runtime.onInstalled (update/install) background.js z bezpiecznikiem lastReloadedTabForVer i opóźnieniem 600 ms automatycznie przeładowuje otwarte karty https://hq.lukjohn.com/* (koniec Extension context invalidated), (2) okresowy (co 60 s przez alarm hq-ext-self-update) i zdarzeniowy (boot, tabs.onActivated, tabs.onUpdated) check version.json bezpośrednio z background.js z licznikiem retry reloadAttemptsFor (do 4 prób co 15 s) i chrome.runtime.reload(), (3) przebudowa src/ext-update.tsx: koniec wiecznej blokady sessionStorage po 1 próbie — zamiast niej do 3 automatycznych prób w odstępach 12 s (hq_ext_reload_tries_<ver>, modal diagnostyczny dopiero po >25 s i 3 nieudanych próbach), a przycisk ręczny „🔄 Wymuś sygnał Reload + Odśwież HQ” zeruje licznik, wysyła HQ_AUTO_RELOAD_EXTENSION i przy braku ACK w 400 ms zapisuje hq_force_reload_after_refresh='1' + natychmiast odświeża kartę. Wdrożenie wykonane w ścisłej kolejności: 1. Git Push -> 2. Sync i weryfikacja 3.0.52 na dysku C: -> 3. Deploy dist/version.json na serwer. Audyt Nocny 360° 100% PASS, pliki PHP nietknięte.
@@ -99,11 +102,9 @@ PROMPT #170: Pełny wybierak 9 odblokowanych modeli Perplexity Pro ($0.00: Najle
 ### #169 | 2026-12-19 22:05 | v1.20261219.220535 | commit: `8d9d83c`
 PROMPT #169: Drugie konto XField (Extreme Pro / Uncensored #2) z izolacją IP przez Cloudflare Worker oraz wybierak darmowych modeli OpenRouter (:free $0.00 · 1000/dzień) z podziałem FREE-A / FREE-B / FREE-C i sortowaniem 🏆▼ od najmądrzejszego. Klucz Konta #2 i URL Workera CF zapisane wyłącznie w chronionym config.php na serwerze (po backupie config.php.bak-169, zero kluczy w Git). Backend bootstrap.php + chat.php zwraca osobno xfield_1 i xfield_2, obsługuje parametr xfieldAccount (1|2|auto) z automatycznym przeskokiem przy HTTP 402 na Konto #2 przez Worker CF oraz wspiera /api/models?refresh=1 do żywego odświeżania listy :free. Na kafelku Extreme Pro widoczne XF#1 · XF#2 (z łączną sumą w tooltipie i Statystykach), nad czatem dodany 1-klikowy przełącznik [🔑 Konto #1] | [🧪 Konto #2 (Nowe HQ)], a na OpenRouter dodany 1-klikowy przycisk i zakładka 🆓 Wybierak DARMOWYCH :free z 15 realnymi modelami (FREE-A: 6, FREE-B: 5, FREE-C: 4), badge 🏆 IQ, oknem kontekstu, 1-zdaniową oceną, przyciskiem ⚡ Wybierz i testuj ($0.00) i działającymi wszystkimi 4 trybami sortowania (🏆▼, 🏆▲, $▲, $▼) we wszystkich sekcjach katalogu.
 
-### #168 | 2026-12-19 21:51 | v1.20261219.215118 | commit: `e175407`
-PROMPT #168: Pełna matryca prawdy i kompatybilności wszystkich ustawień HQ (zero mylących zielonych przycisków). Żywy test SSH gemini-4-helium (AI Studio $0 API) wykazał HTTP 200 bez narzędzi i HTTP 429 RESOURCE_EXHAUSTED dla tools:[{google_search:{}}], dlatego 🌐 Sieć jest twardo zablokowana (📴 Brak sieci w darmowym API, opacity 0.45) na AI Studio oraz na OpenRouter :free (plus strażnik w server/api/chat.php blokujący płatny plugin :online na :free). W Sekcji #3 Pakiet Google ($0) (Google AI Pro, Deep Research, NotebookLM, Canvas) jest wyszarzony na innych silnikach (tylko Gemini Web), wzajemnie się wyklucza (max 1 tryb) i 1-klikiem przełącza na Gemini Pro Web. W dolnym pasku Pełny: select modelu zawsze synchronizuje się z aktywnym silnikiem (koniec kłamstwa Gemini 4 Carbon na AI Studio Helium), płatny Failover zmigrowany do OFF i twardo zablokowany na silnikach $0.00, Stress-Test zablokowany na silnikach Web (działa tylko na API), a Reader działa wszędzie ($0.00). Nad polem wpisywania dodany żółty 1-klikowy pasek ratunkowy dla zapytań o ceny/hotele/oferty na silniku Offline ([Genspark] [Gemini Web] [Perplexity]) oraz 1-klikowe [🌴 Podłącz Hub: Wakacje na Filipinach] bez utraty wpisanego tekstu.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #193 | 2026-12-20 | PROMPT #193: Optyka „mlecznej wizytówki PVC przyłożonej do okna” (Frosted Milky PVC Blur) w oknach podglądu oczka 👁️ (src/feature-demos.tsx), przeliczn...
 - #192 | 2026-12-20 | PROMPT #192: Naprawa kolejności deployu wtyczki („najpierw dysk [local-windows-path], dopiero potem serwer hq.lukjohn.com!”) + autonomiczny self-updater...
 - #191 | 2026-12-20 | PROMPT #191: Żelazne Prawo jednolitego sterowania HQ — (1) wyłącznie rubinowo-czerwone ➤ WYŚLIJ (.hq-red-send-btn) odpala zapytanie: [ Szukaj najtaniej...
 - #190 | 2026-12-20 | PROMPT #190: Naprawa 4 błędów wykrytych w raporcie HQ-#000020 + wtyczka Chrome v3.0.51 (bez zmian permissions/host_permissions): (1) Ekstraktor Genspark...

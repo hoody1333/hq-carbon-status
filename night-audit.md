@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 18:56 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.185325
+- **WYGENEROWANO:** 2026-12-20 19:08 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.190519
 - **EXT_VERSION:** 3.0.52
-- **COMMIT:** fbab3e1
-- **WYNIK:** 128/128 kontroli — 100% PASS ✅
+- **COMMIT:** 38dbd09
+- **WYNIK:** 131/131 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -13,7 +13,7 @@
 | # | Obszar | Kontrole | Status |
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 8/8 | ✅ ZALICZONE |
-| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 25/25 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
+| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 28/28 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 18/18 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
@@ -74,7 +74,7 @@
 - ✅ Każde demoId ma pełny 3-kartowy szablon (Idea + Zysk + Przed vs Po, zero pustych ekranów)
 - ✅ Wyjaśnienie różnicy Google Deep Research ($0) vs Deep Research HQ obecne
 - ✅ Skaner anty-sklejeniowy 31 podglądów 👁️ (0 sklejonych wyrazów typu aA / )O / %9)
-- ✅ Jasne papierowe tło modala 👁️ i Auto-Wykresy w trybie jasnym (#ffffff, bez czarnej trumny #0b1220)
+- ✅ Jasne mleczne tło PVC modala 👁️ i Auto-Wykresy w trybie jasnym (rgba 0.72 + blur 22px, bez czarnej trumny #0b1220)
 - ✅ Baner ⚡ SKRÓT W 2s i żółte zakreślenia .hq-hl obecne we wszystkich 31 podglądach
 - ✅ Jeden górny pasek nawigacji modala 👁️ (zero zdublowanej dolnej stopki, zero scrolla na PC)
 - ✅ Przełącznik ultra-czytelnej czcionki Aa (Inter / Lexend / Atkinson Hyperlegible + A/A+/A++)
@@ -94,6 +94,9 @@
 - ✅ PROMPT #186: 3 oczka paska rozmowy (Log, Dołącz do HUB-a, Statystyki) + 42 karty podglądu 👁️
 - ✅ PROMPT #186: popover Dołącz do HUB-a ma box-sizing:border-box, max-width:100% i ostrą ikonę SVG (zero wystających elementów)
 - ✅ PROMPT #186: kokpit Statystyki rozmowy SVG 2026 (wykresy słupkowe, Live Daily Engines, 2 zegary Donut, 4 paski paliwa LED, NBP PLN)
+- ✅ PROMPT #193: Optyka mlecznej wizytówki PVC (mgiełka 0.18 + blur 22px saturate 185%) na 👁️, Ile PLN, Auto-Wykresy i Styl
+- ✅ PROMPT #193: Półprzezroczyste karty wewnętrzne (rgba 48%–58%) bez pełnego #ffffff zasłaniającego efekt mlecznego PVC
+- ✅ PROMPT #193: Naprawione strzałki nawigacji [ ← ] [ → ] w modalu 👁️ (min-width: 38px, height: 34px, flex-shrink: 0, ostre SVG)
 
 ### 3. Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX
 - ✅ Zero napisów Low/Med/Hi/Medium/Podstawowy/Średni/Rozszerzony w UI (tylko LOW · MED · HIGH · MAX)
@@ -192,7 +195,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.185325)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.190519)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
