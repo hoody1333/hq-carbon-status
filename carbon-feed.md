@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 11:07:34 UTC
-- **GENERATED_WARSAW:** 2026-12-20 12:07:34 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.120551
+- **GENERATED_UTC:** 2026-12-20 11:23:50 UTC
+- **GENERATED_WARSAW:** 2026-12-20 12:23:50 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.121730
 - **EXT_VERSION:** 3.0.49
 - **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
-- **LAST_DEPLOYED_PROMPT:** #185
-- **NEXT_FREE_PROMPT:** #186
-- **TOTAL_WORKLOG_ENTRIES:** 239
+- **LAST_DEPLOYED_PROMPT:** #186
+- **NEXT_FREE_PROMPT:** #187
+- **TOTAL_WORKLOG_ENTRIES:** 240
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #186 | 2026-12-20 12:17 | v1.20261220.121730 | commit: `4fa319a`
+PROMPT #186: Naprawa wystającego popovera Dołącz do HUB-a (width min(400px, calc(100vw - 24px)), box-sizing:border-box, max-width:100% na select i przycisku), usunięcie zdublowanego napisu Statystyki rozmowy · Stat. (.talk-label-short.hq-btn-inline), dodanie 3 kapsuł z oczkiem [ Funkcja | 👁️ ] i ostrymi ikonami SVG na pasku rozmowy (Log ostatniej odpowiedzi, Dołącz do HUB-a, Statystyki rozmowy — łącznie 42 podglądy 👁️) oraz pełna przebudowa panelu Statystyki rozmowy na nowoczesny kokpit telemetrii SVG 2026 (ujednolicona plakietka HIGH zamiast (Rozszerzony), 3 karty KPI z przelicznikiem PLN wg NBP i iskierką oszczędności, interaktywny wykres słupkowy IN/OUT oraz Live Daily HQ Engines przy 0 zapytań, 2 zegary kołowe Donut SVG nasycenia pamięci oraz 4 kafelki limitów i portfeli z diodami LED i paskami paliwa).
 
 ### #185 | 2026-12-20 12:05 | v1.20261220.120551 | commit: `c79ec51`
 PROMPT #185: Dodano przycisk [ Ile PLN | 👁️ ] (chromowane szkło 3D z ostrą ikoną SVG IconPlnExchange) pod każdą odpowiedzią w Czacie HQ (src/chat.tsx — API, Areny, Deep Research, S24 Ultra), na pasku wątku oraz w WebChat $0 (src/webchat.tsx — Genspark, Gemini Web, Perplexity Pro, NotebookLM). Nowy moduł src/nbp-pln.tsx pobiera oficjalne średnie kursy NBP Live (Tabela A + Tabela B, cache localStorage 4h + ręczne odświeżanie + tryb offline), precyzyjnie przelicza kwoty i przedziały cenowe ($, €, £, PHP, ₱, THB, CHF, AED, JPY, mikrostawki <1 PLN) z ochroną dat, wersji, godzin, procentów i kwot już w zł, otwierając jasny papierowy modal z żółtym zakreślaczem .hq-hl, przełącznikiem Tylko PLN / PLN + oryginał, szybkim kalkulatorem 1-linijkowym oraz przyciskiem Kopiuj całą treść w PLN (0 tokenów, $0.00). Dodano 39. podgląd 👁️ (ile-pln-nbp) w src/feature-demos.tsx oraz testy jednostkowe parsera NBP w scripts/night-audit.mjs (100% PASS, 0 sklejonych słów). Wtyczka Chrome 3.0.49 bez zmian.
@@ -99,11 +102,9 @@ PROMPT #163: Prawdziwy przełącznik ✨ Prosty | 🎛️ Pełny na każdym siln
 ### #162 | 2026-12-19 16:10 | v1.20261219.161036 | commit: `3a92a87`
 PROMPT #162: Czysty podział UI Góra vs Dół (usunięte zdublowane dolne przyciski Rada Mędrców, Wyślij na mail, Zapisz na dysk/.md+.docx oraz Batch -50%; pasek parametrów API i katalog OpenRoutera ukrywane na silnikach Web i widoczne tylko w trybie API); uporządkowana Sekcja #2 Memory HUB (jeden select bez pigułek na wierzchu + przycisk 📦 Zarządzaj Hubami obok selecta, po prawej czysta para Auto-Mail + Auto-Zapis); działający renderer SVG/CSS 📊 Auto-Wykresy (bar/line/pie/comparison + przełącznik 📊 Wykres / 📋 Dane, obsługa bloków ```chart i tabel liczbowych także dla silników Web $0) oraz przycisk 👁️ Demo z podglądem na żywo.
 
-### #161 | 2026-12-19 15:53 | v1.20261219.155321 | commit: `c7098d0`
-PROMPT #161: Google AI Studio ($0 API) przełączone na prawdziwy najmądrzejszy darmowy model gemini-4-helium z uczciwym selectem 5 zweryfikowanych modeli $0 (gemini-4-helium, gemini-helium, gemini-3.5-flash-lite, gemini-flash-lite-latest, gemini-3.1-flash-lite) i realnym przekazaniem thinkingConfig (Low/Med/Hi/Max -> thinkingLevel/thinkingBudget); Gemini Pro Web ($0) z wyborem Neon / Hel / Automatyczny oraz 3 biegami Podstawowy / Średni / Rozszerzony w WebBanner + ext-rules.json (2026.12.19.3); OpenRouter z pomarańczowym ostrzeżeniem dla płatnych modeli (💳 PŁATNY Z SALDA OPENROUTER + skrót do darmowego Genspark Chat), pierwszą zieloną zakładką 🆓 DARMOWE :free ($0.00 · 1000 req/dzień po wpłacie $10), domyślnym Failover OFF (allowPaidFailover: false), usuniętym duplikatem selecta Temat pamięci i pełnym sortowaniem.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #186 | 2026-12-20 | PROMPT #186: Naprawa wystającego popovera Dołącz do HUB-a (width min(400px, calc(100vw - 24px)), box-sizing:border-box, max-width:100% na select i przyc...
 - #185 | 2026-12-20 | PROMPT #185: Dodano przycisk [ Ile PLN | 👁️ ] (chromowane szkło 3D z ostrą ikoną SVG IconPlnExchange) pod każdą odpowiedzią w Czacie HQ (src/chat.tsx —...
 - #184 | 2026-12-20 | PROMPT #184: Naprawa kontrastu przycisku [ ✕ Zamknij ] we wszystkich modalach HQ (tryb jasny: jasna kapsuła #ffffff→#fff1f2 z kontrastowym napisem #9f12...
 - #183 | 2026-12-20 | PROMPT #183: Przebudowa modali podglądu oczka 👁️ (i Auto-Wykresy HQ) na jasne, papierowe tło w trybie jasnym (#ffffff / #f8fafc z kruczoczarnym tekstem...
