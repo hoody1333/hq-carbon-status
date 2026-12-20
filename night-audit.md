@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 22:17 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.221218
+- **WYGENEROWANO:** 2026-12-20 22:36 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.223401
 - **EXT_VERSION:** 3.0.55
-- **COMMIT:** 50700c7
-- **WYNIK:** 146/146 kontroli — 100% PASS ✅
+- **COMMIT:** 06f72dd
+- **WYNIK:** 149/149 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -13,7 +13,7 @@
 | # | Obszar | Kontrole | Status |
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 8/8 | ✅ ZALICZONE |
-| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 39/39 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
+| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 42/42 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 19/19 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
@@ -108,6 +108,9 @@
 - ✅ PROMPT #197: 1-klikowe przyciski weryfikacji na żywo Google Hotels (PLN) i Google Flights (PLN) na pasku Łowcy Cen i pod odpowiedziami
 - ✅ PROMPT #198: Auto-Dopytywacz dołącza pod maską ostatnie 2–4 wiadomości wątku ([KONTEKST POPRZEDNIEJ ROZMOWY W TYM WĄTKU]) przy ponownym strzale
 - ✅ PROMPT #198: Domyślny silnik w ankiecie Auto-Dopytywacza to darmowy Genspark AI Chat · Gemini 4 Carbon ($0.00), bez wpychania płatnego Kimi XField
+- ✅ PROMPT #199 (Gate A): Skaner AST całego src/*.ts(x) — 0 wywołań hooków po early return lub w gałęziach warunkowych (zero React Error #310)
+- ✅ PROMPT #199: Globalny RootErrorBoundary w src/main.tsx oraz izolacja pojedynczych okien przez ModalErrorBoundary (zero białego ekranu HQ)
+- ✅ PROMPT #199 (Gate B): Prawdziwy 2-fazowy test cyklu życia React 19 (createRoot + flushSync): closed -> open -> wszystkie 43 oczka -> closed + NbpPlnModalHost + AutoChartDemoModal
 
 ### 3. Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX
 - ✅ Zero napisów Low/Med/Hi/Medium/Podstawowy/Średni/Rozszerzony w UI (tylko LOW · MED · HIGH · MAX)
@@ -210,7 +213,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.221218)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.223401)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°

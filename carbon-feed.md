@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 21:16:28 UTC
-- **GENERATED_WARSAW:** 2026-12-20 22:16:28 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.221218
+- **GENERATED_UTC:** 2026-12-20 21:35:56 UTC
+- **GENERATED_WARSAW:** 2026-12-20 22:35:56 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.223401
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #198
-- **NEXT_FREE_PROMPT:** #199
-- **TOTAL_WORKLOG_ENTRIES:** 252
+- **LAST_DEPLOYED_PROMPT:** #199
+- **NEXT_FREE_PROMPT:** #200
+- **TOTAL_WORKLOG_ENTRIES:** 253
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #199 | 2026-12-20 22:34 | v1.20261220.223401 | commit: `06f72dd`
+PROMPT #199 (AWARYJNY HOTFIX): Naprawa krytycznego błędu React Error #310 powodującego biały ekran HQ po kliknięciu dowolnego oczka 👁️: (1) przeniesiono hook useDraggableModal w komponencie FeatureDemosHost (src/feature-demos.tsx, wcześniej linia 1760 po early return w linii 1582) na samą górę komponentu przed wszystkimi instrukcjami warunkowymi — skaner AST po całym src/*.ts(x) (113 plików) zwraca 0 naruszeń kolejności hooków, (2) dodano src/error-boundary.tsx z globalnym RootErrorBoundary w src/main.tsx (karta odzyskiwania zamiast białego ekranu) oraz ModalErrorBoundary izolującym osobno FeatureDemosHost, NbpPlnModalHost, VizStudio i Arsenal3Host, (3) dodano w scripts/night-audit.mjs (via scripts/audit-react-lifecycle.mjs) 2 twarde bramki anty-regresyjne: skaner AST kolejności hooków oraz prawdziwy 2-fazowy test cyklu życia React 19 (createRoot + flushSync) dla przejść closed -> open -> wszystkie 43 oczka -> closed + NbpPlnModalHost + AutoChartDemoModal (100% PASS). Wtyczka Chrome 3.0.55 i pliki PHP nietknięte.
 
 ### #198 | 2026-12-20 22:12 | v1.20261220.221218 | commit: `50700c7`
 PROMPT #198: Naprawa 3 wkurwiaczy z testu Luka + wtyczka Chrome v3.0.55 (ZERO zmian permissions): (1) Auto-Dopytywacz (src/interrogator.tsx + src/chat.tsx) dołącza pod maską ostatnie 2–4 wiadomości bieżącego wątku ([KONTEKST POPRZEDNIEJ ROZMOWY W TYM WĄTKU] + [PIERWOTNE PYTANIE UŻYTKOWNIKA] + [ODPOWIEDZI UŻYTKOWNIKA Z ANKIETY AUTO-DOPYTYWACZA]) przy ponownym strzale (zarówno dla silników Web $0, jak i API), z twardą instrukcją wykorzystania wszystkich kwot i tabel z wątku (koniec komunikatów 'w tym wątku nie ma wcześniejszej wiadomości'), przy czystym dymku widocznym w czacie, (2) domyślny rekomendowany silnik #1 w ankiecie Auto-Dopytywacza to darmowy Genspark AI Chat · Gemini 4 Carbon ($0.00 — żywy Google Hotels & SERP) zamiast płatnego Kimi K3.1 Pro Uncensored (XField) — płatne modele API wybierane wyłącznie ręcznie z listy, (3) automatyczne sprzątanie tymczasowych kart roboczych w chrome-extension/background.js (v3.0.55): zbiór openedByHqTempTabIds (z persystencją w chrome.storage.session i czyszczeniem w chrome.tabs.onRemoved) + closeHqTempTab zamykający wyłącznie karty otwarte przez HQ (NIGDY kart otwartych ręcznie przez użytkownika!). Audyt scripts/night-audit.mjs 100% PASS; pliki PHP nietknięte.
@@ -99,11 +102,9 @@ PROMPT #176: Jednolity dzienny tracker wywołań wszystkich silników HQ (hq_dai
 ### #175 | 2026-12-20 01:04 | v1.20261220.010438 | commit: `7078878`
 PROMPT #175: Chirurgiczny scraper cursor.com/dashboard/billing (nowy content script chrome-extension/cursor-billing.js + twardy wzorzec priorytetu #1 dla X% of Grok/Cursor/Included/Fast/Premium Models, Y% of Other Models i daty Resets/Renews; absolutny zakaz nadpisywania luźnymi procentami typu save 20% lub 97% z tabel Usage/Cache), obsługa nawigacji SPA Next.js (debounced MutationObserver + 1500ms pathname poll + visibilitychange/focus + webNavigation.onHistoryStateUpdated), przycisk live sync Odśwież teraz z karty cursor.com/dashboard/billing w modalu limitów i na kafelku Cursor (mostek HQ_POLL_CURSOR_BILLING_NOW -> HQ_CURSOR_BILLING_RESULT z fallbackiem karty w tle), aktualizacja public/ext-rules.json (2026.12.20.1) oraz podbicie wtyczki Chrome na 3.0.49 (ZERO zmian w permissions i host_permissions).
 
-### #174 | 2026-12-20 00:55 | v1.20261220.005544 | commit: `91ad7d2`
-PROMPT #174: Naprawa kontrastu białego tekstu na jasnym tle w modalu wtyczki Chrome (.hq-ext-primary-btn z background: linear-gradient(180deg, #059669 0%, #047857 100%) !important i color: #ffffff !important oraz .hq-ext-secondary-btn #ffffff/#0f172a !important; wykluczenie spod globalnego białego gradientu button:not(.bare):not(.recent-arrow) w src/styles.css + zabezpieczenie .or-free-picker-btn i .free-pick-btn), usunięcie fałszywego żółtego baneru przy installed === server (v3.0.48 === v3.0.48 natychmiast czyści stare flagi sessionStorage, pokazuje zielony baner aktualności i zwija narzędzia ręczne pod Narzędzia diagnostyczne), poprawka komendy Win+R (usunięte ignorowane Start-Process chrome.exe; PowerShell synchronizuje wtyczkę, kopiuje chrome://extensions/?id=dopflpaapgdefijibdlljgiedhpeabpm przez Set-Clipboard i wyświetla zielone potwierdzenie na 2s) oraz nowy lekki moduł ostrych ikon inline SVG src/hq-icons.tsx (bez zewnętrznych paczek npm) wpięty w plakietkę/modal wtyczki, 5 Trybów Bojowych, przyciski widoku (Prosty, Pełny, Widok Telefon, Huby, Reader, Stress-Test, Deep Research), nagłówki 3 kolorowych sekcji (#1 Silniki, #2 Memory HUB, #3 Narzędzia) oraz kompozytor PC i Widok Telefon (Sieć, Auto-Wykresy, Auto-Dopytywacz, Plik/Załącznik, WYŚLIJ). Wersja wtyczki 3.0.48 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #199 | 2026-12-20 | PROMPT #199 (AWARYJNY HOTFIX): Naprawa krytycznego błędu React Error #310 powodującego biały ekran HQ po kliknięciu dowolnego oczka 👁️: (1) przeniesion...
 - #198 | 2026-12-20 | PROMPT #198: Naprawa 3 wkurwiaczy z testu Luka + wtyczka Chrome v3.0.55 (ZERO zmian permissions): (1) Auto-Dopytywacz (src/interrogator.tsx + src/chat.t...
 - #197 | 2026-12-20 | PROMPT #197: 3 kluczowe ulepszenia z analizy HQ-#000019 + wtyczka Chrome v3.0.54 (ZERO zmian permissions): (1) podniesienie limitu oczekiwania dla aktyw...
 - #196 | 2026-12-20 | PROMPT #196: Naprawa błędu Chrome Backdrop Root + prawdziwy gęsty mleczny Bokeh blur(58px) saturate(250%) contrast(96%) z miękkimi kolorowymi plamami (r...
