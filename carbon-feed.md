@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 02:15:22 UTC
-- **GENERATED_WARSAW:** 2026-12-20 03:15:22 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.031234
+- **GENERATED_UTC:** 2026-12-20 03:55:03 UTC
+- **GENERATED_WARSAW:** 2026-12-20 04:55:03 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.045333
 - **EXT_VERSION:** 3.0.49
 - **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
-- **LAST_DEPLOYED_PROMPT:** #181
-- **NEXT_FREE_PROMPT:** #182
-- **TOTAL_WORKLOG_ENTRIES:** 235
+- **LAST_DEPLOYED_PROMPT:** #182
+- **NEXT_FREE_PROMPT:** #183
+- **TOTAL_WORKLOG_ENTRIES:** 236
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #182 | 2026-12-20 04:53 | v1.20261220.045333 | commit: `aeec27e`
+PROMPT #182: Całkowita przebudowa wszystkich 31 podglądów oczka 👁️ w src/feature-demos.tsx na jeden żelazny, stały 4-strefowy szablon (stały nagłówek z licznikiem X/31 i stałym paskiem szybkiego wyboru <select> bez skakania wysokości + Blok #1 Niebieska karta „W 1 zdaniu” z sekcją „Czym to się różni od…?” + Blok #2 Szmaragdowa karta z 3 równymi kafelkami liczbowymi: Skutek dla jakości, Wpływ na tokeny i koszt, Kiedy klikać + Blok #3 Dwie równe karty Czerwona vs Zielona „Przed vs Po” + stała stopka z 4 przyciskami) + czarno na białym wyjaśnienie różnicy Google Deep Research ($0.00 · Pakiet Google, 50–150 stron WWW, 2–4 min, 0 tokenów API) vs Deep Research HQ (Silnik Wewnętrzny HQ, 20–45 s, dowolny model + prywatne pliki Memory HUB) + usunięcie podwójnych ikon i emotek oraz dodanie brakujących oczek | 👁️ ] w #3 Pakiet Google ($0) (Google AI Pro, Google Deep Research, Google NotebookLM, Gemini Canvas) i #2 Memory HUB (Zarządzaj Hubami z naprawionym odstępem ikony gap: 6px, Zassij czat, Wstrzyknij kontekst, Pliki) + automatyczny skaner anty-sklejeniowy w scripts/night-audit.mjs (0 trafień sklejonych wyrazów w 31 podglądach, 100% PASS). Wtyczka Chrome 3.0.49 bez zmian.
 
 ### #181 | 2026-12-20 03:12 | v1.20261220.031234 | commit: `20b69fe`
 PROMPT #181: Wielki Nocny Audyt 360° całego HQ (czysty Node, 0 przeglądarek, 0 płatnych wywołań API) — nowy harness scripts/night-audit.mjs (8 obszarów, 91 kontroli, wynik 100% PASS) + automatyczna samonaprawa: martwe CTA Ulepsz prompt (3x) i Ulepsz w HQ Pocket (stale closure) oraz Przejmij wątek w Czacie HQ (brak znacznika na PC i telefonie) naprawione; strażniki matrycy #168 dla CTA Sieć/Failover na Helium $0, :free i Web; ostatnie Low/Med/Hi/Max i Podstawowy/Średni/Rozszerzony w 13 plikach zamienione na LOW · MED · HIGH · MAX; format Zostało: X% (zużyte Y%) w paskach limitów; łuk szkła ::before przeniesiony pod goły tekst (izolacja + z-index -1) i przywrócone ukryte radio biegów; 17 kolizji kontrastu biały-na-jasnym (m.in. aktywny Prosty, LOW, Sieć ON, Auto-Dobór ON, potwierdzenie Batch, pusty WYŚLIJ — nadal rubinowy); ostre ikony SVG zamiast emotek na 5 pigułkach z oczkiem i 4 kafelkach startowych S24 Ultra; backtick w 3 plikach API zamieniony na \x60 (php -l OK, SQLite integrity ok, 9 person, pieczęć SHA-512); dziennik: czas #177, kolejność CHANGELOG, zsynchronizowana publiczna kopia dziennika + nowa zakładka 🛡️ Audyt Nocny 360° z raportem night-audit.md (mirror RAW GitHub). Wtyczka Chrome 3.0.49 bez zmian.
@@ -99,11 +102,9 @@ PROMPT #159: Nowoczesny design 2026 z wyraźnymi sekcjami #1 (Silniki & Telemetr
 ### #158 | 2026-12-19 08:20 | v1.20261219.082014 | commit: `6ac1338`
 PROMPT #158: 100% stały, nieruchomy układ góry niezależnie od silnika (jedna wspólna belka Memory HUB z prawdziwym rozmiarem 00_MASTER_BIBLIA w tys. zn. + Auto-Mail/Auto-Zapis/Huby + wspólny pasek TaskBar dla Genspark, Gemini, Perplexity, OpenRouter i Extreme Pro; usunięty stary skaczący pasek ArchiveBar i zdublowane dolne Memory HUB oraz zielone kafelki Web), 4 osobne na stałe rozwinięte kafelki limitów obok Perplexity Pro (Antigravity, Grok Bot z naprawą floating-point toFixed(1), Cursor, Helium / Free API) zamiast ukrytego dymku w Gemini Pro, aktualizacja modeli Gensparka w UI i ext-rules.json (rulesVersion 2026.12.19.2: Gemini 4 Carbon 0.5x, Argon 0.5x, Neon 0.375x, Gemini Helium 0.188x, Hydrogen 0.188x, 3.8 Flash 0.094x, DeepSeek V4.1 0.037x, Kimi K3 0.375x) oraz brak ucinania tekstu w przyciskach narzędziowych i wyraźnie powiększone przełączniki (13.5px, min-height 36px, select modelu min-width 240px).
 
-### #157 | 2026-12-19 08:01 | v1.20261219.080136 | commit: `cd8c741`
-PROMPT #157: Auto-update wtyczki Chrome Zero-Kliku (v3.0.45, bez zmian permissions/host_permissions) — Warstwa 1: zdalne reguły selektorów, modeli i timeoutów public/ext-rules.json (rulesVersion 2026.12.19.1) pobierane co 15 min i na starcie SW do hqExtRemoteRules z fallbackiem offline; Warstwa 2: automatyczny chrome.runtime.reload() (HQ_AUTO_RELOAD_EXTENSION) z blokadą podczas streamingu (!isStreaming), zabezpieczeniem anty-pętlowym lastAutoReloadTargetVersion, dyskretnym zielonym toastem i auto-reconnectem po 1.5 s; oraz inteligentny tryb bez wtyczki (Firefox/Safari/Mobile) z auto-przełączeniem po 2.5 s na darmowy OpenRouter :free ($0.00, z-ai/glm-5.3:free) + pełny Memory HUB i paskiem statusu.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #182 | 2026-12-20 | PROMPT #182: Całkowita przebudowa wszystkich 31 podglądów oczka 👁️ w src/feature-demos.tsx na jeden żelazny, stały 4-strefowy szablon (stały nagłówek z...
 - #181 | 2026-12-20 | PROMPT #181: Wielki Nocny Audyt 360° całego HQ (czysty Node, 0 przeglądarek, 0 płatnych wywołań API) — nowy harness scripts/night-audit.mjs (8 obszarów,...
 - #180 | 2026-12-20 | PROMPT #180: Naprawa kolizji przycisku [ ✨ Ulepsz prompt (3x) | 👁️ ] z przełącznikiem Prosty / Pełny (usunięcie starego position: absolute z button.cha...
 - #179 | 2026-12-20 | PROMPT #179: Design system klasy "$10,000 UI Studio" — wypukłe szkło 3D Pro dla wszystkich przycisków, pigułek dzielonych .hq-split-pill oraz lewego pas...
