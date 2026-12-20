@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 22:36 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.223401
+- **WYGENEROWANO:** 2026-12-20 22:46 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.224240
 - **EXT_VERSION:** 3.0.55
-- **COMMIT:** 06f72dd
-- **WYNIK:** 149/149 kontroli — 100% PASS ✅
+- **COMMIT:** f82df7e
+- **WYNIK:** 153/153 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -16,7 +16,7 @@
 | 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 42/42 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 19/19 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
-| 5 | Mobilny S24 Ultra (360–384px) + PWA | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
 | 8 | Dziennik Prac + Carbon Feed | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
@@ -176,6 +176,10 @@
 - ✅ PROMPT #188: runtime detectDealCategory poprawnie rozpoznaje Hotel (Panglao) i Lot (Manila MNL -> Cebu CEB / Bohol TAG)
 - ✅ PROMPT #188: runtime buildDealHunterMaxPrompt wstrzykuje kursy NBP + 2 poprawne bloki chart zgodne z parseAutoChartSpec
 - ✅ PROMPT #191: 100% synchronizacja pulsującego czerwonego ■ STOP (Esc) · Xs (góra, lewy pasek, wątek, dół) + runtime stopAllRunningJobs zeruje stan i licznik natychmiast
+- ✅ PROMPT #200: Bezszwowe kapsuły .hq-split-pill — .hq-split-main i .hq-split-eye mają transparent, border: none, border-radius: 0 i brak własnego ::before
+- ✅ PROMPT #200: Spójna paleta Chrome-Glass ON (Królewski Szafir + Głęboki Szmaragd) oraz monochromatyczny szklany chip ON rgba(255,255,255,0.22)
+- ✅ PROMPT #200: Zero neonowego fioletu (#8b5cf6/#7c3aed) w pasku Weryfikacja & Analiza HQ oraz kapsułach .hq-split-glass
+- ✅ PROMPT #200: Czysty odstęp (gap: 7px + margin-left: 4px) przy plakietkach ON/OFF oraz klasy is-on / is-off na rodzicach .hq-split-pill
 
 ### 6. Backend PHP + SQLite (read-only SSH)
 - ✅ Lokalne server/api/*.php: zero zakazanych wywołań Imunify360
@@ -213,7 +217,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.223401)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.224240)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°

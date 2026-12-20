@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 21:35:56 UTC
-- **GENERATED_WARSAW:** 2026-12-20 22:35:56 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.223401
+- **GENERATED_UTC:** 2026-12-20 21:45:57 UTC
+- **GENERATED_WARSAW:** 2026-12-20 22:45:57 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.224240
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #199
-- **NEXT_FREE_PROMPT:** #200
-- **TOTAL_WORKLOG_ENTRIES:** 253
+- **LAST_DEPLOYED_PROMPT:** #200
+- **NEXT_FREE_PROMPT:** #201
+- **TOTAL_WORKLOG_ENTRIES:** 254
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #200 | 2026-12-20 22:42 | v1.20261220.224240 | commit: `f82df7e`
+PROMPT #200: Przebudowa kapsuł z oczkiem (.hq-split-pill) na jedną bezszwową kapsułę chromowanego szkła (koniec podwójnych zaokrągleń, zielono-fioletowego zgrzytu i sklejonego Auto-WykresyON): (1) zewnętrzny kontener .hq-split-pill przejmuje 100% tła, ramki, cienia i górnego łuku ::before, a wewnętrzne .hq-split-main i .hq-split-eye mają twardy reset (background: transparent, border: none, border-radius: 0, brak ::before) oraz prostą pionową kreskę 1px, (2) usunięto neonowy fiolet (#8b5cf6/#7c3aed) z sekcji Weryfikacja & Analiza HQ (chłodna stal #f8fafc / #cbd5e1 / #1e3a8a) oraz przycisków .hq-split-glass — wprowadzono spójną paletę: Perłowo-Srebrne szkło w stanie OFF, Królewski Szafir (#2563eb -> #1e40af) dla narzędzi analitycznych/Google oraz Głęboki Szmaragd (#10b981 -> #047857) dla przełączników wykonawczych/darmowych (Sieć, Auto-Wykresy, Auto-Dopytywacz, Szukaj najtaniej MAX) z monochromatycznym szklanym chipem ON rgba(255,255,255,0.22) i białą ikoną oka #ffffff, (3) wymuszono czyste odstępy (gap: 7px + margin-left: 4px) przy plakietkach ON/OFF oraz klasy is-on/is-off na rodzicach .hq-split-pill (src/chat.tsx, src/deal-hunter.tsx, src/webchat.tsx), (4) dopisano 4 kontrole anty-Frankensteinowe do scripts/night-audit.mjs przy 100% zachowaniu bramek #199. Wtyczka Chrome 3.0.55 i pliki PHP nietknięte.
 
 ### #199 | 2026-12-20 22:34 | v1.20261220.223401 | commit: `06f72dd`
 PROMPT #199 (AWARYJNY HOTFIX): Naprawa krytycznego błędu React Error #310 powodującego biały ekran HQ po kliknięciu dowolnego oczka 👁️: (1) przeniesiono hook useDraggableModal w komponencie FeatureDemosHost (src/feature-demos.tsx, wcześniej linia 1760 po early return w linii 1582) na samą górę komponentu przed wszystkimi instrukcjami warunkowymi — skaner AST po całym src/*.ts(x) (113 plików) zwraca 0 naruszeń kolejności hooków, (2) dodano src/error-boundary.tsx z globalnym RootErrorBoundary w src/main.tsx (karta odzyskiwania zamiast białego ekranu) oraz ModalErrorBoundary izolującym osobno FeatureDemosHost, NbpPlnModalHost, VizStudio i Arsenal3Host, (3) dodano w scripts/night-audit.mjs (via scripts/audit-react-lifecycle.mjs) 2 twarde bramki anty-regresyjne: skaner AST kolejności hooków oraz prawdziwy 2-fazowy test cyklu życia React 19 (createRoot + flushSync) dla przejść closed -> open -> wszystkie 43 oczka -> closed + NbpPlnModalHost + AutoChartDemoModal (100% PASS). Wtyczka Chrome 3.0.55 i pliki PHP nietknięte.
@@ -99,11 +102,9 @@ PROMPT #177: Przebudowa mobilnego HQ pod Samsung Galaxy S24 Ultra (360px–384px
 ### #176 | 2026-12-20 01:17 | v1.20261220.011726 | commit: `17e3e92`
 PROMPT #176: Jednolity dzienny tracker wywołań wszystkich silników HQ (hq_daily_engine_calls_v1 w src/coding-limits.tsx z live zdarzeniem hq-daily-calls-updated: AI Studio · Helium z resetem 09:00 PL, OpenRouter :free w formacie X / 1000 dziś · ⟳ 01:00, silniki Web $0 i API z resetem 00:00 PL na kafelkach Sekcji #1, w Sekcji #3 Pakiet Google, na aktywnej pigułce silnika nad czatem oraz w nowej sekcji Dzisiejsza aktywność silników HQ w Zegarze Limitów Kodowania Live) + nowy ciemny moduł interaktywnych podglądów wyniku Demo (src/feature-demos.tsx w stylu Auto-Wykresów #0b1220 z ostrymi ikonami SVG, przyciskami Demo bez przełączania ON/OFF przy Fact-Check, Trybie Analitycznym HQ, Auto-Dopytywaczu i pasku 5 Trybów Bojowych oraz zielonym przyciskiem Włącz tę funkcję teraz i zamknij podgląd) + poprawka formatowania Auto-Wykresów ($0,00 z paskiem 2px dla 3 darmowych silników oraz pełne $2,40 dla Gemini 4 Carbon API). Wtyczka Chrome 3.0.49 bez zmian.
 
-### #175 | 2026-12-20 01:04 | v1.20261220.010438 | commit: `7078878`
-PROMPT #175: Chirurgiczny scraper cursor.com/dashboard/billing (nowy content script chrome-extension/cursor-billing.js + twardy wzorzec priorytetu #1 dla X% of Grok/Cursor/Included/Fast/Premium Models, Y% of Other Models i daty Resets/Renews; absolutny zakaz nadpisywania luźnymi procentami typu save 20% lub 97% z tabel Usage/Cache), obsługa nawigacji SPA Next.js (debounced MutationObserver + 1500ms pathname poll + visibilitychange/focus + webNavigation.onHistoryStateUpdated), przycisk live sync Odśwież teraz z karty cursor.com/dashboard/billing w modalu limitów i na kafelku Cursor (mostek HQ_POLL_CURSOR_BILLING_NOW -> HQ_CURSOR_BILLING_RESULT z fallbackiem karty w tle), aktualizacja public/ext-rules.json (2026.12.20.1) oraz podbicie wtyczki Chrome na 3.0.49 (ZERO zmian w permissions i host_permissions).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #200 | 2026-12-20 | PROMPT #200: Przebudowa kapsuł z oczkiem (.hq-split-pill) na jedną bezszwową kapsułę chromowanego szkła (koniec podwójnych zaokrągleń, zielono-fioletowe...
 - #199 | 2026-12-20 | PROMPT #199 (AWARYJNY HOTFIX): Naprawa krytycznego błędu React Error #310 powodującego biały ekran HQ po kliknięciu dowolnego oczka 👁️: (1) przeniesion...
 - #198 | 2026-12-20 | PROMPT #198: Naprawa 3 wkurwiaczy z testu Luka + wtyczka Chrome v3.0.55 (ZERO zmian permissions): (1) Auto-Dopytywacz (src/interrogator.tsx + src/chat.t...
 - #197 | 2026-12-20 | PROMPT #197: 3 kluczowe ulepszenia z analizy HQ-#000019 + wtyczka Chrome v3.0.54 (ZERO zmian permissions): (1) podniesienie limitu oczekiwania dla aktyw...
