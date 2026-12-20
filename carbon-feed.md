@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 11:39:27 UTC
-- **GENERATED_WARSAW:** 2026-12-20 12:39:27 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.123433
+- **GENERATED_UTC:** 2026-12-20 12:08:21 UTC
+- **GENERATED_WARSAW:** 2026-12-20 13:08:21 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261220.130311
 - **EXT_VERSION:** 3.0.49
 - **EXT_HASH:** 50fc370bc6f3b3f22f15b9f22bdebd203fa9adc19c5118ce88c765743f205b5c
-- **LAST_DEPLOYED_PROMPT:** #187
-- **NEXT_FREE_PROMPT:** #188
-- **TOTAL_WORKLOG_ENTRIES:** 241
+- **LAST_DEPLOYED_PROMPT:** #188
+- **NEXT_FREE_PROMPT:** #189
+- **TOTAL_WORKLOG_ENTRIES:** 242
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #188 | 2026-12-20 13:03 | v1.20261220.130311 | commit: `319d34e`
+PROMPT #188: Dodano przycisk [ Szukaj najtaniej MAX | 👁️ ] (szmaragdowo-złote chromowane szkło 3D z ostrą ikoną SVG IconTargetRadar) bezpośrednio obok [ Ile PLN | 👁️ ] pod każdą odpowiedzią AI w Czacie HQ (src/chat.tsx — PC, pasek wątku, S24 Ultra, pasek kompozytora) oraz w WebChat -- (src/webchat.tsx). Nowy moduł src/deal-hunter.tsx automatycznie rozpoznaje kategorię (Hotel / Lot / Prom / Produkt), włącza Auto-Wykresy ON + bieg MAX, wstrzykuje aktualne średnie kursy NBP z src/nbp-pln.tsx i 1 klikiem odpala za --.00 głęboki zwiad w Google Deep Research (MAX) po wszystkich portalach, kuponach, stawkach mobilnych, ukrytych dopłatach i przesunięciu daty ±1–3 dni, wymuszając tabelę ALL-IN w PLN, bezpośrednie linki oraz 2 gotowe bloki wykresów chart (Auto-Wykresy). Nad kompozytorem pojawia się kompaktowy pasek statusu Łowcy Cen z 2 przyciskami 1-klikowego szybkiego zwiadu równoległego (--.00: Genspark Carbon 20s oraz Perplexity Pro) oraz automatycznym trybem mobilnym na S24 Ultra. Dodano 43. kartę podglądu 👁️ (deal-hunter-max) w src/feature-demos.tsx i testy runtime w scripts/night-audit.mjs. Wtyczka Chrome 3.0.49 oraz pliki PHP nietknięte.
 
 ### #187 | 2026-12-20 12:34 | v1.20261220.123433 | commit: `f68b816`
 PROMPT #187: Pilna naprawa białego ekranu śmierci na /finanse (Finanse i Tokeny) — usunięcie naruszenia kolejności hooków React Error #310 w ExtremeWalletBoard (src/wallets.tsx: przeniesienie useEffect przed early return), pełne zabezpieczenie obliczeń liczbowych/tablicowych (safeNum, Array.isArray) w src/wallets.tsx i src/finance.tsx, dodanie odpornej granicy ViewErrorBoundary (src/app.tsx) wokół głównego widoku + obsługa ścieżki /modele oraz pełna przebudowa widoku Wszystkie modele (src/atlas.tsx, src/chat.tsx, src/styles.css) na 100% szerokości okna roboczego (ukrycie dolnego paska czatu pod katalogiem), układ 1 model = 1 zgrabna linijka (siatka 7 kolumn bez surowych slugów vendor/model:free), zwijane grupy jednym klikiem, przełącznik Grupuj/Płaska lista, naprawione sortowanie IQ/Cena (src/flagships.ts) z czytelną etykietą oraz ostre ikony SVG. Rozszerzenie scripts/night-audit.mjs o prawdziwy test renderowania runtime ReactDOMServer.renderToString dla FinancePage, ExtremeWalletBoard (null/empty/malformed/valid) i ModelAtlas (0 surowych slugów). Wtyczka Chrome 3.0.49 bez zmian.
@@ -99,11 +102,9 @@ PROMPT #165: 100% izolacja Widoku Telefon od desktopowego UnifiedTopBars (#1/#2/
 ### #164 | 2026-12-19 18:15 | v1.20261219.181403 | commit: `f249ce3`
 PROMPT #164: Pełna nieucięta nazwa modelu w dolnym selektorze (min-width 320px, bez ellipsis); ✨ Ulepsz prompt (3x) obok 🚀 WYŚLIJ z odstępem 10px bez nachodzenia, kontrastowy (pusty: #eef2ff/#6366f1, gotowy: gradient #4f46e5→#7c3aed); customowy dropdown 🎭 Styl z 9 personami (4 nowe: Concierge Podróży, Śledczy Audytor, Konsylium Medyczne, Native Copywriter) z chmurkami i panelem podglądu, system-prompty wstrzykiwane w Web i API.
 
-### #163 | 2026-12-19 17:58 | v1.20261219.175751 | commit: `16b02b9`
-PROMPT #163: Prawdziwy przełącznik ✨ Prosty | 🎛️ Pełny na każdym silniku — Prosty to jedna zwarta linia pod textarea (📎 Plik, @ Kontekst, 🎤 Głos | ✨ Ulepsz prompt, przełącznik, 🚀 WYŚLIJ) bez pustej dziury; Pełny rozwija pełny arsenał (select modelu API, Reader, Sieć, Stress-Test, Failover OFF z blokadą płatnego przeskoku, Auto-Dobór, biegi Low/Med/Hi/Max, katalog modeli z zakładką 🆓 :free) także na silnikach Web, a klik modelu przełącza czat na API; przejście na silnik API otwiera Pełny; usunięty duplikat 🧠 Memory HUB nad textarea.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #188 | 2026-12-20 | PROMPT #188: Dodano przycisk [ Szukaj najtaniej MAX | 👁️ ] (szmaragdowo-złote chromowane szkło 3D z ostrą ikoną SVG IconTargetRadar) bezpośrednio obok...
 - #187 | 2026-12-20 | PROMPT #187: Pilna naprawa białego ekranu śmierci na /finanse (Finanse i Tokeny) — usunięcie naruszenia kolejności hooków React Error #310 w ExtremeWall...
 - #186 | 2026-12-20 | PROMPT #186: Naprawa wystającego popovera Dołącz do HUB-a (width min(400px, calc(100vw - 24px)), box-sizing:border-box, max-width:100% na select i przyc...
 - #185 | 2026-12-20 | PROMPT #185: Dodano przycisk [ Ile PLN | 👁️ ] (chromowane szkło 3D z ostrą ikoną SVG IconPlnExchange) pod każdą odpowiedzią w Czacie HQ (src/chat.tsx —...

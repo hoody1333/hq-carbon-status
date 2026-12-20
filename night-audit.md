@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-20 12:39 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261220.123433
+- **WYGENEROWANO:** 2026-12-20 13:08 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261220.130311
 - **EXT_VERSION:** 3.0.49 (wtyczka Chrome nietknięta)
-- **COMMIT:** f68b816
-- **WYNIK:** 110/110 kontroli — 100% PASS ✅
+- **COMMIT:** 319d34e
+- **WYNIK:** 114/114 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH. 0 przeglądarek, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -15,8 +15,8 @@
 | 1 | Lewy pasek boczny i widoki główne | 8/8 | ✅ ZALICZONE |
 | 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 25/25 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 13/13 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
-| 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 7/7 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
-| 5 | Mobilny S24 Ultra (360–384px) + PWA | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 9/9 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 5 | Mobilny S24 Ultra (360–384px) + PWA | 19/19 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
 | 8 | Dziennik Prac + Carbon Feed | 17/17 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
@@ -118,6 +118,8 @@
 - ✅ Ukryte radio .sr-only w kapsułach pozostaje absolute
 - ✅ Zero kolizji kolor tekstu vs tło (biały na jasnym / ciemny na ciemnym: ≥ 3:1 średnio i ≥ 2.2:1 na każdym przystanku gradientu)
 - ✅ Procenty zawsze jako „Zostało: X% (zużyte Y%)”
+- ✅ PROMPT #188: przycisk [ Szukaj najtaniej MAX | 👁️ ] obok Ile PLN w src/chat.tsx i src/webchat.tsx + pasek równoległego zwiadu
+- ✅ PROMPT #188: 43. karta podglądu 👁️ (deal-hunter-max) w src/feature-demos.tsx z zakreśleniami .hq-hl i 0 sklejonych słów
 
 ### 5. Mobilny S24 Ultra (360–384px) + PWA
 - ✅ manifest.webmanifest to poprawny JSON
@@ -137,6 +139,8 @@
 - ✅ PROMPT #187: Wszystkie modele — zwijane grupy, przełącznik Płaska lista i aktywna etykieta sortowania
 - ✅ PROMPT #187: runtime SSR ReactDOMServer.renderToString(FinancePage + ExtremeWalletBoard null/empty/malformed/valid + ModelAtlas)
 - ✅ PROMPT #187: runtime SSR ModelAtlas — ZERO surowych slugów vendor/model:free w wyrenderowanych wierszach
+- ✅ PROMPT #188: runtime detectDealCategory poprawnie rozpoznaje Hotel (Panglao) i Lot (Manila MNL -> Cebu CEB / Bohol TAG)
+- ✅ PROMPT #188: runtime buildDealHunterMaxPrompt wstrzykuje kursy NBP + 2 poprawne bloki chart zgodne z parseAutoChartSpec
 
 ### 6. Backend PHP + SQLite (read-only SSH)
 - ✅ Lokalne server/api/*.php: zero zakazanych wywołań Imunify360
@@ -174,7 +178,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.123433)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261220.130311)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
