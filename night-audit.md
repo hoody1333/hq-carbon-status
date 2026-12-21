@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-21 18:49 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261221.184749
+- **WYGENEROWANO:** 2026-12-21 20:25 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261221.200826
 - **EXT_VERSION:** 3.0.55
-- **COMMIT:** 703e825
-- **WYNIK:** 178/178 kontroli — 100% PASS ✅
+- **COMMIT:** 87ed772
+- **WYNIK:** 179/179 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -19,7 +19,7 @@
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
-| 8 | Dziennik Prac + Carbon Feed | 42/42 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 8 | Dziennik Prac + Carbon Feed | 43/43 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
 ## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
 
@@ -30,7 +30,7 @@
 - **S24 Ultra 384x854:** 57 skanów, 1180 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
 - **BŁĘDY KONSOLI / pageerror / unhandledrejection:** 0
 - **SAMOWOLNE WYSYŁKI PROMPTÓW:** 0
-- **CZAS BIEGU:** 862 s
+- **CZAS BIEGU:** 856 s
 
 ### Usterki złapane przez Chromium i naprawione w #201
 - 🔧 Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits)
@@ -242,7 +242,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261221.184749)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261221.200826)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -276,3 +276,4 @@
 - ✅ PROMPT #210: Canvas-only HeroStage (hidden <video> display:none + disablePictureInPicture/disableRemotePlayback, drawImage DPR contain/cover, pointer-events:none na scenie/canvas)
 - ✅ PROMPT #212: Rollback 100dvh/overflow:hidden (#211) -> naturalny scroll + pełna szerokość kompozytora (>=780px), HeroStage clamp(280px, 42vh, 460px) (>=260px), hq_hero_fit_v3=contain + 3% padY (MP4 i ASCII), nieucięty .hq-hero-bar
 - ✅ PROMPT #214: 5 szuflad dolnego paska (DARMOWE :free / Modele średnie / Tylko ręcznie / Odblokowane / Extreme Pro) jako pływający portal nad .chat-form (position: fixed, max 42vh/380px) — działa przy silniku Web i w długiej rozmowie, bez spychania ➤ WYŚLIJ; dymek znika na pointerdown/click; #213 sticky/rozmycie cofnięte; ukryty HeroStage = 48px; suita Chromium suiteAllModelButtons (3 rozdzielczości × 2 stany)
+- ✅ PROMPT #215: .hero-underlay-active TYLKO przy pustym Czacie HQ z widocznym HeroStage (nie Ukryj, nie Rada, PC) — scena zachodzi pod kompozytor (ujemny margin, bez sticky), szkło 1:1 z 6e81826 (0.36 / 0.54 / :focus 0.90 + blur 2.5px), przyciski opacity 1; Ukryj / rozmowa => solidny kompozytor; .hq-model-drawer solidne tło + z-index 9500; bramka Chromium (overlap > 40px, alpha < 0.75 / >= 0.95 / szuflada >= 0.96)

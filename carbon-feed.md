@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-21 17:49:51 UTC
-- **GENERATED_WARSAW:** 2026-12-21 18:49:51 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261221.184749
+- **GENERATED_UTC:** 2026-12-21 19:25:07 UTC
+- **GENERATED_WARSAW:** 2026-12-21 20:25:07 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261221.200826
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #214
-- **NEXT_FREE_PROMPT:** #215
-- **TOTAL_WORKLOG_ENTRIES:** 265
+- **LAST_DEPLOYED_PROMPT:** #215
+- **NEXT_FREE_PROMPT:** #216
+- **TOTAL_WORKLOG_ENTRIES:** 266
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #215 | 2026-12-21 20:08 | v1.20261221.200826 | commit: `87ed772`
+PROMPT #215: Chirurgiczna fuzja #213 + #214 — film HeroStage (🎬 MP4 na <canvas> i 🔤 ASCII) ponownie prześwituje spod szklanego dolnego kompozytora (szkło 1:1 z 6e81826: rgba 0.36 + blur 2.5px na .chat-cockpit, pole 0.54 / focus 0.90, zielone paski 0.54) TYLKO gdy .chat-stage.hero-underlay-active (Czat HQ + pusta rozmowa + HeroStage widoczny, PC) — bez position: sticky (ujemny margin sceny + scena wyższa o ten sam zapas, kompozytor stoi w miejscu, naturalny scroll i textarea >= 780px zachowane); Ukryj (🎬 Pokaż HQ) lub rozmowa => klasa OFF, kontener 48px i w 100% solidny kompozytor; wszystkie przyciski, pigułki SplitPill, <select> i ➤ WYŚLIJ opacity 1 z natywnymi kolorami; pływające szuflady .hq-model-drawer z #214 z solidnym tłem (alpha 1) i z-index 9500; bramka Chromium łącząca asercje #213 (overlap > 40px, alpha < 0.75, po Ukryj <= 72px i alpha >= 0.95, Pokaż HQ przywraca) i #214 (suiteAllModelButtons 3 rozdzielczości × 2 stany, szuflada alpha >= 0.96).
 
 ### #214 | 2026-12-21 18:47 | v1.20261221.184749 | commit: `703e825`
 PROMPT #214: Krytyczna naprawa wszystkich przycisków modeli — 5 szuflad dolnego paska (🆓 DARMOWE :free, ⚡ Modele średnie, 🧪 Tylko ręcznie, 🔓 Odblokowane, 🔥 Extreme Pro) przebudowanych jako pływający portal nad .chat-form (position: fixed, max 42vh/380px, wewnętrzny scroll), działający 100% przy aktywnym silniku Web (Genspark/Gemini/Perplexity), pustym czacie i długiej rozmowie bez spychania ➤ WYŚLIJ ani dolnego paska poza ekran; natychmiastowe znikanie czarnego dymka tooltipa na pointerdown/click; cofnięcie #213 (position: sticky i rozmycia kompozytora -> ostry solidny kompozytor + opacity: 1 na ➤ WYŚLIJ + kontrast #0f172a na aktywnej złotej pigułce .dense-row.btn-gold.is-on); ukryty HeroStage = kompaktowe 48px; nowa suita Chromium suiteAllModelButtons (3 rozdzielczości 1440×900 / 1536×864 / 1920×1080 × 2 stany, 3010 kliknięć, 0 błędów, 0 baboli, 0 przecieków PL w 🇬🇧 EN) i 178/178 (100%) night-audit.mjs.
@@ -99,11 +102,9 @@ PROMPT #189: Naprawa błędu „Nie udało się wysłać pytania do Gemini.” w
 ### #188 | 2026-12-20 13:03 | v1.20261220.130311 | commit: `319d34e`
 PROMPT #188: Dodano przycisk [ Szukaj najtaniej MAX | 👁️ ] (szmaragdowo-złote chromowane szkło 3D z ostrą ikoną SVG IconTargetRadar) bezpośrednio obok [ Ile PLN | 👁️ ] pod każdą odpowiedzią AI w Czacie HQ (src/chat.tsx — PC, pasek wątku, S24 Ultra, pasek kompozytora) oraz w WebChat -- (src/webchat.tsx). Nowy moduł src/deal-hunter.tsx automatycznie rozpoznaje kategorię (Hotel / Lot / Prom / Produkt), włącza Auto-Wykresy ON + bieg MAX, wstrzykuje aktualne średnie kursy NBP z src/nbp-pln.tsx i 1 klikiem odpala za --.00 głęboki zwiad w Google Deep Research (MAX) po wszystkich portalach, kuponach, stawkach mobilnych, ukrytych dopłatach i przesunięciu daty ±1–3 dni, wymuszając tabelę ALL-IN w PLN, bezpośrednie linki oraz 2 gotowe bloki wykresów chart (Auto-Wykresy). Nad kompozytorem pojawia się kompaktowy pasek statusu Łowcy Cen z 2 przyciskami 1-klikowego szybkiego zwiadu równoległego (--.00: Genspark Carbon 20s oraz Perplexity Pro) oraz automatycznym trybem mobilnym na S24 Ultra. Dodano 43. kartę podglądu 👁️ (deal-hunter-max) w src/feature-demos.tsx i testy runtime w scripts/night-audit.mjs. Wtyczka Chrome 3.0.49 oraz pliki PHP nietknięte.
 
-### #187 | 2026-12-20 12:34 | v1.20261220.123433 | commit: `f68b816`
-PROMPT #187: Pilna naprawa białego ekranu śmierci na /finanse (Finanse i Tokeny) — usunięcie naruszenia kolejności hooków React Error #310 w ExtremeWalletBoard (src/wallets.tsx: przeniesienie useEffect przed early return), pełne zabezpieczenie obliczeń liczbowych/tablicowych (safeNum, Array.isArray) w src/wallets.tsx i src/finance.tsx, dodanie odpornej granicy ViewErrorBoundary (src/app.tsx) wokół głównego widoku + obsługa ścieżki /modele oraz pełna przebudowa widoku Wszystkie modele (src/atlas.tsx, src/chat.tsx, src/styles.css) na 100% szerokości okna roboczego (ukrycie dolnego paska czatu pod katalogiem), układ 1 model = 1 zgrabna linijka (siatka 7 kolumn bez surowych slugów vendor/model:free), zwijane grupy jednym klikiem, przełącznik Grupuj/Płaska lista, naprawione sortowanie IQ/Cena (src/flagships.ts) z czytelną etykietą oraz ostre ikony SVG. Rozszerzenie scripts/night-audit.mjs o prawdziwy test renderowania runtime ReactDOMServer.renderToString dla FinancePage, ExtremeWalletBoard (null/empty/malformed/valid) i ModelAtlas (0 surowych slugów). Wtyczka Chrome 3.0.49 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #215 | 2026-12-21 | PROMPT #215: Chirurgiczna fuzja #213 + #214 — film HeroStage (🎬 MP4 na <canvas> i 🔤 ASCII) ponownie prześwituje spod szklanego dolnego kompozytora (sz...
 - #214 | 2026-12-21 | PROMPT #214: Krytyczna naprawa wszystkich przycisków modeli — 5 szuflad dolnego paska (🆓 DARMOWE :free, ⚡ Modele średnie, 🧪 Tylko ręcznie, 🔓 Odblokow...
 - #213 | 2026-12-21 | PROMPT #213: Pełne animowane tło HeroStage (🎬 MP4 i 🔤 ASCII) rozciągnięte pod całą kolumnę pustego czatu aż pod dolny kompozytor (position: sticky; to...
 - #212 | 2026-12-21 | PROMPT #212: Natychmiastowy rollback layoutu strony, górnego menu (.unified-top-bars) i dolnego kompozytora (.chat-form / textarea / ➤ WYŚLIJ) 1:1 do #2...
