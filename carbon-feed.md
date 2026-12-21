@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-21 21:00:14 UTC
-- **GENERATED_WARSAW:** 2026-12-21 22:00:14 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261221.214222
+- **GENERATED_UTC:** 2026-12-21 23:35:04 UTC
+- **GENERATED_WARSAW:** 2026-12-22 00:35:04 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261222.001059
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #216
-- **NEXT_FREE_PROMPT:** #217
-- **TOTAL_WORKLOG_ENTRIES:** 267
+- **LAST_DEPLOYED_PROMPT:** #217
+- **NEXT_FREE_PROMPT:** #218
+- **TOTAL_WORKLOG_ENTRIES:** 268
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #217 | 2026-12-22 00:10 | v1.20261222.001059 | commit: `a315211`
+PROMPT #217 (3 w 1): (1) Pełna 5-biegowa skrzynia mocy LOW · MED · HIGH · XHIGH · MAX w całym HQ (EffortName 'low' | 'medium' | 'high' | 'xhigh' | 'max' w TS i PHP) — Gemini 4 Neon / Helium / Hydrogen kończą się na XHIGH (bez fałszywego MAX), Gemini 4 Carbon na HIGH, GPT-6.2/6.3 i Claude Opus/Sonnet 5.5 / Fable 5.2 mają osobne XHIGH i MAX; auto-clamp MAX → XHIGH (Neon) → HIGH (Carbon) w kompozytorze, Batch -50%, Trybach Bojowych, Radzie i HQ Pocket; zielona karta AI Studio · Helium ($0 API) ma 4 biegi Low | Med | Hi | XHi w jednej linii (nowrap) — backend AI Studio wysyła thinkingLevel XHIGH z bezpiecznym powrotem do HIGH przy HTTP 400 i maxOutputTokens 65536 (HIGH 32768), OpenRouter / Batch / XField przekazują reasoning.effort xhigh bez spłaszczania, a Google max jest normalizowany do xhigh/high; (2) Strażnik Opłacalności Biegów (src/effort-advisor.ts): mnożniki myślenia 1.15 / 1.5 / 2.4 / 3.8 / 6.8 (silniki $0.00 = $0.0000), ściśle rosnąca krzywa kosztu, odznaki 🎯 Złoty szczyt IQ (EN: IQ Sweet Spot), ⚠️ ~2× drożej niż XHIGH + 1-klik Przełącz na XHIGH (oszczędź ~45%) bez wysyłania oraz 💚 $0.00 MAX Google na Helium XHi; (3) Przelicznik podróżny NBP 🇵🇭 PHP ⇄ 🇵🇱 PLN ⇄ 🇺🇸 USD ⇄ 🇪🇺 EUR w Ile PLN (PC + HQ Pocket S24 Ultra): wpis w dowolne pole przelicza pozostałe na żywo, pigułki 100–10 000 PHP i $5–$100, 📋 Kopiuj przeliczenie, 💬 Wstaw do czatu (bez wysyłania), stopka Tabela A NBP + ↻ Odśwież NBP + znacznik Offline cache (localStorage na samolot/wyspy); notka w Web Gemini Pro o ręcznym XHIGH za $0 w AI Studio · Helium (XHi) i po API/Batch w Gemini 4 Neon; poprawiony kontrast trybu Ciemnego (modal Ile PLN, karta Helium, pigułki Batch); nowa suita Chromium suiteX217 i 5 checków #217 w night-audit.mjs.
 
 ### #216 | 2026-12-21 21:42 | v1.20261221.214222 | commit: `86ea753`
 PROMPT #216: Pulchne, jednolite kapsuły 3D w #3 NARZĘDZIA bez natywnego checkboxa („ptaszka”) — Google Deep Research, Google NotebookLM, Gemini Canvas, Fact-Check (Anty-Halucynacje), Tryb Analityczny HQ i Auto-Wykresy mają ukryty wizualnie <input type=checkbox> (sr-only: opacity 0, 1px, pointer-events none — klawiatura, czytniki ekranu i selektory E2E działają dalej, ring :focus-visible na całej kapsule), stan pokazuje wyłącznie kolor kapsuły + chip ON/OFF; wszystkie .hq-split-pill w górnych paskach (#1/#2/#3) mają tę samą pulchną wysokość jak Google AI Pro / Porównaj karty / Link (main i 👁️ min-height 36px, padding 6px 13px, 13.5px — kapsuła 26px → 38px, delta 0px), bez naruszenia #207 (zero wewnętrznych pudełek), #214 (solidne szuflady .hq-model-drawer) i #215 (.hero-underlay-active); przy okazji naprawiono nieczytelne ciemne okna podglądu 👁️ (jasne karty z jasnym tekstem w trybie Ciemnym — reguły dark dostały !important); nowa suita Chromium suiteTogglePills216 (1536×864 jasny/ciemny PL, 1440×900 EN, 1920×1080 ciemny EN: 0 widocznych checkboxów, wysokość >= 32px, delta <= 4px, OFF ⇄ ON + 👁️, 0 × /api/chat) i check #216 w night-audit.mjs.
@@ -99,11 +102,9 @@ PROMPT #191: Żelazne Prawo jednolitego sterowania HQ — (1) wyłącznie rubino
 ### #190 | 2026-12-20 14:10 | v1.20261220.141040 | commit: `94a8df9`
 PROMPT #190: Naprawa 4 błędów wykrytych w raporcie HQ-#000020 + wtyczka Chrome v3.0.51 (bez zmian permissions/host_permissions): (1) Ekstraktor Gensparka w chrome-extension/content-council.js i public/ext-rules.json oddziela karty narzędziowe „Wyszukiwanie równoległe / Parallel search / Searching…” jako thinking + telemetrię live („Carbon przeszukuje żywe portale (X zapytań)…”), zbiera WSZYSTKIE właściwe bloki Markdown odpowiedzi asystenta pod kartami wyszukiwania przez querySelectorAll (hq190GensparkLatestTurnParts) oraz utrzymuje bezpieczne okno oczekiwania (postSearchGraceMs 12 s + detekcja spinnera), nie zamykając streamu przedwcześnie. (2) src/nbp-pln.tsx eksportuje asynchroniczne ensureLiveNbpRates(timeoutMs = 3500) + lekki prefetch przy starcie HQ, a src/chat.tsx zawsze wykonuje await ensureLiveNbpRates(3500) przed buildDealHunterMaxPrompt, eliminując fałszywą tabelę REZERWA-OFFLINE/NBP przy dostępnym api.nbp.pl. (3) src/webchat.tsx i src/chat.tsx wprowadzają twardą straż shouldAllowAutoMail blokującą automatyczną wysyłkę Auto-Mail po ręcznym kliknięciu STOP (stoppedByUser), przy błędzie lub gdy oczyszczona realna odpowiedź ma mniej niż 200 znaków (ręczny przycisk wysyłki nadal aktywny). (4) src/deal-hunter.tsx zapisuje do historii SQLite i raportów E-mail / PDF / DOCX / .md wyłącznie czyste pytanie Luka z 1-linijkowym nagłówkiem [🎯 Tryb: Szukaj najtaniej MAX — Portale, Daty ±3 dni, Kupony, ALL-IN PLN + Wykresy] (zero 70-linijkowej ściany KROK 1..5 w raportach, pełny prompt idzie wyłącznie pod maską do modelu AI). Audyt Nocny 360° 100% PASS, pliki PHP nietknięte.
 
-### #189 | 2026-12-20 13:57 | v1.20261220.135746 | commit: `2988f17`
-PROMPT #189: Naprawa błędu „Nie udało się wysłać pytania do Gemini.” w [ Szukaj najtaniej MAX | 👁️ ] + wtyczka Chrome v3.0.50 (bez zmian permissions/host_permissions): background.js automatycznie otwiera/budzi kartę https://gemini.google.com/app i weryfikuje gotowość przez HQ_GEMINI_DEEP_PING (do 12 s), gemini-deep.js czeka do 15 s na prawdziwy wewnętrzny edytor rich-textarea [contenteditable='true'] / .ql-editor (nigdy zewnętrzny wrapper <rich-textarea>), wkleja długi prompt przez ClipboardEvent/DataTransfer + execCommand fallback, używa szerokich selektorów przycisku Wyślij z fallbackiem Enter oraz uruchamia 45-sekundowy MutationObserver automatycznie klikający przycisk potwierdzenia planu badania (Rozpocznij badanie / Rozpocznij analizę / Start research / Confirm) z 6-minutowym timeoutem i strumieniowaniem statusu. Zaktualizowano public/ext-rules.json o selektory Gemini 2026. W UI (src/deal-hunter.tsx, src/chat.tsx, src/webchat.tsx, src/styles.css): usunięto fałszywy zielony pasek sukcesu (realne stany sending/researching/failover/done/error z pulsującym wskaźnikiem), dodano automatyczny failover $0.00 na Perplexity Pro / Genspark Carbon przy błędzie Gemini Web, ukryto 35-linijkową ścianę instrukcji KROK 1–3 z dymka użytkownika pod zwijanym przyciskiem [ Pokaż pełną instrukcję wysłaną do silnika ] i wyłączono dublowanie prefiksów Fact-Check / Tryb Analityczny dla misji Łowcy Cen MAX. Audyt Nocny 360° 100% PASS, pliki PHP nietknięte.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #217 | 2026-12-22 | PROMPT #217 (3 w 1): (1) Pełna 5-biegowa skrzynia mocy LOW · MED · HIGH · XHIGH · MAX w całym HQ (EffortName 'low' | 'medium' | 'high' | 'xhigh' | 'max'...
 - #216 | 2026-12-21 | PROMPT #216: Pulchne, jednolite kapsuły 3D w #3 NARZĘDZIA bez natywnego checkboxa („ptaszka”) — Google Deep Research, Google NotebookLM, Gemini Canvas,...
 - #215 | 2026-12-21 | PROMPT #215: Chirurgiczna fuzja #213 + #214 — film HeroStage (🎬 MP4 na <canvas> i 🔤 ASCII) ponownie prześwituje spod szklanego dolnego kompozytora (sz...
 - #214 | 2026-12-21 | PROMPT #214: Krytyczna naprawa wszystkich przycisków modeli — 5 szuflad dolnego paska (🆓 DARMOWE :free, ⚡ Modele średnie, 🧪 Tylko ręcznie, 🔓 Odblokow...

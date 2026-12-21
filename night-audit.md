@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-21 22:00 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261221.214222
+- **WYGENEROWANO:** 2026-12-22 00:51 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261222.001059
 - **EXT_VERSION:** 3.0.55
-- **COMMIT:** 86ea753
-- **WYNIK:** 180/180 kontroli — 100% PASS ✅
+- **COMMIT:** pending
+- **WYNIK:** 185/185 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -19,18 +19,18 @@
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
-| 8 | Dziennik Prac + Carbon Feed | 44/44 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 8 | Dziennik Prac + Carbon Feed | 49/49 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
 ## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
 
 - **WYNIK:** ✔ 100% REAL BROWSER PASS — 0 błędów
-- **REALNE KLIKNIĘCIA:** 3058
+- **REALNE KLIKNIĘCIA:** 3088
 - **OCZKA 👁️:** 271 otwarć (40 unikalnych), 1720 odwiedzonych kart
-- **PC 1440x900:** 353 skanów, 15369 elementów, 0 usterek wizualnych
-- **S24 Ultra 384x854:** 57 skanów, 1180 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
+- **PC 1440x900:** 361 skanów, 15485 elementów, 0 usterek wizualnych
+- **S24 Ultra 384x854:** 58 skanów, 1217 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
 - **BŁĘDY KONSOLI / pageerror / unhandledrejection:** 0
 - **SAMOWOLNE WYSYŁKI PROMPTÓW:** 0
-- **CZAS BIEGU:** 871 s
+- **CZAS BIEGU:** 888 s
 
 ### Usterki złapane przez Chromium i naprawione w #201
 - 🔧 Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits)
@@ -138,7 +138,7 @@
 - ✅ PROMPT #199 (Gate B): Prawdziwy 2-fazowy test cyklu życia React 19 (createRoot + flushSync): closed -> open -> wszystkie 43 oczka -> closed + NbpPlnModalHost + AutoChartDemoModal
 
 ### 3. Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX
-- ✅ Zero napisów Low/Med/Hi/Medium/Podstawowy/Średni/Rozszerzony w UI (tylko LOW · MED · HIGH · MAX)
+- ✅ Zero napisów Low/Med/Hi/Medium/Podstawowy/Średni/Rozszerzony w UI (tylko LOW · MED · HIGH · XHIGH · MAX; wyjątek #217: karta AI Studio · Helium Low | Med | Hi | XHi)
 - ✅ Gemini Web: LOW/MED/HIGH przy zachowanym mapowaniu DOM (basic/medium/extended)
 - ✅ Skala błękit → granat (#7dd3fc → #3b82f6 → #1d4ed8 → #172554) w modelrow
 - ✅ Skala błękit → granat obecna w CSS biegów
@@ -242,7 +242,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261221.214222)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261222.001059)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -278,3 +278,8 @@
 - ✅ PROMPT #214: 5 szuflad dolnego paska (DARMOWE :free / Modele średnie / Tylko ręcznie / Odblokowane / Extreme Pro) jako pływający portal nad .chat-form (position: fixed, max 42vh/380px) — działa przy silniku Web i w długiej rozmowie, bez spychania ➤ WYŚLIJ; dymek znika na pointerdown/click; #213 sticky/rozmycie cofnięte; ukryty HeroStage = 48px; suita Chromium suiteAllModelButtons (3 rozdzielczości × 2 stany)
 - ✅ PROMPT #215: .hero-underlay-active TYLKO przy pustym Czacie HQ z widocznym HeroStage (nie Ukryj, nie Rada, PC) — scena zachodzi pod kompozytor (ujemny margin, bez sticky), szkło 1:1 z 6e81826 (0.36 / 0.54 / :focus 0.90 + blur 2.5px), przyciski opacity 1; Ukryj / rozmowa => solidny kompozytor; .hq-model-drawer solidne tło + z-index 9500; bramka Chromium (overlap > 40px, alpha < 0.75 / >= 0.95 / szuflada >= 0.96)
 - ✅ PROMPT #216: kapsuły #3 NARZĘDZIA (Google Deep Research / NotebookLM / Canvas / Fact-Check / Tryb Analityczny HQ / Auto-Wykresy) bez widocznego natywnego checkboxa (input sr-only, ring :focus-visible na kapsule), jednolita pulchna wysokość 36px main + 👁️ jak Google AI Pro; ciemne okna podglądu 👁️ czytelne (dark !important); bramka Chromium (0 checkboxów, >= 32px, delta <= 4px, OFF ⇄ ON, 👁️, 0 × /api/chat)
+- ✅ PROMPT #217 Moduł 1: 5 biegów 'low' | 'medium' | 'high' | 'xhigh' | 'max' w TS, Helium Low | Med | Hi | XHi (nowrap), Neon/Helium/Hydrogen sufit XHIGH bez fałszywego MAX, GPT/Claude XHIGH + MAX, clamp MAX → XHIGH → HIGH (Carbon), Batch XHIGH osobno
+- ✅ PROMPT #217 Moduł 1 (PHP): AI Studio thinkingLevel XHIGH z fallbackiem HIGH przy HTTP 400 + maxOutputTokens 65536, OpenRouter/Batch/XField przekazują xhigh bez spłaszczania, Google max → xhigh (Carbon → high)
+- ✅ PROMPT #217 Moduł 2: Strażnik Opłacalności (src/effort-advisor.ts) — mnożniki 1.15 / 1.5 / 2.4 / 3.8 / 6.8, 🎯 Złoty szczyt IQ / IQ Sweet Spot, ⚠️ ~2× drożej niż XHIGH + Przełącz na XHIGH (oszczędź ~45%), 💚 $0.00 MAX Google
+- ✅ PROMPT #217 Moduł 3: przelicznik NBP 🇵🇭 PHP ⇄ 🇵🇱 PLN ⇄ 🇺🇸 USD ⇄ 🇪🇺 EUR w Ile PLN (szybkie pigułki PHP/USD, 📋 Kopiuj przeliczenie, 💬 Wstaw do czatu bez wysyłania, stopka Tabela A + ↻ Odśwież NBP + Offline cache), dostęp w HQ Pocket
+- ✅ PROMPT #217 bramka Chromium: suiteX217 (Helium XHi nowrap, Neon bez MAX, GPT/Claude XHIGH + MAX, krzywa kosztu rosnąca, 1-klik XHIGH, Batch, 1 000 PHP → PLN/USD, Wstaw do czatu 0 × /api/chat, offline cache, S24 384x854, EN 0 przecieków) w domyślnym pełnym przebiegu
