@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-21 03:40:08 UTC
-- **GENERATED_WARSAW:** 2026-12-21 04:40:08 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261221.041037
+- **GENERATED_UTC:** 2026-12-21 05:05:02 UTC
+- **GENERATED_WARSAW:** 2026-12-21 06:05:02 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261221.052515
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #204
-- **NEXT_FREE_PROMPT:** #205
-- **TOTAL_WORKLOG_ENTRIES:** 258
+- **LAST_DEPLOYED_PROMPT:** #208
+- **NEXT_FREE_PROMPT:** #209
+- **TOTAL_WORKLOG_ENTRIES:** 259
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #208 | 2026-12-21 05:25 | v1.20261221.052515 | commit: `e80f64e`
+PROMPT #208: 100% kompletne tłumaczenie Native Pro EN (🇬🇧 EN) w całym HQ — reaktywny globalny język (useLang/useTx + odwracalny translator runtime EN z pełnym słownikiem dokładnych fraz i szablonów oraz pełnym powrotem do 🇵🇱 PL), wszystkie 43 karty podglądu oczka (src/feature-demos-en.ts z żółtymi zakreśleniami .hq-hl), wszystkie 9 person Styl (PERSONA_INFO_EN + angielski prompt wstrzykiwany w trybie EN), wszystkie 11 zakładek bocznych, dymki title/data-hq-tip/placeholder, modale (Ile PLN, Statystyki rozmowy, Zegar Limitów, Dołącz do HUB-a, Wtyczka Chrome), Wszystkie modele, Batch -50%, Finanse, HeroStage i S24 Ultra (dane prywatne użytkownika oznaczone data-user-content=1) + bezlitosna bramka Chromium suiteEnglish weryfikująca 0 polskich znaków diakrytycznych i 0 polskich słów UI w całym trybie EN.
 
 ### #204 | 2026-12-21 04:10 | v1.20261221.041037 | commit: `34851b4`
 PROMPT #204–#207: (1) #204 Scena powitalna Hero Stage (src/hero-stage.tsx) z kopią 1:1 obu filmów Higgsfield MP4 w hero-media/ (16:9 020050 wyłącznie dla PC > 520px, 9:16 015836 opt-in na S24 Ultra <= 520px) + przełącznik Oryginał MP4 ⇄ Szare ASCII 24 FPS (8 odcieni szarości, Drobne HD / Średnie / Grube, auto-pauza przy document.hidden, Ukryj/Pokaż); (2) #205 Pancerna gwarancja --.00 OpenRouter :free — wykluczenie Lyria 3/4, whisper, tts, embed, moderation z FREE-C, żelazny wymóg sufiksu :free + 0 na wszystkich polach pricing (store.php, flagships.ts, atlas.tsx), serwerowa blokada provider.max_price = 0 i allow_fallbacks = false w server/api/chat.php (również na retry przy 429) oraz poszerzenie kolumny ceny w Flagowcach (.atlas-col-price min-width: 155px; padding-right: 14px); (3) #206 Pełny żywy katalog wszystkich modeli :batch prosto z OpenRouter API w Kolejce Batch -50% z 4 grupami (Flagowce / Złoty Środek & Helium w tym Google: Gemini Helium --.75/.75 / Ultra-Tanie EKO w tym DeepSeek V4.1 Flash 1214, Qwen4 35B A3B, Amazon Ergo / Wszystkie Live), ukryciem przestarzałych generacji (GPT-5.6 / Opus 4.8) z przełącznikiem archiwalnych, szklanymi przyciskami mocy LOW · MED · HIGH · MAX z supported_efforts zamiast <select> Bieg oraz zdejmowaniem :batch i obsługą xhigh w server/api/batch.php; (4) #207 Usunięcie wewnętrznych stylów i klas z .hq-split-main/.hq-split-eye we wszystkich kapsułach .hq-split-pill (w tym Auto-Wykresy ON), nuclear reset CSS (0px promień, 0 tła), szklany chip ON (rgba(255,255,255,0.22)) i twarda asercja getComputedStyle w headless Chromium.
@@ -99,11 +102,9 @@ PROMPT #182: Całkowita przebudowa wszystkich 31 podglądów oczka 👁️ w src
 ### #181 | 2026-12-20 03:12 | v1.20261220.031234 | commit: `20b69fe`
 PROMPT #181: Wielki Nocny Audyt 360° całego HQ (czysty Node, 0 przeglądarek, 0 płatnych wywołań API) — nowy harness scripts/night-audit.mjs (8 obszarów, 91 kontroli, wynik 100% PASS) + automatyczna samonaprawa: martwe CTA Ulepsz prompt (3x) i Ulepsz w HQ Pocket (stale closure) oraz Przejmij wątek w Czacie HQ (brak znacznika na PC i telefonie) naprawione; strażniki matrycy #168 dla CTA Sieć/Failover na Helium $0, :free i Web; ostatnie Low/Med/Hi/Max i Podstawowy/Średni/Rozszerzony w 13 plikach zamienione na LOW · MED · HIGH · MAX; format Zostało: X% (zużyte Y%) w paskach limitów; łuk szkła ::before przeniesiony pod goły tekst (izolacja + z-index -1) i przywrócone ukryte radio biegów; 17 kolizji kontrastu biały-na-jasnym (m.in. aktywny Prosty, LOW, Sieć ON, Auto-Dobór ON, potwierdzenie Batch, pusty WYŚLIJ — nadal rubinowy); ostre ikony SVG zamiast emotek na 5 pigułkach z oczkiem i 4 kafelkach startowych S24 Ultra; backtick w 3 plikach API zamieniony na \x60 (php -l OK, SQLite integrity ok, 9 person, pieczęć SHA-512); dziennik: czas #177, kolejność CHANGELOG, zsynchronizowana publiczna kopia dziennika + nowa zakładka 🛡️ Audyt Nocny 360° z raportem night-audit.md (mirror RAW GitHub). Wtyczka Chrome 3.0.49 bez zmian.
 
-### #180 | 2026-12-20 02:33 | v1.20261220.023338 | commit: `bb3e157`
-PROMPT #180: Naprawa kolizji przycisku [ ✨ Ulepsz prompt (3x) | 👁️ ] z przełącznikiem Prosty / Pełny (usunięcie starego position: absolute z button.chat-optimize, czysty układ flex-wrap w .composer-io) + zintegrowane oczko [ 📊 Szczegóły | 👁️ ] w src/scoreboard.tsx z ciemnym podglądem #23 (Szczegóły Tokenów & Kosztu Sesji Live + naprawiony podgląd #22 Przejmij wątek w src/feature-demos.tsx) + poprawa kontrastu licznika 0 / 1000 dziś na zielonym przycisku :free (śnieżnobiała pigułka #ffffff) + format procentów Zostało: X% (zużyte Y%) w src/lines.tsx + 100% ujednolicenia biegów myślenia LOW · MED · HIGH · MAX w identycznej skali błękit -> granat wszędzie (Gemini Web, AI Studio Helium $0, API, plakietki modeli i HQ Pocket, z zachowaniem wewnętrznego mapowania DOM Gemini Web) + prawdziwe kapsuły "Perfect Chrome-Bezel Curved Glass Buttons" (metaliczno-chromowana ramka, kolorowa soczewka szkła, zakrzywiony łuk odblasku ::before z z-index: 2 na tekście i SVG, głębszy wariant podwójnej oprawy na lewym pasku bocznym i rubinowo-czerwony WYŚLIJ na PC i S24 Ultra 384px) + naprawa pól at/git wpisu #179 w dziennik/timeline.json (zero unknown-date w carbon-feed.md). Wtyczka Chrome 3.0.49 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #208 | 2026-12-21 | PROMPT #208: 100% kompletne tłumaczenie Native Pro EN (🇬🇧 EN) w całym HQ — reaktywny globalny język (useLang/useTx + odwracalny translator runtime EN...
 - #204 | 2026-12-21 | PROMPT #204–#207: (1) #204 Scena powitalna Hero Stage (src/hero-stage.tsx) z kopią 1:1 obu filmów Higgsfield MP4 w hero-media/ (16:9 020050 wyłącznie dl...
 - #203 | 2026-12-21 | PROMPT #203: Pełna synchronizacja 9 modeli tekstowych XField z oficjalną tabelą https://xfield.cloud.brutal.ai/console/models (TEXT · PRICE PER MILLION...
 - #202 | 2026-12-21 | PROMPT #202: 100% automatyczna aktualizacja modeli i cen Live w Kolejce Batch -50% (Async Lab) z bezkluczowego API OpenRouter (https://openrouter.ai/api...
