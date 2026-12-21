@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-21 11:45 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261221.111534
+- **WYGENEROWANO:** 2026-12-21 12:17 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261221.115932
 - **EXT_VERSION:** 3.0.55
-- **COMMIT:** cdd60f2
-- **WYNIK:** 176/176 kontroli — 100% PASS ✅
+- **COMMIT:** 9d7babf
+- **WYNIK:** 177/177 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -19,18 +19,18 @@
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
-| 8 | Dziennik Prac + Carbon Feed | 40/40 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 8 | Dziennik Prac + Carbon Feed | 41/41 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
 ## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
 
 - **WYNIK:** ✔ 100% REAL BROWSER PASS — 0 błędów
 - **REALNE KLIKNIĘCIA:** 2754
 - **OCZKA 👁️:** 259 otwarć (40 unikalnych), 1720 odwiedzonych kart
-- **PC 1440x900:** 331 skanów, 14079 elementów, 0 usterek wizualnych
+- **PC 1440x900:** 331 skanów, 14069 elementów, 0 usterek wizualnych
 - **S24 Ultra 384x854:** 57 skanów, 1180 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
 - **BŁĘDY KONSOLI / pageerror / unhandledrejection:** 0
 - **SAMOWOLNE WYSYŁKI PROMPTÓW:** 0
-- **CZAS BIEGU:** 748 s
+- **CZAS BIEGU:** 755 s
 
 ### Usterki złapane przez Chromium i naprawione w #201
 - 🔧 Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits)
@@ -242,7 +242,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261221.111534)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261221.115932)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -273,4 +273,5 @@
 - ✅ PROMPT #205/#206: zmienione PHP (store.php, chat.php, batch.php) bez słów Imunify360 i bez backticków
 - ✅ PROMPT #208: 100% angielski katalog 43 kart oczka (feature-demos-en.ts) + 9 person Styl (PERSONA_INFO_EN) + odwracalny translator EN + bramka Chromium suiteEnglish
 - ✅ PROMPT #209: 100% full-bleed HeroStage (is-hero-empty, width 100%, contain/cover toggle, ResizeObserver ASCII, EN 0 leaks, Chromium >=92% gate)
-- ✅ PROMPT #210: Canvas-only HeroStage (hidden <video> display:none + disablePictureInPicture/disableRemotePlayback, drawImage DPR contain/cover, pointer-events:none na scenie/canvas, max-height calc(100vh - 430px), WYŚLIJ w viewporcie 1440x900)
+- ✅ PROMPT #210: Canvas-only HeroStage (hidden <video> display:none + disablePictureInPicture/disableRemotePlayback, drawImage DPR contain/cover, pointer-events:none na scenie/canvas, WYŚLIJ w viewporcie 1440x900)
+- ✅ PROMPT #211: 100dvh lock kolumny czatu PC (0px scrolla na 1920x1080/1536x864/1440x900), nowy klucz hq_hero_fit_v3=contain + 3% padY dla MP4 i ASCII, nieucięty .hq-hero-bar

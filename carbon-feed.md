@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-21 10:45:03 UTC
-- **GENERATED_WARSAW:** 2026-12-21 11:45:03 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261221.111534
+- **GENERATED_UTC:** 2026-12-21 11:17:15 UTC
+- **GENERATED_WARSAW:** 2026-12-21 12:17:15 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261221.115932
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #210
-- **NEXT_FREE_PROMPT:** #211
-- **TOTAL_WORKLOG_ENTRIES:** 261
+- **LAST_DEPLOYED_PROMPT:** #211
+- **NEXT_FREE_PROMPT:** #212
+- **TOTAL_WORKLOG_ENTRIES:** 262
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #211 | 2026-12-21 11:59 | v1.20261221.115932 | commit: `9d7babf`
+PROMPT #211: Twardy 100dvh lock kolumny czatu PC (zero globalnego scrolla na 1920x1080, 1536x864 Windows 125% i 1440x900 nawet z rozwiniętym #3 NARZĘDZIA; usunięcie sztywnego calc(100vh - 430px) na rzecz czystego flex: 1 1 0% oraz min-width: 0 / max-width: 100% w całym łańcuchu kontenerów); nowy klucz localStorage hq_hero_fit_v3 z domyślnym contain (czyszczenie starych kluczy hq_hero_fit/v1/v2) i bezpiecznym 3% marginesem pionowym padY w obu trybach (MP4 oraz Szare ASCII — całe logo HQ i dolny podpis w 100% widoczne bez przycinania); skompaktowana, nieucięta kapsuła .hq-hero-bar (🎬 MP4 | 🔤 ASCII · HD/Śr/Lek · Cały kadr/Wypełnij · Ukryj) w prawym górnym rogu + twarda bramka Chromium dla 3 rozdzielczości desktopowych (PL + EN 0 przecieków).
 
 ### #210 | 2026-12-21 11:15 | v1.20261221.111534 | commit: `cdd60f2`
 PROMPT #210: Canvas-only HeroStage (src/hero-stage.tsx + src/styles.css) — całkowite ukrycie źródłowego <video> (display: none, width/height 0, pointer-events: none, disablePictureInPicture, disableRemotePlayback, controls=false, tabIndex=-1) blokujące wtyczki Hover Zoom+ / Imagus / PiP przed wykrywaniem wideo pod kursorem; renderowanie obu trybów (🎬 Oryginał MP4 przez ctx.drawImage w pełnej ostrości DPR na czystej bieli #ffffff oraz 🔤 Szare ASCII z ResizeObserver) na widocznym <canvas>; domyślny estetyczny tryb Dopasuj (Całe HQ) [contain] z 1-klikowym przełącznikiem [ Dopasuj (Całe HQ) | Wypełnij ] (EN: [ Fit (Full HQ) | Fill ]); pointer-events: none na .hero-stage i <canvas> (jedynie pływająca kapsuła kontrolek .hq-hero-bar ma pointer-events: auto); dopasowanie wysokości pustego czatu (min-height: 0; flex: 1 1 0; max-height: calc(100vh - 430px); overflow: hidden) i kompaktowanie .unified-top-bars na niskich ekranach <= 960px, dzięki czemu dolny przycisk ➤ WYŚLIJ na 1440x900 i 1920x1080 jest w 100% widoczny w viewporcie bez scrollowania + twarde asercje Chromium w scripts/e2e-real-browser.mjs i scripts/night-audit.mjs.
@@ -99,11 +102,9 @@ PROMPT #185: Dodano przycisk [ Ile PLN | 👁️ ] (chromowane szkło 3D z ostr�
 ### #184 | 2026-12-20 10:35 | v1.20261220.103513 | commit: `694803c`
 PROMPT #184: Naprawa kontrastu przycisku [ ✕ Zamknij ] we wszystkich modalach HQ (tryb jasny: jasna kapsuła #ffffff→#fff1f2 z kontrastowym napisem #9f1239 i ramką #fda4af; tryb ciemny: #334155 z napisem #fecdd3 — w oknie podglądu 👁️, Auto-Wykresach i Zegarze Limitów Kodowania), wkomponowanie 11 oczek .sidebar-eye-zone (| 👁️, szer. 28px) wewnątrz wszystkich 11 kapsuł lewego paska bocznego bez poszerzania paska ani o 1px (+ 7 nowych podglądów w feature-demos.tsx — łącznie 38 ujednoliconych podglądów w jasnym szablonie 2s z żółtym zakreślaczem .hq-hl) oraz całkowita przebudowa dropdownu Styl (src/style-dropdown.tsx) na jasny papier (#ffffff), usunięcie zasłaniającego czarnego tooltipa, naprawa hovera (#eef2ff / #1e1b4b), wymiana rozmytych emotek na ostre ikony SVG (9 person + Styl + Dołącz do HUB-a + Statystyki rozmowy) i rozwinięcie prawego panelu wszystkich 9 person w 4-punktowy schemat z żółtym zakreślaczem .hq-hl. Audyt Nocny 360° 100% PASS (0 sklejonych słów). Wtyczka Chrome 3.0.49 bez zmian.
 
-### #183 | 2026-12-20 05:16 | v1.20261220.051620 | commit: `f7fba04`
-PROMPT #183: Przebudowa modali podglądu oczka 👁️ (i Auto-Wykresy HQ) na jasne, papierowe tło w trybie jasnym (#ffffff / #f8fafc z kruczoczarnym tekstem #0f172a; ciemny wariant wyłącznie przy aktywnym html[data-theme="dark"]), likwidacja pionowego scrolla na PC (poszerzenie do min(1040px, 95vw), jeden zwarty górny pasek nawigacji z przyciskiem ⚡ Włącz, selektorem 31 funkcji, strzałkami ←/→, przełącznikiem Aa i ✕ Zamknij — bez zdublowanej stopki), dodanie 1-linijkowego banera ⚡ SKRÓT W 2s oraz żółtego zakreślacza markera Stabilo (.hq-hl) we wszystkich 31 podglądach, twarde oddzielenie lekkiej czcionki czytania (font-weight: 400, letter-spacing: 0.005em, line-height: 1.55) od czcionki przycisków oraz nowy przełącznik Aa Czcionka czytania (Inter / Lexend / Atkinson Hyperlegible + rozmiar A 100% / A+ 112% / A++ 124%, zapis w localStorage, dostępny w modalu 👁️ i na pasku obok Prosty/Pełny). Rozszerzony Audyt Nocny 360° (97/97 PASS, 0 sklejonych słów). Wtyczka Chrome 3.0.49 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #211 | 2026-12-21 | PROMPT #211: Twardy 100dvh lock kolumny czatu PC (zero globalnego scrolla na 1920x1080, 1536x864 Windows 125% i 1440x900 nawet z rozwiniętym #3 NARZĘDZI...
 - #210 | 2026-12-21 | PROMPT #210: Canvas-only HeroStage (src/hero-stage.tsx + src/styles.css) — całkowite ukrycie źródłowego <video> (display: none, width/height 0, pointer-...
 - #209 | 2026-12-21 | PROMPT #209: 100% Full-Bleed rozciągnięcie sceny wideo HeroStage (Oryginał MP4 16:9 + Szare ASCII) od krawędzi do krawędzi całej środkowej białej przest...
 - #208 | 2026-12-21 | PROMPT #208: 100% kompletne tłumaczenie Native Pro EN (🇬🇧 EN) w całym HQ — reaktywny globalny język (useLang/useTx + odwracalny translator runtime EN...
