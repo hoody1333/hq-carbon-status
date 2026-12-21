@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-21 19:25:07 UTC
-- **GENERATED_WARSAW:** 2026-12-21 20:25:07 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261221.200826
+- **GENERATED_UTC:** 2026-12-21 21:00:14 UTC
+- **GENERATED_WARSAW:** 2026-12-21 22:00:14 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261221.214222
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #215
-- **NEXT_FREE_PROMPT:** #216
-- **TOTAL_WORKLOG_ENTRIES:** 266
+- **LAST_DEPLOYED_PROMPT:** #216
+- **NEXT_FREE_PROMPT:** #217
+- **TOTAL_WORKLOG_ENTRIES:** 267
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #216 | 2026-12-21 21:42 | v1.20261221.214222 | commit: `86ea753`
+PROMPT #216: Pulchne, jednolite kapsuły 3D w #3 NARZĘDZIA bez natywnego checkboxa („ptaszka”) — Google Deep Research, Google NotebookLM, Gemini Canvas, Fact-Check (Anty-Halucynacje), Tryb Analityczny HQ i Auto-Wykresy mają ukryty wizualnie <input type=checkbox> (sr-only: opacity 0, 1px, pointer-events none — klawiatura, czytniki ekranu i selektory E2E działają dalej, ring :focus-visible na całej kapsule), stan pokazuje wyłącznie kolor kapsuły + chip ON/OFF; wszystkie .hq-split-pill w górnych paskach (#1/#2/#3) mają tę samą pulchną wysokość jak Google AI Pro / Porównaj karty / Link (main i 👁️ min-height 36px, padding 6px 13px, 13.5px — kapsuła 26px → 38px, delta 0px), bez naruszenia #207 (zero wewnętrznych pudełek), #214 (solidne szuflady .hq-model-drawer) i #215 (.hero-underlay-active); przy okazji naprawiono nieczytelne ciemne okna podglądu 👁️ (jasne karty z jasnym tekstem w trybie Ciemnym — reguły dark dostały !important); nowa suita Chromium suiteTogglePills216 (1536×864 jasny/ciemny PL, 1440×900 EN, 1920×1080 ciemny EN: 0 widocznych checkboxów, wysokość >= 32px, delta <= 4px, OFF ⇄ ON + 👁️, 0 × /api/chat) i check #216 w night-audit.mjs.
 
 ### #215 | 2026-12-21 20:08 | v1.20261221.200826 | commit: `87ed772`
 PROMPT #215: Chirurgiczna fuzja #213 + #214 — film HeroStage (🎬 MP4 na <canvas> i 🔤 ASCII) ponownie prześwituje spod szklanego dolnego kompozytora (szkło 1:1 z 6e81826: rgba 0.36 + blur 2.5px na .chat-cockpit, pole 0.54 / focus 0.90, zielone paski 0.54) TYLKO gdy .chat-stage.hero-underlay-active (Czat HQ + pusta rozmowa + HeroStage widoczny, PC) — bez position: sticky (ujemny margin sceny + scena wyższa o ten sam zapas, kompozytor stoi w miejscu, naturalny scroll i textarea >= 780px zachowane); Ukryj (🎬 Pokaż HQ) lub rozmowa => klasa OFF, kontener 48px i w 100% solidny kompozytor; wszystkie przyciski, pigułki SplitPill, <select> i ➤ WYŚLIJ opacity 1 z natywnymi kolorami; pływające szuflady .hq-model-drawer z #214 z solidnym tłem (alpha 1) i z-index 9500; bramka Chromium łącząca asercje #213 (overlap > 40px, alpha < 0.75, po Ukryj <= 72px i alpha >= 0.95, Pokaż HQ przywraca) i #214 (suiteAllModelButtons 3 rozdzielczości × 2 stany, szuflada alpha >= 0.96).
@@ -99,11 +102,9 @@ PROMPT #190: Naprawa 4 błędów wykrytych w raporcie HQ-#000020 + wtyczka Chrom
 ### #189 | 2026-12-20 13:57 | v1.20261220.135746 | commit: `2988f17`
 PROMPT #189: Naprawa błędu „Nie udało się wysłać pytania do Gemini.” w [ Szukaj najtaniej MAX | 👁️ ] + wtyczka Chrome v3.0.50 (bez zmian permissions/host_permissions): background.js automatycznie otwiera/budzi kartę https://gemini.google.com/app i weryfikuje gotowość przez HQ_GEMINI_DEEP_PING (do 12 s), gemini-deep.js czeka do 15 s na prawdziwy wewnętrzny edytor rich-textarea [contenteditable='true'] / .ql-editor (nigdy zewnętrzny wrapper <rich-textarea>), wkleja długi prompt przez ClipboardEvent/DataTransfer + execCommand fallback, używa szerokich selektorów przycisku Wyślij z fallbackiem Enter oraz uruchamia 45-sekundowy MutationObserver automatycznie klikający przycisk potwierdzenia planu badania (Rozpocznij badanie / Rozpocznij analizę / Start research / Confirm) z 6-minutowym timeoutem i strumieniowaniem statusu. Zaktualizowano public/ext-rules.json o selektory Gemini 2026. W UI (src/deal-hunter.tsx, src/chat.tsx, src/webchat.tsx, src/styles.css): usunięto fałszywy zielony pasek sukcesu (realne stany sending/researching/failover/done/error z pulsującym wskaźnikiem), dodano automatyczny failover $0.00 na Perplexity Pro / Genspark Carbon przy błędzie Gemini Web, ukryto 35-linijkową ścianę instrukcji KROK 1–3 z dymka użytkownika pod zwijanym przyciskiem [ Pokaż pełną instrukcję wysłaną do silnika ] i wyłączono dublowanie prefiksów Fact-Check / Tryb Analityczny dla misji Łowcy Cen MAX. Audyt Nocny 360° 100% PASS, pliki PHP nietknięte.
 
-### #188 | 2026-12-20 13:03 | v1.20261220.130311 | commit: `319d34e`
-PROMPT #188: Dodano przycisk [ Szukaj najtaniej MAX | 👁️ ] (szmaragdowo-złote chromowane szkło 3D z ostrą ikoną SVG IconTargetRadar) bezpośrednio obok [ Ile PLN | 👁️ ] pod każdą odpowiedzią AI w Czacie HQ (src/chat.tsx — PC, pasek wątku, S24 Ultra, pasek kompozytora) oraz w WebChat -- (src/webchat.tsx). Nowy moduł src/deal-hunter.tsx automatycznie rozpoznaje kategorię (Hotel / Lot / Prom / Produkt), włącza Auto-Wykresy ON + bieg MAX, wstrzykuje aktualne średnie kursy NBP z src/nbp-pln.tsx i 1 klikiem odpala za --.00 głęboki zwiad w Google Deep Research (MAX) po wszystkich portalach, kuponach, stawkach mobilnych, ukrytych dopłatach i przesunięciu daty ±1–3 dni, wymuszając tabelę ALL-IN w PLN, bezpośrednie linki oraz 2 gotowe bloki wykresów chart (Auto-Wykresy). Nad kompozytorem pojawia się kompaktowy pasek statusu Łowcy Cen z 2 przyciskami 1-klikowego szybkiego zwiadu równoległego (--.00: Genspark Carbon 20s oraz Perplexity Pro) oraz automatycznym trybem mobilnym na S24 Ultra. Dodano 43. kartę podglądu 👁️ (deal-hunter-max) w src/feature-demos.tsx i testy runtime w scripts/night-audit.mjs. Wtyczka Chrome 3.0.49 oraz pliki PHP nietknięte.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #216 | 2026-12-21 | PROMPT #216: Pulchne, jednolite kapsuły 3D w #3 NARZĘDZIA bez natywnego checkboxa („ptaszka”) — Google Deep Research, Google NotebookLM, Gemini Canvas,...
 - #215 | 2026-12-21 | PROMPT #215: Chirurgiczna fuzja #213 + #214 — film HeroStage (🎬 MP4 na <canvas> i 🔤 ASCII) ponownie prześwituje spod szklanego dolnego kompozytora (sz...
 - #214 | 2026-12-21 | PROMPT #214: Krytyczna naprawa wszystkich przycisków modeli — 5 szuflad dolnego paska (🆓 DARMOWE :free, ⚡ Modele średnie, 🧪 Tylko ręcznie, 🔓 Odblokow...
 - #213 | 2026-12-21 | PROMPT #213: Pełne animowane tło HeroStage (🎬 MP4 i 🔤 ASCII) rozciągnięte pod całą kolumnę pustego czatu aż pod dolny kompozytor (position: sticky; to...
