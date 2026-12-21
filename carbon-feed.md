@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-20 23:09:13 UTC
-- **GENERATED_WARSAW:** 2026-12-21 00:09:13 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261220.235323
+- **GENERATED_UTC:** 2026-12-21 02:03:13 UTC
+- **GENERATED_WARSAW:** 2026-12-21 03:03:13 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261221.024755
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #201
-- **NEXT_FREE_PROMPT:** #202
-- **TOTAL_WORKLOG_ENTRIES:** 255
+- **LAST_DEPLOYED_PROMPT:** #202
+- **NEXT_FREE_PROMPT:** #203
+- **TOTAL_WORKLOG_ENTRIES:** 256
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #202 | 2026-12-21 02:47 | v1.20261221.024755 | commit: `09be853`
+PROMPT #202: 100% automatyczna aktualizacja modeli i cen Live w Kolejce Batch -50% (Async Lab) z bezkluczowego API OpenRouter (https://openrouter.ai/api/v1/models, cache 2h w localStorage hq_batch_openrouter_live_v1 + pasek statusu z przyciskiem „Odśwież modele i ceny Live”), Auto-Discovery nowych flagowców (>= 128k kontekstu) z etykietą [LIVE] i sortowaniem IQ ▼/▲ oraz Cena ▼/▲, żywy przelicznik oszczędności w zł wg kursu NBP (src/nbp-pln.tsx) podświetlony w pigułce kosztu, rubinowo-czerwony przycisk 3D ➤ WYŚLIJ do Kolejki Batch -50% (.hq-red-send-btn) oraz wymiana starych emotek (⏳, 💾, 🏆, ⚖️) na ostre ikony SVG z src/hq-icons.tsx. Rozszerzony test w prawdziwym headless Chromium (npm run verify:browser) i night-audit.mjs — 100% PASS.
 
 ### #201 | 2026-12-20 23:53 | v1.20261220.235323 | commit: `1f0ba4c`
 PROMPT #201: Prawdziwy silnik przeglądarkowy E2E — scripts/e2e-real-browser.mjs (headless Chromium WYŁĄCZNIE w kontenerze Linux, zero dotykania Chrome/Edge na Windowsie) uruchamia produkcyjny dist/ przez vite preview z realistycznymi mockami /api/* i NBP, fizycznie klika 11 kapsuł paska bocznego, wszystkie oczka 👁️ (drag nagłówka +120/+60, 43 karty Następny →, czcionka Aa Inter→Lexend→Atkinson, ✕ Zamknij i Escape), popovery (🎭 Styl 9 person, Dołącz do HUB-a, Statystyki rozmowy, Log ostatniej odpowiedzi, Szczegóły, Zegar Limitów, modal wtyczki, 💱 Ile PLN z $149 i 3 500 PHP + kalkulator, 🎯 Szukaj najtaniej MAX bez samowolnej wysyłki, katalog z 4 sortowaniami) i skanuje żywy DOM (kontrast WCAG, overflow, nachodzenie przycisków, spójność .hq-split-pill) na PC 1440x900 i S24 Ultra 384x854. Wynik: 2672 realnych kliknięć, 0 błędów konsoli, 0 białych ekranów, 0 baboli wizualnych. Naprawione usterki złapane przez Chromium: (1) Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits); (2) Finanse i Tokeny wywracały się do ViewErrorBoundary — „reading 'engines'” przy odpowiedzi /api/telemetry/viz bez sekcji saved (src/viz-studio.tsx: normalizeViz); (3) Obraz AI wywracał się — „reading 'map'” gdy /api/images lub /api/models nie zwróciły tablicy (src/images.tsx); (4) Menu 🎭 Styl otwierało się w górę wewnątrz .chat-stage (overflow: hidden) — 9 person przyciętych i zasłoniętych przez górne paski; teraz portal position: fixed z automatycznym kierunkiem (src/style-dropdown.tsx); (5) Modal wtyczki Chrome nie zamykał się klawiszem Escape, a jego tło blokowało kliknięcia (src/ext-update.tsx); (6) S24 Ultra: pasek [lista ▾ | ← | →] w oknie oczka miał 390 px przy oknie 356 px — treść 43 kart uciekała w bok o 35 px; (7) Katalog Wszystkie modele na 1440x900 dostawał ~80 px wysokości — zakładki grup, sortowanie i 144 wiersze były nieklikalne (zasłaniał je pasek „Nowa premiera”); pełnoekranowy katalog chowa teraz paski #2/#3 i sam się przewija; (8) Kafelek Cursor: przycisk karty leżał pod okrągłym ↻ (nachodzenie 22x22 px); (9) Historia i Linki: pola dat Od/Do nachodziły na siebie o 25 px; (10) „🆓 Wybierak DARMOWYCH” wpadał w 26-px komórkę siatki kompozytora i nachodził na „🟢 Przełącz na darmowy Genspark Chat”; (11) Regresja po #200: aktywne zakładki kokpitu (Rada Mędrców / Sala Sądowa) — biały tekst na perłowym tle 1,05:1 na S24 Ultra → Królewski Szafir; (12) Kontrast WCAG poniżej progu: #1 SILNIKI 3,81, Genspark Chat/Super Agent 3,35, aktywna kapsuła Rada Mędrców 3,22, stopka wersji 2,44, „0 dziś” na czerwonym kafelku 1,03, opisy grup Uncensored 4,31, SEKCJA A 2,80, licznik oszczędności Finansów 2,99, „NOWY” w Stylu 3,30, Szukaj najtaniej MAX ON 2,97, Zegar Limitów zielone wiersze 3,04 i licznik dzienny 4,41, „0 / 1000 dziś” w Wybieraku 3,16, plakietki FREE-A 3,77 / FREE-B 3,19 i „Wybierz ($0)” 3,07. Nowa twarda bramka: npm run verify:browser (i npm run predeploy-gate) przed każdym deployem.
@@ -99,11 +102,9 @@ PROMPT #179: Design system klasy "$10,000 UI Studio" — wypukłe szkło 3D Pro 
 ### #178 | 2026-12-20 01:48 | v1.20261220.014833 | commit: `2205a60`
 PROMPT #178: Zintegrowane przyciski dzielone z oczkiem [ Funkcja | 👁️ ] (.hq-split-pill + SplitEyeButton z ostrą ikoną SVG IconEye, zero napisu Demo i zero osobnych przycisków Demo / Demo trybów) dla wszystkich narzędzi HQ, Trybów Bojowych i 7 Aren/Studio (21 bogatych ciemnych podglądów wyniku #0b1220 w src/feature-demos.tsx z kategoriami, nawigacją Poprzedni/Następny oraz zielonym przyciskiem uruchomienia funkcji: Fact-Check, Tryb Analityczny HQ, Auto-Wykresy, Porównaj karty/Link, Auto-Dopytywacz, Auto-Dobór, Reader, Sieć, Stress-Test, Failover, Ulepsz prompt 3x, Deep Research, Porównaj, Debata, Rada Mędrców, Sala Sądowa, Turniej Ewolucyjny, Ślepa Arena ELO, Biała Księga STORM, Batch -50%, Code Studio) + naprawa zdublowanych etykiet w sekcji Weryfikacja & Analiza HQ (konflikt .hq-btn-inline vs .task-short). Wtyczka Chrome 3.0.49 bez zmian.
 
-### #177 | 2026-12-20 01:32 | v1.20261220.013225 | commit: `d8696d8`
-PROMPT #177: Przebudowa mobilnego HQ pod Samsung Galaxy S24 Ultra (360px–384px) i tryb PWA Standalone — realny podgląd 384px na PC (zamiast 440px), twardy zakaz wycieków bocznych (overflow-x: hidden + ukrycie elementów PC, zero fioletowego paska z prawej), safe-area-inset-top/bottom i zaktualizowany manifest.webmanifest (display: standalone, theme_color #0f172a), przebudowany 2-rzędowy nagłówek mobilny (pełna czytelna pigułka silnika np. ⚡ Helium $0 · Hi bez ucinania na Gemin..., brak zbędnego klocka Auto w 1. rzędzie, pełna szerokość Memory HUB + 🎭 Styl w 2. rzędzie, Widok PC w menu ☰), uczciwe silniki mobilne $0 (Helium $0 + 15x OpenRouter :free, silniki Web oznaczone 🖥️ Tylko PC i zablokowane bez wtyczki), nowy 2-warstwowy kompozytor mobilny bez uciętych napisów (górny pasek: Sieć z twardą blokadą i 1-klikowym przełączeniem na API w trybie $0, Dopytywacz, Wykresy, Opcje z Trybami Bojowymi i Demo; dolny rząd: 📎 + 🎙️ + textarea + ➤ WYŚLIJ) oraz Mobilny Ekran Startowy HQ z 4 kafelkami szybkiego startu (Hub Filipiny, Hub Budowa HQ, Silniki $0, Tłumacz VIP PL ⇄ EN) znikający po pierwszej wiadomości. Wtyczka Chrome 3.0.49 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #202 | 2026-12-21 | PROMPT #202: 100% automatyczna aktualizacja modeli i cen Live w Kolejce Batch -50% (Async Lab) z bezkluczowego API OpenRouter (https://openrouter.ai/api...
 - #201 | 2026-12-20 | PROMPT #201: Prawdziwy silnik przeglądarkowy E2E — scripts/e2e-real-browser.mjs (headless Chromium WYŁĄCZNIE w kontenerze Linux, zero dotykania Chrome/E...
 - #200 | 2026-12-20 | PROMPT #200: Przebudowa kapsuł z oczkiem (.hq-split-pill) na jedną bezszwową kapsułę chromowanego szkła (koniec podwójnych zaokrągleń, zielono-fioletowe...
 - #199 | 2026-12-20 | PROMPT #199 (AWARYJNY HOTFIX): Naprawa krytycznego błędu React Error #310 powodującego biały ekran HQ po kliknięciu dowolnego oczka 👁️: (1) przeniesion...
