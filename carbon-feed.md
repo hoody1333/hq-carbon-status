@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-21 05:05:02 UTC
-- **GENERATED_WARSAW:** 2026-12-21 06:05:02 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261221.052515
+- **GENERATED_UTC:** 2026-12-21 06:01:00 UTC
+- **GENERATED_WARSAW:** 2026-12-21 07:01:00 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261221.063040
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #208
-- **NEXT_FREE_PROMPT:** #209
-- **TOTAL_WORKLOG_ENTRIES:** 259
+- **LAST_DEPLOYED_PROMPT:** #209
+- **NEXT_FREE_PROMPT:** #210
+- **TOTAL_WORKLOG_ENTRIES:** 260
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #209 | 2026-12-21 06:30 | v1.20261221.063040 | commit: `f2cdacc`
+PROMPT #209: 100% Full-Bleed rozciągnięcie sceny wideo HeroStage (Oryginał MP4 16:9 + Szare ASCII) od krawędzi do krawędzi całej środkowej białej przestrzeni pustego czatu (#ffffff, padding: 0, width/height 100%, brak małego pudełka i marginesów), 1-klikowy przełącznik [ Pełne 100% (cover) | Cały kadr (contain) ] w pływającej kapsule w prawym górnym rogu (domyślnie cover), responsywny canvas Szare ASCII z ResizeObserver (DPR-aware, 3 gęstości Gęsty/Średni/Lekki z pełnym tłumaczeniem EN i auto-pause), ochrona przed ściskaniem .chat-log na 1440x900 i przewijaniem pustego czatu w dół oraz twarda asercja getBoundingClientRect() (>= 92% szerokości kolumny czatu) w scripts/e2e-real-browser.mjs + kontrola w scripts/night-audit.mjs.
 
 ### #208 | 2026-12-21 05:25 | v1.20261221.052515 | commit: `e80f64e`
 PROMPT #208: 100% kompletne tłumaczenie Native Pro EN (🇬🇧 EN) w całym HQ — reaktywny globalny język (useLang/useTx + odwracalny translator runtime EN z pełnym słownikiem dokładnych fraz i szablonów oraz pełnym powrotem do 🇵🇱 PL), wszystkie 43 karty podglądu oczka (src/feature-demos-en.ts z żółtymi zakreśleniami .hq-hl), wszystkie 9 person Styl (PERSONA_INFO_EN + angielski prompt wstrzykiwany w trybie EN), wszystkie 11 zakładek bocznych, dymki title/data-hq-tip/placeholder, modale (Ile PLN, Statystyki rozmowy, Zegar Limitów, Dołącz do HUB-a, Wtyczka Chrome), Wszystkie modele, Batch -50%, Finanse, HeroStage i S24 Ultra (dane prywatne użytkownika oznaczone data-user-content=1) + bezlitosna bramka Chromium suiteEnglish weryfikująca 0 polskich znaków diakrytycznych i 0 polskich słów UI w całym trybie EN.
@@ -99,11 +102,9 @@ PROMPT #183: Przebudowa modali podglądu oczka 👁️ (i Auto-Wykresy HQ) na ja
 ### #182 | 2026-12-20 04:53 | v1.20261220.045333 | commit: `aeec27e`
 PROMPT #182: Całkowita przebudowa wszystkich 31 podglądów oczka 👁️ w src/feature-demos.tsx na jeden żelazny, stały 4-strefowy szablon (stały nagłówek z licznikiem X/31 i stałym paskiem szybkiego wyboru <select> bez skakania wysokości + Blok #1 Niebieska karta „W 1 zdaniu” z sekcją „Czym to się różni od…?” + Blok #2 Szmaragdowa karta z 3 równymi kafelkami liczbowymi: Skutek dla jakości, Wpływ na tokeny i koszt, Kiedy klikać + Blok #3 Dwie równe karty Czerwona vs Zielona „Przed vs Po” + stała stopka z 4 przyciskami) + czarno na białym wyjaśnienie różnicy Google Deep Research ($0.00 · Pakiet Google, 50–150 stron WWW, 2–4 min, 0 tokenów API) vs Deep Research HQ (Silnik Wewnętrzny HQ, 20–45 s, dowolny model + prywatne pliki Memory HUB) + usunięcie podwójnych ikon i emotek oraz dodanie brakujących oczek | 👁️ ] w #3 Pakiet Google ($0) (Google AI Pro, Google Deep Research, Google NotebookLM, Gemini Canvas) i #2 Memory HUB (Zarządzaj Hubami z naprawionym odstępem ikony gap: 6px, Zassij czat, Wstrzyknij kontekst, Pliki) + automatyczny skaner anty-sklejeniowy w scripts/night-audit.mjs (0 trafień sklejonych wyrazów w 31 podglądach, 100% PASS). Wtyczka Chrome 3.0.49 bez zmian.
 
-### #181 | 2026-12-20 03:12 | v1.20261220.031234 | commit: `20b69fe`
-PROMPT #181: Wielki Nocny Audyt 360° całego HQ (czysty Node, 0 przeglądarek, 0 płatnych wywołań API) — nowy harness scripts/night-audit.mjs (8 obszarów, 91 kontroli, wynik 100% PASS) + automatyczna samonaprawa: martwe CTA Ulepsz prompt (3x) i Ulepsz w HQ Pocket (stale closure) oraz Przejmij wątek w Czacie HQ (brak znacznika na PC i telefonie) naprawione; strażniki matrycy #168 dla CTA Sieć/Failover na Helium $0, :free i Web; ostatnie Low/Med/Hi/Max i Podstawowy/Średni/Rozszerzony w 13 plikach zamienione na LOW · MED · HIGH · MAX; format Zostało: X% (zużyte Y%) w paskach limitów; łuk szkła ::before przeniesiony pod goły tekst (izolacja + z-index -1) i przywrócone ukryte radio biegów; 17 kolizji kontrastu biały-na-jasnym (m.in. aktywny Prosty, LOW, Sieć ON, Auto-Dobór ON, potwierdzenie Batch, pusty WYŚLIJ — nadal rubinowy); ostre ikony SVG zamiast emotek na 5 pigułkach z oczkiem i 4 kafelkach startowych S24 Ultra; backtick w 3 plikach API zamieniony na \x60 (php -l OK, SQLite integrity ok, 9 person, pieczęć SHA-512); dziennik: czas #177, kolejność CHANGELOG, zsynchronizowana publiczna kopia dziennika + nowa zakładka 🛡️ Audyt Nocny 360° z raportem night-audit.md (mirror RAW GitHub). Wtyczka Chrome 3.0.49 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #209 | 2026-12-21 | PROMPT #209: 100% Full-Bleed rozciągnięcie sceny wideo HeroStage (Oryginał MP4 16:9 + Szare ASCII) od krawędzi do krawędzi całej środkowej białej przest...
 - #208 | 2026-12-21 | PROMPT #208: 100% kompletne tłumaczenie Native Pro EN (🇬🇧 EN) w całym HQ — reaktywny globalny język (useLang/useTx + odwracalny translator runtime EN...
 - #204 | 2026-12-21 | PROMPT #204–#207: (1) #204 Scena powitalna Hero Stage (src/hero-stage.tsx) z kopią 1:1 obu filmów Higgsfield MP4 w hero-media/ (16:9 020050 wyłącznie dl...
 - #203 | 2026-12-21 | PROMPT #203: Pełna synchronizacja 9 modeli tekstowych XField z oficjalną tabelą https://xfield.cloud.brutal.ai/console/models (TEXT · PRICE PER MILLION...
