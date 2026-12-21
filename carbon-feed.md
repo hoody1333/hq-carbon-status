@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-21 02:03:13 UTC
-- **GENERATED_WARSAW:** 2026-12-21 03:03:13 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261221.024755
+- **GENERATED_UTC:** 2026-12-21 02:53:44 UTC
+- **GENERATED_WARSAW:** 2026-12-21 03:53:44 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261221.031758
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #202
-- **NEXT_FREE_PROMPT:** #203
-- **TOTAL_WORKLOG_ENTRIES:** 256
+- **LAST_DEPLOYED_PROMPT:** #203
+- **NEXT_FREE_PROMPT:** #204
+- **TOTAL_WORKLOG_ENTRIES:** 257
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #203 | 2026-12-21 03:17 | v1.20261221.031758 | commit: `978500c`
+PROMPT #203: Pełna synchronizacja 9 modeli tekstowych XField z oficjalną tabelą https://xfield.cloud.brutal.ai/console/models (TEXT · PRICE PER MILLION TOKENS) z dokładnymi stawkami Input / Cached input / Output i przeliczeniem na zł wg NBP: Qwen 4 35B A3B ($0.25 / $0.03 / $1.40), DeepSeek V4.1 Flash 1214 ($0.30 / $0.05 / $1.10), GLM 5.3 Flash ($0.32 / $0.25 / $1.30), DeepSeek V4.1 Flash 1017 ($0.45 / $0.13 / $1.70), Qwen 3.8 27B ($1.20 / $0.30 / $3.50), Ergo 1.0 ($1.30 / $0.40 / $3.90), GLM 5.3 ($2.60 / $2.60 / $5.20), Kimi K3.1 Pro ($5.00 / $0.50 / $20.00) oraz moderowany Ergo 1.0 Cyber ($1.20 / $0.04 / $3.50) + informacyjna sekcja 6 modeli Images and Video (Locked — Request access). Ochrona salda $4.27: domyślny model Extreme Pro (i sędzia w Trybach Bojowych) to EKO deepseek-v4.1-flash-1214-uncensored zamiast Kimi, plakietka ⚠️ DROGI ($5 / $20 za 1M) przy Kimi i 💚 EKO (~15x taniej — setki rozmów z $4.27!) przy Qwen 4 35B, DeepSeek 1214 i GLM 5.3 Flash (także w HQ Pocket na S24 Ultra: kafel EKO DeepSeek 1214 jako pierwszy i ⚠️ DROGI przy Kimi). Dwutorowa auto-aktualizacja: Tor #1 — nowy backend GET /api/xfield-models (XField /v1/models kluczem z konfiguracji serwera, klucz nie trafia do przeglądarki) + przycisk Odśwież cennik XField Live zapisujący hq_xfield_live_models_v1 z godziną HH:MM i dopisujący nowe modele tekstowe jako [LIVE]; Tor #2 — reguła xfieldConsoleModels w ext-rules.json (rulesVersion 2026.12.21.1), parser tabeli console/models (przycisk Pobierz tabelę cen z xfield.cloud.brutal.ai/console/models) i nasłuch HQ_XFIELD_MODELS_SYNC. Kalkulator kosztu liczy Cached input, a „Reasoning tokens are output tokens” po stawce Output; stawki serwerowego licznika portfela zaktualizowane. Bramka npm run verify:browser: 2685 realnych kliknięć, 0 błędów (PC 1440×900 + S24 Ultra 384×854); Chromium wyłapał i naprawiono słaby kontrast plakietki EXTREME w Wszystkie modele → Extreme Pro (3.56:1 → 5.2:1). Wtyczka Chrome bez zmian (3.0.55).
 
 ### #202 | 2026-12-21 02:47 | v1.20261221.024755 | commit: `09be853`
 PROMPT #202: 100% automatyczna aktualizacja modeli i cen Live w Kolejce Batch -50% (Async Lab) z bezkluczowego API OpenRouter (https://openrouter.ai/api/v1/models, cache 2h w localStorage hq_batch_openrouter_live_v1 + pasek statusu z przyciskiem „Odśwież modele i ceny Live”), Auto-Discovery nowych flagowców (>= 128k kontekstu) z etykietą [LIVE] i sortowaniem IQ ▼/▲ oraz Cena ▼/▲, żywy przelicznik oszczędności w zł wg kursu NBP (src/nbp-pln.tsx) podświetlony w pigułce kosztu, rubinowo-czerwony przycisk 3D ➤ WYŚLIJ do Kolejki Batch -50% (.hq-red-send-btn) oraz wymiana starych emotek (⏳, 💾, 🏆, ⚖️) na ostre ikony SVG z src/hq-icons.tsx. Rozszerzony test w prawdziwym headless Chromium (npm run verify:browser) i night-audit.mjs — 100% PASS.
@@ -99,11 +102,9 @@ PROMPT #180: Naprawa kolizji przycisku [ ✨ Ulepsz prompt (3x) | 👁️ ] z pr
 ### #179 | 2026-12-20 02:04 | v1.20261220.020425 | commit: `de82396`
 PROMPT #179: Design system klasy "$10,000 UI Studio" — wypukłe szkło 3D Pro dla wszystkich przycisków, pigułek dzielonych .hq-split-pill oraz lewego paska nawigacji HQ (anodyzowane tafle 3D z górnym blikiem, dolnym rantem, stanem aktywnym i dużymi ostrymi ikonami SVG) + umiarkowana harmonia kolorystyczna wg sekcji (#1 Silniki platyna-szmaragd, #2 Memory HUB błękit-indygo, #3 Pakiet Google mięta-szmaragd, Weryfikacja ametyst-fiolet, Auto-Dopytywacz i Przejmij wątek złoto-bursztyn, 7 Aren w szlachetnych barwach tematycznych) + zachowany rubinowo-czerwony 3D przycisk WYŚLIJ (PC oraz S24 Ultra 384px) + domknięte brakujące oczka [ ✨ Ulepsz prompt (3x) | 👁️ ] (czysty SVG IconSparkles, zero przycinania w kompozytorze) oraz [ ⚡ Przejmij wątek | 👁️ ] (chat.tsx + webchat.tsx) wraz z ciemnym podglądem #22 (płynny handoff Perplexity/Web $0 -> HQ). Wtyczka Chrome 3.0.49 bez zmian.
 
-### #178 | 2026-12-20 01:48 | v1.20261220.014833 | commit: `2205a60`
-PROMPT #178: Zintegrowane przyciski dzielone z oczkiem [ Funkcja | 👁️ ] (.hq-split-pill + SplitEyeButton z ostrą ikoną SVG IconEye, zero napisu Demo i zero osobnych przycisków Demo / Demo trybów) dla wszystkich narzędzi HQ, Trybów Bojowych i 7 Aren/Studio (21 bogatych ciemnych podglądów wyniku #0b1220 w src/feature-demos.tsx z kategoriami, nawigacją Poprzedni/Następny oraz zielonym przyciskiem uruchomienia funkcji: Fact-Check, Tryb Analityczny HQ, Auto-Wykresy, Porównaj karty/Link, Auto-Dopytywacz, Auto-Dobór, Reader, Sieć, Stress-Test, Failover, Ulepsz prompt 3x, Deep Research, Porównaj, Debata, Rada Mędrców, Sala Sądowa, Turniej Ewolucyjny, Ślepa Arena ELO, Biała Księga STORM, Batch -50%, Code Studio) + naprawa zdublowanych etykiet w sekcji Weryfikacja & Analiza HQ (konflikt .hq-btn-inline vs .task-short). Wtyczka Chrome 3.0.49 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #203 | 2026-12-21 | PROMPT #203: Pełna synchronizacja 9 modeli tekstowych XField z oficjalną tabelą https://xfield.cloud.brutal.ai/console/models (TEXT · PRICE PER MILLION...
 - #202 | 2026-12-21 | PROMPT #202: 100% automatyczna aktualizacja modeli i cen Live w Kolejce Batch -50% (Async Lab) z bezkluczowego API OpenRouter (https://openrouter.ai/api...
 - #201 | 2026-12-20 | PROMPT #201: Prawdziwy silnik przeglądarkowy E2E — scripts/e2e-real-browser.mjs (headless Chromium WYŁĄCZNIE w kontenerze Linux, zero dotykania Chrome/E...
 - #200 | 2026-12-20 | PROMPT #200: Przebudowa kapsuł z oczkiem (.hq-split-pill) na jedną bezszwową kapsułę chromowanego szkła (koniec podwójnych zaokrągleń, zielono-fioletowe...

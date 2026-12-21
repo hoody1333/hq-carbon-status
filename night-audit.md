@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-21 03:03 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261221.024755
+- **WYGENEROWANO:** 2026-12-21 03:53 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261221.031758
 - **EXT_VERSION:** 3.0.55
-- **COMMIT:** 09be853
-- **WYNIK:** 159/159 kontroli — 100% PASS ✅
+- **COMMIT:** 978500c
+- **WYNIK:** 166/166 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -19,18 +19,18 @@
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
-| 8 | Dziennik Prac + Carbon Feed | 23/23 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 8 | Dziennik Prac + Carbon Feed | 30/30 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
 ## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
 
 - **WYNIK:** ✔ 100% REAL BROWSER PASS — 0 błędów
-- **REALNE KLIKNIĘCIA:** 2677
+- **REALNE KLIKNIĘCIA:** 2685
 - **OCZKA 👁️:** 259 otwarć (40 unikalnych), 1720 odwiedzonych kart
-- **PC 1440x900:** 328 skanów, 13559 elementów, 0 usterek wizualnych
-- **S24 Ultra 384x854:** 56 skanów, 1130 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
+- **PC 1440x900:** 331 skanów, 13954 elementów, 0 usterek wizualnych
+- **S24 Ultra 384x854:** 57 skanów, 1171 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
 - **BŁĘDY KONSOLI / pageerror / unhandledrejection:** 0
 - **SAMOWOLNE WYSYŁKI PROMPTÓW:** 0
-- **CZAS BIEGU:** 701 s
+- **CZAS BIEGU:** 706 s
 
 ### Usterki złapane przez Chromium i naprawione w #201
 - 🔧 Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits)
@@ -242,7 +242,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261221.024755)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261221.031758)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -257,3 +257,10 @@
 - ✅ PROMPT #202: Batch -50% pobiera żywe modele i ceny z https://openrouter.ai/api/v1/models (cache 2h hq_batch_openrouter_live_v1 + przycisk Odśwież modele i ceny Live)
 - ✅ PROMPT #202: Batch -50% ma Auto-Discovery nowych flagowców [LIVE] (>= 128k kontekstu) oraz przelicznik oszczędności w zł wg NBP (src/nbp-pln.tsx)
 - ✅ PROMPT #202: Główny przycisk wysyłki Batch -50% używa rubinowo-czerwonego .hq-red-send-btn (➤ WYŚLIJ do Kolejki Batch -50%) + 0 starych emotek ⏳/💾/🏆/⚖️ w widoku BatchPage i BatchEmailSettings
+- ✅ PROMPT #203: wszystkie 9 modeli tekstowych XField z dokładnymi stawkami Input / Cached / Output z console/models (src/xfield-models.ts)
+- ✅ PROMPT #203: domyślny model Extreme Pro = EKO deepseek-v4.1-flash-1214-uncensored ($0.30 / $1.10), drogi Kimi nigdy nie jest fallbackiem
+- ✅ PROMPT #203: plakietki ⚠️ DROGI ($5 / $20 za 1M) przy Kimi i 💚 EKO (~15x taniej — setki rozmów z $4.27!) przy Qwen 4 35B / DeepSeek 1214 / GLM 5.3 Flash + 6 modeli Images/Video Locked
+- ✅ PROMPT #203: Tor #1 — przycisk Odśwież cennik XField Live (data-xfield-live-refresh) + backend GET /api/xfield-models (XField /v1/models) + localStorage hq_xfield_live_models_v1 z godziną HH:MM
+- ✅ PROMPT #203: Tor #2 — reguła xfieldConsoleModels w public/ext-rules.json (xfield.cloud.brutal.ai /console/models, slug/name/input/cached/output, UNCENSORED/MODERATED/Locked) + parser tabeli + HQ_XFIELD_MODELS_SYNC
+- ✅ PROMPT #203: kalkulator kosztu XField liczy Cached input oraz Reasoning tokens jako Output (chat.tsx + clouds.tsx z cennika Live)
+- ✅ PROMPT #203: zmienione PHP (bootstrap.php, index.php) bez słów Imunify360 i bez backticków
