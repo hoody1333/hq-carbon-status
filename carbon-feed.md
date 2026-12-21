@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-21 11:55:33 UTC
-- **GENERATED_WARSAW:** 2026-12-21 12:55:33 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261221.123951
+- **GENERATED_UTC:** 2026-12-21 12:38:45 UTC
+- **GENERATED_WARSAW:** 2026-12-21 13:38:45 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261221.132044
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #212
-- **NEXT_FREE_PROMPT:** #213
-- **TOTAL_WORKLOG_ENTRIES:** 263
+- **LAST_DEPLOYED_PROMPT:** #213
+- **NEXT_FREE_PROMPT:** #214
+- **TOTAL_WORKLOG_ENTRIES:** 264
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #213 | 2026-12-21 13:20 | v1.20261221.132044 | commit: `6e81826`
+PROMPT #213: Pełne animowane tło HeroStage (🎬 MP4 i 🔤 ASCII) rozciągnięte pod całą kolumnę pustego czatu aż pod dolny kompozytor (position: sticky; top: 0; height: 100% w .chat-stage przy zachowaniu 1:1 pełnej szerokości kompozytora >= 780px i naturalnego scrolla z #212); subtelne półprzezroczyste szkło (rgba 0.36 / blur 2.5px) na dolnym panelu kompozytora, polu tekstowym (rgba 0.54, focus 0.90) i zielonych paskach statusu, przy zachowaniu w 100% nieprzezroczystych i ostrych przycisków/pigułek/selectów (opacity: 1, pełny kontrast bez naruszania SplitPill #207) + twarde asercje Chromium (#213 overlap, alpha < 0.75, opacity === 1) i night-audit.mjs.
 
 ### #212 | 2026-12-21 12:39 | v1.20261221.123951 | commit: `6e3bc5a`
 PROMPT #212: Natychmiastowy rollback layoutu strony, górnego menu (.unified-top-bars) i dolnego kompozytora (.chat-form / textarea / ➤ WYŚLIJ) 1:1 do #210 (cdd60f2) — usunięcie height: 100dvh i overflow: hidden z html/body/.app-column/.chat-stage (przywrócony naturalny scroll pionowy przy otwartych sekcjach #1/#2/#3 oraz pełna szerokość kompozytora >= 780px); czysty HeroStage z responsywną wysokością clamp(280px, 42vh, 460px) (min-height: 280px — duże, czytelne logo HQ z podpisem w trybie contain hq_hero_fit_v3 + 3% padY dla MP4 i ASCII) oraz nieuciętą kapsułą .hq-hero-bar (right: 16px, max-width: calc(100% - 32px)); zaktualizowane asercje Chromium (kompozytor >= 780px, .hero-stage >= 260px, .hq-hero-bar w oknie) i night-audit.mjs.
@@ -99,11 +102,9 @@ PROMPT #187: Pilna naprawa białego ekranu śmierci na /finanse (Finanse i Token
 ### #186 | 2026-12-20 12:17 | v1.20261220.121730 | commit: `4fa319a`
 PROMPT #186: Naprawa wystającego popovera Dołącz do HUB-a (width min(400px, calc(100vw - 24px)), box-sizing:border-box, max-width:100% na select i przycisku), usunięcie zdublowanego napisu Statystyki rozmowy · Stat. (.talk-label-short.hq-btn-inline), dodanie 3 kapsuł z oczkiem [ Funkcja | 👁️ ] i ostrymi ikonami SVG na pasku rozmowy (Log ostatniej odpowiedzi, Dołącz do HUB-a, Statystyki rozmowy — łącznie 42 podglądy 👁️) oraz pełna przebudowa panelu Statystyki rozmowy na nowoczesny kokpit telemetrii SVG 2026 (ujednolicona plakietka HIGH zamiast (Rozszerzony), 3 karty KPI z przelicznikiem PLN wg NBP i iskierką oszczędności, interaktywny wykres słupkowy IN/OUT oraz Live Daily HQ Engines przy 0 zapytań, 2 zegary kołowe Donut SVG nasycenia pamięci oraz 4 kafelki limitów i portfeli z diodami LED i paskami paliwa).
 
-### #185 | 2026-12-20 12:05 | v1.20261220.120551 | commit: `c79ec51`
-PROMPT #185: Dodano przycisk [ Ile PLN | 👁️ ] (chromowane szkło 3D z ostrą ikoną SVG IconPlnExchange) pod każdą odpowiedzią w Czacie HQ (src/chat.tsx — API, Areny, Deep Research, S24 Ultra), na pasku wątku oraz w WebChat $0 (src/webchat.tsx — Genspark, Gemini Web, Perplexity Pro, NotebookLM). Nowy moduł src/nbp-pln.tsx pobiera oficjalne średnie kursy NBP Live (Tabela A + Tabela B, cache localStorage 4h + ręczne odświeżanie + tryb offline), precyzyjnie przelicza kwoty i przedziały cenowe ($, €, £, PHP, ₱, THB, CHF, AED, JPY, mikrostawki <1 PLN) z ochroną dat, wersji, godzin, procentów i kwot już w zł, otwierając jasny papierowy modal z żółtym zakreślaczem .hq-hl, przełącznikiem Tylko PLN / PLN + oryginał, szybkim kalkulatorem 1-linijkowym oraz przyciskiem Kopiuj całą treść w PLN (0 tokenów, $0.00). Dodano 39. podgląd 👁️ (ile-pln-nbp) w src/feature-demos.tsx oraz testy jednostkowe parsera NBP w scripts/night-audit.mjs (100% PASS, 0 sklejonych słów). Wtyczka Chrome 3.0.49 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #213 | 2026-12-21 | PROMPT #213: Pełne animowane tło HeroStage (🎬 MP4 i 🔤 ASCII) rozciągnięte pod całą kolumnę pustego czatu aż pod dolny kompozytor (position: sticky; to...
 - #212 | 2026-12-21 | PROMPT #212: Natychmiastowy rollback layoutu strony, górnego menu (.unified-top-bars) i dolnego kompozytora (.chat-form / textarea / ➤ WYŚLIJ) 1:1 do #2...
 - #211 | 2026-12-21 | PROMPT #211: Twardy 100dvh lock kolumny czatu PC (zero globalnego scrolla na 1920x1080, 1536x864 Windows 125% i 1440x900 nawet z rozwiniętym #3 NARZĘDZI...
 - #210 | 2026-12-21 | PROMPT #210: Canvas-only HeroStage (src/hero-stage.tsx + src/styles.css) — całkowite ukrycie źródłowego <video> (display: none, width/height 0, pointer-...
