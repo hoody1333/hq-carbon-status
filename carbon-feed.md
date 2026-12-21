@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-21 06:01:00 UTC
-- **GENERATED_WARSAW:** 2026-12-21 07:01:00 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261221.063040
+- **GENERATED_UTC:** 2026-12-21 10:45:03 UTC
+- **GENERATED_WARSAW:** 2026-12-21 11:45:03 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261221.111534
 - **EXT_VERSION:** 3.0.55
 - **EXT_HASH:** 03102d466d465058fa5b984075029c2432b07f9a901c7c821b9edb3ba6e6a6fb
-- **LAST_DEPLOYED_PROMPT:** #209
-- **NEXT_FREE_PROMPT:** #210
-- **TOTAL_WORKLOG_ENTRIES:** 260
+- **LAST_DEPLOYED_PROMPT:** #210
+- **NEXT_FREE_PROMPT:** #211
+- **TOTAL_WORKLOG_ENTRIES:** 261
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 
 ## CURRENT CORE STACK SUMMARY
@@ -26,6 +26,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #210 | 2026-12-21 11:15 | v1.20261221.111534 | commit: `cdd60f2`
+PROMPT #210: Canvas-only HeroStage (src/hero-stage.tsx + src/styles.css) — całkowite ukrycie źródłowego <video> (display: none, width/height 0, pointer-events: none, disablePictureInPicture, disableRemotePlayback, controls=false, tabIndex=-1) blokujące wtyczki Hover Zoom+ / Imagus / PiP przed wykrywaniem wideo pod kursorem; renderowanie obu trybów (🎬 Oryginał MP4 przez ctx.drawImage w pełnej ostrości DPR na czystej bieli #ffffff oraz 🔤 Szare ASCII z ResizeObserver) na widocznym <canvas>; domyślny estetyczny tryb Dopasuj (Całe HQ) [contain] z 1-klikowym przełącznikiem [ Dopasuj (Całe HQ) | Wypełnij ] (EN: [ Fit (Full HQ) | Fill ]); pointer-events: none na .hero-stage i <canvas> (jedynie pływająca kapsuła kontrolek .hq-hero-bar ma pointer-events: auto); dopasowanie wysokości pustego czatu (min-height: 0; flex: 1 1 0; max-height: calc(100vh - 430px); overflow: hidden) i kompaktowanie .unified-top-bars na niskich ekranach <= 960px, dzięki czemu dolny przycisk ➤ WYŚLIJ na 1440x900 i 1920x1080 jest w 100% widoczny w viewporcie bez scrollowania + twarde asercje Chromium w scripts/e2e-real-browser.mjs i scripts/night-audit.mjs.
 
 ### #209 | 2026-12-21 06:30 | v1.20261221.063040 | commit: `f2cdacc`
 PROMPT #209: 100% Full-Bleed rozciągnięcie sceny wideo HeroStage (Oryginał MP4 16:9 + Szare ASCII) od krawędzi do krawędzi całej środkowej białej przestrzeni pustego czatu (#ffffff, padding: 0, width/height 100%, brak małego pudełka i marginesów), 1-klikowy przełącznik [ Pełne 100% (cover) | Cały kadr (contain) ] w pływającej kapsule w prawym górnym rogu (domyślnie cover), responsywny canvas Szare ASCII z ResizeObserver (DPR-aware, 3 gęstości Gęsty/Średni/Lekki z pełnym tłumaczeniem EN i auto-pause), ochrona przed ściskaniem .chat-log na 1440x900 i przewijaniem pustego czatu w dół oraz twarda asercja getBoundingClientRect() (>= 92% szerokości kolumny czatu) w scripts/e2e-real-browser.mjs + kontrola w scripts/night-audit.mjs.
@@ -99,11 +102,9 @@ PROMPT #184: Naprawa kontrastu przycisku [ ✕ Zamknij ] we wszystkich modalach 
 ### #183 | 2026-12-20 05:16 | v1.20261220.051620 | commit: `f7fba04`
 PROMPT #183: Przebudowa modali podglądu oczka 👁️ (i Auto-Wykresy HQ) na jasne, papierowe tło w trybie jasnym (#ffffff / #f8fafc z kruczoczarnym tekstem #0f172a; ciemny wariant wyłącznie przy aktywnym html[data-theme="dark"]), likwidacja pionowego scrolla na PC (poszerzenie do min(1040px, 95vw), jeden zwarty górny pasek nawigacji z przyciskiem ⚡ Włącz, selektorem 31 funkcji, strzałkami ←/→, przełącznikiem Aa i ✕ Zamknij — bez zdublowanej stopki), dodanie 1-linijkowego banera ⚡ SKRÓT W 2s oraz żółtego zakreślacza markera Stabilo (.hq-hl) we wszystkich 31 podglądach, twarde oddzielenie lekkiej czcionki czytania (font-weight: 400, letter-spacing: 0.005em, line-height: 1.55) od czcionki przycisków oraz nowy przełącznik Aa Czcionka czytania (Inter / Lexend / Atkinson Hyperlegible + rozmiar A 100% / A+ 112% / A++ 124%, zapis w localStorage, dostępny w modalu 👁️ i na pasku obok Prosty/Pełny). Rozszerzony Audyt Nocny 360° (97/97 PASS, 0 sklejonych słów). Wtyczka Chrome 3.0.49 bez zmian.
 
-### #182 | 2026-12-20 04:53 | v1.20261220.045333 | commit: `aeec27e`
-PROMPT #182: Całkowita przebudowa wszystkich 31 podglądów oczka 👁️ w src/feature-demos.tsx na jeden żelazny, stały 4-strefowy szablon (stały nagłówek z licznikiem X/31 i stałym paskiem szybkiego wyboru <select> bez skakania wysokości + Blok #1 Niebieska karta „W 1 zdaniu” z sekcją „Czym to się różni od…?” + Blok #2 Szmaragdowa karta z 3 równymi kafelkami liczbowymi: Skutek dla jakości, Wpływ na tokeny i koszt, Kiedy klikać + Blok #3 Dwie równe karty Czerwona vs Zielona „Przed vs Po” + stała stopka z 4 przyciskami) + czarno na białym wyjaśnienie różnicy Google Deep Research ($0.00 · Pakiet Google, 50–150 stron WWW, 2–4 min, 0 tokenów API) vs Deep Research HQ (Silnik Wewnętrzny HQ, 20–45 s, dowolny model + prywatne pliki Memory HUB) + usunięcie podwójnych ikon i emotek oraz dodanie brakujących oczek | 👁️ ] w #3 Pakiet Google ($0) (Google AI Pro, Google Deep Research, Google NotebookLM, Gemini Canvas) i #2 Memory HUB (Zarządzaj Hubami z naprawionym odstępem ikony gap: 6px, Zassij czat, Wstrzyknij kontekst, Pliki) + automatyczny skaner anty-sklejeniowy w scripts/night-audit.mjs (0 trafień sklejonych wyrazów w 31 podglądach, 100% PASS). Wtyczka Chrome 3.0.49 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #210 | 2026-12-21 | PROMPT #210: Canvas-only HeroStage (src/hero-stage.tsx + src/styles.css) — całkowite ukrycie źródłowego <video> (display: none, width/height 0, pointer-...
 - #209 | 2026-12-21 | PROMPT #209: 100% Full-Bleed rozciągnięcie sceny wideo HeroStage (Oryginał MP4 16:9 + Szare ASCII) od krawędzi do krawędzi całej środkowej białej przest...
 - #208 | 2026-12-21 | PROMPT #208: 100% kompletne tłumaczenie Native Pro EN (🇬🇧 EN) w całym HQ — reaktywny globalny język (useLang/useTx + odwracalny translator runtime EN...
 - #204 | 2026-12-21 | PROMPT #204–#207: (1) #204 Scena powitalna Hero Stage (src/hero-stage.tsx) z kopią 1:1 obu filmów Higgsfield MP4 w hero-media/ (16:9 020050 wyłącznie dl...
