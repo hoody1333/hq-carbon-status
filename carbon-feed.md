@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-22 11:40:45 UTC
-- **GENERATED_WARSAW:** 2026-12-22 12:40:45 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261222.121520
+- **GENERATED_UTC:** 2026-12-22 12:29:15 UTC
+- **GENERATED_WARSAW:** 2026-12-22 13:29:15 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261222.130037
 - **EXT_VERSION:** 3.0.57
 - **EXT_HASH:** e01fc858bf9d620040877435d4c8b16648ae41bbfdde3189a77ca5f1694c3b6d
-- **LAST_DEPLOYED_PROMPT:** #225
-- **NEXT_FREE_PROMPT:** #226
-- **TOTAL_WORKLOG_ENTRIES:** 273
+- **LAST_DEPLOYED_PROMPT:** #226
+- **NEXT_FREE_PROMPT:** #227
+- **TOTAL_WORKLOG_ENTRIES:** 274
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -28,6 +28,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #226 | 2026-12-22 13:00 | v1.20261222.130037 | commit: `0b99fe3`
+PROMPT #226 (HQ-05): Uczciwe stawki wariantów :batch (zero podwójnego 0.5x, zero fałszywego -50%, jawne no_data przy braku cennika), ścisłe wiązanie po custom_id (output_file + error_file + results), status częściowy partial zamiast fałszywego zielonego completed, naprawa F8 (atomowy claim BEGIN IMMEDIATE + batch_item_imports(batch_id, custom_id) dla webhooka i pollera — single, multi, council), uczciwe anulowanie (odmowa cancel_confirmed na finalizing/completed), dwustopniowe Ponów tylko nieudane (POST /api/batch/jobs/{id}/retry-failed, 0 wywołań /v1/chat/completions), prywatność Huba (local_only/no_batch -> HTTP 403), nota retencji JSONL i flagi cofnięcia HQ_BATCH_SUBMIT_ENABLED / HQ_BATCH_RETRY_FAILED_ENABLED; HQ-04 = WDROŻONE, HQ-05 = DO ODBIORU PRZEZ CARBONA; wtyczka Chrome 3.0.57 bez zmian.
 
 ### #225 | 2026-12-22 12:15 | v1.20261222.121520 | commit: `e2c10cb`
 PROMPT #225 (HQ-04): Centralna kwalifikacja trasy (server/api/route-guard.php) z atomową rezerwacją budżetu w SQLite (hq_budget_holds: reserve → settle → release, BEGIN IMMEDIATE, TTL 15 min, idempotentność client_request_key), bramką prywatności Huba (HTTP 403) i utrwaloną polityką $0 (zakaz :online / płatnego failoveru po 429/502/503/timeout); naprawy F6 (dynamiczny timeout per bieg: 180/300/480/600s + stan indeterminate bez ślepego retry + uzgodnienie GET /api/v1/generation), F4 (jeden nadrzędny AbortController przebiegu Rady + 409 Run stopped dla judge/Auto-Mail) oraz F3 (wtyczka Chrome 3.0.57 z HQ_WEB_STOP / HQ_WEB_STOP_ACK / HQ_COUNCIL_STOP bez zmian uprawnień); HQ-03 = WDROŻONE, HQ-04 = DO ODBIORU PRZEZ CARBONA; verify:stop-budget 7/7 PASS, verify:receipts 9/9 PASS, verify:runs 46/46 PASS, verify:dr 47/47 PASS.
@@ -101,11 +104,9 @@ PROMPT #197: 3 kluczowe ulepszenia z analizy HQ-#000019 + wtyczka Chrome v3.0.54
 ### #196 | 2026-12-20 19:45 | v1.20261220.194512 | commit: `3233868`
 PROMPT #196: Naprawa błędu Chrome Backdrop Root + prawdziwy gęsty mleczny Bokeh blur(58px) saturate(250%) contrast(96%) z miękkimi kolorowymi plamami (radial-gradient: szmaragd, błękit, róż, bursztyn) dla okien 👁️ (src/feature-demos.tsx), 💱 Ile PLN NBP (src/nbp-pln.tsx), 📊 Auto-Wykresy HQ i 🎭 Styl (src/style-dropdown.tsx): (1) zewnętrzne kontenery (.ac-modal-backdrop, .hq-eye-backdrop, .hq-floating-wrap, .hq-demo-backdrop, .nbp-modal-backdrop) z twardym backdrop-filter: none !important; filter: none !important; opacity: 1 !important — zero zagnieżdżonego Backdrop Roota blokującego rozmycie karty w Blink/Chrome, (2) na kartach wewnętrznych wyłączono wtórny backdrop-filter i ustawiono matową półprzezroczystość rgba(..., 0.62) przy kruczoczarnym tekście #0f172a i zakreślaczu .hq-hl #fef08a (w trybie ciemnym blur(58px) saturate(220%) na rgba(15,23,42,0.80)), (3) transform: translate3d z #195 siedzi na tym samym elemencie DOM co blur(58px). Dopisano anty-regresję Chrome Backdrop Root + 58px Bokeh w scripts/night-audit.mjs (100% PASS); wtyczka Chrome 3.0.53 i pliki PHP nietknięte.
 
-### #195 | 2026-12-20 19:37 | v1.20261220.193719 | commit: `7ab7560`
-PROMPT #195: Pływające, przesuwane myszką okna PVC (60 FPS Drag & Drop) dla podglądów oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN NBP (src/nbp-pln.tsx) oraz 📊 Auto-Wykresy HQ (src/auto-charts.tsx): (1) nowy lekki hook src/use-draggable-modal.ts oparty na Pointer Events z uchwytem 6 kropek IconGrip, kursorem grab/grabbing, bezpiecznikiem krawędzi viewportu (min. 60px górnego paska i 120px szerokości), wyłączeniem przeciągania na wąskich ekranach S24 Ultra (<=520px), dwuklikiem na nagłówku i przyciskiem ⌖ Wyśrodkuj, (2) tryb pływający bez blokowania czatu pod spodem — pointer-events: none i background: transparent na zewnętrznym kontenerze (.hq-floating-wrap / .hq-eye-backdrop / .nbp-modal-backdrop / .ac-modal-backdrop) oraz pointer-events: auto na samej karcie okna, dzięki czemu można swobodnie przewijać i czytać tabele/wykresy w czacie bez zamykania okna, (3) mocniejsze matowe rozmycie PVC bezpośrednio na karcie okna: backdrop-filter: blur(28px) saturate(180%) z mlecznym kryciem rgba(255, 255, 255, 0.82) i kartami wewnętrznymi 0.65 (w trybie ciemnym analogiczne dymione PVC). Dopisano kontrole w scripts/night-audit.mjs (100% PASS); wtyczka Chrome 3.0.53 oraz pliki PHP nietknięte.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #226 | 2026-12-22 | PROMPT #226 (HQ-05): Uczciwe stawki wariantów :batch (zero podwójnego 0.5x, zero fałszywego -50%, jawne no_data przy braku cennika), ścisłe wiązanie po...
 - #225 | 2026-12-22 | PROMPT #225 (HQ-04): Centralna kwalifikacja trasy (server/api/route-guard.php) z atomową rezerwacją budżetu w SQLite (hq_budget_holds: reserve → settle...
 - #224 | 2026-12-22 | PROMPT #224 (HQ-03): Karta Wykonania i Uczciwy Paragon pod odpowiedzią (src/execution-card.tsx + flaga HQ_EXECUTION_CARD_ENABLED, PL + EN, WCAG >= 4.5:1...
 - #223 | 2026-12-22 | PROMPT #223 (HQ-02): wspólny identyfikator przebiegu run_id i zdarzenia wg OpenTelemetry GenAI w SQLite.
