@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-22 02:27:35 UTC
-- **GENERATED_WARSAW:** 2026-12-22 03:27:35 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261222.024306
+- **GENERATED_UTC:** 2026-12-22 04:26:10 UTC
+- **GENERATED_WARSAW:** 2026-12-22 05:26:10 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261222.043055
 - **EXT_VERSION:** 3.0.56
 - **EXT_HASH:** 67166b7da531e8c471d9d9e166385308b54fd6b2ebc1d7a8ddb2b15fc23f9a44
-- **LAST_DEPLOYED_PROMPT:** #221
-- **NEXT_FREE_PROMPT:** #222
-- **TOTAL_WORKLOG_ENTRIES:** 270
+- **LAST_DEPLOYED_PROMPT:** #223
+- **NEXT_FREE_PROMPT:** #224
+- **TOTAL_WORKLOG_ENTRIES:** 271
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -28,6 +28,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #223 | 2026-12-22 04:30 | v1.20261222.043055 | commit: `3864d25`
+PROMPT #223 (HQ-02): wspólny identyfikator przebiegu run_id i zdarzenia wg OpenTelemetry GenAI w SQLite. Migracja jest addytywna: tabele hq_runs i hq_run_events oraz kolumna usage_logs.run_id. Maszyna stanów (queued → running → partial → completed / error / stopped_locally / cancel_confirmed / indeterminate) nie wskrzesza stanów terminalnych. Osobny billing_status rośnie tylko w górę (unbilled → no_data → no_api_fee → estimated → billed_api). Zdarzenia są idempotentne (klucz UNIQUE). Prywatność: zero treści promptu, odpowiedzi i rozumowania. Wyłącznik HQ_TELEMETRY_RUNS_ENABLED. Ścieżki spięte jednym run_id: A (czat SSE, XField, AI Studio Helium, Rada 3 głosy + Sędzia z generation_id), B (Web przez wtyczkę z requestId; STOP → stopped_locally / no_api_fee), C (Batch z batch_id#custom_id; webhook i poller idempotentne). Nowe GET /api/runs (starsze rozmowy → 200 legacy:true) i POST /api/runs/stop. Higiena: F14 usunięte curl_close() ×41 (gotowość na PHP 8.5), F13 deploy zachowuje blok cPanel handler w .htaccess (scripts/htaccess-preserve.mjs), F11 pieczęć SHA-512 odświeżana po odpowiedzi Helium. Test npm run verify:runs: 46/46 PASS (3 dowody pozytywne + 4 negatywne, izolowana sieć, $0.0000), wpięty do night-audit. HQ-01 → SPRAWDZONE NA TESTOWYM (zostało tylko przełączenie MultiPHP w cPanel), HQ-02 → DO ODBIORU PRZEZ CARBONA. Wtyczka Chrome bez zmian (3.0.56).
 
 ### #221 | 2026-12-22 02:43 | v1.20261222.024306 | commit: `f32d10b`
 PROMPT #221 (HOTFIX-F1 + ODBIÓR HQ-00): naprawa krytycznego błędu P0 F1 z inwentaryzacji HQ-00 — serwer (server/api/chat.php) rozdziela jawny wybór modelu przez Luka (➤ WYŚLIJ, jawnie obsadzony agent/sędzia Rady, płatny slot Master-Biblii) od cichego płatnego failoveru: (1) modele $0.00 (OpenRouter :free, openrouter/free, AI Studio · Helium $0, Web) nigdy nie dostają HTTP 409 przez allowPaidFailover:false; (2) jawnie wybrany płatny model (Claude Opus/Sonnet 5.6, Gemini 4 Neon, DeepSeek 1214 na XField) wykonuje się dokładnie ten wybrany, z zachowaniem Limitu max USD; (3) allowPaidFailover:false nadal twardo blokuje (HTTP 409 „Żelazna blokada $0.00”) każdą ucieczkę na inny płatny model, zdjęcie sufiksu :free po stronie backendu i przemycenie płatnego modelu w trybie zeroSpendLock / strictFreeOnly. Klient (src/chat.tsx, src/api.ts, src/hub-bible-run.ts) wysyła jawnie requestedModel + zeroSpendLock + explicitPaidIntent. Nowy offline harness PHP w night-audit.mjs na prawdziwych funkcjach strażnika: 4 dowody pozytywne + 3 dowody negatywne (13 przypadków) + kontrola, że ten sam harness wykrywa F1 na kodzie sprzed poprawki; 0 wywołań sieci, $0.0000. Karta HQ-00 (#219) odebrana przez Carbona 2026-12-22 (100% PASS) → WDROŻONE w Master-Planie. Wtyczka Chrome bez zmian (3.0.56).
@@ -101,11 +104,9 @@ PROMPT #194: Krytyczna naprawa skrobaczki Gemini Web / Google Deep Research (rap
 ### #193 | 2026-12-20 19:05 | v1.20261220.190519 | commit: `38dbd09`
 PROMPT #193: Optyka „mlecznej wizytówki PVC przyłożonej do okna” (Frosted Milky PVC Blur) w oknach podglądu oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN (NBP) (src/nbp-pln.tsx), 📊 Auto-Wykresy HQ oraz rozwijanego panelu 🎭 Styl (src/style-dropdown.tsx) + naprawa ściśniętych strzałek nawigacji [ ← ] [ → ]: (1) Warstwa tła (.ac-modal-backdrop, .hq-eye-backdrop, .nbp-modal-backdrop) zamieniona z ciemnej kurtyny na krystaliczną mgiełkę rgba(241,245,249,0.18) + blur(4px) (ciemny motyw: rgba(2,6,23,0.34)), (2) główne tafle modali (.hq-demo-modal-v183, .ac-modal, .nbp-modal-card, .style-dd-pop.style-dd-paper) otrzymały półprzezroczysty gradient mlecznego PVC (rgba 0.72 -> 0.62) + backdrop-filter: blur(22px) saturate(185%) brightness(1.03), matową krawędź ciętego PVC i ciemne dymione PVC w trybie dark, (3) wszystkie wewnętrzne karty (⚡ SKRÓT W 2s, 💡 W 1 ZDANIU, 📈 CO ZYSKUJESZ + 3 kafelki, ❌ BEZ / ✅ Z PRZYCISKIEM, karty NBP, Auto-Wykresy i podgląd Styl) przeszły na półprzezroczyste szkło rgba 48%–58% (zero pełnego #ffffff zasłaniającego efekt PVC) przy zachowaniu kruczoczarnego tekstu #0f172a z mikro-obrysem i ostrego zakreślacza .hq-hl, (4) naprawione przyciski [ ← ] [ → ] (.hq-demo-nav-arrow: min-width 38px, height 34px, flex-shrink: 0, ostre ikony SVG). Audyt Nocny 360° 100% PASS, wtyczka Chrome 3.0.52 i pliki PHP nietknięte.
 
-### #192 | 2026-12-20 18:53 | v1.20261220.185325 | commit: `fbab3e1`
-PROMPT #192: Naprawa kolejności deployu wtyczki („najpierw dysk [local-windows-path], dopiero potem serwer hq.lukjohn.com!”) + autonomiczny self-updater w chrome-extension/background.js (v3.0.52, ZERO zmian w permissions/host_permissions): (1) po starcie nowej wersji w chrome.runtime.onInstalled (update/install) background.js z bezpiecznikiem lastReloadedTabForVer i opóźnieniem 600 ms automatycznie przeładowuje otwarte karty https://hq.lukjohn.com/* (koniec Extension context invalidated), (2) okresowy (co 60 s przez alarm hq-ext-self-update) i zdarzeniowy (boot, tabs.onActivated, tabs.onUpdated) check version.json bezpośrednio z background.js z licznikiem retry reloadAttemptsFor (do 4 prób co 15 s) i chrome.runtime.reload(), (3) przebudowa src/ext-update.tsx: koniec wiecznej blokady sessionStorage po 1 próbie — zamiast niej do 3 automatycznych prób w odstępach 12 s (hq_ext_reload_tries_<ver>, modal diagnostyczny dopiero po >25 s i 3 nieudanych próbach), a przycisk ręczny „🔄 Wymuś sygnał Reload + Odśwież HQ” zeruje licznik, wysyła HQ_AUTO_RELOAD_EXTENSION i przy braku ACK w 400 ms zapisuje hq_force_reload_after_refresh='1' + natychmiast odświeża kartę. Wdrożenie wykonane w ścisłej kolejności: 1. Git Push -> 2. Sync i weryfikacja 3.0.52 na dysku C: -> 3. Deploy dist/version.json na serwer. Audyt Nocny 360° 100% PASS, pliki PHP nietknięte.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #223 | 2026-12-22 | PROMPT #223 (HQ-02): wspólny identyfikator przebiegu run_id i zdarzenia wg OpenTelemetry GenAI w SQLite.
 - #221 | 2026-12-22 | PROMPT #221 (HOTFIX-F1 + ODBIÓR HQ-00): naprawa krytycznego błędu P0 F1 z inwentaryzacji HQ-00 — serwer (server/api/chat.php) rozdziela jawny wybór mode...
 - #218 | 2026-12-22 | PROMPT #218: 100% automatyczny 📡 Auto-Radar premier modeli (Auto-Discovery co 12 h) na 4 frontach + ⭐ Moje Flagowce Luka + wtyczka Chrome 3.0.56 — (1)...
 - #217 | 2026-12-22 | PROMPT #217 (3 w 1): (1) Pełna 5-biegowa skrzynia mocy LOW · MED · HIGH · XHIGH · MAX w całym HQ (EffortName 'low' | 'medium' | 'high' | 'xhigh' | 'max'...

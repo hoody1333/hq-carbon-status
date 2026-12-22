@@ -1,17 +1,17 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-22T03:27:05+01:00 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #222 (HQ-01)
+- **ROADMAP_UPDATED:** 2026-12-22T04:30:55+01:00 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #223 (HQ-02)
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** 5ccad8bf210e6df4b192354e712d0cf72cd25e43d1993eb1a89c58dc290ab492
+- **ROADMAP_SOURCE_SHA256:** d5562c0a871e20bf8cf50cb41322965ca4098f539f0da6878000625a2dc83c77
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
-- **BASELINE:** v1.20261222.024306 · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.56
+- **BASELINE:** v1.20261222.043055 · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.56
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 12 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 1 · WYCOFANE 0
-- **PLAN_PROGRESS:** 6.5% (26 kart) · Kolejka 100% · Faza I 12.1% · Faza II 0% · Faza III 0%
+- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 11 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 1 · WDROŻONE 1 · WYCOFANE 0
+- **PLAN_PROGRESS:** 9.8% (26 kart) · Kolejka 100% · Faza I 18.2% · Faza II 0% · Faza III 0%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -63,8 +63,8 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 3 | #219 | Kolejka | WDROŻONE | #218 | #219 (HQ-00) — Inwentaryzacja i dokumentacja wykonania (docs/HQ-00-inwentaryzacja.md) |
 | 4 | #221 | Kolejka | WDROŻONE | #219, HQ-00 | #221 (HOTFIX-F1 + ODBIÓR HQ-00) — naprawa P0 F1: jawny wybór modelu ≠ cichy płatny failover (HTTP 409 na :free, OpenRouter płatnym i XField) |
 | 1 | HQ-00 | Faza I | WDROŻONE | — | Inwentaryzacja i dokumentacja wykonania |
-| 2 | HQ-01 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-00 | Wspierany PHP i próba odtworzenia HQ |
-| 3 | HQ-02 | Faza I | W KOLEJCE | HQ-00 | Wspólny identyfikator przebiegu (run_id) i zdarzenia wg schematu OpenTelemetry GenAI w SQLite |
+| 2 | HQ-01 | Faza I | SPRAWDZONE NA TESTOWYM | HQ-00 | Wspierany PHP i próba odtworzenia HQ |
+| 3 | HQ-02 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-00 | Wspólny identyfikator przebiegu (run_id) i zdarzenia wg schematu OpenTelemetry GenAI w SQLite |
 | 4 | HQ-03 | Faza I | W KOLEJCE | HQ-02 | Karta wykonania i uczciwy paragon |
 | 5 | HQ-04 | Faza I | W KOLEJCE | HQ-02 | Budżet, ponowienia i prawdziwy STOP |
 | 6 | HQ-05 | Faza I | W KOLEJCE | HQ-03, HQ-04 | Batch: stawki, wyniki częściowe i wznawianie |
@@ -242,7 +242,7 @@ Postęp: 100% · WDROŻONE 4
 
 14 kart: jeden identyfikator przebiegu, uczciwy paragon, prawdziwy STOP, Batch bez fałszywych obietnic, odporność wtyczki, pochodzenie kontekstu Huba, oceny jakości, Carbon Feed, Czarna Skrzynka i demo offline.
 
-Postęp: 12.1% · WDROŻONE 1 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 12
+Postęp: 18.2% · WDROŻONE 1 · SPRAWDZONE NA TESTOWYM 1 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 11
 
 ### HQ-00 — Inwentaryzacja i dokumentacja wykonania
 
@@ -288,19 +288,21 @@ Postęp: 12.1% · WDROŻONE 1 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 12
 - **ID:** HQ-01
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 2
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** SPRAWDZONE NA TESTOWYM
 - **ZALEŻNOŚCI:** HQ-00
-- **WYDANIE / DOWÓD:** wersja v1.20261222.024306 · commity #222 (dokumentacja + próba DR, bez zmian w kodzie wykonawczym) · wtyczka 3.0.56 · dokument docs/HQ-01-php-i-odtwarzanie.md
+- **WYDANIE / DOWÓD:** wersja v1.20261222.024306 · commity #222 (dokumentacja + próba DR, bez zmian w kodzie wykonawczym) · wtyczka 3.0.56 · dokument docs/HQ-01-php-i-odtwarzanie.md · odbiór Carbon 2026-12-22 (#223): SPRAWDZONE NA TESTOWYM; czeka na przełączenie MultiPHP przez Luka
 - **LINKI:** docs/HQ-01-php-i-odtwarzanie.md · scripts/dr-restore-drill.mjs · npm run verify:dr · https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
 **Cel:** Udowodnić, że HQ da się w razie awarii odtworzyć od zera na wspieranej wersji PHP — bez zgadywania, bez dotykania produkcji i bez wysyłki jakichkolwiek zleceń lub maili.
 
 **Pełna realizacja:**
+- ODBIÓR CARBONA (#223, 2026-12-22): kod i próba DR są w 100% gotowe na alt-php84/85 (po #223 w kodzie nie ma już ani jednego curl_close(), a deploy zachowuje blok cPanel handler w .htaccess, F13). Zostało tylko kliknięcie Luka w cPanel MultiPHP Manager (instrukcja w docs/HQ-01-php-i-odtwarzanie.md).
 - Runtime produkcji (odczyt, bez zmian): CLI i HTTP = PHP 8.1.34 (ea-php81, domyślna systemowa, LiteSpeed LSAPI), brak AddHandler w .htaccess, .user.ini tylko log błędów. Zainstalowane i wybieralne w MultiPHP: ea-php82 8.2.37, alt-php83 8.3.38, alt-php84 8.4.29, alt-php85 8.5.14, alt-php86 8.6.1 — wszystkie z pdo_sqlite/sqlite3/curl/mbstring/openssl/zip (SQLite 3.55).
 - Zgodność: php -l 30/30 api/*.php na alt-php84/85/86 = 0 błędów i 0 deprecacji kompilacji; runtime pod E_ALL na PHP 8.4.29 (izolowany kontener) = 0 Deprecated/Warning/Notice/Fatal, 0 HTTP 5xx. Jedyna deprecacja 8.5: curl_close() ×41 w 14 plikach (no-op od 8.0) — opisana łatka zgodna z 8.1 i 8.4/8.5, niewdrożona.
 - Próba odtworzenia: scripts/dr-restore-drill.mjs (npm run verify:dr) — syntetyczna instancja zbudowana prawdziwym API (rozmowa z pieczęcią SHA-512, Hub + Master-Biblia + notatka, załącznik, zadanie Batch in_progress w żywym WAL), kopia VACUUM INTO + manifest SHA-256, weryfikator przed startem PHP, kwarantanna kluczy i SMTP, odtworzenie na pusty cel, start PHP 8.4 w osobnej przestrzeni sieciowej z licznikami wyjść, SMTP i mail().
 - Sesje 365 dni: bezstanowe cookie HMAC, przesuwane; brak listy urządzeń i cofnięcia pojedynczego urządzenia; rotacja session_secret wylogowuje wszystkich, ale psuje weryfikację pieczęci — rekomendacja podkarty HQ-01B (Zaufane urządzenia).
 - Instrukcja przełączenia i natychmiastowego cofnięcia PHP w cPanel MultiPHP Manager (GUI) + ostrzeżenie F13 (deploy nadpisuje .htaccess) w docs/HQ-01-php-i-odtwarzanie.md; kontrola runtime PHP (CLI = HTTP, minimum 8.1) i próba DR wpięte do night-audit.
+- Podkarta HQ-01B: Lista zaufanych urządzeń i niezależny klucz pieczęci SHA-512 (z F15). Sesje mają być odwoływalne pojedynczo, a rotacja klucza sesji nie może psuć weryfikacji pieczęci rozmów.
 
 **Kryteria odbioru — pozytywne:**
 - Odtworzona kopia: logowanie i sesja 365 dni, rozmowa z pieczęcią SHA-512 = źródło, Hub + Master-Biblia bajt w bajt + notatka, załącznik (SHA-256 bajtów), zadanie Batch widoczne jako in_progress, eksport Huba i DOCX, czat SSE na atrapie — 47/47 PASS; odtworzenie z weryfikacją mediana 5.2 ms (5 przebiegów), start PHP ≈ 80 ms.
@@ -329,35 +331,40 @@ Postęp: 12.1% · WDROŻONE 1 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 12
 - **ID:** HQ-02
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 3
-- **STATUS:** W KOLEJCE
+- **STATUS:** DO ODBIORU PRZEZ CARBONA
 - **ZALEŻNOŚCI:** HQ-00
+- **WYDANIE / DOWÓD:** wersja v1.20261222.043055 · commity #223 (HQ-02) · wtyczka 3.0.56 · dokument docs/HQ-02-wspolny-run-id.md
+- **LINKI:** docs/HQ-02-wspolny-run-id.md · scripts/verify-hq02-runs.mjs · npm run verify:runs · https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
 **Cel:** Każde zlecenie HQ dostaje jeden run_id, który spina wszystkie etapy, próby i identyfikatory dostawców — tak, by dało się bez zgadywania odpowiedzieć „co się stało, ile kosztowało i czy się skończyło” (naprawa F2).
 
 **Pełna realizacja:**
-- Tabele SQLite runs / run_events (lub równoważne) ze zdarzeniami nazwanymi wg semantyki OpenTelemetry GenAI (gen_ai.operation.name, gen_ai.request.model, gen_ai.response.id, gen_ai.usage.input_tokens/output_tokens itd.), bez zależności od zewnętrznego kolektora.
-- Mapowanie: zlecenie → etapy (zwiad, odpowiedź, sędzia, mail, zapis) → próby (ponowienia, failover, zmiana modelu) → ID dostawcy (generation_id OpenRoutera, batch id + custom_id, requestId wtyczki, ID XField).
-- Stany przebiegu: `oczekuje`, `działa`, `częściowy`, `zakończony`, `błąd`, `zatrzymany lokalnie`, `anulowanie potwierdzone`, `wynik nierozstrzygnięty` + OSOBNY stan rozliczenia (np. nierozliczony / szacunek / rozliczony przez API / bez opłaty API / brak danych).
-- Idempotentność: duplikaty zdarzeń i spóźnione rozliczenia (np. usage po STOP, webhook po pollerze) są scalane po kluczu (run_id + attempt + provider_id) i NIE wskrzeszają zakończonego/zatrzymanego przebiegu.
-- Prywatność: domyślnie brak zapisu pełnych rozmów i ukrytego myślenia w zdarzeniach — tylko metadane, liczniki i skróty; pełna treść pozostaje w istniejących tabelach rozmów pod dotychczasową kontrolą.
-- Przekazanie requestId wtyczki do web-chat/finish oraz zapis generation_id z chunku OpenRoutera (drobne dopiski z macierzy HQ-00).
+- Migracja addytywna SQLite: tabele hq_runs (run_id, conversation_id, message_id, mode, config_version, planned_route_json, actual_route_json, run_status, billing_status, started_at/updated_at/finished_at, ttft_ms, duration_ms, provider_summary_json) i hq_run_events (idempotency_key UNIQUE, seq, stage, attempt, event_name, attrs_json, created_at) oraz kolumna usage_logs.run_id.
+- Zdarzenia wg OpenTelemetry GenAI: gen_ai.client.operation.start / token.first / operation.progress / operation.finish / operation.error / stop.local / cancel.confirmed i gen_ai.billing.recorded; atrybuty gen_ai.system, gen_ai.request.model, gen_ai.response.id, gen_ai.usage.*.
+- Maszyna stanów run_status: queued → running → partial → completed | error | stopped_locally | cancel_confirmed, plus indeterminate. Stan terminalny nigdy nie jest wskrzeszany (próba zapisuje się jako hq.resurrection_blocked). Osobny billing_status rośnie tylko w górę: unbilled → no_data → no_api_fee → estimated → billed_api.
+- Ścieżka A: czat SSE, XField, AI Studio Helium i Rada (głosy scout/critic + Sędzia judge, sędzia zapasowy attempt 2) pod jednym run_id z generation_id dostawcy. Ścieżka B: Web przez wtyczkę z requestId; STOP daje stopped_locally i no_api_fee. Ścieżka C: Batch z batch_id#custom_id, webhook i poller są idempotentne.
+- API: GET /api/runs (run_id / conversation_id / message_id; starsze rozmowy dają 200 {ok:true, legacy:true, runs:[], events:[]}) oraz POST /api/runs/stop. Prywatność: zero treści promptu, odpowiedzi i rozumowania w zdarzeniach. Wyłącznik HQ_TELEMETRY_RUNS_ENABLED=0.
+- Higiena wydania: F14 (usunięte curl_close() ×41 w 14 plikach), F13 (scripts/htaccess-preserve.mjs zachowuje bloki cPanel w .htaccess przy deployu), F11 (pieczęć SHA-512 odświeżana po odpowiedzi AI Studio · Helium).
 
 **Kryteria odbioru — pozytywne:**
-- Jedno zlecenie z Radą (3 modele + sędzia) daje 1 run_id i pełne drzewo etapów/prób z ID dostawców.
-- Spóźnione zdarzenie rozliczenia aktualizuje wyłącznie stan rozliczenia.
+- POS#1: jedno zlecenie Rady (3 głosy + Sędzia) daje 1 run_id i pełne drzewo etapów i prób z 4 ID generacji. Czat SSE zapisuje TTFT, czas, tokeny i koszt, a usage_logs.run_id jest powiązane. Web STOP daje stopped_locally + no_api_fee z requestId. Batch przechodzi queued → completed z batch_id#custom_id. PASS.
+- POS#2: spóźnione rozliczenie podnosi wyłącznie billing_status (run_status bez zmian). PASS.
+- POS#3: starsza rozmowa bez run_id się otwiera i eksportuje (DOCX + wydruk), a GET /api/runs zwraca dla niej legacy:true i HTTP 200. PASS.
 
 **Kryteria odbioru — negatywne (Negatywny Weryfikator):**
-- Duplikat zdarzenia `zakończony` nie tworzy drugiego wiersza ani drugiego kosztu (test na zatrutym duplikacie).
-- Spóźniony `usage` po `zatrzymany lokalnie` NIE zmienia stanu na `zakończony` — próba wskrzeszenia jest odrzucona i zalogowana.
-- Skan tabel zdarzeń pod kątem pełnej treści promptu/myślenia: znalezienie = FAIL.
+- NEG#1: zatruty duplikat zdarzenia finish daje 1 wiersz i 1 koszt (kontrola dyskryminacji: inny klucz daje 2 wiersze). PASS.
+- NEG#2: spóźnione usage około 3 s po STOP podnosi billing do billed_api, ale run_status zostaje stopped_locally, a próba wskrzeszenia jest zalogowana. PASS.
+- NEG#3: skan tabel zdarzeń pod kątem kanarków treści promptu, odpowiedzi i myślenia nic nie znajduje (znalezienie oznaczałoby FAIL). PASS.
+- NEG#4: GET /api/runs bez sesji daje 401, zły run_id daje 422. PASS.
 
 **Testy:**
-- Testy jednostkowe PHP maszyny stanów (wszystkie przejścia dozwolone i zabronione)
-- Replay zatrutych sekwencji zdarzeń (duplikaty, odwrócona kolejność, spóźnione rozliczenie)
-- Migracja SQLite na kopii z HQ-01
+- npm run verify:runs (scripts/verify-hq02-runs.mjs): 46/46 PASS, izolowana sieć (unshare -rn), atrapa dostawców, PHP 8.4 pod E_ALL, $0.0000
+- Maszyna stanów (wszystkie przejścia dozwolone i zabronione), odwrócona kolejność zdarzeń, wyłącznik telemetrii
+- node scripts/htaccess-preserve.mjs --self-test (F13: 4 dowody pozytywne + 1 negatywny)
+- php -l lokalnie 8.4 oraz zdalnie 8.1 i alt-php85; npm run verify:dr; npm run verify:browser (Chromium w Linuksie); night-audit --report
 
 **Plan cofnięcia:**
-- Nowe tabele są addytywne: wyłączenie flagi zapisu zdarzeń + git revert; istniejące tabele rozmów nietknięte, migracja odwracalna (DROP nowych tabel na kopii po weryfikacji).
+- git revert commitów #223 i ponowne wgranie api/*.php oraz dist/ z wydania v1.20261222.024306. Tabele hq_runs i hq_run_events oraz kolumna usage_logs.run_id są addytywne i mogą zostać. Natychmiastowe wyłączenie bez deployu: HQ_TELEMETRY_RUNS_ENABLED=0.
 
 **Wzorce GitHub:** open-telemetry/semantic-conventions — GenAI spans & events · OpenRouter generation API (generation_id → koszt) · Stripe idempotency keys — wzorzec idempotentności
 

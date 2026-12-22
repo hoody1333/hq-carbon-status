@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-22 03:27 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261222.024306
+- **WYGENEROWANO:** 2026-12-22 05:25 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261222.043055
 - **EXT_VERSION:** 3.0.56
-- **COMMIT:** f32d10b
-- **WYNIK:** 231/231 kontroli — 100% PASS ✅
+- **COMMIT:** 3864d25
+- **WYNIK:** 248/248 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -17,7 +17,7 @@
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
-| 6 | Backend PHP + SQLite (read-only SSH) | 33/33 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 6 | Backend PHP + SQLite (read-only SSH) | 50/50 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
 | 8 | Dziennik Prac + Carbon Feed | 72/72 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
@@ -30,7 +30,7 @@
 - **S24 Ultra 384x854:** 58 skanów, 1217 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
 - **BŁĘDY KONSOLI / pageerror / unhandledrejection:** 0
 - **SAMOWOLNE WYSYŁKI PROMPTÓW:** 0
-- **CZAS BIEGU:** 918 s
+- **CZAS BIEGU:** 911 s
 
 ### Usterki złapane przez Chromium i naprawione w #201
 - 🔧 Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits)
@@ -233,14 +233,31 @@
 - ✅ PROMPT #222 (HQ-01): runtime PHP produkcji — CLI 8.1.34 = HTTP 8.1.34 (minimum HQ 8.1; plan migracji w docs/HQ-01-php-i-odtwarzanie.md)
 - ✅ PROMPT #222 (HQ-01): runbook podaje aktualną wersję runtime produkcji (8.1.34)
 - ✅ PROMPT #222 (HQ-01): scripts/dr-restore-drill.mjs + npm run verify:dr
-- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 5.625 ms, PHP 8.4.29, izolowana sieć, $0.0000)
+- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 5.278 ms, PHP 8.4.29, izolowana sieć, $0.0000)
 - ✅ PROMPT #222 (HQ-01) DOWÓD POZYTYWNY: odtworzona instancja — logowanie i sesja 365 dni, pieczęć SHA-512 = źródło, Hub + Master-Biblia, załącznik (SHA-256 bajtów), kolejka Batch in_progress, eksport Huba i DOCX, czat SSE na atrapie
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #1: usunięty plik załącznika → weryfikator zgłasza brak, endpoint media zwraca 404 (nie fałszywe 200)
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #2: ucięta / uszkodzona kopia SQLite → odmowa (integrity_check ≠ ok), brak pustej bazy w celu
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #3: 0 wyjść API, 0 SMTP, 0 mail() przy starcie i odczytach (w tym zadania Batch) + kontrola dyskryminacji (canary bez kwarantanny złapany)
 - ✅ PROMPT #222 (HQ-01): PHP 8.4.29 pod E_ALL w próbie — 0 Deprecated/Warning/Notice/Fatal, 0 HTTP 5xx w przeglądzie endpointów
 - ✅ PROMPT #222 (HQ-01): runbook docs/HQ-01-php-i-odtwarzanie.md istnieje, ma sekcje (runtime, zgodność 8.4/8.5, przełączenie i cofnięcie PHP, runbook DR, HQ-01B) i zero wycieków
-- ✅ PROMPT #222 (HQ-01): karta w odbiorze nie zmienia wydania — public/version.json = wersja bazowa karty (v1.20261222.024306)
+- ✅ PROMPT #222 (HQ-01): status karty HQ-01 = SPRAWDZONE NA TESTOWYM
+- ✅ PROMPT #223 (HQ-02): scripts/verify-hq02-runs.mjs + npm run verify:runs
+- ✅ PROMPT #223 (HQ-02): verify:runs 100% PASS (46/46, PHP 8.4.29, izolowana sieć, $0)
+- ✅ PROMPT #223 (HQ-02): migracja addytywna — hq_runs + hq_run_events + usage_logs.run_id, legacy rozmowy i eksport bez błędów
+- ✅ PROMPT #223 (HQ-02) DOWÓD POZYTYWNY #1: ścieżki A (czat SSE + Rada 3 głosy + Sędzia pod 1 run_id), B (Web requestId + STOP → stopped_locally / no_api_fee), C (Batch batch_id + custom_id)
+- ✅ PROMPT #223 (HQ-02) DOWÓD POZYTYWNY #2: spóźnione rozliczenie podnosi wyłącznie billing_status (run_status bez zmian)
+- ✅ PROMPT #223 (HQ-02) DOWÓD NEGATYWNY #1: zatruty duplikat zdarzenia finish → 1 wiersz, 1 koszt (kontrola: inny klucz = 2 wiersze)
+- ✅ PROMPT #223 (HQ-02) DOWÓD NEGATYWNY #2: spóźnione usage po STOP nie wskrzesza stopped_locally → completed
+- ✅ PROMPT #223 (HQ-02) DOWÓD NEGATYWNY #3: skan tabel zdarzeń — zero treści promptu / odpowiedzi / rozumowania
+- ✅ PROMPT #223 (HQ-02) DOWÓD NEGATYWNY #4: GET /api/runs bez sesji → 401, zły run_id → 422
+- ✅ PROMPT #223 (HQ-02): maszyna stanów (wszystkie przejścia), odwrócona kolejność zdarzeń, wyłącznik HQ_TELEMETRY_RUNS_ENABLED=0 (czat działa, 0 tabel)
+- ✅ PROMPT #223 (F14): zero curl_close() w server/api/*.php (31 plików; deprecacja PHP 8.5)
+- ✅ PROMPT #223 (HQ-02): server/api/runs.php bez słów Imunify360 i bez backticków
+- ✅ PROMPT #223 (F11): ścieżka AI Studio · Helium odświeża pieczęć SHA-512 po zapisie odpowiedzi
+- ✅ PROMPT #223 (F13): scalanie .htaccess zachowuje blok cPanel handler bajt w bajt, idempotentnie (dowód negatywny: naiwna kopia go gubi)
+- ✅ PROMPT #223 (F13): scripts/deploy.ps1 pobiera żywy .htaccess i scala go przed spakowaniem dist/
+- ✅ PROMPT #223 (HQ-02): dokument docs/HQ-02-wspolny-run-id.md (schemat, maszyna stanów, rozliczenie, /api/runs, prywatność, wyłącznik, F11/F13/F14) bez wycieków
+- ✅ PROMPT #223: karty planu — HQ-01 = SPRAWDZONE NA TESTOWYM, HQ-02 = DO ODBIORU PRZEZ CARBONA
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (13)
@@ -265,7 +282,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261222.024306)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261222.043055)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -318,11 +335,11 @@
 - ✅ PROMPT #220: roadmap.md istnieje (docs/roadmap.md + mirror hq-carbon-status/roadmap.md)
 - ✅ PROMPT #220: roadmap.md = render z docs/hq-master-roadmap.json 1:1 (kopia lokalna i mirror, ten sam SHA-256 źródła)
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 5ccad8bf210e)
+- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła d5562c0a871e)
 - ✅ PROMPT #220: dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce public/dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 5ccad8bf210e)
+- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła d5562c0a871e)
 - ✅ PROMPT #220: public/dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka public/dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: test negatywny wycieku — docs/hq-master-roadmap.json i roadmap.md: 0 trafień (sk-xf-, sk-or-, AIza, ghp_, github_pat_, prywatny host, login serwera, katalog danych, katalog domowy, IPv4, e-mail, PEM…)
