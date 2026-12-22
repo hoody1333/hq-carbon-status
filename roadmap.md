@@ -1,17 +1,17 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-22 19:47 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #229 (HOTFIX)
+- **ROADMAP_UPDATED:** 2026-12-22 21:58 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #230 (UI-3D-RECT)
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** 00d665673d9209fb3151213bfe011e8721bde58175a816512a8752ee7536fc21
+- **ROADMAP_SOURCE_SHA256:** 29f4b0f72c58f6b5f14e5624f587521d6774794dcfc0bd12659a609c8f7152ef
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
-- **BASELINE:** v1.20261222.194720 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.59
+- **BASELINE:** v1.20261222.215845 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.59
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 6 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 7 · WYCOFANE 0
-- **PLAN_PROGRESS:** 29.6% (26 kart) · Kolejka 100% · Faza I 55% · Faza II 0% · Faza III 0%
+- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 6 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 0 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 8 · WYCOFANE 0
+- **PLAN_PROGRESS:** 30.8% (26 kart) · Kolejka 100% · Faza I 57.1% · Faza II 0% · Faza III 0%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -69,7 +69,7 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 5 | HQ-04 | Faza I | WDROŻONE | HQ-02 | Budżet, ponowienia i prawdziwy STOP |
 | 6 | HQ-05 | Faza I | WDROŻONE | HQ-03, HQ-04 | Batch: stawki, wyniki częściowe i wznawianie |
 | 7 | HQ-06 | Faza I | WDROŻONE | HQ-02 | Odporność integracji webowych i bezpieczny tryb ręczny (+ Dopisek Worker Kill & Zgodność Wersji) |
-| 8 | HQ-07 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-02 | Huby: pochodzenie kontekstu („Model dostał”) i pakiet przekazania wątku |
+| 8 | HQ-07 | Faza I | WDROŻONE | HQ-02 | Huby: pochodzenie kontekstu („Model dostał”) i pakiet przekazania wątku |
 | 9 | HQ-12 | Faza I | W KOLEJCE | HQ-07 | „Sprawdź, co się zmieniło od tej decyzji” — Aktualność decyzji w Hubie |
 | 10 | HQ-08 | Faza I | W KOLEJCE | HQ-03, HQ-07 | Rada i Ślepa Arena: zestaw 30 ocen jakości |
 | 11 | HQ-09 | Faza I | W KOLEJCE | HQ-04, HQ-08 | Auto-Dobór w cieniu i uproszczone wejście |
@@ -242,7 +242,7 @@ Postęp: 100% · WDROŻONE 4
 
 14 kart: jeden identyfikator przebiegu, uczciwy paragon, prawdziwy STOP, Batch bez fałszywych obietnic, odporność wtyczki, pochodzenie kontekstu Huba, oceny jakości, Carbon Feed, Czarna Skrzynka i demo offline.
 
-Postęp: 55% · WDROŻONE 7 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 6
+Postęp: 57.1% · WDROŻONE 8 · W KOLEJCE 6
 
 ### HQ-00 — Inwentaryzacja i dokumentacja wykonania
 
@@ -532,7 +532,7 @@ Postęp: 55% · WDROŻONE 7 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 6
 - **ID:** HQ-07
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 8
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-02
 
 **Cel:** Luk widzi dokładnie, co z Huba trafiło do modelu, może to odznaczyć przed wysyłką, a prywatny Hub nigdy nie wycieka do Web ani API.

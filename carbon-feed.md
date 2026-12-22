@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-22 20:04:17 UTC
-- **GENERATED_WARSAW:** 2026-12-22 21:04:17 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261222.194720
+- **GENERATED_UTC:** 2026-12-22 21:27:38 UTC
+- **GENERATED_WARSAW:** 2026-12-22 22:27:38 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261222.215845
 - **EXT_VERSION:** 3.0.59
 - **EXT_HASH:** 62510bf3b971c7c8cccf92a32de7e08ec9711effc0cada397b73d29f7bc670c6
-- **LAST_DEPLOYED_PROMPT:** #229
-- **NEXT_FREE_PROMPT:** #230
-- **TOTAL_WORKLOG_ENTRIES:** 277
+- **LAST_DEPLOYED_PROMPT:** #230
+- **NEXT_FREE_PROMPT:** #231
+- **TOTAL_WORKLOG_ENTRIES:** 278
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -28,6 +28,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #230 | 2026-12-22 21:58 | v1.20261222.215845 | commit: `54c9409`
+PROMPT #230 (UI-3D-RECT): przyciski w sekcjach #1–#3, pasku akcji, kompozytorze i szufladach modeli to teraz prostokątne klawisze 3D (6px) z mocnym kontrastem, czytelne kostki OFF i ● ON, jeden moduł z okiem 👁️, blokady z przerywaną ramką i kłódką; „Przejmij wątek”, „Ile PLN” i „Szukaj najtaniej MAX” są już tylko w pasku nad czatem (bez dubli). HQ-07 oznaczone jako WDROŻONE. Wtyczka Chrome 3.0.59 bez zmian.
 
 ### #229 | 2026-12-22 19:47 | v1.20261222.194720 | commit: `c8a30af`
 PROMPT #229 (HOTFIX): wtyczka Chrome 3.0.59 klika wyłącznie prawdziwe przełączniki (koniec otwierania „Mojej aktywności” Google; najwyżej jedna karta robocza na dostawcę w przebiegu), jeden ■ STOP (Esc) zatrzymuje czat, Dopytywacza, Huby, Radę i kolejki wtyczki oraz zamyka karty robocze HQ, pigułki Google działają od pierwszego kliknięcia bez otwierania kart, licznik „X dziś” w aktywnej pigułce jest biały i czytelny, lista modeli Gensparka i Perplexity jest oczyszczona i pogrupowana. Uprawnienia wtyczki bez zmian.
@@ -101,11 +104,9 @@ PROMPT #201: Prawdziwy silnik przeglądarkowy E2E — scripts/e2e-real-browser.m
 ### #200 | 2026-12-20 22:42 | v1.20261220.224240 | commit: `f82df7e`
 PROMPT #200: Przebudowa kapsuł z oczkiem (.hq-split-pill) na jedną bezszwową kapsułę chromowanego szkła (koniec podwójnych zaokrągleń, zielono-fioletowego zgrzytu i sklejonego Auto-WykresyON): (1) zewnętrzny kontener .hq-split-pill przejmuje 100% tła, ramki, cienia i górnego łuku ::before, a wewnętrzne .hq-split-main i .hq-split-eye mają twardy reset (background: transparent, border: none, border-radius: 0, brak ::before) oraz prostą pionową kreskę 1px, (2) usunięto neonowy fiolet (#8b5cf6/#7c3aed) z sekcji Weryfikacja & Analiza HQ (chłodna stal #f8fafc / #cbd5e1 / #1e3a8a) oraz przycisków .hq-split-glass — wprowadzono spójną paletę: Perłowo-Srebrne szkło w stanie OFF, Królewski Szafir (#2563eb -> #1e40af) dla narzędzi analitycznych/Google oraz Głęboki Szmaragd (#10b981 -> #047857) dla przełączników wykonawczych/darmowych (Sieć, Auto-Wykresy, Auto-Dopytywacz, Szukaj najtaniej MAX) z monochromatycznym szklanym chipem ON rgba(255,255,255,0.22) i białą ikoną oka #ffffff, (3) wymuszono czyste odstępy (gap: 7px + margin-left: 4px) przy plakietkach ON/OFF oraz klasy is-on/is-off na rodzicach .hq-split-pill (src/chat.tsx, src/deal-hunter.tsx, src/webchat.tsx), (4) dopisano 4 kontrole anty-Frankensteinowe do scripts/night-audit.mjs przy 100% zachowaniu bramek #199. Wtyczka Chrome 3.0.55 i pliki PHP nietknięte.
 
-### #199 | 2026-12-20 22:34 | v1.20261220.223401 | commit: `06f72dd`
-PROMPT #199 (AWARYJNY HOTFIX): Naprawa krytycznego błędu React Error #310 powodującego biały ekran HQ po kliknięciu dowolnego oczka 👁️: (1) przeniesiono hook useDraggableModal w komponencie FeatureDemosHost (src/feature-demos.tsx, wcześniej linia 1760 po early return w linii 1582) na samą górę komponentu przed wszystkimi instrukcjami warunkowymi — skaner AST po całym src/*.ts(x) (113 plików) zwraca 0 naruszeń kolejności hooków, (2) dodano src/error-boundary.tsx z globalnym RootErrorBoundary w src/main.tsx (karta odzyskiwania zamiast białego ekranu) oraz ModalErrorBoundary izolującym osobno FeatureDemosHost, NbpPlnModalHost, VizStudio i Arsenal3Host, (3) dodano w scripts/night-audit.mjs (via scripts/audit-react-lifecycle.mjs) 2 twarde bramki anty-regresyjne: skaner AST kolejności hooków oraz prawdziwy 2-fazowy test cyklu życia React 19 (createRoot + flushSync) dla przejść closed -> open -> wszystkie 43 oczka -> closed + NbpPlnModalHost + AutoChartDemoModal (100% PASS). Wtyczka Chrome 3.0.55 i pliki PHP nietknięte.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #230 | 2026-12-22 | PROMPT #230 (UI-3D-RECT): przyciski w sekcjach #1–#3, pasku akcji, kompozytorze i szufladach modeli to teraz prostokątne klawisze 3D (6px) z mocnym kont...
 - #229 | 2026-12-22 | PROMPT #229 (HOTFIX): wtyczka Chrome 3.0.59 klika wyłącznie prawdziwe przełączniki (koniec otwierania „Mojej aktywności” Google; najwyżej jedna karta ro...
 - #228 | 2026-12-22 | PROMPT #228 (HQ-07): Huby — „Model dostał” przed i po wysyłce (pochodzenie, wykluczanie fragmentów i załączników, ten sam tekst w API i Web), rozdział ź...
 - #227 | 2026-12-22 | PROMPT #227 (HQ-06): odporność integracji Web i bezpieczny tryb ręczny — kontrakt hq-web/v2 (10 stanów; jedynie done to sukces), detektor DOM i 6 próbek...
