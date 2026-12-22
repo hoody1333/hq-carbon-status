@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-22 16:19:56 UTC
-- **GENERATED_WARSAW:** 2026-12-22 17:19:56 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261222.162724
+- **GENERATED_UTC:** 2026-12-22 18:14:30 UTC
+- **GENERATED_WARSAW:** 2026-12-22 19:14:30 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261222.182626
 - **EXT_VERSION:** 3.0.58
 - **EXT_HASH:** 6b7a1692d628b4f36350acedf7621d0ff3c747df4525d5cd03311301afb100a1
-- **LAST_DEPLOYED_PROMPT:** #227
-- **NEXT_FREE_PROMPT:** #228
-- **TOTAL_WORKLOG_ENTRIES:** 275
+- **LAST_DEPLOYED_PROMPT:** #228
+- **NEXT_FREE_PROMPT:** #229
+- **TOTAL_WORKLOG_ENTRIES:** 276
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -28,6 +28,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #228 | 2026-12-22 18:26 | v1.20261222.182626 | commit: `344c784`
+PROMPT #228 (HQ-07): Huby — „Model dostał” przed i po wysyłce (pochodzenie, wykluczanie fragmentów i załączników, ten sam tekst w API i Web), rozdział źródło / synteza / zatwierdzona decyzja, propozycje zmian przy sprzecznościach (bez cichej podmiany), pakiet przekazania w „Przejmij wątek”, pełna blokada prywatnego Huba, wyszukiwanie hybrydowe #148 + SQLite FTS5, naprawa przycisku „Wstrzyknij kontekst”; HQ-06 = WDROŻONE, HQ-07 = DO ODBIORU PRZEZ CARBONA; wtyczka Chrome 3.0.58 bez zmian.
 
 ### #227 | 2026-12-22 16:27 | v1.20261222.162724 | commit: `b2546e9`
 PROMPT #227 (HQ-06): odporność integracji Web i bezpieczny tryb ręczny — kontrakt hq-web/v2 (10 stanów; jedynie done to sukces), detektor DOM i 6 próbek dla Genspark/Gemini/Perplexity, koniec fałszywego „gotowe” (logowanie, zmieniony układ, pusty wynik, sam plan), szkic zachowany i przycisk „Otwórz oryginał ręcznie”, zero automatycznego ponawiania i cichego płatnego fallbacku, przetrwanie restartu service workera MV3 bez ponownej wysyłki, macierz zgodności 2×2, przeterminowany limit jako „nieaktualny”; HQ-05 = WDROŻONE, HQ-06 = DO ODBIORU PRZEZ CARBONA; wtyczka Chrome 3.0.58 (uprawnienia bez zmian).
@@ -101,11 +104,9 @@ PROMPT #199 (AWARYJNY HOTFIX): Naprawa krytycznego błędu React Error #310 powo
 ### #198 | 2026-12-20 22:12 | v1.20261220.221218 | commit: `50700c7`
 PROMPT #198: Naprawa 3 wkurwiaczy z testu Luka + wtyczka Chrome v3.0.55 (ZERO zmian permissions): (1) Auto-Dopytywacz (src/interrogator.tsx + src/chat.tsx) dołącza pod maską ostatnie 2–4 wiadomości bieżącego wątku ([KONTEKST POPRZEDNIEJ ROZMOWY W TYM WĄTKU] + [PIERWOTNE PYTANIE UŻYTKOWNIKA] + [ODPOWIEDZI UŻYTKOWNIKA Z ANKIETY AUTO-DOPYTYWACZA]) przy ponownym strzale (zarówno dla silników Web $0, jak i API), z twardą instrukcją wykorzystania wszystkich kwot i tabel z wątku (koniec komunikatów 'w tym wątku nie ma wcześniejszej wiadomości'), przy czystym dymku widocznym w czacie, (2) domyślny rekomendowany silnik #1 w ankiecie Auto-Dopytywacza to darmowy Genspark AI Chat · Gemini 4 Carbon ($0.00 — żywy Google Hotels & SERP) zamiast płatnego Kimi K3.1 Pro Uncensored (XField) — płatne modele API wybierane wyłącznie ręcznie z listy, (3) automatyczne sprzątanie tymczasowych kart roboczych w chrome-extension/background.js (v3.0.55): zbiór openedByHqTempTabIds (z persystencją w chrome.storage.session i czyszczeniem w chrome.tabs.onRemoved) + closeHqTempTab zamykający wyłącznie karty otwarte przez HQ (NIGDY kart otwartych ręcznie przez użytkownika!). Audyt scripts/night-audit.mjs 100% PASS; pliki PHP nietknięte.
 
-### #197 | 2026-12-20 20:00 | v1.20261220.200019 | commit: `732a21a`
-PROMPT #197: 3 kluczowe ulepszenia z analizy HQ-#000019 + wtyczka Chrome v3.0.54 (ZERO zmian permissions): (1) podniesienie limitu oczekiwania dla aktywnie pracujących silników (Genspark Super Agent / Carbon, Gemini Deep Research, Perplexity Pro, Szukaj najtaniej MAX) ze 185 s do 420 s (420 000 ms = 7 minut) w src/webchat.tsx, chrome-extension/background.js, chrome-extension/content-council.js i public/ext-rules.json (rulesVersion 2026.12.20.4), (2) twardy nakaz w buildDealHunterMaxPrompt (src/deal-hunter.tsx) odpytywania Google Hotels / Google Flights SERP (google.com/travel/hotels i google.com/travel/flights w PLN) oraz hurtowni meta-search (Agoda z przekierowania Google Hotels, Vio.com, Super.com, Trip.com via Google, Stayforlong, Axel, Booking.com, strona direct) + analiza płatności kartą wielowalutową (Curve Pay / Revolut, PLN vs PHP/USD, ostrzeżenie o prowizjach weekendowych) + 1-klikowy przełącznik silnika $0 w pasku uzbrojenia (domyślnie Genspark AI Chat · Carbon $0, Google Deep Research $0, Perplexity Pro $0, bieżący silnik — ZERO auto-wysyłki, wysyła wyłącznie czerwone ➤ WYŚLIJ), (3) 1-klikowe przyciski weryfikacji na żywo Google Hotels (PLN) i Google Flights (PLN) (0 tokenów, nowa karta) na pasku Łowcy Cen MAX i pod odpowiedziami dot. hoteli/lotów. Audyt scripts/night-audit.mjs 100% PASS.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #228 | 2026-12-22 | PROMPT #228 (HQ-07): Huby — „Model dostał” przed i po wysyłce (pochodzenie, wykluczanie fragmentów i załączników, ten sam tekst w API i Web), rozdział ź...
 - #227 | 2026-12-22 | PROMPT #227 (HQ-06): odporność integracji Web i bezpieczny tryb ręczny — kontrakt hq-web/v2 (10 stanów; jedynie done to sukces), detektor DOM i 6 próbek...
 - #226 | 2026-12-22 | PROMPT #226 (HQ-05): Uczciwe stawki wariantów :batch (zero podwójnego 0.5x, zero fałszywego -50%, jawne no_data przy braku cennika), ścisłe wiązanie po...
 - #225 | 2026-12-22 | PROMPT #225 (HQ-04): Centralna kwalifikacja trasy (server/api/route-guard.php) z atomową rezerwacją budżetu w SQLite (hq_budget_holds: reserve → settle...
