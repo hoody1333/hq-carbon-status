@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-22 00:51 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261222.001059
-- **EXT_VERSION:** 3.0.55
+- **WYGENEROWANO:** 2026-12-22 01:43 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261222.012406
+- **EXT_VERSION:** 3.0.56
 - **COMMIT:** pending
-- **WYNIK:** 185/185 kontroli — 100% PASS ✅
+- **WYNIK:** 193/193 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -14,23 +14,23 @@
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 8/8 | ✅ ZALICZONE |
 | 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 42/42 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
-| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 19/19 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
+| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 20/20 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 11/11 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 12/12 | ✅ ZALICZONE |
-| 8 | Dziennik Prac + Carbon Feed | 49/49 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 8 | Dziennik Prac + Carbon Feed | 56/56 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
 ## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
 
 - **WYNIK:** ✔ 100% REAL BROWSER PASS — 0 błędów
-- **REALNE KLIKNIĘCIA:** 3088
+- **REALNE KLIKNIĘCIA:** 3104
 - **OCZKA 👁️:** 271 otwarć (40 unikalnych), 1720 odwiedzonych kart
-- **PC 1440x900:** 361 skanów, 15485 elementów, 0 usterek wizualnych
+- **PC 1440x900:** 365 skanów, 15623 elementów, 0 usterek wizualnych
 - **S24 Ultra 384x854:** 58 skanów, 1217 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
 - **BŁĘDY KONSOLI / pageerror / unhandledrejection:** 0
 - **SAMOWOLNE WYSYŁKI PROMPTÓW:** 0
-- **CZAS BIEGU:** 888 s
+- **CZAS BIEGU:** 900 s
 
 ### Usterki złapane przez Chromium i naprawione w #201
 - 🔧 Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits)
@@ -147,7 +147,7 @@
 - ✅ #168: płatny Failover zablokowany na Helium $0 / Web / :free
 - ✅ #168: Stress-Test zablokowany na silnikach Web
 - ✅ #168: CTA z podglądu nie omija blokad Sieci i Failover
-- ✅ #168: Perplexity Pro ($0) — 9 modeli
+- ✅ #168: Perplexity Pro ($0) — 9 modeli (+ Claude Sonnet/Opus 5.6 z #218)
 - ✅ #168: Perplexity — tryby 🔍 Szukaj / 💻 Computer + blokada Max 🔒
 - ✅ #168: OpenRouter :free — klasyfikacja FREE-A / FREE-B / FREE-C
 - ✅ #168: wybierak :free grupuje FREE-A/B/C w UI
@@ -157,6 +157,7 @@
 - ✅ PROMPT #190: ekstraktor Gensparka (v3.0.51) — Wyszukiwanie równoległe idzie do thinking/telemetrii, querySelectorAll zbiera wszystkie bloki Markdown pod wyszukiwaniem i nie zamyka streamu przedwcześnie
 - ✅ PROMPT #192: background.js (v3.0.52) — onInstalled auto-reload kart HQ (lastReloadedTabForVer, 600 ms) + okresowy/zdarzeniowy self-check version.json z retry 4x co 15 s
 - ✅ PROMPT #198: Wtyczka v3.0.55 (permissions bez zmian) śledzi openedByHqTempTabIds i automatycznie zamyka wyłącznie tymczasowe karty otwarte przez HQ
+- ✅ PROMPT #218 wtyczka 3.0.56: skan menu modeli (~200 ms) Genspark/Perplexity, pasywny nasłuch dropdownu, auto-skan 12 h, elastyczny matcher + rodzinny fallback, 🔒 Max nigdy nieklikany, permissions bez zmian
 
 ### 4. Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty
 - ✅ Czerwony WYŚLIJ = rubinowo-karmazynowe szkło (#f43f5e → #e11d48 → #be123c) + #ffffff !important
@@ -221,7 +222,7 @@
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (13)
-- ✅ manifest.json 3.0.55 = version.json ext_version
+- ✅ manifest.json 3.0.56 = version.json ext_version
 - ✅ ext_hash = SHA-256 paczki hq-chrome-extension.zip
 - ✅ cursor-billing.js: 81% of Grok Models → cursorUsedPct=81
 - ✅ cursor-billing.js: 0% of Other Models → otherUsedPct=0
@@ -242,7 +243,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261222.001059)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261222.012406)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -283,3 +284,10 @@
 - ✅ PROMPT #217 Moduł 2: Strażnik Opłacalności (src/effort-advisor.ts) — mnożniki 1.15 / 1.5 / 2.4 / 3.8 / 6.8, 🎯 Złoty szczyt IQ / IQ Sweet Spot, ⚠️ ~2× drożej niż XHIGH + Przełącz na XHIGH (oszczędź ~45%), 💚 $0.00 MAX Google
 - ✅ PROMPT #217 Moduł 3: przelicznik NBP 🇵🇭 PHP ⇄ 🇵🇱 PLN ⇄ 🇺🇸 USD ⇄ 🇪🇺 EUR w Ile PLN (szybkie pigułki PHP/USD, 📋 Kopiuj przeliczenie, 💬 Wstaw do czatu bez wysyłania, stopka Tabela A + ↻ Odśwież NBP + Offline cache), dostęp w HQ Pocket
 - ✅ PROMPT #217 bramka Chromium: suiteX217 (Helium XHi nowrap, Neon bez MAX, GPT/Claude XHIGH + MAX, krzywa kosztu rosnąca, 1-klik XHIGH, Batch, 1 000 PHP → PLN/USD, Wstaw do czatu 0 × /api/chat, offline cache, S24 384x854, EN 0 przecieków) w domyślnym pełnym przebiegu
+- ✅ PROMPT #218 Zadanie 1: Claude Opus 5.6 ($4/$20) i Sonnet 5.6 ($2/$10) w fallbackach + auto-upgrade rodzin (upgradeModelId) w Radzie, Trybach Bojowych, Auto-Dopytywaczu i Pocket, bez downgrade
+- ✅ PROMPT #218 Zadanie 1 (PHP): jawny reasoning.effort (low/medium/high/xhigh/max) dla Claude Sonnet/Opus 5.6+ w chat.php i batch.php + Batch auto-dokłada nowsze generacje z katalogu
+- ✅ PROMPT #218 Zadanie 1: ⭐ Moje Flagowce (Carbon, Neon, Helium, Opus, Sonnet, Astra, Sol, Grok, DeepSeek EKO) w dolnych szufladach + ⭐ gwiazdki (localStorage) + 🆕 NOWOŚĆ/NEW 72 h + skaner OR 12 h + ↻ Skanuj premiery teraz
+- ✅ PROMPT #218 Zadanie 2: XField auto-check co 12 h (hq_xfield_live_models_v1) — nowe modele tekstowe w 🔥 Extreme Pro z 🆕 LIVE + licznik Extreme Pro (N)
+- ✅ PROMPT #218 Zadanie 3+4: Genspark + Perplexity Pro auto-discovery (hq_genspark_live_models_v1 / hq_perplexity_live_models_v1, HQ_WEB_MODELS_DISCOVERED, 🔍 Zeskanuj nowe modele Web, targetModelLabel, Sonnet/Opus 5.6 w fallbackach)
+- ✅ PROMPT #218 Zadanie 5: 📡 Auto-Radar modeli: OR ✓ · XField ✓ · Genspark ✓ · Perplexity ✓ (Wszystkie modele + #1 SILNIKI) z ↻ Sprawdź premiery teraz / ↻ Scan releases now
+- ✅ PROMPT #218 bramka Chromium: suiteAutoModelRadar (mock OR Claude Opus/Sonnet 5.7 → ⭐ Moje Flagowce + Wszystkie modele + szuflada, XField nowy model → Extreme Pro, HQ_WEB_MODELS_DISCOVERED Genspark/Perplexity, 0 × /api/chat, EN bez polskich słów)
