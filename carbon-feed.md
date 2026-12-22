@@ -1,7 +1,7 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-22 00:43:59 UTC
-- **GENERATED_WARSAW:** 2026-12-22 01:43:59 Europe/Warsaw
+- **GENERATED_UTC:** 2026-12-22 01:18:56 UTC
+- **GENERATED_WARSAW:** 2026-12-22 02:18:56 Europe/Warsaw
 - **LIVE_VERSION:** v1.20261222.012406
 - **EXT_VERSION:** 3.0.56
 - **EXT_HASH:** 67166b7da531e8c471d9d9e166385308b54fd6b2ebc1d7a8ddb2b15fc23f9a44
@@ -9,6 +9,8 @@
 - **NEXT_FREE_PROMPT:** #219
 - **TOTAL_WORKLOG_ENTRIES:** 269
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
+- **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
+- **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#219, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
 
 ## CURRENT CORE STACK SUMMARY
 
