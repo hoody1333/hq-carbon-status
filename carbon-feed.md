@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-22 18:14:30 UTC
-- **GENERATED_WARSAW:** 2026-12-22 19:14:30 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261222.182626
-- **EXT_VERSION:** 3.0.58
-- **EXT_HASH:** 6b7a1692d628b4f36350acedf7621d0ff3c747df4525d5cd03311301afb100a1
-- **LAST_DEPLOYED_PROMPT:** #228
-- **NEXT_FREE_PROMPT:** #229
-- **TOTAL_WORKLOG_ENTRIES:** 276
+- **GENERATED_UTC:** 2026-12-22 20:04:17 UTC
+- **GENERATED_WARSAW:** 2026-12-22 21:04:17 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261222.194720
+- **EXT_VERSION:** 3.0.59
+- **EXT_HASH:** 62510bf3b971c7c8cccf92a32de7e08ec9711effc0cada397b73d29f7bc670c6
+- **LAST_DEPLOYED_PROMPT:** #229
+- **NEXT_FREE_PROMPT:** #230
+- **TOTAL_WORKLOG_ENTRIES:** 277
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -19,7 +19,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.58):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.59):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -28,6 +28,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #229 | 2026-12-22 19:47 | v1.20261222.194720 | commit: `c8a30af`
+PROMPT #229 (HOTFIX): wtyczka Chrome 3.0.59 klika wyłącznie prawdziwe przełączniki (koniec otwierania „Mojej aktywności” Google; najwyżej jedna karta robocza na dostawcę w przebiegu), jeden ■ STOP (Esc) zatrzymuje czat, Dopytywacza, Huby, Radę i kolejki wtyczki oraz zamyka karty robocze HQ, pigułki Google działają od pierwszego kliknięcia bez otwierania kart, licznik „X dziś” w aktywnej pigułce jest biały i czytelny, lista modeli Gensparka i Perplexity jest oczyszczona i pogrupowana. Uprawnienia wtyczki bez zmian.
 
 ### #228 | 2026-12-22 18:26 | v1.20261222.182626 | commit: `344c784`
 PROMPT #228 (HQ-07): Huby — „Model dostał” przed i po wysyłce (pochodzenie, wykluczanie fragmentów i załączników, ten sam tekst w API i Web), rozdział źródło / synteza / zatwierdzona decyzja, propozycje zmian przy sprzecznościach (bez cichej podmiany), pakiet przekazania w „Przejmij wątek”, pełna blokada prywatnego Huba, wyszukiwanie hybrydowe #148 + SQLite FTS5, naprawa przycisku „Wstrzyknij kontekst”; HQ-06 = WDROŻONE, HQ-07 = DO ODBIORU PRZEZ CARBONA; wtyczka Chrome 3.0.58 bez zmian.
@@ -101,11 +104,9 @@ PROMPT #200: Przebudowa kapsuł z oczkiem (.hq-split-pill) na jedną bezszwową 
 ### #199 | 2026-12-20 22:34 | v1.20261220.223401 | commit: `06f72dd`
 PROMPT #199 (AWARYJNY HOTFIX): Naprawa krytycznego błędu React Error #310 powodującego biały ekran HQ po kliknięciu dowolnego oczka 👁️: (1) przeniesiono hook useDraggableModal w komponencie FeatureDemosHost (src/feature-demos.tsx, wcześniej linia 1760 po early return w linii 1582) na samą górę komponentu przed wszystkimi instrukcjami warunkowymi — skaner AST po całym src/*.ts(x) (113 plików) zwraca 0 naruszeń kolejności hooków, (2) dodano src/error-boundary.tsx z globalnym RootErrorBoundary w src/main.tsx (karta odzyskiwania zamiast białego ekranu) oraz ModalErrorBoundary izolującym osobno FeatureDemosHost, NbpPlnModalHost, VizStudio i Arsenal3Host, (3) dodano w scripts/night-audit.mjs (via scripts/audit-react-lifecycle.mjs) 2 twarde bramki anty-regresyjne: skaner AST kolejności hooków oraz prawdziwy 2-fazowy test cyklu życia React 19 (createRoot + flushSync) dla przejść closed -> open -> wszystkie 43 oczka -> closed + NbpPlnModalHost + AutoChartDemoModal (100% PASS). Wtyczka Chrome 3.0.55 i pliki PHP nietknięte.
 
-### #198 | 2026-12-20 22:12 | v1.20261220.221218 | commit: `50700c7`
-PROMPT #198: Naprawa 3 wkurwiaczy z testu Luka + wtyczka Chrome v3.0.55 (ZERO zmian permissions): (1) Auto-Dopytywacz (src/interrogator.tsx + src/chat.tsx) dołącza pod maską ostatnie 2–4 wiadomości bieżącego wątku ([KONTEKST POPRZEDNIEJ ROZMOWY W TYM WĄTKU] + [PIERWOTNE PYTANIE UŻYTKOWNIKA] + [ODPOWIEDZI UŻYTKOWNIKA Z ANKIETY AUTO-DOPYTYWACZA]) przy ponownym strzale (zarówno dla silników Web $0, jak i API), z twardą instrukcją wykorzystania wszystkich kwot i tabel z wątku (koniec komunikatów 'w tym wątku nie ma wcześniejszej wiadomości'), przy czystym dymku widocznym w czacie, (2) domyślny rekomendowany silnik #1 w ankiecie Auto-Dopytywacza to darmowy Genspark AI Chat · Gemini 4 Carbon ($0.00 — żywy Google Hotels & SERP) zamiast płatnego Kimi K3.1 Pro Uncensored (XField) — płatne modele API wybierane wyłącznie ręcznie z listy, (3) automatyczne sprzątanie tymczasowych kart roboczych w chrome-extension/background.js (v3.0.55): zbiór openedByHqTempTabIds (z persystencją w chrome.storage.session i czyszczeniem w chrome.tabs.onRemoved) + closeHqTempTab zamykający wyłącznie karty otwarte przez HQ (NIGDY kart otwartych ręcznie przez użytkownika!). Audyt scripts/night-audit.mjs 100% PASS; pliki PHP nietknięte.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #229 | 2026-12-22 | PROMPT #229 (HOTFIX): wtyczka Chrome 3.0.59 klika wyłącznie prawdziwe przełączniki (koniec otwierania „Mojej aktywności” Google; najwyżej jedna karta ro...
 - #228 | 2026-12-22 | PROMPT #228 (HQ-07): Huby — „Model dostał” przed i po wysyłce (pochodzenie, wykluczanie fragmentów i załączników, ten sam tekst w API i Web), rozdział ź...
 - #227 | 2026-12-22 | PROMPT #227 (HQ-06): odporność integracji Web i bezpieczny tryb ręczny — kontrakt hq-web/v2 (10 stanów; jedynie done to sukces), detektor DOM i 6 próbek...
 - #226 | 2026-12-22 | PROMPT #226 (HQ-05): Uczciwe stawki wariantów :batch (zero podwójnego 0.5x, zero fałszywego -50%, jawne no_data przy braku cennika), ścisłe wiązanie po...

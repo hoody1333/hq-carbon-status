@@ -1,14 +1,14 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-22 18:26 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #228 (HQ-07)
+- **ROADMAP_UPDATED:** 2026-12-22 19:47 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #229 (HOTFIX)
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** 77f951a237e10b881d7233de6bcdd346a82404d7ebffbf97deaaec2b012b35f6
+- **ROADMAP_SOURCE_SHA256:** 00d665673d9209fb3151213bfe011e8721bde58175a816512a8752ee7536fc21
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
-- **BASELINE:** v1.20261222.182626 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.58
+- **BASELINE:** v1.20261222.194720 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.59
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
 - **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 6 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 7 · WYCOFANE 0
 - **PLAN_PROGRESS:** 29.6% (26 kart) · Kolejka 100% · Faza I 55% · Faza II 0% · Faza III 0%
