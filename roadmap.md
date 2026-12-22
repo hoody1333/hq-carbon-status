@@ -1,17 +1,17 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-22T02:43:06+01:00 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #221 (HOTFIX-F1 + ODBIÓR HQ-00)
+- **ROADMAP_UPDATED:** 2026-12-22T03:27:05+01:00 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #222 (HQ-01)
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** efc1328b57237b1a369c190825c627e3f55272a4320cf9e05b627d36d1b1a539
+- **ROADMAP_SOURCE_SHA256:** 5ccad8bf210e6df4b192354e712d0cf72cd25e43d1993eb1a89c58dc290ab492
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
 - **BASELINE:** v1.20261222.024306 · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.56
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 13 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 0 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 1 · WYCOFANE 0
-- **PLAN_PROGRESS:** 3.8% (26 kart) · Kolejka 100% · Faza I 7.1% · Faza II 0% · Faza III 0%
+- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 12 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 1 · WYCOFANE 0
+- **PLAN_PROGRESS:** 6.5% (26 kart) · Kolejka 100% · Faza I 12.1% · Faza II 0% · Faza III 0%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -63,7 +63,7 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 3 | #219 | Kolejka | WDROŻONE | #218 | #219 (HQ-00) — Inwentaryzacja i dokumentacja wykonania (docs/HQ-00-inwentaryzacja.md) |
 | 4 | #221 | Kolejka | WDROŻONE | #219, HQ-00 | #221 (HOTFIX-F1 + ODBIÓR HQ-00) — naprawa P0 F1: jawny wybór modelu ≠ cichy płatny failover (HTTP 409 na :free, OpenRouter płatnym i XField) |
 | 1 | HQ-00 | Faza I | WDROŻONE | — | Inwentaryzacja i dokumentacja wykonania |
-| 2 | HQ-01 | Faza I | W KOLEJCE | HQ-00 | Wspierany PHP i próba odtworzenia HQ |
+| 2 | HQ-01 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-00 | Wspierany PHP i próba odtworzenia HQ |
 | 3 | HQ-02 | Faza I | W KOLEJCE | HQ-00 | Wspólny identyfikator przebiegu (run_id) i zdarzenia wg schematu OpenTelemetry GenAI w SQLite |
 | 4 | HQ-03 | Faza I | W KOLEJCE | HQ-02 | Karta wykonania i uczciwy paragon |
 | 5 | HQ-04 | Faza I | W KOLEJCE | HQ-02 | Budżet, ponowienia i prawdziwy STOP |
@@ -242,7 +242,7 @@ Postęp: 100% · WDROŻONE 4
 
 14 kart: jeden identyfikator przebiegu, uczciwy paragon, prawdziwy STOP, Batch bez fałszywych obietnic, odporność wtyczki, pochodzenie kontekstu Huba, oceny jakości, Carbon Feed, Czarna Skrzynka i demo offline.
 
-Postęp: 7.1% · WDROŻONE 1 · W KOLEJCE 13
+Postęp: 12.1% · WDROŻONE 1 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 12
 
 ### HQ-00 — Inwentaryzacja i dokumentacja wykonania
 
@@ -288,35 +288,39 @@ Postęp: 7.1% · WDROŻONE 1 · W KOLEJCE 13
 - **ID:** HQ-01
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 2
-- **STATUS:** W KOLEJCE
+- **STATUS:** DO ODBIORU PRZEZ CARBONA
 - **ZALEŻNOŚCI:** HQ-00
+- **WYDANIE / DOWÓD:** wersja v1.20261222.024306 · commity #222 (dokumentacja + próba DR, bez zmian w kodzie wykonawczym) · wtyczka 3.0.56 · dokument docs/HQ-01-php-i-odtwarzanie.md
+- **LINKI:** docs/HQ-01-php-i-odtwarzanie.md · scripts/dr-restore-drill.mjs · npm run verify:dr · https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
 **Cel:** Udowodnić, że HQ da się w razie awarii odtworzyć od zera na wspieranej wersji PHP — bez zgadywania, bez dotykania produkcji i bez wysyłki jakichkolwiek zleceń lub maili.
 
 **Pełna realizacja:**
-- Weryfikacja runtime: produkcja działa na PHP 8.1.34 (F10, poza wsparciem bezpieczeństwa); uruchomić pełny zestaw server/api/*.php w izolowanym kontenerze na wspieranym PHP 8.5 (php -l, testy jednostkowe scripts/test-*.php, harness strażników) i spisać różnice/ostrzeżenia deprecacji.
-- Pełna próba odtworzenia w izolacji: spójna kopia bazy SQLite (snapshot przez backup API / VACUUM INTO, nie kopiowanie pliku w locie) + Hub + jedna rozmowa + jeden załącznik + kolejka (Batch/Auto-Mail) — z wyłączoną wysyłką zleceń do dostawców i maili (tryb suchy, atrapy sieci).
-- Lista zaufanych urządzeń pod sesję 365 dni: inwentarz urządzeń Luka (PC, S24 Ultra), sposób odnowienia sesji po odtworzeniu i unieważnienia urządzenia utraconego.
-- Instrukcja odtworzenia krok po kroku (manualna, GUI-friendly dla Luka) + automatyczny skrypt kontrolny dla Grokbota.
-- Kontrola wersji PHP runtime dopisana do night-audit (dziś audit robi tylko php -l).
+- Runtime produkcji (odczyt, bez zmian): CLI i HTTP = PHP 8.1.34 (ea-php81, domyślna systemowa, LiteSpeed LSAPI), brak AddHandler w .htaccess, .user.ini tylko log błędów. Zainstalowane i wybieralne w MultiPHP: ea-php82 8.2.37, alt-php83 8.3.38, alt-php84 8.4.29, alt-php85 8.5.14, alt-php86 8.6.1 — wszystkie z pdo_sqlite/sqlite3/curl/mbstring/openssl/zip (SQLite 3.55).
+- Zgodność: php -l 30/30 api/*.php na alt-php84/85/86 = 0 błędów i 0 deprecacji kompilacji; runtime pod E_ALL na PHP 8.4.29 (izolowany kontener) = 0 Deprecated/Warning/Notice/Fatal, 0 HTTP 5xx. Jedyna deprecacja 8.5: curl_close() ×41 w 14 plikach (no-op od 8.0) — opisana łatka zgodna z 8.1 i 8.4/8.5, niewdrożona.
+- Próba odtworzenia: scripts/dr-restore-drill.mjs (npm run verify:dr) — syntetyczna instancja zbudowana prawdziwym API (rozmowa z pieczęcią SHA-512, Hub + Master-Biblia + notatka, załącznik, zadanie Batch in_progress w żywym WAL), kopia VACUUM INTO + manifest SHA-256, weryfikator przed startem PHP, kwarantanna kluczy i SMTP, odtworzenie na pusty cel, start PHP 8.4 w osobnej przestrzeni sieciowej z licznikami wyjść, SMTP i mail().
+- Sesje 365 dni: bezstanowe cookie HMAC, przesuwane; brak listy urządzeń i cofnięcia pojedynczego urządzenia; rotacja session_secret wylogowuje wszystkich, ale psuje weryfikację pieczęci — rekomendacja podkarty HQ-01B (Zaufane urządzenia).
+- Instrukcja przełączenia i natychmiastowego cofnięcia PHP w cPanel MultiPHP Manager (GUI) + ostrzeżenie F13 (deploy nadpisuje .htaccess) w docs/HQ-01-php-i-odtwarzanie.md; kontrola runtime PHP (CLI = HTTP, minimum 8.1) i próba DR wpięte do night-audit.
 
 **Kryteria odbioru — pozytywne:**
-- Odtworzona kopia otwiera Hub, rozmowę i załącznik z poprawną pieczęcią SHA-512; kolejka widoczna, ale nic nie zostało wysłane.
-- Raport różnic PHP 8.1.34 → 8.5 z listą zmian koniecznych przed migracją.
+- Odtworzona kopia: logowanie i sesja 365 dni, rozmowa z pieczęcią SHA-512 = źródło, Hub + Master-Biblia bajt w bajt + notatka, załącznik (SHA-256 bajtów), zadanie Batch widoczne jako in_progress, eksport Huba i DOCX, czat SSE na atrapie — 47/47 PASS; odtworzenie z weryfikacją mediana 5.2 ms (5 przebiegów), start PHP ≈ 80 ms.
+- Raport zgodności PHP 8.1.34 → 8.4/8.5: 8.4 gotowe bez zmian w kodzie; 8.5 po usunięciu curl_close(); rekomendacja alt-php84 teraz, alt-php85 później.
 
 **Kryteria odbioru — negatywne (Negatywny Weryfikator):**
-- Test: odtworzenie z celowo uszkodzonej / niespójnej kopii SQLite musi zakończyć się odmową („kopia niespójna — integrity_check ≠ ok”), a nie zielonym wynikiem.
-- Test: w trybie suchym próba wysyłki zlecenia lub maila jest przechwycona i liczona — oczekiwane 0; każde > 0 = FAIL.
-- Night-audit z fałszywą wersją PHP (np. 7.4) musi zgłosić FAIL.
+- NEG#1: usunięty plik załącznika → weryfikator zgłasza brak, endpoint media zwraca HTTP 404 i 0 B (nie fałszywe 200) — PASS.
+- NEG#2: ucięta / uszkodzona kopia SQLite → odmowa (integrity_check ≠ ok: database disk image is malformed), w celu nie powstaje baza, PHP nie startuje; kontrola: bez weryfikatora PHP wstaje na pustej bazie — PASS.
+- NEG#3: 0 wyjść API, 0 połączeń SMTP, 0 mail(), 0 wywołań AI przy starcie, odtworzeniu i odczytach (w tym Batch); kontrola dyskryminacji: kopia bez kwarantanny próbuje odpytać openrouter.ai i licznik to łapie — PASS.
+- Night-audit z fałszywą wersją PHP 7.4 oraz rozjazdem CLI 8.1 ≠ HTTP 8.4 zgłasza FAIL — PASS.
 
 **Testy:**
-- Kontener PHP 8.5: php -l wszystkich api/*.php + scripts/test-*.php
-- PRAGMA integrity_check na kopii
-- Licznik przechwyconych wywołań sieciowych = 0
-- night-audit: nowa kontrola wersji runtime
+- npm run verify:dr — 47/47 PASS (≈ 3.2 s, izolowana sieć, $0.0000)
+- php -l alt-php84/85/86 na 30 plikach api — 0 błędów, 0 deprecacji
+- PRAGMA integrity_check + SHA-256 manifestu przed startem PHP
+- Liczniki wyjść / SMTP / mail() = 0 + canary
+- night-audit: kontrola runtime PHP, próba DR, runbook bez wycieków, zamrożona wersja wydania
 
 **Plan cofnięcia:**
-- Karta nie zmienia produkcji; cofnięcie = usunięcie skryptów odtworzeniowych i kontroli audytu (git revert). Kopie testowe kasowane w izolacji.
+- Karta nie zmienia produkcji (PHP 8.1.34 i wersja v1.20261222.024306 bez zmian); cofnięcie = git revert commita #222 (dokument, skrypt próby, kontrole audytu, status karty) + ponowne generate-roadmap i wgranie /dziennik-prac/. Przełączenie PHP przez Luka cofa się w MultiPHP Manager (Inherit / ea-php81) — instrukcja w dokumencie.
 
 **Wzorce GitHub:** php/php-src — polityka wspieranych wersji · SQLite Online Backup API / VACUUM INTO · Litestream — inspiracja spójnych kopii SQLite
 
