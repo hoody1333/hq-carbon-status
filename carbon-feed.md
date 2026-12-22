@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-22 12:29:15 UTC
-- **GENERATED_WARSAW:** 2026-12-22 13:29:15 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261222.130037
-- **EXT_VERSION:** 3.0.57
-- **EXT_HASH:** e01fc858bf9d620040877435d4c8b16648ae41bbfdde3189a77ca5f1694c3b6d
-- **LAST_DEPLOYED_PROMPT:** #226
-- **NEXT_FREE_PROMPT:** #227
-- **TOTAL_WORKLOG_ENTRIES:** 274
+- **GENERATED_UTC:** 2026-12-22 16:19:56 UTC
+- **GENERATED_WARSAW:** 2026-12-22 17:19:56 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261222.162724
+- **EXT_VERSION:** 3.0.58
+- **EXT_HASH:** 6b7a1692d628b4f36350acedf7621d0ff3c747df4525d5cd03311301afb100a1
+- **LAST_DEPLOYED_PROMPT:** #227
+- **NEXT_FREE_PROMPT:** #228
+- **TOTAL_WORKLOG_ENTRIES:** 275
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -19,7 +19,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.57):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.58):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -28,6 +28,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #227 | 2026-12-22 16:27 | v1.20261222.162724 | commit: `b2546e9`
+PROMPT #227 (HQ-06): odporność integracji Web i bezpieczny tryb ręczny — kontrakt hq-web/v2 (10 stanów; jedynie done to sukces), detektor DOM i 6 próbek dla Genspark/Gemini/Perplexity, koniec fałszywego „gotowe” (logowanie, zmieniony układ, pusty wynik, sam plan), szkic zachowany i przycisk „Otwórz oryginał ręcznie”, zero automatycznego ponawiania i cichego płatnego fallbacku, przetrwanie restartu service workera MV3 bez ponownej wysyłki, macierz zgodności 2×2, przeterminowany limit jako „nieaktualny”; HQ-05 = WDROŻONE, HQ-06 = DO ODBIORU PRZEZ CARBONA; wtyczka Chrome 3.0.58 (uprawnienia bez zmian).
 
 ### #226 | 2026-12-22 13:00 | v1.20261222.130037 | commit: `0b99fe3`
 PROMPT #226 (HQ-05): Uczciwe stawki wariantów :batch (zero podwójnego 0.5x, zero fałszywego -50%, jawne no_data przy braku cennika), ścisłe wiązanie po custom_id (output_file + error_file + results), status częściowy partial zamiast fałszywego zielonego completed, naprawa F8 (atomowy claim BEGIN IMMEDIATE + batch_item_imports(batch_id, custom_id) dla webhooka i pollera — single, multi, council), uczciwe anulowanie (odmowa cancel_confirmed na finalizing/completed), dwustopniowe Ponów tylko nieudane (POST /api/batch/jobs/{id}/retry-failed, 0 wywołań /v1/chat/completions), prywatność Huba (local_only/no_batch -> HTTP 403), nota retencji JSONL i flagi cofnięcia HQ_BATCH_SUBMIT_ENABLED / HQ_BATCH_RETRY_FAILED_ENABLED; HQ-04 = WDROŻONE, HQ-05 = DO ODBIORU PRZEZ CARBONA; wtyczka Chrome 3.0.57 bez zmian.
@@ -101,11 +104,9 @@ PROMPT #198: Naprawa 3 wkurwiaczy z testu Luka + wtyczka Chrome v3.0.55 (ZERO zm
 ### #197 | 2026-12-20 20:00 | v1.20261220.200019 | commit: `732a21a`
 PROMPT #197: 3 kluczowe ulepszenia z analizy HQ-#000019 + wtyczka Chrome v3.0.54 (ZERO zmian permissions): (1) podniesienie limitu oczekiwania dla aktywnie pracujących silników (Genspark Super Agent / Carbon, Gemini Deep Research, Perplexity Pro, Szukaj najtaniej MAX) ze 185 s do 420 s (420 000 ms = 7 minut) w src/webchat.tsx, chrome-extension/background.js, chrome-extension/content-council.js i public/ext-rules.json (rulesVersion 2026.12.20.4), (2) twardy nakaz w buildDealHunterMaxPrompt (src/deal-hunter.tsx) odpytywania Google Hotels / Google Flights SERP (google.com/travel/hotels i google.com/travel/flights w PLN) oraz hurtowni meta-search (Agoda z przekierowania Google Hotels, Vio.com, Super.com, Trip.com via Google, Stayforlong, Axel, Booking.com, strona direct) + analiza płatności kartą wielowalutową (Curve Pay / Revolut, PLN vs PHP/USD, ostrzeżenie o prowizjach weekendowych) + 1-klikowy przełącznik silnika $0 w pasku uzbrojenia (domyślnie Genspark AI Chat · Carbon $0, Google Deep Research $0, Perplexity Pro $0, bieżący silnik — ZERO auto-wysyłki, wysyła wyłącznie czerwone ➤ WYŚLIJ), (3) 1-klikowe przyciski weryfikacji na żywo Google Hotels (PLN) i Google Flights (PLN) (0 tokenów, nowa karta) na pasku Łowcy Cen MAX i pod odpowiedziami dot. hoteli/lotów. Audyt scripts/night-audit.mjs 100% PASS.
 
-### #196 | 2026-12-20 19:45 | v1.20261220.194512 | commit: `3233868`
-PROMPT #196: Naprawa błędu Chrome Backdrop Root + prawdziwy gęsty mleczny Bokeh blur(58px) saturate(250%) contrast(96%) z miękkimi kolorowymi plamami (radial-gradient: szmaragd, błękit, róż, bursztyn) dla okien 👁️ (src/feature-demos.tsx), 💱 Ile PLN NBP (src/nbp-pln.tsx), 📊 Auto-Wykresy HQ i 🎭 Styl (src/style-dropdown.tsx): (1) zewnętrzne kontenery (.ac-modal-backdrop, .hq-eye-backdrop, .hq-floating-wrap, .hq-demo-backdrop, .nbp-modal-backdrop) z twardym backdrop-filter: none !important; filter: none !important; opacity: 1 !important — zero zagnieżdżonego Backdrop Roota blokującego rozmycie karty w Blink/Chrome, (2) na kartach wewnętrznych wyłączono wtórny backdrop-filter i ustawiono matową półprzezroczystość rgba(..., 0.62) przy kruczoczarnym tekście #0f172a i zakreślaczu .hq-hl #fef08a (w trybie ciemnym blur(58px) saturate(220%) na rgba(15,23,42,0.80)), (3) transform: translate3d z #195 siedzi na tym samym elemencie DOM co blur(58px). Dopisano anty-regresję Chrome Backdrop Root + 58px Bokeh w scripts/night-audit.mjs (100% PASS); wtyczka Chrome 3.0.53 i pliki PHP nietknięte.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #227 | 2026-12-22 | PROMPT #227 (HQ-06): odporność integracji Web i bezpieczny tryb ręczny — kontrakt hq-web/v2 (10 stanów; jedynie done to sukces), detektor DOM i 6 próbek...
 - #226 | 2026-12-22 | PROMPT #226 (HQ-05): Uczciwe stawki wariantów :batch (zero podwójnego 0.5x, zero fałszywego -50%, jawne no_data przy braku cennika), ścisłe wiązanie po...
 - #225 | 2026-12-22 | PROMPT #225 (HQ-04): Centralna kwalifikacja trasy (server/api/route-guard.php) z atomową rezerwacją budżetu w SQLite (hq_budget_holds: reserve → settle...
 - #224 | 2026-12-22 | PROMPT #224 (HQ-03): Karta Wykonania i Uczciwy Paragon pod odpowiedzią (src/execution-card.tsx + flaga HQ_EXECUTION_CARD_ENABLED, PL + EN, WCAG >= 4.5:1...
