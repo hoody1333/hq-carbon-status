@@ -4,14 +4,14 @@
 - **ROADMAP_UPDATED:** 2026-12-22 10:17 (Europe/Warsaw)
 - **ROADMAP_PROMPT:** #223 (HQ-02)
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** 5de082beb229f6f3d5cc735f85bcc90be8d6a81f5d610df5faeb8e3c20fda23d
+- **ROADMAP_SOURCE_SHA256:** 74a61b53e9475e2eb60184dba0b6f9fc1c1ff2e77ff7f8e3f259c40639cdd371
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
 - **BASELINE:** v1.20261222.043055 · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.56
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 10 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 3 · WYCOFANE 0
-- **PLAN_PROGRESS:** 14.2% (26 kart) · Kolejka 100% · Faza I 26.4% · Faza II 0% · Faza III 0%
+- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 9 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 4 · WYCOFANE 0
+- **PLAN_PROGRESS:** 18.1% (26 kart) · Kolejka 100% · Faza I 33.6% · Faza II 0% · Faza III 0%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -65,8 +65,8 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 1 | HQ-00 | Faza I | WDROŻONE | — | Inwentaryzacja i dokumentacja wykonania |
 | 2 | HQ-01 | Faza I | WDROŻONE | HQ-00 | Wspierany PHP i próba odtworzenia HQ |
 | 3 | HQ-02 | Faza I | WDROŻONE | HQ-00 | Wspólny identyfikator przebiegu (run_id) i zdarzenia wg schematu OpenTelemetry GenAI w SQLite |
-| 4 | HQ-03 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-02 | Karta wykonania i uczciwy paragon |
-| 5 | HQ-04 | Faza I | W KOLEJCE | HQ-02 | Budżet, ponowienia i prawdziwy STOP |
+| 4 | HQ-03 | Faza I | WDROŻONE | HQ-02 | Karta wykonania i uczciwy paragon |
+| 5 | HQ-04 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-02 | Budżet, ponowienia i prawdziwy STOP |
 | 6 | HQ-05 | Faza I | W KOLEJCE | HQ-03, HQ-04 | Batch: stawki, wyniki częściowe i wznawianie |
 | 7 | HQ-06 | Faza I | W KOLEJCE | HQ-02 | Odporność integracji webowych i bezpieczny tryb ręczny (+ Dopisek Worker Kill & Zgodność Wersji) |
 | 8 | HQ-07 | Faza I | W KOLEJCE | HQ-02 | Huby: pochodzenie kontekstu („Model dostał”) i pakiet przekazania wątku |
@@ -242,7 +242,7 @@ Postęp: 100% · WDROŻONE 4
 
 14 kart: jeden identyfikator przebiegu, uczciwy paragon, prawdziwy STOP, Batch bez fałszywych obietnic, odporność wtyczki, pochodzenie kontekstu Huba, oceny jakości, Carbon Feed, Czarna Skrzynka i demo offline.
 
-Postęp: 26.4% · WDROŻONE 3 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 10
+Postęp: 33.6% · WDROŻONE 4 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 9
 
 ### HQ-00 — Inwentaryzacja i dokumentacja wykonania
 
@@ -375,7 +375,7 @@ Postęp: 26.4% · WDROŻONE 3 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 10
 - **ID:** HQ-03
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 4
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-02
 - **WYDANIE / DOWÓD:** wersja v1.20261222.101708
 - **LINKI:** docs/HQ-03-karta-wykonania-i-paragon.md · scripts/verify-hq03-receipts.mjs · src/execution-card.tsx · server/api/runs.php · server/api/bootstrap.php · server/api/audit.php · server/api/batch.php
@@ -413,8 +413,10 @@ Postęp: 26.4% · WDROŻONE 3 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 10
 - **ID:** HQ-04
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 5
-- **STATUS:** W KOLEJCE
+- **STATUS:** DO ODBIORU PRZEZ CARBONA
 - **ZALEŻNOŚCI:** HQ-02
+- **WYDANIE / DOWÓD:** wersja v1.20261222.121520
+- **LINKI:** docs/HQ-04-budzet-ponowienia-i-stop.md · scripts/verify-hq04-stop-budget.mjs · server/api/route-guard.php · src/council-run.ts · chrome-extension/background.js · npm run verify:stop-budget
 
 **Cel:** Jedno centralne miejsce decyduje, czy trasa wolno wydać pieniądze, ile i kiedy się zatrzymać — a STOP naprawdę zatrzymuje i nigdy nie kłamie o anulowaniu (naprawa F1 P0, F3, F4, F6).
 

@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-22 10:39:43 UTC
-- **GENERATED_WARSAW:** 2026-12-22 11:39:43 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261222.101708
-- **EXT_VERSION:** 3.0.56
-- **EXT_HASH:** 67166b7da531e8c471d9d9e166385308b54fd6b2ebc1d7a8ddb2b15fc23f9a44
-- **LAST_DEPLOYED_PROMPT:** #224
-- **NEXT_FREE_PROMPT:** #225
-- **TOTAL_WORKLOG_ENTRIES:** 272
+- **GENERATED_UTC:** 2026-12-22 11:40:45 UTC
+- **GENERATED_WARSAW:** 2026-12-22 12:40:45 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261222.121520
+- **EXT_VERSION:** 3.0.57
+- **EXT_HASH:** e01fc858bf9d620040877435d4c8b16648ae41bbfdde3189a77ca5f1694c3b6d
+- **LAST_DEPLOYED_PROMPT:** #225
+- **NEXT_FREE_PROMPT:** #226
+- **TOTAL_WORKLOG_ENTRIES:** 273
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -19,7 +19,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.56):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.57):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -28,6 +28,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #225 | 2026-12-22 12:15 | v1.20261222.121520 | commit: `e2c10cb`
+PROMPT #225 (HQ-04): Centralna kwalifikacja trasy (server/api/route-guard.php) z atomową rezerwacją budżetu w SQLite (hq_budget_holds: reserve → settle → release, BEGIN IMMEDIATE, TTL 15 min, idempotentność client_request_key), bramką prywatności Huba (HTTP 403) i utrwaloną polityką $0 (zakaz :online / płatnego failoveru po 429/502/503/timeout); naprawy F6 (dynamiczny timeout per bieg: 180/300/480/600s + stan indeterminate bez ślepego retry + uzgodnienie GET /api/v1/generation), F4 (jeden nadrzędny AbortController przebiegu Rady + 409 Run stopped dla judge/Auto-Mail) oraz F3 (wtyczka Chrome 3.0.57 z HQ_WEB_STOP / HQ_WEB_STOP_ACK / HQ_COUNCIL_STOP bez zmian uprawnień); HQ-03 = WDROŻONE, HQ-04 = DO ODBIORU PRZEZ CARBONA; verify:stop-budget 7/7 PASS, verify:receipts 9/9 PASS, verify:runs 46/46 PASS, verify:dr 47/47 PASS.
 
 ### #224 | 2026-12-22 10:17 | v1.20261222.101708 | commit: `4302af4`
 PROMPT #224 (HQ-03): Karta Wykonania i Uczciwy Paragon pod odpowiedzią (src/execution-card.tsx + flaga HQ_EXECUTION_CARD_ENABLED, PL + EN, WCAG >= 4.5:1, PC + S24 Ultra, 0× POST /api/chat), 4 twarde kategorie kosztu (billed_api / estimated / no_api_fee / no_data; $0.00 ≠ Brak danych) + niezmienny pricing_snapshot_json z zamrożonym cennikiem i kursem NBP; naprawy F5 (usunięty fallback $0.20/$0.60, realne stawki models-cache/XField), F7 (spójny kontrakt Batch xhigh = 24576 i wzór szacunku), F9 (deduplikacja portfela i usage_logs); potwierdzony żywy runtime HTTP PHP 8.4.29 (alt-php84) → HQ-01 i HQ-02 = WDROŻONE, HQ-03 = DO ODBIORU PRZEZ CARBONA; verify:receipts 9/9 PASS, verify:runs 46/46 PASS, verify:dr 47/47 PASS, verify:browser 3120 kliknięć 0 błędów.
@@ -101,11 +104,9 @@ PROMPT #196: Naprawa błędu Chrome Backdrop Root + prawdziwy gęsty mleczny Bok
 ### #195 | 2026-12-20 19:37 | v1.20261220.193719 | commit: `7ab7560`
 PROMPT #195: Pływające, przesuwane myszką okna PVC (60 FPS Drag & Drop) dla podglądów oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN NBP (src/nbp-pln.tsx) oraz 📊 Auto-Wykresy HQ (src/auto-charts.tsx): (1) nowy lekki hook src/use-draggable-modal.ts oparty na Pointer Events z uchwytem 6 kropek IconGrip, kursorem grab/grabbing, bezpiecznikiem krawędzi viewportu (min. 60px górnego paska i 120px szerokości), wyłączeniem przeciągania na wąskich ekranach S24 Ultra (<=520px), dwuklikiem na nagłówku i przyciskiem ⌖ Wyśrodkuj, (2) tryb pływający bez blokowania czatu pod spodem — pointer-events: none i background: transparent na zewnętrznym kontenerze (.hq-floating-wrap / .hq-eye-backdrop / .nbp-modal-backdrop / .ac-modal-backdrop) oraz pointer-events: auto na samej karcie okna, dzięki czemu można swobodnie przewijać i czytać tabele/wykresy w czacie bez zamykania okna, (3) mocniejsze matowe rozmycie PVC bezpośrednio na karcie okna: backdrop-filter: blur(28px) saturate(180%) z mlecznym kryciem rgba(255, 255, 255, 0.82) i kartami wewnętrznymi 0.65 (w trybie ciemnym analogiczne dymione PVC). Dopisano kontrole w scripts/night-audit.mjs (100% PASS); wtyczka Chrome 3.0.53 oraz pliki PHP nietknięte.
 
-### #194 | 2026-12-20 19:23 | v1.20261220.192303 | commit: `fad430c`
-PROMPT #194: Krytyczna naprawa skrobaczki Gemini Web / Google Deep Research (raport HQ-#000021, wtyczka Chrome v3.0.53 — ZERO zmian w permissions/host_permissions) + naprawa UI OFFOFF i HIGH: (1) CAŁKOWITY zakaz fallbacku document.body.innerText, main.innerText i szerokiego [class*='response'] w chrome-extension/content-council.js, chrome-extension/gemini-deep.js, chrome-extension/scrape-thread.js oraz public/ext-rules.json (rulesVersion 2026.12.20.3, forbidBodyFallback: true) — ekstraktor nigdy nie zwraca lewego paska nawigacji (bard-sidenav, side-navigation, nav, aside, Nowy czat/Biblioteka), pytania użytkownika (user-query, Treść Twojej wiadomości, 🎯 MISJA BADAWCZA: ŁOWCA CEN) ani stopki Gemini, (2) ścisłe czytanie wyłącznie nowego model-response (idx >= countBefore oraz po ostatnim user-query), odseparowanie model-thoughts jako telemetrii, a przy pustym model-response zwracanie '' + isGenerating:true, (3) pełny odczyt prawego panelu raportu Google Deep Research Canvas (deep-research-immersive-panel, immersive-editor, report-viewer) oraz auto-klik Rozpocznij badanie/Start research bez przedwczesnego kończenia na karcie planu badania, (4) usunięcie zdublowanego napisu OFFOFF na pigułce Szukaj najtaniej MAX w src/deal-hunter.tsx (hq-onoff-host + puste span.hq-onoff) oraz zamiana „Rozszerzony” na „HIGH” w Silniku dopytywania w src/webchat.tsx. Dodano test symulacyjny DOM gemini.google.com w scripts/night-audit.mjs (100% PASS), pliki PHP nietknięte.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #225 | 2026-12-22 | PROMPT #225 (HQ-04): Centralna kwalifikacja trasy (server/api/route-guard.php) z atomową rezerwacją budżetu w SQLite (hq_budget_holds: reserve → settle...
 - #224 | 2026-12-22 | PROMPT #224 (HQ-03): Karta Wykonania i Uczciwy Paragon pod odpowiedzią (src/execution-card.tsx + flaga HQ_EXECUTION_CARD_ENABLED, PL + EN, WCAG >= 4.5:1...
 - #223 | 2026-12-22 | PROMPT #223 (HQ-02): wspólny identyfikator przebiegu run_id i zdarzenia wg OpenTelemetry GenAI w SQLite.
 - #221 | 2026-12-22 | PROMPT #221 (HOTFIX-F1 + ODBIÓR HQ-00): naprawa krytycznego błędu P0 F1 z inwentaryzacji HQ-00 — serwer (server/api/chat.php) rozdziela jawny wybór mode...
