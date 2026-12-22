@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-22 04:26:10 UTC
-- **GENERATED_WARSAW:** 2026-12-22 05:26:10 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261222.043055
+- **GENERATED_UTC:** 2026-12-22 10:39:43 UTC
+- **GENERATED_WARSAW:** 2026-12-22 11:39:43 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261222.101708
 - **EXT_VERSION:** 3.0.56
 - **EXT_HASH:** 67166b7da531e8c471d9d9e166385308b54fd6b2ebc1d7a8ddb2b15fc23f9a44
-- **LAST_DEPLOYED_PROMPT:** #223
-- **NEXT_FREE_PROMPT:** #224
-- **TOTAL_WORKLOG_ENTRIES:** 271
+- **LAST_DEPLOYED_PROMPT:** #224
+- **NEXT_FREE_PROMPT:** #225
+- **TOTAL_WORKLOG_ENTRIES:** 272
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -28,6 +28,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #224 | 2026-12-22 10:17 | v1.20261222.101708 | commit: `4302af4`
+PROMPT #224 (HQ-03): Karta Wykonania i Uczciwy Paragon pod odpowiedzią (src/execution-card.tsx + flaga HQ_EXECUTION_CARD_ENABLED, PL + EN, WCAG >= 4.5:1, PC + S24 Ultra, 0× POST /api/chat), 4 twarde kategorie kosztu (billed_api / estimated / no_api_fee / no_data; $0.00 ≠ Brak danych) + niezmienny pricing_snapshot_json z zamrożonym cennikiem i kursem NBP; naprawy F5 (usunięty fallback $0.20/$0.60, realne stawki models-cache/XField), F7 (spójny kontrakt Batch xhigh = 24576 i wzór szacunku), F9 (deduplikacja portfela i usage_logs); potwierdzony żywy runtime HTTP PHP 8.4.29 (alt-php84) → HQ-01 i HQ-02 = WDROŻONE, HQ-03 = DO ODBIORU PRZEZ CARBONA; verify:receipts 9/9 PASS, verify:runs 46/46 PASS, verify:dr 47/47 PASS, verify:browser 3120 kliknięć 0 błędów.
 
 ### #223 | 2026-12-22 04:30 | v1.20261222.043055 | commit: `3864d25`
 PROMPT #223 (HQ-02): wspólny identyfikator przebiegu run_id i zdarzenia wg OpenTelemetry GenAI w SQLite. Migracja jest addytywna: tabele hq_runs i hq_run_events oraz kolumna usage_logs.run_id. Maszyna stanów (queued → running → partial → completed / error / stopped_locally / cancel_confirmed / indeterminate) nie wskrzesza stanów terminalnych. Osobny billing_status rośnie tylko w górę (unbilled → no_data → no_api_fee → estimated → billed_api). Zdarzenia są idempotentne (klucz UNIQUE). Prywatność: zero treści promptu, odpowiedzi i rozumowania. Wyłącznik HQ_TELEMETRY_RUNS_ENABLED. Ścieżki spięte jednym run_id: A (czat SSE, XField, AI Studio Helium, Rada 3 głosy + Sędzia z generation_id), B (Web przez wtyczkę z requestId; STOP → stopped_locally / no_api_fee), C (Batch z batch_id#custom_id; webhook i poller idempotentne). Nowe GET /api/runs (starsze rozmowy → 200 legacy:true) i POST /api/runs/stop. Higiena: F14 usunięte curl_close() ×41 (gotowość na PHP 8.5), F13 deploy zachowuje blok cPanel handler w .htaccess (scripts/htaccess-preserve.mjs), F11 pieczęć SHA-512 odświeżana po odpowiedzi Helium. Test npm run verify:runs: 46/46 PASS (3 dowody pozytywne + 4 negatywne, izolowana sieć, $0.0000), wpięty do night-audit. HQ-01 → SPRAWDZONE NA TESTOWYM (zostało tylko przełączenie MultiPHP w cPanel), HQ-02 → DO ODBIORU PRZEZ CARBONA. Wtyczka Chrome bez zmian (3.0.56).
@@ -101,11 +104,9 @@ PROMPT #195: Pływające, przesuwane myszką okna PVC (60 FPS Drag & Drop) dla p
 ### #194 | 2026-12-20 19:23 | v1.20261220.192303 | commit: `fad430c`
 PROMPT #194: Krytyczna naprawa skrobaczki Gemini Web / Google Deep Research (raport HQ-#000021, wtyczka Chrome v3.0.53 — ZERO zmian w permissions/host_permissions) + naprawa UI OFFOFF i HIGH: (1) CAŁKOWITY zakaz fallbacku document.body.innerText, main.innerText i szerokiego [class*='response'] w chrome-extension/content-council.js, chrome-extension/gemini-deep.js, chrome-extension/scrape-thread.js oraz public/ext-rules.json (rulesVersion 2026.12.20.3, forbidBodyFallback: true) — ekstraktor nigdy nie zwraca lewego paska nawigacji (bard-sidenav, side-navigation, nav, aside, Nowy czat/Biblioteka), pytania użytkownika (user-query, Treść Twojej wiadomości, 🎯 MISJA BADAWCZA: ŁOWCA CEN) ani stopki Gemini, (2) ścisłe czytanie wyłącznie nowego model-response (idx >= countBefore oraz po ostatnim user-query), odseparowanie model-thoughts jako telemetrii, a przy pustym model-response zwracanie '' + isGenerating:true, (3) pełny odczyt prawego panelu raportu Google Deep Research Canvas (deep-research-immersive-panel, immersive-editor, report-viewer) oraz auto-klik Rozpocznij badanie/Start research bez przedwczesnego kończenia na karcie planu badania, (4) usunięcie zdublowanego napisu OFFOFF na pigułce Szukaj najtaniej MAX w src/deal-hunter.tsx (hq-onoff-host + puste span.hq-onoff) oraz zamiana „Rozszerzony” na „HIGH” w Silniku dopytywania w src/webchat.tsx. Dodano test symulacyjny DOM gemini.google.com w scripts/night-audit.mjs (100% PASS), pliki PHP nietknięte.
 
-### #193 | 2026-12-20 19:05 | v1.20261220.190519 | commit: `38dbd09`
-PROMPT #193: Optyka „mlecznej wizytówki PVC przyłożonej do okna” (Frosted Milky PVC Blur) w oknach podglądu oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN (NBP) (src/nbp-pln.tsx), 📊 Auto-Wykresy HQ oraz rozwijanego panelu 🎭 Styl (src/style-dropdown.tsx) + naprawa ściśniętych strzałek nawigacji [ ← ] [ → ]: (1) Warstwa tła (.ac-modal-backdrop, .hq-eye-backdrop, .nbp-modal-backdrop) zamieniona z ciemnej kurtyny na krystaliczną mgiełkę rgba(241,245,249,0.18) + blur(4px) (ciemny motyw: rgba(2,6,23,0.34)), (2) główne tafle modali (.hq-demo-modal-v183, .ac-modal, .nbp-modal-card, .style-dd-pop.style-dd-paper) otrzymały półprzezroczysty gradient mlecznego PVC (rgba 0.72 -> 0.62) + backdrop-filter: blur(22px) saturate(185%) brightness(1.03), matową krawędź ciętego PVC i ciemne dymione PVC w trybie dark, (3) wszystkie wewnętrzne karty (⚡ SKRÓT W 2s, 💡 W 1 ZDANIU, 📈 CO ZYSKUJESZ + 3 kafelki, ❌ BEZ / ✅ Z PRZYCISKIEM, karty NBP, Auto-Wykresy i podgląd Styl) przeszły na półprzezroczyste szkło rgba 48%–58% (zero pełnego #ffffff zasłaniającego efekt PVC) przy zachowaniu kruczoczarnego tekstu #0f172a z mikro-obrysem i ostrego zakreślacza .hq-hl, (4) naprawione przyciski [ ← ] [ → ] (.hq-demo-nav-arrow: min-width 38px, height 34px, flex-shrink: 0, ostre ikony SVG). Audyt Nocny 360° 100% PASS, wtyczka Chrome 3.0.52 i pliki PHP nietknięte.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #224 | 2026-12-22 | PROMPT #224 (HQ-03): Karta Wykonania i Uczciwy Paragon pod odpowiedzią (src/execution-card.tsx + flaga HQ_EXECUTION_CARD_ENABLED, PL + EN, WCAG >= 4.5:1...
 - #223 | 2026-12-22 | PROMPT #223 (HQ-02): wspólny identyfikator przebiegu run_id i zdarzenia wg OpenTelemetry GenAI w SQLite.
 - #221 | 2026-12-22 | PROMPT #221 (HOTFIX-F1 + ODBIÓR HQ-00): naprawa krytycznego błędu P0 F1 z inwentaryzacji HQ-00 — serwer (server/api/chat.php) rozdziela jawny wybór mode...
 - #218 | 2026-12-22 | PROMPT #218: 100% automatyczny 📡 Auto-Radar premier modeli (Auto-Discovery co 12 h) na 4 frontach + ⭐ Moje Flagowce Luka + wtyczka Chrome 3.0.56 — (1)...

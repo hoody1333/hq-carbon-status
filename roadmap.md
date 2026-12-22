@@ -1,17 +1,17 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-22T04:30:55+01:00 (Europe/Warsaw)
+- **ROADMAP_UPDATED:** 2026-12-22 10:17 (Europe/Warsaw)
 - **ROADMAP_PROMPT:** #223 (HQ-02)
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** d5562c0a871e20bf8cf50cb41322965ca4098f539f0da6878000625a2dc83c77
+- **ROADMAP_SOURCE_SHA256:** 5de082beb229f6f3d5cc735f85bcc90be8d6a81f5d610df5faeb8e3c20fda23d
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
 - **BASELINE:** v1.20261222.043055 · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.56
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 11 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 1 · WDROŻONE 1 · WYCOFANE 0
-- **PLAN_PROGRESS:** 9.8% (26 kart) · Kolejka 100% · Faza I 18.2% · Faza II 0% · Faza III 0%
+- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 10 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 3 · WYCOFANE 0
+- **PLAN_PROGRESS:** 14.2% (26 kart) · Kolejka 100% · Faza I 26.4% · Faza II 0% · Faza III 0%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -63,9 +63,9 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 3 | #219 | Kolejka | WDROŻONE | #218 | #219 (HQ-00) — Inwentaryzacja i dokumentacja wykonania (docs/HQ-00-inwentaryzacja.md) |
 | 4 | #221 | Kolejka | WDROŻONE | #219, HQ-00 | #221 (HOTFIX-F1 + ODBIÓR HQ-00) — naprawa P0 F1: jawny wybór modelu ≠ cichy płatny failover (HTTP 409 na :free, OpenRouter płatnym i XField) |
 | 1 | HQ-00 | Faza I | WDROŻONE | — | Inwentaryzacja i dokumentacja wykonania |
-| 2 | HQ-01 | Faza I | SPRAWDZONE NA TESTOWYM | HQ-00 | Wspierany PHP i próba odtworzenia HQ |
-| 3 | HQ-02 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-00 | Wspólny identyfikator przebiegu (run_id) i zdarzenia wg schematu OpenTelemetry GenAI w SQLite |
-| 4 | HQ-03 | Faza I | W KOLEJCE | HQ-02 | Karta wykonania i uczciwy paragon |
+| 2 | HQ-01 | Faza I | WDROŻONE | HQ-00 | Wspierany PHP i próba odtworzenia HQ |
+| 3 | HQ-02 | Faza I | WDROŻONE | HQ-00 | Wspólny identyfikator przebiegu (run_id) i zdarzenia wg schematu OpenTelemetry GenAI w SQLite |
+| 4 | HQ-03 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-02 | Karta wykonania i uczciwy paragon |
 | 5 | HQ-04 | Faza I | W KOLEJCE | HQ-02 | Budżet, ponowienia i prawdziwy STOP |
 | 6 | HQ-05 | Faza I | W KOLEJCE | HQ-03, HQ-04 | Batch: stawki, wyniki częściowe i wznawianie |
 | 7 | HQ-06 | Faza I | W KOLEJCE | HQ-02 | Odporność integracji webowych i bezpieczny tryb ręczny (+ Dopisek Worker Kill & Zgodność Wersji) |
@@ -242,7 +242,7 @@ Postęp: 100% · WDROŻONE 4
 
 14 kart: jeden identyfikator przebiegu, uczciwy paragon, prawdziwy STOP, Batch bez fałszywych obietnic, odporność wtyczki, pochodzenie kontekstu Huba, oceny jakości, Carbon Feed, Czarna Skrzynka i demo offline.
 
-Postęp: 18.2% · WDROŻONE 1 · SPRAWDZONE NA TESTOWYM 1 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 11
+Postęp: 26.4% · WDROŻONE 3 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 10
 
 ### HQ-00 — Inwentaryzacja i dokumentacja wykonania
 
@@ -288,7 +288,7 @@ Postęp: 18.2% · WDROŻONE 1 · SPRAWDZONE NA TESTOWYM 1 · DO ODBIORU PRZEZ CA
 - **ID:** HQ-01
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 2
-- **STATUS:** SPRAWDZONE NA TESTOWYM
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-00
 - **WYDANIE / DOWÓD:** wersja v1.20261222.024306 · commity #222 (dokumentacja + próba DR, bez zmian w kodzie wykonawczym) · wtyczka 3.0.56 · dokument docs/HQ-01-php-i-odtwarzanie.md · odbiór Carbon 2026-12-22 (#223): SPRAWDZONE NA TESTOWYM; czeka na przełączenie MultiPHP przez Luka
 - **LINKI:** docs/HQ-01-php-i-odtwarzanie.md · scripts/dr-restore-drill.mjs · npm run verify:dr · https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
@@ -296,6 +296,7 @@ Postęp: 18.2% · WDROŻONE 1 · SPRAWDZONE NA TESTOWYM 1 · DO ODBIORU PRZEZ CA
 **Cel:** Udowodnić, że HQ da się w razie awarii odtworzyć od zera na wspieranej wersji PHP — bez zgadywania, bez dotykania produkcji i bez wysyłki jakichkolwiek zleceń lub maili.
 
 **Pełna realizacja:**
+- POTWIERDZENIE PRODUKCJI (#224, 2026-12-22 10:17): żywy runtime HTTP na hq.lukjohn.com działa już na PHP 8.4.29 (alt-php84, LiteSpeed, potwierdzone nagłówkiem X-Powered-By: PHP/8.4.29 oraz blokiem cPanel handler w .htaccess zachowywanym przez scripts/htaccess-preserve.mjs). Karta HQ-01 domknięta jako WDROŻONE; podkarta HQ-01B (Lista zaufanych urządzeń + niezależny klucz pieczęci SHA-512) pozostaje w kolejce.
 - ODBIÓR CARBONA (#223, 2026-12-22): kod i próba DR są w 100% gotowe na alt-php84/85 (po #223 w kodzie nie ma już ani jednego curl_close(), a deploy zachowuje blok cPanel handler w .htaccess, F13). Zostało tylko kliknięcie Luka w cPanel MultiPHP Manager (instrukcja w docs/HQ-01-php-i-odtwarzanie.md).
 - Runtime produkcji (odczyt, bez zmian): CLI i HTTP = PHP 8.1.34 (ea-php81, domyślna systemowa, LiteSpeed LSAPI), brak AddHandler w .htaccess, .user.ini tylko log błędów. Zainstalowane i wybieralne w MultiPHP: ea-php82 8.2.37, alt-php83 8.3.38, alt-php84 8.4.29, alt-php85 8.5.14, alt-php86 8.6.1 — wszystkie z pdo_sqlite/sqlite3/curl/mbstring/openssl/zip (SQLite 3.55).
 - Zgodność: php -l 30/30 api/*.php na alt-php84/85/86 = 0 błędów i 0 deprecacji kompilacji; runtime pod E_ALL na PHP 8.4.29 (izolowany kontener) = 0 Deprecated/Warning/Notice/Fatal, 0 HTTP 5xx. Jedyna deprecacja 8.5: curl_close() ×41 w 14 plikach (no-op od 8.0) — opisana łatka zgodna z 8.1 i 8.4/8.5, niewdrożona.
@@ -331,7 +332,7 @@ Postęp: 18.2% · WDROŻONE 1 · SPRAWDZONE NA TESTOWYM 1 · DO ODBIORU PRZEZ CA
 - **ID:** HQ-02
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 3
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-00
 - **WYDANIE / DOWÓD:** wersja v1.20261222.043055 · commity #223 (HQ-02) · wtyczka 3.0.56 · dokument docs/HQ-02-wspolny-run-id.md
 - **LINKI:** docs/HQ-02-wspolny-run-id.md · scripts/verify-hq02-runs.mjs · npm run verify:runs · https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
@@ -339,6 +340,7 @@ Postęp: 18.2% · WDROŻONE 1 · SPRAWDZONE NA TESTOWYM 1 · DO ODBIORU PRZEZ CA
 **Cel:** Każde zlecenie HQ dostaje jeden run_id, który spina wszystkie etapy, próby i identyfikatory dostawców — tak, by dało się bez zgadywania odpowiedzieć „co się stało, ile kosztowało i czy się skończyło” (naprawa F2).
 
 **Pełna realizacja:**
+- ODBIÓR CARBONA (#224, 2026-12-22): 100% PASS — karta HQ-02 oficjalnie WDROŻONA na produkcji (baza v1.20261222.043055).
 - Migracja addytywna SQLite: tabele hq_runs (run_id, conversation_id, message_id, mode, config_version, planned_route_json, actual_route_json, run_status, billing_status, started_at/updated_at/finished_at, ttft_ms, duration_ms, provider_summary_json) i hq_run_events (idempotency_key UNIQUE, seq, stage, attempt, event_name, attrs_json, created_at) oraz kolumna usage_logs.run_id.
 - Zdarzenia wg OpenTelemetry GenAI: gen_ai.client.operation.start / token.first / operation.progress / operation.finish / operation.error / stop.local / cancel.confirmed i gen_ai.billing.recorded; atrybuty gen_ai.system, gen_ai.request.model, gen_ai.response.id, gen_ai.usage.*.
 - Maszyna stanów run_status: queued → running → partial → completed | error | stopped_locally | cancel_confirmed, plus indeterminate. Stan terminalny nigdy nie jest wskrzeszany (próba zapisuje się jako hq.resurrection_blocked). Osobny billing_status rośnie tylko w górę: unbilled → no_data → no_api_fee → estimated → billed_api.
@@ -373,8 +375,10 @@ Postęp: 18.2% · WDROŻONE 1 · SPRAWDZONE NA TESTOWYM 1 · DO ODBIORU PRZEZ CA
 - **ID:** HQ-03
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 4
-- **STATUS:** W KOLEJCE
+- **STATUS:** DO ODBIORU PRZEZ CARBONA
 - **ZALEŻNOŚCI:** HQ-02
+- **WYDANIE / DOWÓD:** wersja v1.20261222.101708
+- **LINKI:** docs/HQ-03-karta-wykonania-i-paragon.md · scripts/verify-hq03-receipts.mjs · src/execution-card.tsx · server/api/runs.php · server/api/bootstrap.php · server/api/audit.php · server/api/batch.php
 
 **Cel:** Pod każdą odpowiedzią jeden rozwijany widok, który mówi prawdę: jaka trasa była planowana, jaka faktycznie poszła, ile to trwało i ile kosztowało — z twardym rozróżnieniem kosztu rozliczonego, szacowanego, darmowego i nieznanego (naprawa F5, F7, F9).
 
