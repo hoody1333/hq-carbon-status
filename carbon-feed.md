@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-22 01:18:56 UTC
-- **GENERATED_WARSAW:** 2026-12-22 02:18:56 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261222.012406
+- **GENERATED_UTC:** 2026-12-22 02:01:07 UTC
+- **GENERATED_WARSAW:** 2026-12-22 03:01:07 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261222.024306
 - **EXT_VERSION:** 3.0.56
 - **EXT_HASH:** 67166b7da531e8c471d9d9e166385308b54fd6b2ebc1d7a8ddb2b15fc23f9a44
-- **LAST_DEPLOYED_PROMPT:** #218
-- **NEXT_FREE_PROMPT:** #219
-- **TOTAL_WORKLOG_ENTRIES:** 269
+- **LAST_DEPLOYED_PROMPT:** #221
+- **NEXT_FREE_PROMPT:** #222
+- **TOTAL_WORKLOG_ENTRIES:** 270
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
-- **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#219, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
+- **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
 
 ## CURRENT CORE STACK SUMMARY
 
@@ -28,6 +28,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #221 | 2026-12-22 02:43 | v1.20261222.024306 | commit: `f32d10b`
+PROMPT #221 (HOTFIX-F1 + ODBIÓR HQ-00): naprawa krytycznego błędu P0 F1 z inwentaryzacji HQ-00 — serwer (server/api/chat.php) rozdziela jawny wybór modelu przez Luka (➤ WYŚLIJ, jawnie obsadzony agent/sędzia Rady, płatny slot Master-Biblii) od cichego płatnego failoveru: (1) modele $0.00 (OpenRouter :free, openrouter/free, AI Studio · Helium $0, Web) nigdy nie dostają HTTP 409 przez allowPaidFailover:false; (2) jawnie wybrany płatny model (Claude Opus/Sonnet 5.6, Gemini 4 Neon, DeepSeek 1214 na XField) wykonuje się dokładnie ten wybrany, z zachowaniem Limitu max USD; (3) allowPaidFailover:false nadal twardo blokuje (HTTP 409 „Żelazna blokada $0.00”) każdą ucieczkę na inny płatny model, zdjęcie sufiksu :free po stronie backendu i przemycenie płatnego modelu w trybie zeroSpendLock / strictFreeOnly. Klient (src/chat.tsx, src/api.ts, src/hub-bible-run.ts) wysyła jawnie requestedModel + zeroSpendLock + explicitPaidIntent. Nowy offline harness PHP w night-audit.mjs na prawdziwych funkcjach strażnika: 4 dowody pozytywne + 3 dowody negatywne (13 przypadków) + kontrola, że ten sam harness wykrywa F1 na kodzie sprzed poprawki; 0 wywołań sieci, $0.0000. Karta HQ-00 (#219) odebrana przez Carbona 2026-12-22 (100% PASS) → WDROŻONE w Master-Planie. Wtyczka Chrome bez zmian (3.0.56).
 
 ### #218 | 2026-12-22 01:24 | v1.20261222.012406 | commit: `5754fdb`
 PROMPT #218: 100% automatyczny 📡 Auto-Radar premier modeli (Auto-Discovery co 12 h) na 4 frontach + ⭐ Moje Flagowce Luka + wtyczka Chrome 3.0.56 — (1) OpenRouter: Claude Opus 5.6 ($4/$20, 1M) i Claude Sonnet 5.6 ($2/$10, 1M) w Flagowcach, Modelach średnich, Wszystkich modelach, Radzie, Trybach Bojowych, Auto-Dopytywaczu i HQ Pocket; rodziny (Opus, Sonnet, Fable, GPT Astra/Sol, Gemini Carbon/Neon, Grok) same przechodzą na wyższe generacje z żywego katalogu (5.7 / 6.0 / 7.0…) bez zmian w kodzie i nigdy w dół; jawny reasoning.effort (low/medium/high/xhigh/max) dla Claude Sonnet/Opus 5.6+ w czacie i Batch -50% (PHP), Batch dokłada nowsze generacje z models-cache; skaner OR co 12 h + ↻ Skanuj premiery teraz, zielona plakietka 🆕 NOWOŚĆ (EN 🆕 NEW) przez 72 h; ⭐ Moje Flagowce na górze każdej dolnej szuflady (Gemini 4 Carbon, Neon, Helium, najnowszy Claude Opus, Sonnet, GPT Astra, Sol, Grok, DeepSeek V4.1 Flash 1214 · XField EKO) + gwiazdki ⭐ w Wszystkich modelach, Batch -50%, Extreme Pro i szufladach (localStorage, 0 × /api/chat); (2) XField: auto-check co 12 h (hq_xfield_live_models_v1) — nowe modele tekstowe w 🔥 Extreme Pro z 🆕 LIVE i licznikiem Extreme Pro (N); (3) Genspark i (4) Perplexity Pro: wtyczka 3.0.56 (permissions bez zmian) raz na 12 h oraz po kliknięciu 🔍 Zeskanuj nowe modele Web otwiera menu modeli na ~200 ms, czyta listę i zamyka, a także pasywnie czyta menu, gdy Luk sam je otworzy — HQ_WEB_MODELS_DISCOVERED zapisuje hq_genspark_live_models_v1 / hq_perplexity_live_models_v1 (timestamp, scalone z fallbackiem), nowe modele z 🆕 w selektorach Genspark i Perplexity Pro; przy ➤ WYŚLIJ wtyczka dostaje targetModelLabel i wybiera dokładnie ten model (elastyczny matcher bez New/Max, rodzinny fallback na najwyższą dostępną wersję z jasnym statusem, modele 🔒 Max nigdy nieklikane); Claude Sonnet 5.6 i Opus 5.6 w bazowych listach Genspark i Perplexity; (5) pigułka 📡 Auto-Radar modeli: OR ✓ · XField ✓ · Genspark ✓ · Perplexity ✓ (EN 📡 Model Auto-Radar) z godziną ostatniego skanu i jednym ↻ Sprawdź premiery teraz w Wszystkich modelach oraz mini 📡 z dymkiem na karcie Perplexity Pro w #1 SILNIKI; nowa suita Chromium suiteAutoModelRadar + 8 checków #218 w night-audit.mjs; przy okazji naprawione dwa uszkodzone escape'y regexów w content-council.js (zdalne reguły ext-rules znów działają).
@@ -101,11 +104,9 @@ PROMPT #193: Optyka „mlecznej wizytówki PVC przyłożonej do okna” (Frosted
 ### #192 | 2026-12-20 18:53 | v1.20261220.185325 | commit: `fbab3e1`
 PROMPT #192: Naprawa kolejności deployu wtyczki („najpierw dysk [local-windows-path], dopiero potem serwer hq.lukjohn.com!”) + autonomiczny self-updater w chrome-extension/background.js (v3.0.52, ZERO zmian w permissions/host_permissions): (1) po starcie nowej wersji w chrome.runtime.onInstalled (update/install) background.js z bezpiecznikiem lastReloadedTabForVer i opóźnieniem 600 ms automatycznie przeładowuje otwarte karty https://hq.lukjohn.com/* (koniec Extension context invalidated), (2) okresowy (co 60 s przez alarm hq-ext-self-update) i zdarzeniowy (boot, tabs.onActivated, tabs.onUpdated) check version.json bezpośrednio z background.js z licznikiem retry reloadAttemptsFor (do 4 prób co 15 s) i chrome.runtime.reload(), (3) przebudowa src/ext-update.tsx: koniec wiecznej blokady sessionStorage po 1 próbie — zamiast niej do 3 automatycznych prób w odstępach 12 s (hq_ext_reload_tries_<ver>, modal diagnostyczny dopiero po >25 s i 3 nieudanych próbach), a przycisk ręczny „🔄 Wymuś sygnał Reload + Odśwież HQ” zeruje licznik, wysyła HQ_AUTO_RELOAD_EXTENSION i przy braku ACK w 400 ms zapisuje hq_force_reload_after_refresh='1' + natychmiast odświeża kartę. Wdrożenie wykonane w ścisłej kolejności: 1. Git Push -> 2. Sync i weryfikacja 3.0.52 na dysku C: -> 3. Deploy dist/version.json na serwer. Audyt Nocny 360° 100% PASS, pliki PHP nietknięte.
 
-### #191 | 2026-12-20 14:25 | v1.20261220.142535 | commit: `6bacab7`
-PROMPT #191: Żelazne Prawo jednolitego sterowania HQ — (1) wyłącznie rubinowo-czerwone ➤ WYŚLIJ (.hq-red-send-btn) odpala zapytanie: [ Szukaj najtaniej MAX OFF/ON | 👁️ ] w src/deal-hunter.tsx, src/chat.tsx i src/webchat.tsx (PC, pasek wątku, kompozytor, HQ Pocket S24 Ultra, pod odpowiedziami) przerobiony na w 100% zsynchronizowany, czysty przełącznik stanu OFF ⇄ ON (ZERO samowolnego wysyłania z pigułki — automatycznie uzbraja Auto-Wykresy ON + bieg MAX, pokazuje plakietkę gotowości nad polem wpisywania, a pod odpowiedzią AI wyświetla jednoznaczny czerwony przycisk [ ➤ WYŚLIJ: Szukaj najtaniej MAX ] + [ ✕ Anuluj ]). Wszystkie przyciski realnie wysyłające prompt (główny WYŚLIJ, Tryb Bojowy, Pocket, szybki zwiad równoległy Genspark Carbon / Perplexity Pro, fallback mobilny) ujednolicone klasą .hq-red-send-btn z przedrostkiem ➤ WYŚLIJ; karta #43 podglądu 👁️ (src/feature-demos.tsx) tylko uzbraja tryb ON. (2) Globalnie zsynchronizowany stan pracy silnika (setGlobalEngineRunning / useGlobalEngineRunning / stopAllRunningJobs / SyncedStopCluster): gdy dowolny silnik pracuje, jednocześnie pulsuje ten sam rubinowo-czerwony przycisk ■ STOP (Esc) · Xs wraz z zielono-bursztynową plakietką PRACUJE na górze ekranu (app.tsx), na lewym pasku bocznym przy aktywnej karcie, na pasku wątku, w WebChat i na dole w kompozytorze (kliknięcie dowolnego STOP lub Esc natychmiast przerywa zadanie i zeruje wszystkie wskaźniki). Audyt Nocny 360° 100% PASS, wtyczka Chrome 3.0.51 i pliki PHP nietknięte.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #221 | 2026-12-22 | PROMPT #221 (HOTFIX-F1 + ODBIÓR HQ-00): naprawa krytycznego błędu P0 F1 z inwentaryzacji HQ-00 — serwer (server/api/chat.php) rozdziela jawny wybór mode...
 - #218 | 2026-12-22 | PROMPT #218: 100% automatyczny 📡 Auto-Radar premier modeli (Auto-Discovery co 12 h) na 4 frontach + ⭐ Moje Flagowce Luka + wtyczka Chrome 3.0.56 — (1)...
 - #217 | 2026-12-22 | PROMPT #217 (3 w 1): (1) Pełna 5-biegowa skrzynia mocy LOW · MED · HIGH · XHIGH · MAX w całym HQ (EffortName 'low' | 'medium' | 'high' | 'xhigh' | 'max'...
 - #216 | 2026-12-21 | PROMPT #216: Pulchne, jednolite kapsuły 3D w #3 NARZĘDZIA bez natywnego checkboxa („ptaszka”) — Google Deep Research, Google NotebookLM, Gemini Canvas,...

@@ -1,17 +1,17 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-22T02:30:00+01:00 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #220 (ROADMAP-TAB)
+- **ROADMAP_UPDATED:** 2026-12-22T02:43:06+01:00 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #221 (HOTFIX-F1 + ODBIÓR HQ-00)
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** 4c14d6388219e755d45a919d83e56da1b85be1fd951359c20bbd5d33da374f6c
+- **ROADMAP_SOURCE_SHA256:** efc1328b57237b1a369c190825c627e3f55272a4320cf9e05b627d36d1b1a539
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
-- **BASELINE:** v1.20261222.012406 · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.56
-- **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 3
-- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 13 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 0 · WYCOFANE 0
-- **PLAN_PROGRESS:** 2.7% (26 kart) · Kolejka 90% · Faza I 5% · Faza II 0% · Faza III 0%
+- **BASELINE:** v1.20261222.024306 · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.56
+- **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
+- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 13 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 0 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 1 · WYCOFANE 0
+- **PLAN_PROGRESS:** 3.8% (26 kart) · Kolejka 100% · Faza I 7.1% · Faza II 0% · Faza III 0%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -60,8 +60,9 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 |---|---|---|---|---|---|
 | 1 | #217 | Kolejka | WDROŻONE | — | Pełna 5-biegowa skrzynia LOW · MED · HIGH · XHIGH · MAX + darmowe XHi ($0) w AI Studio Helium + Strażnik Opłacalności „IQ vs $” + Kalkulator NBP PHP ⇄ PLN ⇄ USD ⇄ EUR |
 | 2 | #218 | Kolejka | WDROŻONE | #217 | Automatyczny Radar Premier Modeli 24h na 4 frontach (Claude Opus 5.6 + Sonnet 5.6, OpenRouter + Batch, XField Auto-Sync, Genspark Live Scanner, Perplexity Live Scanner) + ⭐ Moje Flagowce Luka + wtyczka 3.0.56 |
-| 3 | #219 | Kolejka | DO ODBIORU PRZEZ CARBONA | #218 | #219 (HQ-00) — Inwentaryzacja i dokumentacja wykonania (docs/HQ-00-inwentaryzacja.md) |
-| 1 | HQ-00 | Faza I | DO ODBIORU PRZEZ CARBONA | — | Inwentaryzacja i dokumentacja wykonania |
+| 3 | #219 | Kolejka | WDROŻONE | #218 | #219 (HQ-00) — Inwentaryzacja i dokumentacja wykonania (docs/HQ-00-inwentaryzacja.md) |
+| 4 | #221 | Kolejka | WDROŻONE | #219, HQ-00 | #221 (HOTFIX-F1 + ODBIÓR HQ-00) — naprawa P0 F1: jawny wybór modelu ≠ cichy płatny failover (HTTP 409 na :free, OpenRouter płatnym i XField) |
+| 1 | HQ-00 | Faza I | WDROŻONE | — | Inwentaryzacja i dokumentacja wykonania |
 | 2 | HQ-01 | Faza I | W KOLEJCE | HQ-00 | Wspierany PHP i próba odtworzenia HQ |
 | 3 | HQ-02 | Faza I | W KOLEJCE | HQ-00 | Wspólny identyfikator przebiegu (run_id) i zdarzenia wg schematu OpenTelemetry GenAI w SQLite |
 | 4 | HQ-03 | Faza I | W KOLEJCE | HQ-02 | Karta wykonania i uczciwy paragon |
@@ -88,16 +89,16 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 25 | RE-007 | Faza III | PROPOZYCJA | BUILD-RE-001, RE-002 | „Zapisz jako przepis” (Pamięć Rozwiązanych Przypadków) |
 | 26 | RE-008 | Faza III | PROPOZYCJA | RE-007, BUILD-004 | AI do doboru przepisu (`Structured Outputs`) |
 
-## KOLEJKA BIEŻĄCA (#217–#219)
+## KOLEJKA BIEŻĄCA (#217–#221)
 
-Prace przed / na starcie planu: dwa wdrożone prompty i inwentaryzacja HQ-00.
+Prace przed / na starcie planu: dwa wdrożone prompty, inwentaryzacja HQ-00 (odebrana przez Carbona) i hotfix F1 (#221).
 
-Postęp: 90% · WDROŻONE 2 · DO ODBIORU PRZEZ CARBONA 1
+Postęp: 100% · WDROŻONE 4
 
 ### #217 — Pełna 5-biegowa skrzynia LOW · MED · HIGH · XHIGH · MAX + darmowe XHi ($0) w AI Studio Helium + Strażnik Opłacalności „IQ vs $” + Kalkulator NBP PHP ⇄ PLN ⇄ USD ⇄ EUR
 
 - **ID:** #217
-- **FAZA:** Kolejka Bieżąca (#217–#219)
+- **FAZA:** Kolejka Bieżąca (#217–#221)
 - **KOLEJNOŚĆ:** 1
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** brak
@@ -130,7 +131,7 @@ Postęp: 90% · WDROŻONE 2 · DO ODBIORU PRZEZ CARBONA 1
 ### #218 — Automatyczny Radar Premier Modeli 24h na 4 frontach (Claude Opus 5.6 + Sonnet 5.6, OpenRouter + Batch, XField Auto-Sync, Genspark Live Scanner, Perplexity Live Scanner) + ⭐ Moje Flagowce Luka + wtyczka 3.0.56
 
 - **ID:** #218
-- **FAZA:** Kolejka Bieżąca (#217–#219)
+- **FAZA:** Kolejka Bieżąca (#217–#221)
 - **KOLEJNOŚĆ:** 2
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** #217
@@ -166,17 +167,17 @@ Postęp: 90% · WDROŻONE 2 · DO ODBIORU PRZEZ CARBONA 1
 ### #219 — #219 (HQ-00) — Inwentaryzacja i dokumentacja wykonania (docs/HQ-00-inwentaryzacja.md)
 
 - **ID:** #219
-- **FAZA:** Kolejka Bieżąca (#217–#219)
+- **FAZA:** Kolejka Bieżąca (#217–#221)
 - **KOLEJNOŚĆ:** 3
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** #218
 - **KARTA PLANU:** HQ-00
-- **WYDANIE / DOWÓD:** commity bc66798 · dokument docs/HQ-00-inwentaryzacja.md
+- **WYDANIE / DOWÓD:** commity bc66798 · dokument docs/HQ-00-inwentaryzacja.md · odbiór Odbiór Carbona 2026-12-22: 100% PASS → WDROŻONE (PROMPT #221)
 
 **Cel:** Czysty odczyt stanu po #218: 3 ścieżki wykonania, mapa plików i źródeł prawdy, macierz gotowości, nieweryfikowane przypadki — zero zmian w kodzie, zero deployu, $0.0000 API.
 
 **Pełna realizacja:**
-- F1 (P0): główny czat wysyła allowPaidFailover:false przy każdym /api/chat → serwer zwraca HTTP 409 „Żelazna blokada $0.00” dla każdego modelu OpenRoutera (także :free) i XField.
+- F1 (P0): główny czat wysyła allowPaidFailover:false przy każdym /api/chat → serwer zwraca HTTP 409 „Żelazna blokada $0.00” dla każdego modelu OpenRoutera (także :free) i XField. → NAPRAWIONE w #221 (HOTFIX-F1): jawny wybór modelu ≠ cichy płatny failover.
 - F2 (P1): brak wspólnego run_id; generation_id OpenRoutera nigdzie niezapisywany.
 - F3 (P1): ■ STOP silników Web (Genspark/Perplexity/Gemini) działa tylko po stronie HQ — karta robocza wtyczki pracuje dalej do DONE lub limitu 420 s.
 - F4 (P1): w Radzie Mędrców Sędzia może wystartować po STOP (nowy AbortController), potem Auto-Mail/Auto-Zapis bez flagi stoppedByUser.
@@ -202,20 +203,55 @@ Postęp: 90% · WDROŻONE 2 · DO ODBIORU PRZEZ CARBONA 1
 
 **Wzorce GitHub:** —
 
+### #221 — #221 (HOTFIX-F1 + ODBIÓR HQ-00) — naprawa P0 F1: jawny wybór modelu ≠ cichy płatny failover (HTTP 409 na :free, OpenRouter płatnym i XField)
+
+- **ID:** #221
+- **FAZA:** Kolejka Bieżąca (#217–#221)
+- **KOLEJNOŚĆ:** 4
+- **STATUS:** WDROŻONE
+- **ZALEŻNOŚCI:** #219, HQ-00
+- **KARTA PLANU:** HQ-00 → HQ-04 (F1)
+- **WYDANIE / DOWÓD:** wersja v1.20261222.024306 · commity f32d10b · odbiór HQ-00 odebrane przez Carbona 2026-12-22 (100% PASS)
+
+**Cel:** Natychmiast usunąć błąd P0 F1 wykryty w HQ-00: allowPaidFailover:false miał blokować wyłącznie AWARYJNE przełączenie na płatny model, a blokował każde wywołanie OpenRoutera (także :free) i XField — przy zachowaniu Żelaznego Prawa $0.00.
+
+**Pełna realizacja:**
+- Modele $0.00 (OpenRouter :free, openrouter/free, AI Studio · Helium $0, Web) nigdy nie dostają HTTP 409 przez allowPaidFailover:false; przy allowPaidFailover:false serwer nie robi żadnego płatnego fallbacku (zdjęcie :free, przejście na płatny po 429/503) — limit :free zwraca uczciwy błąd za $0.00.
+- Jawnie wybrany płatny model (➤ WYŚLIJ w Czacie HQ, jawnie obsadzony agent/sędzia Rady, płatny slot Master-Biblii): serwer wykonuje dokładnie ten model (requestedModel / explicitPaidIntent) z zachowaniem Limitu max USD.
+- Tryb ściśle $0.00 (zeroSpendLock / strictFreeOnly / silnik $0): każdy płatny model jako zastępstwo lub przemyt = twarde HTTP 409 „Żelazna blokada $0.00”.
+- Serwer: server/api/chat.php — hq_model_is_zero_cost, hq_spend_policy, hq_paid_model_verdict, hq_guard_paid_failover; hq_arm_wallet_guard, hq_guard_paid_cap i hq_apply_ha_failover korzystają z jednego werdyktu. Klient: src/chat.tsx, src/api.ts, src/hub-bible-run.ts wysyłają requestedModel + zeroSpendLock + explicitPaidIntent. Wtyczka 3.0.56 bez zmian.
+
+**Kryteria odbioru — pozytywne:**
+- Offline harness PHP (prawdziwe funkcje z chat.php): P1 :free, P2 anthropic/claude-opus-5.6, P3 xfield/deepseek-v4.1-flash-1214-uncensored, P4 agent Rady — wszystkie przy allowPaidFailover:false bez 409.
+
+**Kryteria odbioru — negatywne (Negatywny Weryfikator):**
+- N1 cichy płatny failover po 429 z :free / z Web $0 / z jawnego Opus na zapas hermes → 409; N2 zdjęcie :free po stronie backendu → 409; N3 przemyt płatnego modelu w zeroSpendLock / strictFreeOnly oraz Limit max $0.00 → 409.
+- Kontrola dyskryminacji: ten sam harness na kodzie sprzed poprawki (751c16e) dostaje 409 dla P1–P4 — test nie jest atrapą.
+
+**Testy:**
+- node scripts/night-audit.mjs --report (harness F1: 4 pozytywne + 3 negatywne + kontrola dyskryminacji)
+- php -l lokalnie i zdalnie na server/api/chat.php
+- npm run build + pełne npm run verify:browser (Chromium w Linuxie) + npm run verify:live
+
+**Plan cofnięcia:**
+- git revert f32d10b (+ commit backfill) i ponowne wgranie dist/ oraz api/chat.php z wydania v1.20261222.012406 (751c16e) — przywraca stan sprzed hotfixu, łącznie z błędem F1.
+
+**Wzorce GitHub:** —
+
 ## FAZA I — RDZEŃ PRAWDY, NIEZAWODNOŚCI, ROZLICZEŃ I CZARNEJ SKRZYNKI (HQ-00 – HQ-13)
 
 14 kart: jeden identyfikator przebiegu, uczciwy paragon, prawdziwy STOP, Batch bez fałszywych obietnic, odporność wtyczki, pochodzenie kontekstu Huba, oceny jakości, Carbon Feed, Czarna Skrzynka i demo offline.
 
-Postęp: 5% · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 13
+Postęp: 7.1% · WDROŻONE 1 · W KOLEJCE 13
 
 ### HQ-00 — Inwentaryzacja i dokumentacja wykonania
 
 - **ID:** HQ-00
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 1
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** brak
-- **LINKI:** docs/HQ-00-inwentaryzacja.md · commit bc66798 (#219)
+- **LINKI:** docs/HQ-00-inwentaryzacja.md · commit bc66798 (#219) · odbiór Carbona 2026-12-22 (100% PASS) · hotfix F1: PROMPT #221
 
 **Cel:** Zanim cokolwiek zostanie przebudowane: spisać, jak HQ NAPRAWDĘ wykonuje zlecenia na 3 ścieżkach, gdzie leżą źródła prawdy i co już istnieje — tak, by karty HQ-01–HQ-13 nie budowały niczego drugi raz i startowały od faktów, nie od założeń.
 
@@ -226,6 +262,7 @@ Postęp: 5% · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 13
 - Macierz gotowości HQ-01–HQ-11: JUŻ ISTNIEJE / DROBNY DOPISEK / FAKTYCZNIE BRAKUJE. Uwaga: macierz w HQ-00 używała tematów roboczych; mapowanie na właściwe karty #220 — run_id → HQ-02; STOP end-to-end → HQ-04; Paragon → HQ-03; Żelazne blokady $0 / Failover (naprawa F1) → HQ-04; Błędy, ponowienia, limity (F6) → HQ-04/HQ-05; Prywatność Huba → HQ-07; Czarna skrzynka → HQ-11; Niezawodność Batch (F7, F8) → HQ-05; Kontrakt wtyczki (F3) → HQ-06; Publikacja i dokumentacja → HQ-10; Negatywny weryfikator → Zasada Nadrzędna + HQ-11.
 - Wnioski F1–F10 (szczegóły w Kolejce Bieżącej #219): F1 P0 allowPaidFailover:false → HTTP 409 dla OpenRouter/XField; F2 brak run_id/generation_id; F3 Web STOP tylko po stronie HQ; F4 Sędzia Rady po STOP; F5 fallback $0.20/$0.60; F6 timeout 180 s; F7 brak podwójnego rabatu Batch, ale 3 wzory szacunku; F8 wyścig webhook/poller Batch single; F9 podwójne wiersze usage_logs dla portfeli; F10 PHP runtime 8.1.34.
 - Zero zmian produkcyjnych: jedyny zmieniony plik to docs/HQ-00-inwentaryzacja.md; bez podbicia wersji, bez deployu, $0.0000 wywołań dostawców AI.
+- Odbiór: Carbon odebrał kartę HQ-00 (commit bc66798) 2026-12-22 z wynikiem 100% PASS → WDROŻONE. Pierwszy wniosek F1 (P0) naprawiony od razu w #221 (HOTFIX-F1); pozostałe F2–F10 czekają na karty HQ-01..HQ-11.
 
 **Kryteria odbioru — pozytywne:**
 - Każda z 3 ścieżek ma komplet 7 punktów kontrolnych z odwołaniami plik:linia do commita bazowego 751c16e.
@@ -374,6 +411,7 @@ Postęp: 5% · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 13
 - STOP blokuje start sędziego i maila (flaga stoppedByUser w runCouncilDebate — F4), wysyła komunikat anulowania do wtyczki (F3) i NIE pokazuje „anulowano u dostawcy” bez potwierdzenia.
 - Timeout zależny od biegu (XHIGH/MAX dłużej niż 180 s — F6); jawna sygnalizacja cichego downgrade'u effort w UI i zdarzeniach.
 - Poszanowanie prywatności Huba w kwalifikacji trasy (prywatny Hub nie trafia do Web ani zewnętrznego API).
+- Stan po #221 (HOTFIX-F1): F1 P0 NAPRAWIONE awaryjnie przed HQ-04 — server/api/chat.php (hq_spend_policy + hq_paid_model_verdict + hq_guard_paid_failover) rozdziela jawny wybór modelu (requestedModel / explicitPaidIntent) od cichego płatnego failoveru; zeroSpendLock / strictFreeOnly = twarde 409 dla płatnych; offline harness PHP w night-audit (4 dowody pozytywne + 3 negatywne). HQ-04 nadal ma zbudować JEDNĄ centralną kwalifikację trasy (budżet, ponowienia, prawdziwy STOP) — #221 to tylko hotfix strażnika.
 
 **Kryteria odbioru — pozytywne:**
 - Płatny model OpenRoutera w trybie płatnym przechodzi (brak 409); :free w trybie $0 przechodzi.
