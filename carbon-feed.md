@@ -1,15 +1,15 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-23 20:27:57 UTC
-- **GENERATED_WARSAW:** 2026-12-23 21:27:57 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261223.205908
+- **GENERATED_UTC:** 2026-12-23 21:17:42 UTC
+- **GENERATED_WARSAW:** 2026-12-23 22:17:42 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261223.214631
 - **EXT_VERSION:** 3.0.60
 - **EXT_HASH:** adb6e4991470602990ef31e8cfa0419b1e20a92a999e2caea104cd6ed19295a1
-- **OFFLINE_DEMO_PACK_SHA256:** e0f3f6062baf1b606ac53c29ed9fb85d808bb75a68cfa6eaf0230c8ac16ce6c1
-- **LAST_DEPLOYED_PROMPT:** #240
+- **OFFLINE_DEMO_PACK_SHA256:** 3c6c5945bcf2f642334e082843e0e69d0a642d030acae49591bd2f6f6e068ff2
+- **LAST_DEPLOYED_PROMPT:** #241
 - **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #241
-- **TOTAL_WORKLOG_ENTRIES:** 288
+- **NEXT_FREE_PROMPT:** #242
+- **TOTAL_WORKLOG_ENTRIES:** 289
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -35,7 +35,7 @@
 | HQ-13 | WDROŻONE | 2026-12-23 | v1.20261223.171706 | npm run verify:demo (POS#1, NEG#1–NEG#3, tryb offline) i SUITE 22 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
 | BUILD-001 | WDROŻONE | 2026-12-23 | v1.20261223.183114 | Odbiór Carbona 2026-12-23: 100% PASS — v1.20261223.183114, wtyczka 3.0.60, verify:inbox 30/30, night-audit 335/335 (commity 9bdd6b0, 874b480) | Etap 01 — Kokpit & Skrzynka |
 | BUILD-002 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.205908 | npm run verify:carbon-pack 54/54 PASS + verify:browser SUITE 25 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny) | Etap 02 — Carbon Pack |
-| BUILD-003 | PROPOZYCJA | — | — | — | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
+| BUILD-003 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.214631 | npm run verify:flight-docs 26/26 PASS + openapi:check + verify:contradictions + verify:browser SUITE 26 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny) | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
 | BUILD-004 | PROPOZYCJA | — | — | — | Etap 04 — Doładowanie Jakości AI |
 | BUILD-RE-001 | PROPOZYCJA | — | — | — | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
 | RE-002 | PROPOZYCJA | — | — | — | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
@@ -66,6 +66,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #241 | 2026-12-23 21:46 | v1.20261223.214631 | commit: `ea43231`
+PROMPT #241: BUILD-003: Nagrywarka Lotu (lokalne ślady testów z maskowaniem sekretów), Wykrywacz Sprzeczności i Żywa Dokumentacja (OpenAPI 3.1, czytnik API, ADR-001–008). Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
 ### #240 | 2026-12-23 20:59 | v1.20261223.205908 | commit: `8df6f10`
 PROMPT #240: HeroStage z nowym filmem Luka 21:9 (MP4 i gęstsze szare ASCII) oraz BUILD-002: Carbon Pack (hq-carbon-pack/v1) z „Kopiuj dla Carbona”, AGENTS.md i idempotentny eksport do GitHub Issue po potwierdzeniu. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
@@ -139,11 +142,9 @@ PROMPT #215: Chirurgiczna fuzja #213 + #214 — film HeroStage (🎬 MP4 na <can
 ### #214 | 2026-12-21 18:47 | v1.20261221.184749 | commit: `703e825`
 PROMPT #214: Krytyczna naprawa wszystkich przycisków modeli — 5 szuflad dolnego paska (🆓 DARMOWE :free, ⚡ Modele średnie, 🧪 Tylko ręcznie, 🔓 Odblokowane, 🔥 Extreme Pro) przebudowanych jako pływający portal nad .chat-form (position: fixed, max 42vh/380px, wewnętrzny scroll), działający 100% przy aktywnym silniku Web (Genspark/Gemini/Perplexity), pustym czacie i długiej rozmowie bez spychania ➤ WYŚLIJ ani dolnego paska poza ekran; natychmiastowe znikanie czarnego dymka tooltipa na pointerdown/click; cofnięcie #213 (position: sticky i rozmycia kompozytora -> ostry solidny kompozytor + opacity: 1 na ➤ WYŚLIJ + kontrast #0f172a na aktywnej złotej pigułce .dense-row.btn-gold.is-on); ukryty HeroStage = kompaktowe 48px; nowa suita Chromium suiteAllModelButtons (3 rozdzielczości 1440×900 / 1536×864 / 1920×1080 × 2 stany, 3010 kliknięć, 0 błędów, 0 baboli, 0 przecieków PL w 🇬🇧 EN) i 178/178 (100%) night-audit.mjs.
 
-### #213 | 2026-12-21 13:20 | v1.20261221.132044 | commit: `6e81826`
-PROMPT #213: Pełne animowane tło HeroStage (🎬 MP4 i 🔤 ASCII) rozciągnięte pod całą kolumnę pustego czatu aż pod dolny kompozytor (position: sticky; top: 0; height: 100% w .chat-stage przy zachowaniu 1:1 pełnej szerokości kompozytora >= 780px i naturalnego scrolla z #212); subtelne półprzezroczyste szkło (rgba 0.36 / blur 2.5px) na dolnym panelu kompozytora, polu tekstowym (rgba 0.54, focus 0.90) i zielonych paskach statusu, przy zachowaniu w 100% nieprzezroczystych i ostrych przycisków/pigułek/selectów (opacity: 1, pełny kontrast bez naruszania SplitPill #207) + twarde asercje Chromium (#213 overlap, alpha < 0.75, opacity === 1) i night-audit.mjs.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #241 | 2026-12-23 | PROMPT #241: BUILD-003: Nagrywarka Lotu (lokalne ślady testów z maskowaniem sekretów), Wykrywacz Sprzeczności i Żywa Dokumentacja (OpenAPI 3.1, czytnik...
 - #240 | 2026-12-23 | PROMPT #240: HeroStage z nowym filmem Luka 21:9 (MP4 i gęstsze szare ASCII) oraz BUILD-002: Carbon Pack (hq-carbon-pack/v1) z „Kopiuj dla Carbona”, AGEN...
 - #239 | 2026-12-23 | PROMPT #239: BUILD-001 (start Fazy II): Skrzynka HQ z kokpitem „Dzisiaj · Skrzynka · Buildy”, panel boczny Chrome „Złap do HQ” (wtyczka 3.0.60, jedyne n...
 - #238 | 2026-12-23 | PROMPT #238 (aktywacja HQ-13 + Batch Top-2 + czysty dymek Genspark): Faza I zamknięta (14/14 WDROŻONE) i Demo Offline (/demo-offline/) włączone na produ...

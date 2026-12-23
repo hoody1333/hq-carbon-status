@@ -1,17 +1,17 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-23 20:59 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #240
+- **ROADMAP_UPDATED:** 2026-12-23 21:46 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #241
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** 159f5436f29e79d525b65a9b890c7b88886073f92bc06b1a6c6e72ec9d070ed2
+- **ROADMAP_SOURCE_SHA256:** 615e01a720e00abdc21bcd6d25d21a2e1125a919e88031565591339c1dded8a5
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
-- **BASELINE:** v1.20261223.205908 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.60
+- **BASELINE:** v1.20261223.214631 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.60
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 10 · W KOLEJCE 0 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 15 · WYCOFANE 0
-- **PLAN_PROGRESS:** 60.4% (26 kart) · Kolejka 100% · Faza I 100% · Faza II 42.5% · Faza III 0%
+- **STATUS_COUNTS:** PROPOZYCJA 9 · W KOLEJCE 0 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 2 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 15 · WYCOFANE 0
+- **PLAN_PROGRESS:** 63.1% (26 kart) · Kolejka 100% · Faza I 100% · Faza II 60% · Faza III 0%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -38,6 +38,7 @@
 | HQ-13 | WDROŻONE | 2026-12-23 | v1.20261223.171706 | npm run verify:demo (POS#1, NEG#1–NEG#3, tryb offline) i SUITE 22 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS |
 | BUILD-001 | WDROŻONE | 2026-12-23 | v1.20261223.183114 | Odbiór Carbona 2026-12-23: 100% PASS — v1.20261223.183114, wtyczka 3.0.60, verify:inbox 30/30, night-audit 335/335 (commity 9bdd6b0, 874b480) |
 | BUILD-002 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.205908 | npm run verify:carbon-pack 54/54 PASS + verify:browser SUITE 25 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny) |
+| BUILD-003 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.214631 | npm run verify:flight-docs 26/26 PASS + openapi:check + verify:contradictions + verify:browser SUITE 26 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny) |
 | #217 | WDROŻONE | 2026-12-22 | v1.20261222.001059 | SUITE 217 w Chromium i 5 kontroli #217 w night-audit |
 | #218 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | SUITE Auto-Radar w Chromium i 8 kontroli #218 w night-audit |
 | #219 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | Ta sama praca co HQ-00: przegląd dokumentu i odbiór Carbona 2026-12-22: 100% PASS |
@@ -105,7 +106,7 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 14 | HQ-13 | Faza I | WDROŻONE | HQ-10, HQ-11 | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
 | 15 | BUILD-001 | Faza II | WDROŻONE | HQ-02, HQ-04 | Etap 01 — Kokpit & Skrzynka |
 | 16 | BUILD-002 | Faza II | DO ODBIORU PRZEZ CARBONA | BUILD-001, HQ-10 | Etap 02 — Carbon Pack |
-| 17 | BUILD-003 | Faza II | PROPOZYCJA | BUILD-002, HQ-11 | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
+| 17 | BUILD-003 | Faza II | DO ODBIORU PRZEZ CARBONA | BUILD-002, HQ-11 | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
 | 18 | BUILD-004 | Faza II | PROPOZYCJA | BUILD-003, HQ-08 | Etap 04 — Doładowanie Jakości AI |
 | 19 | BUILD-RE-001 | Faza III | PROPOZYCJA | HQ-04, BUILD-002 | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
 | 20 | RE-002 | Faza III | PROPOZYCJA | BUILD-RE-001 | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
@@ -842,7 +843,7 @@ Postęp: 100% · WDROŻONE 14
 
 4 etapy budowy: kokpit i skrzynka przechwytywania, pakiet zleceń dla Carbona, nagrywarka lotu z żywą dokumentacją i doładowanie jakości AI.
 
-Postęp: 42.5% · WDROŻONE 1 · DO ODBIORU PRZEZ CARBONA 1 · PROPOZYCJA 2
+Postęp: 60% · WDROŻONE 1 · DO ODBIORU PRZEZ CARBONA 2 · PROPOZYCJA 1
 
 ### BUILD-001 — Etap 01 — Kokpit & Skrzynka
 
@@ -920,8 +921,9 @@ Postęp: 42.5% · WDROŻONE 1 · DO ODBIORU PRZEZ CARBONA 1 · PROPOZYCJA 2
 - **ID:** BUILD-003
 - **FAZA:** Faza II — HQ Turbo Pro Max: Kokpit Porsche & Carbon Pack (BUILD-001 – BUILD-004)
 - **KOLEJNOŚĆ:** 17
-- **STATUS:** PROPOZYCJA
+- **STATUS:** DO ODBIORU PRZEZ CARBONA
 - **ZALEŻNOŚCI:** BUILD-002, HQ-11
+- **DOWÓD:** data 2026-12-23 · wersja v1.20261223.214631 · metoda: npm run verify:flight-docs 26/26 PASS + openapi:check + verify:contradictions + verify:browser SUITE 26 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny)
 
 **Cel:** Każdy przebieg testu ma nagranie „czarnej skrzynki” bez danych wrażliwych, sprzeczności w planie/dokumentacji są wykrywane automatycznie, a dokumentacja API i decyzji żyje razem z kodem.
 
