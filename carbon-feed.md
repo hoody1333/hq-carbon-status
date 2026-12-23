@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-22 23:53:33 UTC
-- **GENERATED_WARSAW:** 2026-12-23 00:53:33 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261222.225400
+- **GENERATED_UTC:** 2026-12-23 00:49:30 UTC
+- **GENERATED_WARSAW:** 2026-12-23 01:49:30 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261223.011655
 - **EXT_VERSION:** 3.0.59
 - **EXT_HASH:** 62510bf3b971c7c8cccf92a32de7e08ec9711effc0cada397b73d29f7bc670c6
-- **LAST_DEPLOYED_PROMPT:** #231
-- **NEXT_FREE_PROMPT:** #232
-- **TOTAL_WORKLOG_ENTRIES:** 279
+- **LAST_DEPLOYED_PROMPT:** #232
+- **NEXT_FREE_PROMPT:** #233
+- **TOTAL_WORKLOG_ENTRIES:** 280
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -28,6 +28,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #232 | 2026-12-23 01:16 | v1.20261223.011655 | commit: `c24cf6c`
+PROMPT #232 (HQ-08): w Ślepej Arenie jest panel „HQ-08 Pilotaż”: 30 syntetycznych zadań (20 rozwojowych i 10 odłożonych), ślepy głos A / B / C / Remis / Wszystkie słabe, trzy osobne warstwy ocen i lista zadań, w których pełna Rada pogorszyła wynik. Pierwszy przebieg to zapisane wzorcowe odpowiedzi ($0.0000): sprawdza miernik, nie jakość żywych modeli. Żywe płatne uruchomienie jest zablokowane. Wtyczka Chrome 3.0.59 bez zmian.
 
 ### #231 | 2026-12-22 22:54 | v1.20261222.225400 | commit: `3147e44`
 PROMPT #231 (HQ-12): pod zatwierdzoną decyzją Huba jest przycisk „Sprawdź aktualność”: porównuje tylko zapisany fragment źródła i odpowiada „Fragment się zmienił” (stary i nowy tekst z datami), „Bez zmian w sprawdzanym fragmencie” albo „Nie udało się potwierdzić”. Można wkleić nową wersję bez wychodzenia w sieć, a zmianę jednym klikiem zapisać jako propozycję; stara decyzja nie jest nadpisywana. Hub „tylko lokalnie” niczego nie pobiera. Wtyczka Chrome 3.0.59 bez zmian.
@@ -101,11 +104,9 @@ PROMPT #203: Pełna synchronizacja 9 modeli tekstowych XField z oficjalną tabel
 ### #202 | 2026-12-21 02:47 | v1.20261221.024755 | commit: `09be853`
 PROMPT #202: 100% automatyczna aktualizacja modeli i cen Live w Kolejce Batch -50% (Async Lab) z bezkluczowego API OpenRouter (https://openrouter.ai/api/v1/models, cache 2h w localStorage hq_batch_openrouter_live_v1 + pasek statusu z przyciskiem „Odśwież modele i ceny Live”), Auto-Discovery nowych flagowców (>= 128k kontekstu) z etykietą [LIVE] i sortowaniem IQ ▼/▲ oraz Cena ▼/▲, żywy przelicznik oszczędności w zł wg kursu NBP (src/nbp-pln.tsx) podświetlony w pigułce kosztu, rubinowo-czerwony przycisk 3D ➤ WYŚLIJ do Kolejki Batch -50% (.hq-red-send-btn) oraz wymiana starych emotek (⏳, 💾, 🏆, ⚖️) na ostre ikony SVG z src/hq-icons.tsx. Rozszerzony test w prawdziwym headless Chromium (npm run verify:browser) i night-audit.mjs — 100% PASS.
 
-### #201 | 2026-12-20 23:53 | v1.20261220.235323 | commit: `1f0ba4c`
-PROMPT #201: Prawdziwy silnik przeglądarkowy E2E — scripts/e2e-real-browser.mjs (headless Chromium WYŁĄCZNIE w kontenerze Linux, zero dotykania Chrome/Edge na Windowsie) uruchamia produkcyjny dist/ przez vite preview z realistycznymi mockami /api/* i NBP, fizycznie klika 11 kapsuł paska bocznego, wszystkie oczka 👁️ (drag nagłówka +120/+60, 43 karty Następny →, czcionka Aa Inter→Lexend→Atkinson, ✕ Zamknij i Escape), popovery (🎭 Styl 9 person, Dołącz do HUB-a, Statystyki rozmowy, Log ostatniej odpowiedzi, Szczegóły, Zegar Limitów, modal wtyczki, 💱 Ile PLN z $149 i 3 500 PHP + kalkulator, 🎯 Szukaj najtaniej MAX bez samowolnej wysyłki, katalog z 4 sortowaniami) i skanuje żywy DOM (kontrast WCAG, overflow, nachodzenie przycisków, spójność .hq-split-pill) na PC 1440x900 i S24 Ultra 384x854. Wynik: 2672 realnych kliknięć, 0 błędów konsoli, 0 białych ekranów, 0 baboli wizualnych. Naprawione usterki złapane przez Chromium: (1) Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits); (2) Finanse i Tokeny wywracały się do ViewErrorBoundary — „reading 'engines'” przy odpowiedzi /api/telemetry/viz bez sekcji saved (src/viz-studio.tsx: normalizeViz); (3) Obraz AI wywracał się — „reading 'map'” gdy /api/images lub /api/models nie zwróciły tablicy (src/images.tsx); (4) Menu 🎭 Styl otwierało się w górę wewnątrz .chat-stage (overflow: hidden) — 9 person przyciętych i zasłoniętych przez górne paski; teraz portal position: fixed z automatycznym kierunkiem (src/style-dropdown.tsx); (5) Modal wtyczki Chrome nie zamykał się klawiszem Escape, a jego tło blokowało kliknięcia (src/ext-update.tsx); (6) S24 Ultra: pasek [lista ▾ | ← | →] w oknie oczka miał 390 px przy oknie 356 px — treść 43 kart uciekała w bok o 35 px; (7) Katalog Wszystkie modele na 1440x900 dostawał ~80 px wysokości — zakładki grup, sortowanie i 144 wiersze były nieklikalne (zasłaniał je pasek „Nowa premiera”); pełnoekranowy katalog chowa teraz paski #2/#3 i sam się przewija; (8) Kafelek Cursor: przycisk karty leżał pod okrągłym ↻ (nachodzenie 22x22 px); (9) Historia i Linki: pola dat Od/Do nachodziły na siebie o 25 px; (10) „🆓 Wybierak DARMOWYCH” wpadał w 26-px komórkę siatki kompozytora i nachodził na „🟢 Przełącz na darmowy Genspark Chat”; (11) Regresja po #200: aktywne zakładki kokpitu (Rada Mędrców / Sala Sądowa) — biały tekst na perłowym tle 1,05:1 na S24 Ultra → Królewski Szafir; (12) Kontrast WCAG poniżej progu: #1 SILNIKI 3,81, Genspark Chat/Super Agent 3,35, aktywna kapsuła Rada Mędrców 3,22, stopka wersji 2,44, „0 dziś” na czerwonym kafelku 1,03, opisy grup Uncensored 4,31, SEKCJA A 2,80, licznik oszczędności Finansów 2,99, „NOWY” w Stylu 3,30, Szukaj najtaniej MAX ON 2,97, Zegar Limitów zielone wiersze 3,04 i licznik dzienny 4,41, „0 / 1000 dziś” w Wybieraku 3,16, plakietki FREE-A 3,77 / FREE-B 3,19 i „Wybierz ($0)” 3,07. Nowa twarda bramka: npm run verify:browser (i npm run predeploy-gate) przed każdym deployem.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #232 | 2026-12-23 | PROMPT #232 (HQ-08): w Ślepej Arenie jest panel „HQ-08 Pilotaż”: 30 syntetycznych zadań (20 rozwojowych i 10 odłożonych), ślepy głos A / B / C / Remis /...
 - #231 | 2026-12-22 | PROMPT #231 (HQ-12): pod zatwierdzoną decyzją Huba jest przycisk „Sprawdź aktualność”: porównuje tylko zapisany fragment źródła i odpowiada „Fragment si...
 - #230 | 2026-12-22 | PROMPT #230 (UI-3D-RECT): przyciski w sekcjach #1–#3, pasku akcji, kompozytorze i szufladach modeli to teraz prostokątne klawisze 3D (6px) z mocnym kont...
 - #229 | 2026-12-22 | PROMPT #229 (HOTFIX): wtyczka Chrome 3.0.59 klika wyłącznie prawdziwe przełączniki (koniec otwierania „Mojej aktywności” Google; najwyżej jedna karta ro...
