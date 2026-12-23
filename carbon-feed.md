@@ -1,15 +1,15 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-23 17:09:01 UTC
-- **GENERATED_WARSAW:** 2026-12-23 18:09:01 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261223.171706
-- **EXT_VERSION:** 3.0.59
-- **EXT_HASH:** 62510bf3b971c7c8cccf92a32de7e08ec9711effc0cada397b73d29f7bc670c6
-- **OFFLINE_DEMO_PACK_SHA256:** d7135db8dc881180dd3a7abf25704010a340501931317297e95c0ea9183b9e9d
-- **LAST_DEPLOYED_PROMPT:** #238
+- **GENERATED_UTC:** 2026-12-23 17:59:46 UTC
+- **GENERATED_WARSAW:** 2026-12-23 18:59:46 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261223.183114
+- **EXT_VERSION:** 3.0.60
+- **EXT_HASH:** adb6e4991470602990ef31e8cfa0419b1e20a92a999e2caea104cd6ed19295a1
+- **OFFLINE_DEMO_PACK_SHA256:** 946545507f49e46b8946bd7026e8b3e937c325bd1ae07980b666be24a56368f8
+- **LAST_DEPLOYED_PROMPT:** #239
 - **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #239
-- **TOTAL_WORKLOG_ENTRIES:** 286
+- **NEXT_FREE_PROMPT:** #240
+- **TOTAL_WORKLOG_ENTRIES:** 287
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -33,7 +33,7 @@
 | HQ-10 | WDROŻONE | 2026-12-23 | v1.20261223.112135 | npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania; odbiór Carbona 2026-12-23: 100% PASS | Carbon Feed: prywatny plan i publiczny stan |
 | HQ-11 | WDROŻONE | 2026-12-23 | v1.20261223.132745 | npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
 | HQ-13 | WDROŻONE | 2026-12-23 | v1.20261223.171706 | npm run verify:demo (POS#1, NEG#1–NEG#3, tryb offline) i SUITE 22 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
-| BUILD-001 | PROPOZYCJA | — | — | — | Etap 01 — Kokpit & Skrzynka |
+| BUILD-001 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.183114 | npm run verify:inbox 30/30 PASS + verify:browser SUITE 24 (8/8 kombinacji); manifest diff 3.0.59→3.0.60 tylko sidePanel | Etap 01 — Kokpit & Skrzynka |
 | BUILD-002 | PROPOZYCJA | — | — | — | Etap 02 — Carbon Pack |
 | BUILD-003 | PROPOZYCJA | — | — | — | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
 | BUILD-004 | PROPOZYCJA | — | — | — | Etap 04 — Doładowanie Jakości AI |
@@ -57,7 +57,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.59):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.60):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -66,6 +66,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #239 | 2026-12-23 18:31 | v1.20261223.183114 | commit: `9bdd6b0`
+PROMPT #239: BUILD-001 (start Fazy II): Skrzynka HQ z kokpitem „Dzisiaj · Skrzynka · Buildy”, panel boczny Chrome „Złap do HQ” (wtyczka 3.0.60, jedyne nowe uprawnienie: sidePanel) i paleta poleceń Ctrl/⌘+K. Prywatne pozycje nie wychodzą do silników Web ani API (403). Przechwytywanie, Skrzynka i paleta nie wysyłają niczego do AI.
 
 ### #238 | 2026-12-23 17:17 | v1.20261223.171706 | commit: `dff4196`
 PROMPT #238 (aktywacja HQ-13 + Batch Top-2 + czysty dymek Genspark): Faza I zamknięta (14/14 WDROŻONE) i Demo Offline (/demo-offline/) włączone na produkcji. Kolejka Batch: we Flagowcach maks. 2 najnowsze modele na dostawcę (Gemini 4 Carbon i Neon na górze), starsze generacje w „Pokaż starsze archiwalne”. Dymek limitów Genspark bez sklejonych napisów, z czytelną datą; limity w #1 Silniki zawsze jako „Zostało X% (zużyte Y%)”. Wtyczka Chrome 3.0.59 bez zmian.
@@ -139,11 +142,9 @@ PROMPT #213: Pełne animowane tło HeroStage (🎬 MP4 i 🔤 ASCII) rozciągni�
 ### #212 | 2026-12-21 12:39 | v1.20261221.123951 | commit: `6e3bc5a`
 PROMPT #212: Natychmiastowy rollback layoutu strony, górnego menu (.unified-top-bars) i dolnego kompozytora (.chat-form / textarea / ➤ WYŚLIJ) 1:1 do #210 (cdd60f2) — usunięcie height: 100dvh i overflow: hidden z html/body/.app-column/.chat-stage (przywrócony naturalny scroll pionowy przy otwartych sekcjach #1/#2/#3 oraz pełna szerokość kompozytora >= 780px); czysty HeroStage z responsywną wysokością clamp(280px, 42vh, 460px) (min-height: 280px — duże, czytelne logo HQ z podpisem w trybie contain hq_hero_fit_v3 + 3% padY dla MP4 i ASCII) oraz nieuciętą kapsułą .hq-hero-bar (right: 16px, max-width: calc(100% - 32px)); zaktualizowane asercje Chromium (kompozytor >= 780px, .hero-stage >= 260px, .hq-hero-bar w oknie) i night-audit.mjs.
 
-### #211 | 2026-12-21 11:59 | v1.20261221.115932 | commit: `9d7babf`
-PROMPT #211: Twardy 100dvh lock kolumny czatu PC (zero globalnego scrolla na 1920x1080, 1536x864 Windows 125% i 1440x900 nawet z rozwiniętym #3 NARZĘDZIA; usunięcie sztywnego calc(100vh - 430px) na rzecz czystego flex: 1 1 0% oraz min-width: 0 / max-width: 100% w całym łańcuchu kontenerów); nowy klucz localStorage hq_hero_fit_v3 z domyślnym contain (czyszczenie starych kluczy hq_hero_fit/v1/v2) i bezpiecznym 3% marginesem pionowym padY w obu trybach (MP4 oraz Szare ASCII — całe logo HQ i dolny podpis w 100% widoczne bez przycinania); skompaktowana, nieucięta kapsuła .hq-hero-bar (🎬 MP4 | 🔤 ASCII · HD/Śr/Lek · Cały kadr/Wypełnij · Ukryj) w prawym górnym rogu + twarda bramka Chromium dla 3 rozdzielczości desktopowych (PL + EN 0 przecieków).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #239 | 2026-12-23 | PROMPT #239: BUILD-001 (start Fazy II): Skrzynka HQ z kokpitem „Dzisiaj · Skrzynka · Buildy”, panel boczny Chrome „Złap do HQ” (wtyczka 3.0.60, jedyne n...
 - #238 | 2026-12-23 | PROMPT #238 (aktywacja HQ-13 + Batch Top-2 + czysty dymek Genspark): Faza I zamknięta (14/14 WDROŻONE) i Demo Offline (/demo-offline/) włączone na produ...
 - #237 | 2026-12-23 | PROMPT #237 (HQ-13 + E2E-TURBO-SHARDS): Demo Offline bez klucza (/demo-offline/ oraz przycisk na ekranie logowania): zmyślony Hub, przerwana odpowiedź,...
 - #236 | 2026-12-23 | PROMPT #236 (HQ-11 + HQ-11A): nowa Czarna Skrzynka HQ.
