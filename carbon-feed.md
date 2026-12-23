@@ -1,14 +1,15 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-23 13:00:37 UTC
-- **GENERATED_WARSAW:** 2026-12-23 14:00:37 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261223.132745
+- **GENERATED_UTC:** 2026-12-23 17:09:01 UTC
+- **GENERATED_WARSAW:** 2026-12-23 18:09:01 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261223.171706
 - **EXT_VERSION:** 3.0.59
 - **EXT_HASH:** 62510bf3b971c7c8cccf92a32de7e08ec9711effc0cada397b73d29f7bc670c6
-- **LAST_DEPLOYED_PROMPT:** #236
+- **OFFLINE_DEMO_PACK_SHA256:** d7135db8dc881180dd3a7abf25704010a340501931317297e95c0ea9183b9e9d
+- **LAST_DEPLOYED_PROMPT:** #238
 - **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #237
-- **TOTAL_WORKLOG_ENTRIES:** 284
+- **NEXT_FREE_PROMPT:** #239
+- **TOTAL_WORKLOG_ENTRIES:** 286
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -29,9 +30,9 @@
 | HQ-12 | WDROŻONE | 2026-12-23 | v1.20261222.225400 | npm run verify:freshness 45/45 PASS; odbiór Carbona 2026-12-23: 100% PASS | „Sprawdź, co się zmieniło od tej decyzji” — Aktualność decyzji w Hubie |
 | HQ-08 | WDROŻONE | 2026-12-23 | v1.20261223.011655 | npm run verify:eval 36/36 PASS; odbiór Carbona 2026-12-23: 100% PASS | Rada i Ślepa Arena: zestaw 30 ocen jakości |
 | HQ-09 | WDROŻONE | 2026-12-23 | v1.20261223.023101 | npm run verify:shadow 40/40 i night-audit 300/300; odbiór Carbona 2026-12-23: 100% PASS | Auto-Dobór w cieniu i uproszczone wejście |
-| HQ-10 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.112135 | npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania | Carbon Feed: prywatny plan i publiczny stan |
-| HQ-11 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.132745 | npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
-| HQ-13 | W KOLEJCE | — | — | — | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
+| HQ-10 | WDROŻONE | 2026-12-23 | v1.20261223.112135 | npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania; odbiór Carbona 2026-12-23: 100% PASS | Carbon Feed: prywatny plan i publiczny stan |
+| HQ-11 | WDROŻONE | 2026-12-23 | v1.20261223.132745 | npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
+| HQ-13 | WDROŻONE | 2026-12-23 | v1.20261223.171706 | npm run verify:demo (POS#1, NEG#1–NEG#3, tryb offline) i SUITE 22 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
 | BUILD-001 | PROPOZYCJA | — | — | — | Etap 01 — Kokpit & Skrzynka |
 | BUILD-002 | PROPOZYCJA | — | — | — | Etap 02 — Carbon Pack |
 | BUILD-003 | PROPOZYCJA | — | — | — | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
@@ -65,6 +66,12 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #238 | 2026-12-23 17:17 | v1.20261223.171706 | commit: `dff4196`
+PROMPT #238 (aktywacja HQ-13 + Batch Top-2 + czysty dymek Genspark): Faza I zamknięta (14/14 WDROŻONE) i Demo Offline (/demo-offline/) włączone na produkcji. Kolejka Batch: we Flagowcach maks. 2 najnowsze modele na dostawcę (Gemini 4 Carbon i Neon na górze), starsze generacje w „Pokaż starsze archiwalne”. Dymek limitów Genspark bez sklejonych napisów, z czytelną datą; limity w #1 Silniki zawsze jako „Zostało X% (zużyte Y%)”. Wtyczka Chrome 3.0.59 bez zmian.
+
+### #237 | 2026-12-23 14:44 | v1.20261223.144444 | commit: `1c5663c`
+PROMPT #237 (HQ-13 + E2E-TURBO-SHARDS): Demo Offline bez klucza (/demo-offline/ oraz przycisk na ekranie logowania): zmyślony Hub, przerwana odpowiedź, decyzja „nie wznawiam w ciemno bez zgody” i uczciwy paragon, bez sieci i kosztów; paczka RO-Crate z sumą SHA-256 w Carbon Feed. Testy przeglądarkowe biegną równolegle. Wtyczka Chrome 3.0.59 bez zmian.
 
 ### #236 | 2026-12-23 13:27 | v1.20261223.132745 | commit: `e149441`
 PROMPT #236 (HQ-11 + HQ-11A): nowa Czarna Skrzynka HQ. Przy nieudanym przebiegu przycisk „Zamień w test” tworzy zanonimizowany scenariusz, który odtwarza się i skraca w przeglądarce bez sieci i bez kosztów (cztery gotowe przypadki BB-01–BB-04). Poprawka HQ-11A: błąd dostawcy w połowie odpowiedzi nie jest już zielonym sukcesem, tylko wynikiem częściowym z ostrzeżeniem i zachowanym tekstem. Kandydat promptu Sędziego jest tylko do podglądu. Wtyczka Chrome 3.0.59 bez zmian.
@@ -135,14 +142,10 @@ PROMPT #212: Natychmiastowy rollback layoutu strony, górnego menu (.unified-top
 ### #211 | 2026-12-21 11:59 | v1.20261221.115932 | commit: `9d7babf`
 PROMPT #211: Twardy 100dvh lock kolumny czatu PC (zero globalnego scrolla na 1920x1080, 1536x864 Windows 125% i 1440x900 nawet z rozwiniętym #3 NARZĘDZIA; usunięcie sztywnego calc(100vh - 430px) na rzecz czystego flex: 1 1 0% oraz min-width: 0 / max-width: 100% w całym łańcuchu kontenerów); nowy klucz localStorage hq_hero_fit_v3 z domyślnym contain (czyszczenie starych kluczy hq_hero_fit/v1/v2) i bezpiecznym 3% marginesem pionowym padY w obu trybach (MP4 oraz Szare ASCII — całe logo HQ i dolny podpis w 100% widoczne bez przycinania); skompaktowana, nieucięta kapsuła .hq-hero-bar (🎬 MP4 | 🔤 ASCII · HD/Śr/Lek · Cały kadr/Wypełnij · Ukryj) w prawym górnym rogu + twarda bramka Chromium dla 3 rozdzielczości desktopowych (PL + EN 0 przecieków).
 
-### #210 | 2026-12-21 11:15 | v1.20261221.111534 | commit: `cdd60f2`
-PROMPT #210: Canvas-only HeroStage (src/hero-stage.tsx + src/styles.css) — całkowite ukrycie źródłowego <video> (display: none, width/height 0, pointer-events: none, disablePictureInPicture, disableRemotePlayback, controls=false, tabIndex=-1) blokujące wtyczki Hover Zoom+ / Imagus / PiP przed wykrywaniem wideo pod kursorem; renderowanie obu trybów (🎬 Oryginał MP4 przez ctx.drawImage w pełnej ostrości DPR na czystej bieli #ffffff oraz 🔤 Szare ASCII z ResizeObserver) na widocznym <canvas>; domyślny estetyczny tryb Dopasuj (Całe HQ) [contain] z 1-klikowym przełącznikiem [ Dopasuj (Całe HQ) | Wypełnij ] (EN: [ Fit (Full HQ) | Fill ]); pointer-events: none na .hero-stage i <canvas> (jedynie pływająca kapsuła kontrolek .hq-hero-bar ma pointer-events: auto); dopasowanie wysokości pustego czatu (min-height: 0; flex: 1 1 0; max-height: calc(100vh - 430px); overflow: hidden) i kompaktowanie .unified-top-bars na niskich ekranach <= 960px, dzięki czemu dolny przycisk ➤ WYŚLIJ na 1440x900 i 1920x1080 jest w 100% widoczny w viewporcie bez scrollowania + twarde asercje Chromium w scripts/e2e-real-browser.mjs i scripts/night-audit.mjs.
-
-### #209 | 2026-12-21 06:30 | v1.20261221.063040 | commit: `f2cdacc`
-PROMPT #209: 100% Full-Bleed rozciągnięcie sceny wideo HeroStage (Oryginał MP4 16:9 + Szare ASCII) od krawędzi do krawędzi całej środkowej białej przestrzeni pustego czatu (#ffffff, padding: 0, width/height 100%, brak małego pudełka i marginesów), 1-klikowy przełącznik [ Pełne 100% (cover) | Cały kadr (contain) ] w pływającej kapsule w prawym górnym rogu (domyślnie cover), responsywny canvas Szare ASCII z ResizeObserver (DPR-aware, 3 gęstości Gęsty/Średni/Lekki z pełnym tłumaczeniem EN i auto-pause), ochrona przed ściskaniem .chat-log na 1440x900 i przewijaniem pustego czatu w dół oraz twarda asercja getBoundingClientRect() (>= 92% szerokości kolumny czatu) w scripts/e2e-real-browser.mjs + kontrola w scripts/night-audit.mjs.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #238 | 2026-12-23 | PROMPT #238 (aktywacja HQ-13 + Batch Top-2 + czysty dymek Genspark): Faza I zamknięta (14/14 WDROŻONE) i Demo Offline (/demo-offline/) włączone na produ...
+- #237 | 2026-12-23 | PROMPT #237 (HQ-13 + E2E-TURBO-SHARDS): Demo Offline bez klucza (/demo-offline/ oraz przycisk na ekranie logowania): zmyślony Hub, przerwana odpowiedź,...
 - #236 | 2026-12-23 | PROMPT #236 (HQ-11 + HQ-11A): nowa Czarna Skrzynka HQ.
 - #235 | 2026-12-23 | PROMPT #235 (HQ-10): plan i dziennik mają jedno źródło.
 - #234 | 2026-12-23 | PROMPT #234: każdy silnik ma jedno logo, nazwę i kolor w #1 SILNIKI, na pasku nad czatem i w wybieraku (bez losowych emoji).

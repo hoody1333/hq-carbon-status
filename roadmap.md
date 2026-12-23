@@ -1,17 +1,17 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-23 13:27 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #236 (HQ-11 + HQ-11A)
+- **ROADMAP_UPDATED:** 2026-12-23 17:17 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #238
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** dc200bbb9796a9736fea640d431243221dbf0f90564b763f41163180085fbf36
+- **ROADMAP_SOURCE_SHA256:** ac1f9c519f3598a90a8869a856153f34170fb52c581d5ed50d270d50ec077f7f
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
-- **BASELINE:** v1.20261223.132745 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.59
+- **BASELINE:** v1.20261223.171706 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.59
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 1 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 2 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 11 · WYCOFANE 0
-- **PLAN_PROGRESS:** 47.7% (26 kart) · Kolejka 100% · Faza I 88.6% · Faza II 0% · Faza III 0%
+- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 0 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 0 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 14 · WYCOFANE 0
+- **PLAN_PROGRESS:** 53.8% (26 kart) · Kolejka 100% · Faza I 100% · Faza II 0% · Faza III 0%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -33,8 +33,9 @@
 | HQ-12 | WDROŻONE | 2026-12-23 | v1.20261222.225400 | npm run verify:freshness 45/45 PASS; odbiór Carbona 2026-12-23: 100% PASS |
 | HQ-08 | WDROŻONE | 2026-12-23 | v1.20261223.011655 | npm run verify:eval 36/36 PASS; odbiór Carbona 2026-12-23: 100% PASS |
 | HQ-09 | WDROŻONE | 2026-12-23 | v1.20261223.023101 | npm run verify:shadow 40/40 i night-audit 300/300; odbiór Carbona 2026-12-23: 100% PASS |
-| HQ-10 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.112135 | npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania |
-| HQ-11 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.132745 | npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser |
+| HQ-10 | WDROŻONE | 2026-12-23 | v1.20261223.112135 | npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania; odbiór Carbona 2026-12-23: 100% PASS |
+| HQ-11 | WDROŻONE | 2026-12-23 | v1.20261223.132745 | npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS |
+| HQ-13 | WDROŻONE | 2026-12-23 | v1.20261223.171706 | npm run verify:demo (POS#1, NEG#1–NEG#3, tryb offline) i SUITE 22 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS |
 | #217 | WDROŻONE | 2026-12-22 | v1.20261222.001059 | SUITE 217 w Chromium i 5 kontroli #217 w night-audit |
 | #218 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | SUITE Auto-Radar w Chromium i 8 kontroli #218 w night-audit |
 | #219 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | Ta sama praca co HQ-00: przegląd dokumentu i odbiór Carbona 2026-12-22: 100% PASS |
@@ -97,9 +98,9 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 9 | HQ-12 | Faza I | WDROŻONE | HQ-07 | „Sprawdź, co się zmieniło od tej decyzji” — Aktualność decyzji w Hubie |
 | 10 | HQ-08 | Faza I | WDROŻONE | HQ-03, HQ-07 | Rada i Ślepa Arena: zestaw 30 ocen jakości |
 | 11 | HQ-09 | Faza I | WDROŻONE | HQ-04, HQ-08 | Auto-Dobór w cieniu i uproszczone wejście |
-| 12 | HQ-10 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-00 | Carbon Feed: prywatny plan i publiczny stan |
-| 13 | HQ-11 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-05, HQ-06, HQ-08 | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
-| 14 | HQ-13 | Faza I | W KOLEJCE | HQ-10, HQ-11 | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
+| 12 | HQ-10 | Faza I | WDROŻONE | HQ-00 | Carbon Feed: prywatny plan i publiczny stan |
+| 13 | HQ-11 | Faza I | WDROŻONE | HQ-05, HQ-06, HQ-08 | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
+| 14 | HQ-13 | Faza I | WDROŻONE | HQ-10, HQ-11 | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
 | 15 | BUILD-001 | Faza II | PROPOZYCJA | HQ-02, HQ-04 | Etap 01 — Kokpit & Skrzynka |
 | 16 | BUILD-002 | Faza II | PROPOZYCJA | BUILD-001, HQ-10 | Etap 02 — Carbon Pack |
 | 17 | BUILD-003 | Faza II | PROPOZYCJA | BUILD-002, HQ-11 | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
@@ -270,7 +271,7 @@ Postęp: 100% · WDROŻONE 4
 
 14 kart: jeden identyfikator przebiegu, uczciwy paragon, prawdziwy STOP, Batch bez fałszywych obietnic, odporność wtyczki, pochodzenie kontekstu Huba, oceny jakości, Carbon Feed, Czarna Skrzynka i demo offline.
 
-Postęp: 88.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 1
+Postęp: 100% · WDROŻONE 14
 
 ### HQ-00 — Inwentaryzacja i dokumentacja wykonania
 
@@ -719,10 +720,11 @@ Postęp: 88.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 1
 - **ID:** HQ-10
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 12
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-00
 - **UWAGA KOLEJNOŚCI:** Może iść niezależnie od HQ-01–HQ-09.
-- **DOWÓD:** data 2026-12-23 · wersja v1.20261223.112135 · metoda: npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania
+- **WYDANIE / DOWÓD:** wersja v1.20261223.112135 · commity 0d839be
+- **DOWÓD:** data 2026-12-23 · wersja v1.20261223.112135 · metoda: npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania; odbiór Carbona 2026-12-23: 100% PASS
 - **LINKI:** docs/HQ-10-carbon-feed-plan-i-stan.md · scripts/carbon-feed-ssot.mjs · scripts/verify-hq10-feed.mjs · npm run docs:sync · npm run verify:feed
 - **PODSUMOWANIE:** Jedno źródło dla tabeli i plików maszynowych, biała lista pól publicznych, skaner wycieków, trójka dowodowa i docs:sync bez nowego wydania.
 
@@ -735,6 +737,7 @@ Postęp: 88.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 1
 - Aktualizacja samej karty planu NIE podbija wersji wydania HQ.
 - Rollback jako osobne zdarzenie w feedzie (nie kasuje historii).
 - Pierwszy krok wykonany w #220: docs/hq-master-roadmap.json → roadmap.md + 4. zakładka /dziennik-prac/ + strażnik wycieku z testem zatrutego ciągu w night-audit.
+- Odbiór Carbona 2026-12-23: 100% PASS — verify:feed 17/17.
 
 **Kryteria odbioru — pozytywne:**
 - Tabela i pliki .md generowane z tego samego źródła są zgodne 1:1.
@@ -758,9 +761,10 @@ Postęp: 88.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 1
 - **ID:** HQ-11
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 13
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-05, HQ-06, HQ-08
-- **DOWÓD:** data 2026-12-23 · wersja v1.20261223.132745 · metoda: npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser
+- **WYDANIE / DOWÓD:** wersja v1.20261223.132745 · commity e149441
+- **DOWÓD:** data 2026-12-23 · wersja v1.20261223.132745 · metoda: npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS
 
 **Cel:** Każdą awarię da się zamienić jednym kliknięciem w zanonimizowany test offline, automatycznie skrócony do minimalnej sekwencji, która ją odtwarza — i który chroni przed powrotem błędu.
 
@@ -772,6 +776,7 @@ Postęp: 88.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 1
 - Deterministyczne odtwarzanie (inspiracja TigerBeetle VOPR — symulacja z ziarnem losowości).
 - Opcjonalny ręczny eksperyment promptu sędziego inspirowany Arize Phoenix + GEPA na zbiorze 20/10 z HQ-08 — zatwierdzany wyłącznie przez Luka.
 - PROMPT #236: Czarna Skrzynka i poprawka HQ-11A wdrożone; opis w docs/HQ-11-czarna-skrzynka-i-odtwarzanie.md.
+- Odbiór Carbona 2026-12-23: 100% PASS — v1.20261223.132745, verify:blackbox 30/30.
 
 **Kryteria odbioru — pozytywne:**
 - Scenariusz HQ-11A odtwarzany offline: UI pokazuje częściowy tekst + błąd, stan `częściowy`/`błąd`.
@@ -797,8 +802,10 @@ Postęp: 88.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 1
 - **ID:** HQ-13
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 14
-- **STATUS:** W KOLEJCE
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-10, HQ-11
+- **WYDANIE / DOWÓD:** wersja v1.20261223.171706 · commity 1c5663c
+- **DOWÓD:** data 2026-12-23 · wersja v1.20261223.171706 · metoda: npm run verify:demo (POS#1, NEG#1–NEG#3, tryb offline) i SUITE 22 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS
 
 **Cel:** Jeden przenośny, w 100% zanonimizowany pakiet, który pokazuje działające HQ bez żadnego klucza i bez sieci — jednocześnie demo dla człowieka, test regresyjny dla Grokbota i dowód wydania w Carbon Feed.
 
@@ -808,6 +815,8 @@ Postęp: 88.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 1
 - Działa przy całkowicie zablokowanej sieci; zero kluczy, maili, rozliczeń i danych z produkcji.
 - Ten sam pakiet: demo dla człowieka, test regresyjny Grokbota, dowód wydania w Carbon Feed (hash pakietu w feedzie).
 - Format inspirowany RO-Crate (manifest z metadanymi), przeglądanie danych jak w Datasette, publikacja bez linków do produkcji (Unlinked).
+- PROMPT #237: paczka Demo Offline i odtwarzacz wdrożone; opis w docs/HQ-13-demo-offline-z-dowodem.md.
+- Odbiór Carbona 2026-12-23: 100% PASS — verify:demo 33/33 + aktywacja /demo-offline/ na produkcji (PROMPT #238).
 
 **Kryteria odbioru — pozytywne:**
 - Pakiet otwiera się offline i przechodzi pełną sekwencję demo z etykietą symulacji.
