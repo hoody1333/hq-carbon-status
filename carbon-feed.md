@@ -1,15 +1,15 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-23 21:17:42 UTC
-- **GENERATED_WARSAW:** 2026-12-23 22:17:42 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261223.214631
+- **GENERATED_UTC:** 2026-12-23 22:42:55 UTC
+- **GENERATED_WARSAW:** 2026-12-23 23:42:55 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261223.224555
 - **EXT_VERSION:** 3.0.60
 - **EXT_HASH:** adb6e4991470602990ef31e8cfa0419b1e20a92a999e2caea104cd6ed19295a1
-- **OFFLINE_DEMO_PACK_SHA256:** 3c6c5945bcf2f642334e082843e0e69d0a642d030acae49591bd2f6f6e068ff2
-- **LAST_DEPLOYED_PROMPT:** #241
+- **OFFLINE_DEMO_PACK_SHA256:** d807943f38b804f41956a508d696b5e538afd6e498aa8bb36024b96abd96ea1f
+- **LAST_DEPLOYED_PROMPT:** #242
 - **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #242
-- **TOTAL_WORKLOG_ENTRIES:** 289
+- **NEXT_FREE_PROMPT:** #243
+- **TOTAL_WORKLOG_ENTRIES:** 290
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -36,7 +36,7 @@
 | BUILD-001 | WDROŻONE | 2026-12-23 | v1.20261223.183114 | Odbiór Carbona 2026-12-23: 100% PASS — v1.20261223.183114, wtyczka 3.0.60, verify:inbox 30/30, night-audit 335/335 (commity 9bdd6b0, 874b480) | Etap 01 — Kokpit & Skrzynka |
 | BUILD-002 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.205908 | npm run verify:carbon-pack 54/54 PASS + verify:browser SUITE 25 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny) | Etap 02 — Carbon Pack |
 | BUILD-003 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.214631 | npm run verify:flight-docs 26/26 PASS + openapi:check + verify:contradictions + verify:browser SUITE 26 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny) | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
-| BUILD-004 | PROPOZYCJA | — | — | — | Etap 04 — Doładowanie Jakości AI |
+| BUILD-004 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.224555 | npm run verify:quality + verify:prompt-regression 20/20 (offline) + verify:browser SUITE 27 (PC i S24, PL/EN, jasny/ciemny); zero wywołań płatnych | Etap 04 — Doładowanie Jakości AI |
 | BUILD-RE-001 | PROPOZYCJA | — | — | — | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
 | RE-002 | PROPOZYCJA | — | — | — | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
 | RE-003 | PROPOZYCJA | — | — | — | Porównaj kontrakty API (`oasdiff` · `Buf`) |
@@ -66,6 +66,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #242 | 2026-12-23 22:45 | v1.20261223.224555 | commit: `36b44ce`
+PROMPT #242: BUILD-004: Doładowanie jakości AI (regresja 20 buildów, twardy walidator JSON w PHP, lokalna konwersja DOCX/PPTX/PDF→Markdown, bramka zgody Tavily/Firecrawl, raport błędu bez sekretów) oraz kafelki limitów z procentami i godziną odczytu. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
 ### #241 | 2026-12-23 21:46 | v1.20261223.214631 | commit: `ea43231`
 PROMPT #241: BUILD-003: Nagrywarka Lotu (lokalne ślady testów z maskowaniem sekretów), Wykrywacz Sprzeczności i Żywa Dokumentacja (OpenAPI 3.1, czytnik API, ADR-001–008). Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
@@ -139,11 +142,9 @@ PROMPT #216: Pulchne, jednolite kapsuły 3D w #3 NARZĘDZIA bez natywnego checkb
 ### #215 | 2026-12-21 20:08 | v1.20261221.200826 | commit: `87ed772`
 PROMPT #215: Chirurgiczna fuzja #213 + #214 — film HeroStage (🎬 MP4 na <canvas> i 🔤 ASCII) ponownie prześwituje spod szklanego dolnego kompozytora (szkło 1:1 z 6e81826: rgba 0.36 + blur 2.5px na .chat-cockpit, pole 0.54 / focus 0.90, zielone paski 0.54) TYLKO gdy .chat-stage.hero-underlay-active (Czat HQ + pusta rozmowa + HeroStage widoczny, PC) — bez position: sticky (ujemny margin sceny + scena wyższa o ten sam zapas, kompozytor stoi w miejscu, naturalny scroll i textarea >= 780px zachowane); Ukryj (🎬 Pokaż HQ) lub rozmowa => klasa OFF, kontener 48px i w 100% solidny kompozytor; wszystkie przyciski, pigułki SplitPill, <select> i ➤ WYŚLIJ opacity 1 z natywnymi kolorami; pływające szuflady .hq-model-drawer z #214 z solidnym tłem (alpha 1) i z-index 9500; bramka Chromium łącząca asercje #213 (overlap > 40px, alpha < 0.75, po Ukryj <= 72px i alpha >= 0.95, Pokaż HQ przywraca) i #214 (suiteAllModelButtons 3 rozdzielczości × 2 stany, szuflada alpha >= 0.96).
 
-### #214 | 2026-12-21 18:47 | v1.20261221.184749 | commit: `703e825`
-PROMPT #214: Krytyczna naprawa wszystkich przycisków modeli — 5 szuflad dolnego paska (🆓 DARMOWE :free, ⚡ Modele średnie, 🧪 Tylko ręcznie, 🔓 Odblokowane, 🔥 Extreme Pro) przebudowanych jako pływający portal nad .chat-form (position: fixed, max 42vh/380px, wewnętrzny scroll), działający 100% przy aktywnym silniku Web (Genspark/Gemini/Perplexity), pustym czacie i długiej rozmowie bez spychania ➤ WYŚLIJ ani dolnego paska poza ekran; natychmiastowe znikanie czarnego dymka tooltipa na pointerdown/click; cofnięcie #213 (position: sticky i rozmycia kompozytora -> ostry solidny kompozytor + opacity: 1 na ➤ WYŚLIJ + kontrast #0f172a na aktywnej złotej pigułce .dense-row.btn-gold.is-on); ukryty HeroStage = kompaktowe 48px; nowa suita Chromium suiteAllModelButtons (3 rozdzielczości 1440×900 / 1536×864 / 1920×1080 × 2 stany, 3010 kliknięć, 0 błędów, 0 baboli, 0 przecieków PL w 🇬🇧 EN) i 178/178 (100%) night-audit.mjs.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #242 | 2026-12-23 | PROMPT #242: BUILD-004: Doładowanie jakości AI (regresja 20 buildów, twardy walidator JSON w PHP, lokalna konwersja DOCX/PPTX/PDF→Markdown, bramka zgody...
 - #241 | 2026-12-23 | PROMPT #241: BUILD-003: Nagrywarka Lotu (lokalne ślady testów z maskowaniem sekretów), Wykrywacz Sprzeczności i Żywa Dokumentacja (OpenAPI 3.1, czytnik...
 - #240 | 2026-12-23 | PROMPT #240: HeroStage z nowym filmem Luka 21:9 (MP4 i gęstsze szare ASCII) oraz BUILD-002: Carbon Pack (hq-carbon-pack/v1) z „Kopiuj dla Carbona”, AGEN...
 - #239 | 2026-12-23 | PROMPT #239: BUILD-001 (start Fazy II): Skrzynka HQ z kokpitem „Dzisiaj · Skrzynka · Buildy”, panel boczny Chrome „Złap do HQ” (wtyczka 3.0.60, jedyne n...
