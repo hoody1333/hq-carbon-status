@@ -1,13 +1,13 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-23 02:05:31 UTC
-- **GENERATED_WARSAW:** 2026-12-23 03:05:31 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261223.023101
+- **GENERATED_UTC:** 2026-12-23 11:45:14 UTC
+- **GENERATED_WARSAW:** 2026-12-23 12:45:14 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261223.112135
 - **EXT_VERSION:** 3.0.59
 - **EXT_HASH:** 62510bf3b971c7c8cccf92a32de7e08ec9711effc0cada397b73d29f7bc670c6
-- **LAST_DEPLOYED_PROMPT:** #233
-- **NEXT_FREE_PROMPT:** #234
-- **TOTAL_WORKLOG_ENTRIES:** 281
+- **LAST_DEPLOYED_PROMPT:** #234
+- **NEXT_FREE_PROMPT:** #235
+- **TOTAL_WORKLOG_ENTRIES:** 282
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -28,6 +28,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #234 | 2026-12-23 11:21 | v1.20261223.112135 | commit: `d8d2f3f`
+PROMPT #234: każdy silnik ma jedno logo, nazwę i kolor w #1 SILNIKI, na pasku nad czatem i w wybieraku (bez losowych emoji). Wybierak przełącza Web ⇄ API jednym kliknięciem (AI Studio, OpenRouter :free, OpenRouter płatny, Extreme Pro). Zniknęła pinezka i zdublowany zielony pasek. W widoku Pełnym zamiast paska „Cień” jest przycisk „Sugerowany silnik”. „Przejmij wątek” ma stalowy kolor. Okna z oczkiem, Ile PLN i inne zamykają się kliknięciem w tło i klawiszem Escape. HQ-09 przyjęte. Wtyczka Chrome 3.0.59 bez zmian.
 
 ### #233 | 2026-12-23 02:31 | v1.20261223.023101 | commit: `244cc70`
 PROMPT #233 (HQ-09): nowy przełącznik „Widok: Pełny | Prosty” (domyślnie Pełny). W Prostym cztery kroki: zadanie, Hub, sugerowana trasa i ➤ WYŚLIJ. Auto-Dobór działa w cieniu: liczy się w przeglądarce bez żadnych wywołań AI, pokazuje, co wykluczył i dlaczego, a „Zastosuj trasę” tylko ustawia silnik i bieg. „Najlepszy do…” pojawia się wyłącznie przy danych HQ-08 (to odpowiedzi wzorcowe, nie pomiar żywych modeli). Pod oczkiem widać zgodność sugestii z Twoim wyborem. Treść promptów nie jest zapisywana. Wtyczka Chrome 3.0.59 bez zmian.
@@ -101,11 +104,9 @@ PROMPT #208: 100% kompletne tłumaczenie Native Pro EN (🇬🇧 EN) w całym HQ
 ### #204 | 2026-12-21 04:10 | v1.20261221.041037 | commit: `34851b4`
 PROMPT #204–#207: (1) #204 Scena powitalna Hero Stage (src/hero-stage.tsx) z kopią 1:1 obu filmów Higgsfield MP4 w hero-media/ (16:9 020050 wyłącznie dla PC > 520px, 9:16 015836 opt-in na S24 Ultra <= 520px) + przełącznik Oryginał MP4 ⇄ Szare ASCII 24 FPS (8 odcieni szarości, Drobne HD / Średnie / Grube, auto-pauza przy document.hidden, Ukryj/Pokaż); (2) #205 Pancerna gwarancja --.00 OpenRouter :free — wykluczenie Lyria 3/4, whisper, tts, embed, moderation z FREE-C, żelazny wymóg sufiksu :free + 0 na wszystkich polach pricing (store.php, flagships.ts, atlas.tsx), serwerowa blokada provider.max_price = 0 i allow_fallbacks = false w server/api/chat.php (również na retry przy 429) oraz poszerzenie kolumny ceny w Flagowcach (.atlas-col-price min-width: 155px; padding-right: 14px); (3) #206 Pełny żywy katalog wszystkich modeli :batch prosto z OpenRouter API w Kolejce Batch -50% z 4 grupami (Flagowce / Złoty Środek & Helium w tym Google: Gemini Helium --.75/.75 / Ultra-Tanie EKO w tym DeepSeek V4.1 Flash 1214, Qwen4 35B A3B, Amazon Ergo / Wszystkie Live), ukryciem przestarzałych generacji (GPT-5.6 / Opus 4.8) z przełącznikiem archiwalnych, szklanymi przyciskami mocy LOW · MED · HIGH · MAX z supported_efforts zamiast <select> Bieg oraz zdejmowaniem :batch i obsługą xhigh w server/api/batch.php; (4) #207 Usunięcie wewnętrznych stylów i klas z .hq-split-main/.hq-split-eye we wszystkich kapsułach .hq-split-pill (w tym Auto-Wykresy ON), nuclear reset CSS (0px promień, 0 tła), szklany chip ON (rgba(255,255,255,0.22)) i twarda asercja getComputedStyle w headless Chromium.
 
-### #203 | 2026-12-21 03:17 | v1.20261221.031758 | commit: `978500c`
-PROMPT #203: Pełna synchronizacja 9 modeli tekstowych XField z oficjalną tabelą https://xfield.cloud.brutal.ai/console/models (TEXT · PRICE PER MILLION TOKENS) z dokładnymi stawkami Input / Cached input / Output i przeliczeniem na zł wg NBP: Qwen 4 35B A3B ($0.25 / $0.03 / $1.40), DeepSeek V4.1 Flash 1214 ($0.30 / $0.05 / $1.10), GLM 5.3 Flash ($0.32 / $0.25 / $1.30), DeepSeek V4.1 Flash 1017 ($0.45 / $0.13 / $1.70), Qwen 3.8 27B ($1.20 / $0.30 / $3.50), Ergo 1.0 ($1.30 / $0.40 / $3.90), GLM 5.3 ($2.60 / $2.60 / $5.20), Kimi K3.1 Pro ($5.00 / $0.50 / $20.00) oraz moderowany Ergo 1.0 Cyber ($1.20 / $0.04 / $3.50) + informacyjna sekcja 6 modeli Images and Video (Locked — Request access). Ochrona salda $4.27: domyślny model Extreme Pro (i sędzia w Trybach Bojowych) to EKO deepseek-v4.1-flash-1214-uncensored zamiast Kimi, plakietka ⚠️ DROGI ($5 / $20 za 1M) przy Kimi i 💚 EKO (~15x taniej — setki rozmów z $4.27!) przy Qwen 4 35B, DeepSeek 1214 i GLM 5.3 Flash (także w HQ Pocket na S24 Ultra: kafel EKO DeepSeek 1214 jako pierwszy i ⚠️ DROGI przy Kimi). Dwutorowa auto-aktualizacja: Tor #1 — nowy backend GET /api/xfield-models (XField /v1/models kluczem z konfiguracji serwera, klucz nie trafia do przeglądarki) + przycisk Odśwież cennik XField Live zapisujący hq_xfield_live_models_v1 z godziną HH:MM i dopisujący nowe modele tekstowe jako [LIVE]; Tor #2 — reguła xfieldConsoleModels w ext-rules.json (rulesVersion 2026.12.21.1), parser tabeli console/models (przycisk Pobierz tabelę cen z xfield.cloud.brutal.ai/console/models) i nasłuch HQ_XFIELD_MODELS_SYNC. Kalkulator kosztu liczy Cached input, a „Reasoning tokens are output tokens” po stawce Output; stawki serwerowego licznika portfela zaktualizowane. Bramka npm run verify:browser: 2685 realnych kliknięć, 0 błędów (PC 1440×900 + S24 Ultra 384×854); Chromium wyłapał i naprawiono słaby kontrast plakietki EXTREME w Wszystkie modele → Extreme Pro (3.56:1 → 5.2:1). Wtyczka Chrome bez zmian (3.0.55).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #234 | 2026-12-23 | PROMPT #234: każdy silnik ma jedno logo, nazwę i kolor w #1 SILNIKI, na pasku nad czatem i w wybieraku (bez losowych emoji).
 - #233 | 2026-12-23 | PROMPT #233 (HQ-09): nowy przełącznik „Widok: Pełny | Prosty” (domyślnie Pełny).
 - #232 | 2026-12-23 | PROMPT #232 (HQ-08): w Ślepej Arenie jest panel „HQ-08 Pilotaż”: 30 syntetycznych zadań (20 rozwojowych i 10 odłożonych), ślepy głos A / B / C / Remis /...
 - #231 | 2026-12-22 | PROMPT #231 (HQ-12): pod zatwierdzoną decyzją Huba jest przycisk „Sprawdź aktualność”: porównuje tylko zapisany fragment źródła i odpowiada „Fragment si...
