@@ -1,17 +1,17 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-23 01:16 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #232 (HQ-08)
+- **ROADMAP_UPDATED:** 2026-12-23 02:31 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #233 (HQ-09)
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** 99f65a4fa9c0f7eb35da1bcdb1484a869db554a72475ac600e77f4a079b8a315
+- **ROADMAP_SOURCE_SHA256:** 86c5f626231562c6f7a8abc8af2153005f3cf95f6f1b6674d70ce11d9e58e3fc
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
-- **BASELINE:** v1.20261223.011655 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.59
+- **BASELINE:** v1.20261223.023101 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.59
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 4 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 2 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 8 · WYCOFANE 0
-- **PLAN_PROGRESS:** 36.2% (26 kart) · Kolejka 100% · Faza I 67.1% · Faza II 0% · Faza III 0%
+- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 3 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 10 · WYCOFANE 0
+- **PLAN_PROGRESS:** 41.2% (26 kart) · Kolejka 100% · Faza I 76.4% · Faza II 0% · Faza III 0%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -70,9 +70,9 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 6 | HQ-05 | Faza I | WDROŻONE | HQ-03, HQ-04 | Batch: stawki, wyniki częściowe i wznawianie |
 | 7 | HQ-06 | Faza I | WDROŻONE | HQ-02 | Odporność integracji webowych i bezpieczny tryb ręczny (+ Dopisek Worker Kill & Zgodność Wersji) |
 | 8 | HQ-07 | Faza I | WDROŻONE | HQ-02 | Huby: pochodzenie kontekstu („Model dostał”) i pakiet przekazania wątku |
-| 9 | HQ-12 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-07 | „Sprawdź, co się zmieniło od tej decyzji” — Aktualność decyzji w Hubie |
-| 10 | HQ-08 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-03, HQ-07 | Rada i Ślepa Arena: zestaw 30 ocen jakości |
-| 11 | HQ-09 | Faza I | W KOLEJCE | HQ-04, HQ-08 | Auto-Dobór w cieniu i uproszczone wejście |
+| 9 | HQ-12 | Faza I | WDROŻONE | HQ-07 | „Sprawdź, co się zmieniło od tej decyzji” — Aktualność decyzji w Hubie |
+| 10 | HQ-08 | Faza I | WDROŻONE | HQ-03, HQ-07 | Rada i Ślepa Arena: zestaw 30 ocen jakości |
+| 11 | HQ-09 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-04, HQ-08 | Auto-Dobór w cieniu i uproszczone wejście |
 | 12 | HQ-10 | Faza I | W KOLEJCE | HQ-00 | Carbon Feed: prywatny plan i publiczny stan |
 | 13 | HQ-11 | Faza I | W KOLEJCE | HQ-05, HQ-06, HQ-08 | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
 | 14 | HQ-13 | Faza I | W KOLEJCE | HQ-10, HQ-11 | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
@@ -242,7 +242,7 @@ Postęp: 100% · WDROŻONE 4
 
 14 kart: jeden identyfikator przebiegu, uczciwy paragon, prawdziwy STOP, Batch bez fałszywych obietnic, odporność wtyczki, pochodzenie kontekstu Huba, oceny jakości, Carbon Feed, Czarna Skrzynka i demo offline.
 
-Postęp: 67.1% · WDROŻONE 8 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 4
+Postęp: 76.4% · WDROŻONE 10 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 3
 
 ### HQ-00 — Inwentaryzacja i dokumentacja wykonania
 
@@ -568,9 +568,10 @@ Postęp: 67.1% · WDROŻONE 8 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 4
 - **ID:** HQ-12
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 9
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-07
 - **UWAGA KOLEJNOŚCI:** Wykonywana po HQ-07 (numeracja historyczna, kolejność wg zależności).
+- **WYDANIE / DOWÓD:** wersja v1.20261222.225400 · commity 3147e44
 
 **Cel:** Dla zapisanej decyzji Luk jednym kliknięciem sprawdza, czy fragment źródła, na którym się opierała, nadal jest taki sam — bez automatycznej wysyłki prywatnego Huba i bez fałszywych alarmów.
 
@@ -580,6 +581,7 @@ Postęp: 67.1% · WDROŻONE 8 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 4
 - Wynik jednym z trzech: `Fragment się zmienił` / `Bez zmian w sprawdzanym fragmencie` / `Nie udało się potwierdzić` — zawsze ze starym i nowym fragmentem oraz datą.
 - Porównanie wyłącznie zapisanego fragmentu (zmiana menu/stopki strony nie fałszuje zmiany decyzji).
 - Stara decyzja i jej rachunek zostają nienaruszone; wynik sprawdzenia to osobny wpis.
+- Odbiór Carbona 2026-12-23: 100% PASS — v1.20261222.225400, commit 3147e44, verify:freshness 45/45 PASS.
 
 **Kryteria odbioru — pozytywne:**
 - Zmieniona cena w zapisanym fragmencie → `Fragment się zmienił` ze starym/nowym tekstem i datą.
@@ -603,8 +605,9 @@ Postęp: 67.1% · WDROŻONE 8 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 4
 - **ID:** HQ-08
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 10
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-03, HQ-07
+- **WYDANIE / DOWÓD:** wersja v1.20261223.011655 · commity c24cf6c
 
 **Cel:** Twardo zmierzyć, kiedy Rada Mędrców i Ślepa Arena naprawdę pomagają, a kiedy pogarszają wynik — zamiast wierzyć, że więcej modeli = lepiej.
 
@@ -615,6 +618,7 @@ Postęp: 67.1% · WDROŻONE 8 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 4
 - Losowa, anonimowa kolejność odpowiedzi; dopuszczalny remis.
 - Raport pokazuje także przypadki, w których Rada POGORSZYŁA wynik.
 - Koszt każdego przebiegu oceny jawny (paragon HQ-03); domyślnie modele $0 tam, gdzie to możliwe.
+- Odbiór Carbona 2026-12-23: 100% PASS — v1.20261223.011655, commit c24cf6c, verify:eval 36/36 PASS; raport regresji Rady 8/30 pokazany.
 
 **Kryteria odbioru — pozytywne:**
 - Raport 30 zadań × 3 konfiguracje z wynikami i kosztem; hold-out nie był używany do strojenia.
@@ -639,7 +643,7 @@ Postęp: 67.1% · WDROŻONE 8 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 4
 - **ID:** HQ-09
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 11
-- **STATUS:** W KOLEJCE
+- **STATUS:** DO ODBIORU PRZEZ CARBONA
 - **ZALEŻNOŚCI:** HQ-04, HQ-08
 
 **Cel:** Tryb `Prosty` prowadzi Luka ścieżką zadanie → Hub → sugerowana trasa → WYŚLIJ, a Auto-Dobór najpierw działa w cieniu, bez żadnych dodatkowych kosztów, zanim cokolwiek zacznie wybierać sam.
