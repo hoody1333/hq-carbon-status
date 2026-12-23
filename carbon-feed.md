@@ -1,15 +1,15 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-23 17:59:46 UTC
-- **GENERATED_WARSAW:** 2026-12-23 18:59:46 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261223.183114
+- **GENERATED_UTC:** 2026-12-23 20:27:57 UTC
+- **GENERATED_WARSAW:** 2026-12-23 21:27:57 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261223.205908
 - **EXT_VERSION:** 3.0.60
 - **EXT_HASH:** adb6e4991470602990ef31e8cfa0419b1e20a92a999e2caea104cd6ed19295a1
-- **OFFLINE_DEMO_PACK_SHA256:** 946545507f49e46b8946bd7026e8b3e937c325bd1ae07980b666be24a56368f8
-- **LAST_DEPLOYED_PROMPT:** #239
+- **OFFLINE_DEMO_PACK_SHA256:** e0f3f6062baf1b606ac53c29ed9fb85d808bb75a68cfa6eaf0230c8ac16ce6c1
+- **LAST_DEPLOYED_PROMPT:** #240
 - **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #240
-- **TOTAL_WORKLOG_ENTRIES:** 287
+- **NEXT_FREE_PROMPT:** #241
+- **TOTAL_WORKLOG_ENTRIES:** 288
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -33,8 +33,8 @@
 | HQ-10 | WDROŻONE | 2026-12-23 | v1.20261223.112135 | npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania; odbiór Carbona 2026-12-23: 100% PASS | Carbon Feed: prywatny plan i publiczny stan |
 | HQ-11 | WDROŻONE | 2026-12-23 | v1.20261223.132745 | npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
 | HQ-13 | WDROŻONE | 2026-12-23 | v1.20261223.171706 | npm run verify:demo (POS#1, NEG#1–NEG#3, tryb offline) i SUITE 22 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
-| BUILD-001 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.183114 | npm run verify:inbox 30/30 PASS + verify:browser SUITE 24 (8/8 kombinacji); manifest diff 3.0.59→3.0.60 tylko sidePanel | Etap 01 — Kokpit & Skrzynka |
-| BUILD-002 | PROPOZYCJA | — | — | — | Etap 02 — Carbon Pack |
+| BUILD-001 | WDROŻONE | 2026-12-23 | v1.20261223.183114 | Odbiór Carbona 2026-12-23: 100% PASS — v1.20261223.183114, wtyczka 3.0.60, verify:inbox 30/30, night-audit 335/335 (commity 9bdd6b0, 874b480) | Etap 01 — Kokpit & Skrzynka |
+| BUILD-002 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.205908 | npm run verify:carbon-pack 54/54 PASS + verify:browser SUITE 25 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny) | Etap 02 — Carbon Pack |
 | BUILD-003 | PROPOZYCJA | — | — | — | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
 | BUILD-004 | PROPOZYCJA | — | — | — | Etap 04 — Doładowanie Jakości AI |
 | BUILD-RE-001 | PROPOZYCJA | — | — | — | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
@@ -66,6 +66,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #240 | 2026-12-23 20:59 | v1.20261223.205908 | commit: `8df6f10`
+PROMPT #240: HeroStage z nowym filmem Luka 21:9 (MP4 i gęstsze szare ASCII) oraz BUILD-002: Carbon Pack (hq-carbon-pack/v1) z „Kopiuj dla Carbona”, AGENTS.md i idempotentny eksport do GitHub Issue po potwierdzeniu. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
 ### #239 | 2026-12-23 18:31 | v1.20261223.183114 | commit: `9bdd6b0`
 PROMPT #239: BUILD-001 (start Fazy II): Skrzynka HQ z kokpitem „Dzisiaj · Skrzynka · Buildy”, panel boczny Chrome „Złap do HQ” (wtyczka 3.0.60, jedyne nowe uprawnienie: sidePanel) i paleta poleceń Ctrl/⌘+K. Prywatne pozycje nie wychodzą do silników Web ani API (403). Przechwytywanie, Skrzynka i paleta nie wysyłają niczego do AI.
@@ -139,11 +142,9 @@ PROMPT #214: Krytyczna naprawa wszystkich przycisków modeli — 5 szuflad dolne
 ### #213 | 2026-12-21 13:20 | v1.20261221.132044 | commit: `6e81826`
 PROMPT #213: Pełne animowane tło HeroStage (🎬 MP4 i 🔤 ASCII) rozciągnięte pod całą kolumnę pustego czatu aż pod dolny kompozytor (position: sticky; top: 0; height: 100% w .chat-stage przy zachowaniu 1:1 pełnej szerokości kompozytora >= 780px i naturalnego scrolla z #212); subtelne półprzezroczyste szkło (rgba 0.36 / blur 2.5px) na dolnym panelu kompozytora, polu tekstowym (rgba 0.54, focus 0.90) i zielonych paskach statusu, przy zachowaniu w 100% nieprzezroczystych i ostrych przycisków/pigułek/selectów (opacity: 1, pełny kontrast bez naruszania SplitPill #207) + twarde asercje Chromium (#213 overlap, alpha < 0.75, opacity === 1) i night-audit.mjs.
 
-### #212 | 2026-12-21 12:39 | v1.20261221.123951 | commit: `6e3bc5a`
-PROMPT #212: Natychmiastowy rollback layoutu strony, górnego menu (.unified-top-bars) i dolnego kompozytora (.chat-form / textarea / ➤ WYŚLIJ) 1:1 do #210 (cdd60f2) — usunięcie height: 100dvh i overflow: hidden z html/body/.app-column/.chat-stage (przywrócony naturalny scroll pionowy przy otwartych sekcjach #1/#2/#3 oraz pełna szerokość kompozytora >= 780px); czysty HeroStage z responsywną wysokością clamp(280px, 42vh, 460px) (min-height: 280px — duże, czytelne logo HQ z podpisem w trybie contain hq_hero_fit_v3 + 3% padY dla MP4 i ASCII) oraz nieuciętą kapsułą .hq-hero-bar (right: 16px, max-width: calc(100% - 32px)); zaktualizowane asercje Chromium (kompozytor >= 780px, .hero-stage >= 260px, .hq-hero-bar w oknie) i night-audit.mjs.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #240 | 2026-12-23 | PROMPT #240: HeroStage z nowym filmem Luka 21:9 (MP4 i gęstsze szare ASCII) oraz BUILD-002: Carbon Pack (hq-carbon-pack/v1) z „Kopiuj dla Carbona”, AGEN...
 - #239 | 2026-12-23 | PROMPT #239: BUILD-001 (start Fazy II): Skrzynka HQ z kokpitem „Dzisiaj · Skrzynka · Buildy”, panel boczny Chrome „Złap do HQ” (wtyczka 3.0.60, jedyne n...
 - #238 | 2026-12-23 | PROMPT #238 (aktywacja HQ-13 + Batch Top-2 + czysty dymek Genspark): Faza I zamknięta (14/14 WDROŻONE) i Demo Offline (/demo-offline/) włączone na produ...
 - #237 | 2026-12-23 | PROMPT #237 (HQ-13 + E2E-TURBO-SHARDS): Demo Offline bez klucza (/demo-offline/ oraz przycisk na ekranie logowania): zmyślony Hub, przerwana odpowiedź,...
