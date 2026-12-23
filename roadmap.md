@@ -1,26 +1,49 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-23 11:21 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #234 (UI-CLEANUP + odbiór HQ-09)
+- **ROADMAP_UPDATED:** 2026-12-23 12:57 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #235 (HQ-10)
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** ae8ea227a260c3101ce39ef1f4e3761274800ab4e7e5fcab6a35079a708c38ee
+- **ROADMAP_SOURCE_SHA256:** 3661a52f1f7f5f9544271c1e731db7545602ac30a1fe01de4a3675269cb5891b
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
 - **BASELINE:** v1.20261223.112135 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.59
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 3 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 0 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 11 · WYCOFANE 0
-- **PLAN_PROGRESS:** 42.3% (26 kart) · Kolejka 100% · Faza I 78.6% · Faza II 0% · Faza III 0%
+- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 2 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 11 · WYCOFANE 0
+- **PLAN_PROGRESS:** 45% (26 kart) · Kolejka 100% · Faza I 83.6% · Faza II 0% · Faza III 0%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
 
+> **Bezpieczeństwo:** noindex / ukryty URL != kontrola dostępu. Ten plik zawiera wyłącznie pola z PUBLIC_CARD_ALLOWLIST po skanerze wycieków.
+
+## DOWODY (DATA · WERSJA · METODA)
+
+| ID | Status | Data dowodu | Wersja dowodu | Metoda weryfikacji |
+|---|---|---|---|---|
+| HQ-00 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | Przegląd dokumentu docs/HQ-00-inwentaryzacja.md (commit bc66798, bez zmian w kodzie); odbiór Carbona 2026-12-22: 100% PASS |
+| HQ-01 | WDROŻONE | 2026-12-22 | v1.20261222.101708 | npm run verify:dr 47/47 PASS; żywy PHP 8.4.29 potwierdzony przy #224 (status WDROŻONE w tym wydaniu) |
+| HQ-02 | WDROŻONE | 2026-12-22 | v1.20261222.043055 | npm run verify:runs 46/46 PASS (#223); status WDROŻONE odnotowany w #224 |
+| HQ-03 | WDROŻONE | 2026-12-22 | v1.20261222.101708 | npm run verify:receipts 9/9 PASS i verify:browser 3120 kliknięć, 0 błędów (#224); status WDROŻONE odnotowany w #225 |
+| HQ-04 | WDROŻONE | 2026-12-22 | v1.20261222.121520 | npm run verify:stop-budget 7/7 PASS (#225); status WDROŻONE odnotowany w #226 |
+| HQ-05 | WDROŻONE | 2026-12-22 | v1.20261222.130037 | npm run verify:batch 8/8 PASS i SUITE 12 w Chromium (#226); status WDROŻONE odnotowany w #227 |
+| HQ-06 | WDROŻONE | 2026-12-22 | v1.20261222.162724 | npm run verify:web i SUITE 13 w Chromium (#227); status WDROŻONE odnotowany w #228 |
+| HQ-07 | WDROŻONE | 2026-12-22 | v1.20261222.182626 | npm run verify:hubs i SUITE 14 w Chromium (#228); status WDROŻONE odnotowany w #230 |
+| HQ-12 | WDROŻONE | 2026-12-23 | v1.20261222.225400 | npm run verify:freshness 45/45 PASS; odbiór Carbona 2026-12-23: 100% PASS |
+| HQ-08 | WDROŻONE | 2026-12-23 | v1.20261223.011655 | npm run verify:eval 36/36 PASS; odbiór Carbona 2026-12-23: 100% PASS |
+| HQ-09 | WDROŻONE | 2026-12-23 | v1.20261223.023101 | npm run verify:shadow 40/40 i night-audit 300/300; odbiór Carbona 2026-12-23: 100% PASS |
+| HQ-10 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.112135 | npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania |
+| #217 | WDROŻONE | 2026-12-22 | v1.20261222.001059 | SUITE 217 w Chromium i 5 kontroli #217 w night-audit |
+| #218 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | SUITE Auto-Radar w Chromium i 8 kontroli #218 w night-audit |
+| #219 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | Ta sama praca co HQ-00: przegląd dokumentu i odbiór Carbona 2026-12-22: 100% PASS |
+| #221 | WDROŻONE | 2026-12-22 | v1.20261222.024306 | Harness PHP w night-audit: 4 dowody pozytywne i 3 negatywne (#221) |
+
 ## ZASADY TEGO PLIKU
 
-- Ten plik (docs/hq-master-roadmap.json) jest JEDYNYM źródłem prawdy planu. roadmap.md (GitHub RAW) oraz 4. zakładka /dziennik-prac/ są z niego generowane przez scripts/generate-roadmap.mjs — nigdy nie edytuj ich ręcznie.
+- Ten plik (docs/hq-master-roadmap.json) razem z dziennik/timeline.json to JEDYNE źródło prawdy. roadmap.md, carbon-feed.md i /dziennik-prac/ są z nich generowane przez npm run docs:sync — nigdy nie edytuj ich ręcznie.
 - Aktualizacja samej karty planu NIE podbija wersji wydania HQ (public/version.json) i NIE zmienia kodu wykonawczego (src/*, server/api/*, chrome-extension/*) — zasada HQ-00 / HQ-10.
-- Plik jest publiczny: zero kluczy, haseł, prywatnych hostów/IP, ścieżek serwera i treści prywatnych rozmów. Strażnik wycieku w generatorze i w night-audit odrzuca każdy taki wpis (test negatywny na zatrutym ciągu).
+- To plik roboczy: publicznie wychodzą wyłącznie pola z PUBLIC_CARD_ALLOWLIST po skanerze wycieków. Sekretów i haseł nie zapisuj tu nigdy. noindex / ukryty URL != kontrola dostępu.
 - Koszt rzeczywistych wywołań dostawców AI dla prac dokumentacyjnych: $0 domyślnie; każda karta z kosztem > $0 musi go jawnie wykazać w Raporcie Zamknięcia.
 
 ## NADRZĘDNA ZASADA ZAMKNIĘCIA KAŻDEJ KARTY (Z DOPISKIEM NEGATYWNEGO WERYFIKATORA — JEVIS / TERMINAL-BENCH)
@@ -73,7 +96,7 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 9 | HQ-12 | Faza I | WDROŻONE | HQ-07 | „Sprawdź, co się zmieniło od tej decyzji” — Aktualność decyzji w Hubie |
 | 10 | HQ-08 | Faza I | WDROŻONE | HQ-03, HQ-07 | Rada i Ślepa Arena: zestaw 30 ocen jakości |
 | 11 | HQ-09 | Faza I | WDROŻONE | HQ-04, HQ-08 | Auto-Dobór w cieniu i uproszczone wejście |
-| 12 | HQ-10 | Faza I | W KOLEJCE | HQ-00 | Carbon Feed: prywatny plan i publiczny stan |
+| 12 | HQ-10 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-00 | Carbon Feed: prywatny plan i publiczny stan |
 | 13 | HQ-11 | Faza I | W KOLEJCE | HQ-05, HQ-06, HQ-08 | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
 | 14 | HQ-13 | Faza I | W KOLEJCE | HQ-10, HQ-11 | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
 | 15 | BUILD-001 | Faza II | PROPOZYCJA | HQ-02, HQ-04 | Etap 01 — Kokpit & Skrzynka |
@@ -103,6 +126,7 @@ Postęp: 100% · WDROŻONE 4
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** brak
 - **WYDANIE / DOWÓD:** wersja v1.20261222.001059 · commity a315211 / ed207d4
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.001059 · metoda: SUITE 217 w Chromium i 5 kontroli #217 w night-audit
 
 **Cel:** Dać Lukowi pełną kontrolę głębokości rozumowania jednym spójnym selektorem biegów, darmowy najwyższy bieg w AI Studio Helium oraz uczciwą podpowiedź, czy wyższy bieg jest wart swojej ceny, plus przelicznik walut na wyjazd na Filipiny.
 
@@ -136,6 +160,7 @@ Postęp: 100% · WDROŻONE 4
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** #217
 - **WYDANIE / DOWÓD:** wersja v1.20261222.012406 · commity 5754fdb / 751c16e · wtyczka 3.0.56
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.012406 · metoda: SUITE Auto-Radar w Chromium i 8 kontroli #218 w night-audit
 
 **Cel:** HQ samo wykrywa premiery modeli na 4 frontach i podnosi rodziny modeli na nowsze generacje bez zmian w kodzie, a Luk ma swoje flagowce zawsze na górze.
 
@@ -173,6 +198,7 @@ Postęp: 100% · WDROŻONE 4
 - **ZALEŻNOŚCI:** #218
 - **KARTA PLANU:** HQ-00
 - **WYDANIE / DOWÓD:** commity bc66798 · dokument docs/HQ-00-inwentaryzacja.md · odbiór Odbiór Carbona 2026-12-22: 100% PASS → WDROŻONE (PROMPT #221)
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.012406 · metoda: Ta sama praca co HQ-00: przegląd dokumentu i odbiór Carbona 2026-12-22: 100% PASS
 
 **Cel:** Czysty odczyt stanu po #218: 3 ścieżki wykonania, mapa plików i źródeł prawdy, macierz gotowości, nieweryfikowane przypadki — zero zmian w kodzie, zero deployu, $0.0000 API.
 
@@ -212,6 +238,7 @@ Postęp: 100% · WDROŻONE 4
 - **ZALEŻNOŚCI:** #219, HQ-00
 - **KARTA PLANU:** HQ-00 → HQ-04 (F1)
 - **WYDANIE / DOWÓD:** wersja v1.20261222.024306 · commity f32d10b · odbiór HQ-00 odebrane przez Carbona 2026-12-22 (100% PASS)
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.024306 · metoda: Harness PHP w night-audit: 4 dowody pozytywne i 3 negatywne (#221)
 
 **Cel:** Natychmiast usunąć błąd P0 F1 wykryty w HQ-00: allowPaidFailover:false miał blokować wyłącznie AWARYJNE przełączenie na płatny model, a blokował każde wywołanie OpenRoutera (także :free) i XField — przy zachowaniu Żelaznego Prawa $0.00.
 
@@ -242,7 +269,7 @@ Postęp: 100% · WDROŻONE 4
 
 14 kart: jeden identyfikator przebiegu, uczciwy paragon, prawdziwy STOP, Batch bez fałszywych obietnic, odporność wtyczki, pochodzenie kontekstu Huba, oceny jakości, Carbon Feed, Czarna Skrzynka i demo offline.
 
-Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
+Postęp: 83.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 2
 
 ### HQ-00 — Inwentaryzacja i dokumentacja wykonania
 
@@ -251,6 +278,7 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **KOLEJNOŚĆ:** 1
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** brak
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.012406 · metoda: Przegląd dokumentu docs/HQ-00-inwentaryzacja.md (commit bc66798, bez zmian w kodzie); odbiór Carbona 2026-12-22: 100% PASS
 - **LINKI:** docs/HQ-00-inwentaryzacja.md · commit bc66798 (#219) · odbiór Carbona 2026-12-22 (100% PASS) · hotfix F1: PROMPT #221
 
 **Cel:** Zanim cokolwiek zostanie przebudowane: spisać, jak HQ NAPRAWDĘ wykonuje zlecenia na 3 ścieżkach, gdzie leżą źródła prawdy i co już istnieje — tak, by karty HQ-01–HQ-13 nie budowały niczego drugi raz i startowały od faktów, nie od założeń.
@@ -291,6 +319,7 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-00
 - **WYDANIE / DOWÓD:** wersja v1.20261222.024306 · commity #222 (dokumentacja + próba DR, bez zmian w kodzie wykonawczym) · wtyczka 3.0.56 · dokument docs/HQ-01-php-i-odtwarzanie.md · odbiór Carbon 2026-12-22 (#223): SPRAWDZONE NA TESTOWYM; czeka na przełączenie MultiPHP przez Luka
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.101708 · metoda: npm run verify:dr 47/47 PASS; żywy PHP 8.4.29 potwierdzony przy #224 (status WDROŻONE w tym wydaniu)
 - **LINKI:** docs/HQ-01-php-i-odtwarzanie.md · scripts/dr-restore-drill.mjs · npm run verify:dr · https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
 **Cel:** Udowodnić, że HQ da się w razie awarii odtworzyć od zera na wspieranej wersji PHP — bez zgadywania, bez dotykania produkcji i bez wysyłki jakichkolwiek zleceń lub maili.
@@ -335,6 +364,7 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-00
 - **WYDANIE / DOWÓD:** wersja v1.20261222.043055 · commity #223 (HQ-02) · wtyczka 3.0.56 · dokument docs/HQ-02-wspolny-run-id.md
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.043055 · metoda: npm run verify:runs 46/46 PASS (#223); status WDROŻONE odnotowany w #224
 - **LINKI:** docs/HQ-02-wspolny-run-id.md · scripts/verify-hq02-runs.mjs · npm run verify:runs · https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
 **Cel:** Każde zlecenie HQ dostaje jeden run_id, który spina wszystkie etapy, próby i identyfikatory dostawców — tak, by dało się bez zgadywania odpowiedzieć „co się stało, ile kosztowało i czy się skończyło” (naprawa F2).
@@ -378,6 +408,7 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-02
 - **WYDANIE / DOWÓD:** wersja v1.20261222.101708
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.101708 · metoda: npm run verify:receipts 9/9 PASS i verify:browser 3120 kliknięć, 0 błędów (#224); status WDROŻONE odnotowany w #225
 - **LINKI:** docs/HQ-03-karta-wykonania-i-paragon.md · scripts/verify-hq03-receipts.mjs · src/execution-card.tsx · server/api/runs.php · server/api/bootstrap.php · server/api/audit.php · server/api/batch.php
 
 **Cel:** Pod każdą odpowiedzią jeden rozwijany widok, który mówi prawdę: jaka trasa była planowana, jaka faktycznie poszła, ile to trwało i ile kosztowało — z twardym rozróżnieniem kosztu rozliczonego, szacowanego, darmowego i nieznanego (naprawa F5, F7, F9).
@@ -416,6 +447,7 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-02
 - **WYDANIE / DOWÓD:** wersja v1.20261222.121520
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.121520 · metoda: npm run verify:stop-budget 7/7 PASS (#225); status WDROŻONE odnotowany w #226
 - **LINKI:** docs/HQ-04-budzet-ponowienia-i-stop.md · scripts/verify-hq04-stop-budget.mjs · server/api/route-guard.php · src/council-run.ts · chrome-extension/background.js · npm run verify:stop-budget
 
 **Cel:** Jedno centralne miejsce decyduje, czy trasa wolno wydać pieniądze, ile i kiedy się zatrzymać — a STOP naprawdę zatrzymuje i nigdy nie kłamie o anulowaniu (naprawa F1 P0, F3, F4, F6).
@@ -458,6 +490,7 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **KOLEJNOŚĆ:** 6
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-03, HQ-04
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.130037 · metoda: npm run verify:batch 8/8 PASS i SUITE 12 w Chromium (#226); status WDROŻONE odnotowany w #227
 
 **Cel:** Batch -50% ma liczyć uczciwie, rozumieć częściowe porażki i nigdy nie dublować wyników ani po cichu nie przechodzić na droższe API (naprawa F7, F8).
 
@@ -495,6 +528,7 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **KOLEJNOŚĆ:** 7
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-02
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.162724 · metoda: npm run verify:web i SUITE 13 w Chromium (#227); status WDROŻONE odnotowany w #228
 
 **Cel:** Wtyczka Chrome i silniki Web (Genspark, Perplexity, Gemini) mają jasny kontrakt stanów, przeżywają zmiany stron i restart service workera, a gdy coś pęka — HQ przechodzi w bezpieczny tryb ręczny zamiast udawać sukces.
 
@@ -534,6 +568,7 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **KOLEJNOŚĆ:** 8
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-02
+- **DOWÓD:** data 2026-12-22 · wersja v1.20261222.182626 · metoda: npm run verify:hubs i SUITE 14 w Chromium (#228); status WDROŻONE odnotowany w #230
 
 **Cel:** Luk widzi dokładnie, co z Huba trafiło do modelu, może to odznaczyć przed wysyłką, a prywatny Hub nigdy nie wycieka do Web ani API.
 
@@ -572,6 +607,7 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **ZALEŻNOŚCI:** HQ-07
 - **UWAGA KOLEJNOŚCI:** Wykonywana po HQ-07 (numeracja historyczna, kolejność wg zależności).
 - **WYDANIE / DOWÓD:** wersja v1.20261222.225400 · commity 3147e44
+- **DOWÓD:** data 2026-12-23 · wersja v1.20261222.225400 · metoda: npm run verify:freshness 45/45 PASS; odbiór Carbona 2026-12-23: 100% PASS
 
 **Cel:** Dla zapisanej decyzji Luk jednym kliknięciem sprawdza, czy fragment źródła, na którym się opierała, nadal jest taki sam — bez automatycznej wysyłki prywatnego Huba i bez fałszywych alarmów.
 
@@ -608,6 +644,7 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-03, HQ-07
 - **WYDANIE / DOWÓD:** wersja v1.20261223.011655 · commity c24cf6c
+- **DOWÓD:** data 2026-12-23 · wersja v1.20261223.011655 · metoda: npm run verify:eval 36/36 PASS; odbiór Carbona 2026-12-23: 100% PASS
 
 **Cel:** Twardo zmierzyć, kiedy Rada Mędrców i Ślepa Arena naprawdę pomagają, a kiedy pogarszają wynik — zamiast wierzyć, że więcej modeli = lepiej.
 
@@ -646,6 +683,7 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-04, HQ-08
 - **WYDANIE / DOWÓD:** wersja v1.20261223.023101 · commity 244cc70
+- **DOWÓD:** data 2026-12-23 · wersja v1.20261223.023101 · metoda: npm run verify:shadow 40/40 i night-audit 300/300; odbiór Carbona 2026-12-23: 100% PASS
 
 **Cel:** Tryb `Prosty` prowadzi Luka ścieżką zadanie → Hub → sugerowana trasa → WYŚLIJ, a Auto-Dobór najpierw działa w cieniu, bez żadnych dodatkowych kosztów, zanim cokolwiek zacznie wybierać sam.
 
@@ -680,9 +718,12 @@ Postęp: 78.6% · WDROŻONE 11 · W KOLEJCE 3
 - **ID:** HQ-10
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 12
-- **STATUS:** W KOLEJCE
+- **STATUS:** DO ODBIORU PRZEZ CARBONA
 - **ZALEŻNOŚCI:** HQ-00
 - **UWAGA KOLEJNOŚCI:** Może iść niezależnie od HQ-01–HQ-09.
+- **DOWÓD:** data 2026-12-23 · wersja v1.20261223.112135 · metoda: npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania
+- **LINKI:** docs/HQ-10-carbon-feed-plan-i-stan.md · scripts/carbon-feed-ssot.mjs · scripts/verify-hq10-feed.mjs · npm run docs:sync · npm run verify:feed
+- **PODSUMOWANIE:** Jedno źródło dla tabeli i plików maszynowych, biała lista pól publicznych, skaner wycieków, trójka dowodowa i docs:sync bez nowego wydania.
 
 **Cel:** Jedno źródło danych zasila tabelę Luka i pliki maszynowe dla Carbona, a do publicznego mirrora trafia wyłącznie świadomie wybrany, bezpieczny podzbiór.
 

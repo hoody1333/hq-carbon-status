@@ -1,16 +1,53 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-23 11:45:14 UTC
-- **GENERATED_WARSAW:** 2026-12-23 12:45:14 Europe/Warsaw
+- **GENERATED_UTC:** 2026-12-23 12:06:43 UTC
+- **GENERATED_WARSAW:** 2026-12-23 13:06:43 Europe/Warsaw
 - **LIVE_VERSION:** v1.20261223.112135
 - **EXT_VERSION:** 3.0.59
 - **EXT_HASH:** 62510bf3b971c7c8cccf92a32de7e08ec9711effc0cada397b73d29f7bc670c6
 - **LAST_DEPLOYED_PROMPT:** #234
-- **NEXT_FREE_PROMPT:** #235
-- **TOTAL_WORKLOG_ENTRIES:** 282
+- **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
+- **NEXT_FREE_PROMPT:** #236
+- **TOTAL_WORKLOG_ENTRIES:** 283
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
+- **SECURITY_NOTE:** noindex / ukryty URL != kontrola dostępu
+
+## STATUS KART I DOWODY (SSOT: docs/hq-master-roadmap.json)
+
+| ID | Status | Data dowodu | Wersja dowodu | Metoda weryfikacji | Tytuł |
+|---|---|---|---|---|---|
+| HQ-00 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | Przegląd dokumentu docs/HQ-00-inwentaryzacja.md (commit bc66798, bez zmian w kodzie); odbiór Carbona 2026-12-22: 100% PASS | Inwentaryzacja i dokumentacja wykonania |
+| HQ-01 | WDROŻONE | 2026-12-22 | v1.20261222.101708 | npm run verify:dr 47/47 PASS; żywy PHP 8.4.29 potwierdzony przy #224 (status WDROŻONE w tym wydaniu) | Wspierany PHP i próba odtworzenia HQ |
+| HQ-02 | WDROŻONE | 2026-12-22 | v1.20261222.043055 | npm run verify:runs 46/46 PASS (#223); status WDROŻONE odnotowany w #224 | Wspólny identyfikator przebiegu (run_id) i zdarzenia wg schematu OpenTelemetry GenAI w SQLite |
+| HQ-03 | WDROŻONE | 2026-12-22 | v1.20261222.101708 | npm run verify:receipts 9/9 PASS i verify:browser 3120 kliknięć, 0 błędów (#224); status WDROŻONE odnotowany w #225 | Karta wykonania i uczciwy paragon |
+| HQ-04 | WDROŻONE | 2026-12-22 | v1.20261222.121520 | npm run verify:stop-budget 7/7 PASS (#225); status WDROŻONE odnotowany w #226 | Budżet, ponowienia i prawdziwy STOP |
+| HQ-05 | WDROŻONE | 2026-12-22 | v1.20261222.130037 | npm run verify:batch 8/8 PASS i SUITE 12 w Chromium (#226); status WDROŻONE odnotowany w #227 | Batch: stawki, wyniki częściowe i wznawianie |
+| HQ-06 | WDROŻONE | 2026-12-22 | v1.20261222.162724 | npm run verify:web i SUITE 13 w Chromium (#227); status WDROŻONE odnotowany w #228 | Odporność integracji webowych i bezpieczny tryb ręczny (+ Dopisek Worker Kill & Zgodność Wersji) |
+| HQ-07 | WDROŻONE | 2026-12-22 | v1.20261222.182626 | npm run verify:hubs i SUITE 14 w Chromium (#228); status WDROŻONE odnotowany w #230 | Huby: pochodzenie kontekstu („Model dostał”) i pakiet przekazania wątku |
+| HQ-12 | WDROŻONE | 2026-12-23 | v1.20261222.225400 | npm run verify:freshness 45/45 PASS; odbiór Carbona 2026-12-23: 100% PASS | „Sprawdź, co się zmieniło od tej decyzji” — Aktualność decyzji w Hubie |
+| HQ-08 | WDROŻONE | 2026-12-23 | v1.20261223.011655 | npm run verify:eval 36/36 PASS; odbiór Carbona 2026-12-23: 100% PASS | Rada i Ślepa Arena: zestaw 30 ocen jakości |
+| HQ-09 | WDROŻONE | 2026-12-23 | v1.20261223.023101 | npm run verify:shadow 40/40 i night-audit 300/300; odbiór Carbona 2026-12-23: 100% PASS | Auto-Dobór w cieniu i uproszczone wejście |
+| HQ-10 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.112135 | npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania | Carbon Feed: prywatny plan i publiczny stan |
+| HQ-11 | W KOLEJCE | — | — | — | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
+| HQ-13 | W KOLEJCE | — | — | — | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
+| BUILD-001 | PROPOZYCJA | — | — | — | Etap 01 — Kokpit & Skrzynka |
+| BUILD-002 | PROPOZYCJA | — | — | — | Etap 02 — Carbon Pack |
+| BUILD-003 | PROPOZYCJA | — | — | — | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
+| BUILD-004 | PROPOZYCJA | — | — | — | Etap 04 — Doładowanie Jakości AI |
+| BUILD-RE-001 | PROPOZYCJA | — | — | — | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
+| RE-002 | PROPOZYCJA | — | — | — | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
+| RE-003 | PROPOZYCJA | — | — | — | Porównaj kontrakty API (`oasdiff` · `Buf`) |
+| RE-004 | PROPOZYCJA | — | — | — | Rozrysuj własne HQ (`PHP-Parser` · `Deptrac` · `dependency-cruiser` · `Mermaid`) |
+| RE-005 | PROPOZYCJA | — | — | — | Zajrzyj do środka formatu (`Siegfried` · `Kaitai Struct Formats .ksy`) |
+| RE-006 | PROPOZYCJA | — | — | — | Inwentaryzacja wydania (`Syft` · `ScanCode Toolkit`) |
+| RE-007 | PROPOZYCJA | — | — | — | „Zapisz jako przepis” (Pamięć Rozwiązanych Przypadków) |
+| RE-008 | PROPOZYCJA | — | — | — | AI do doboru przepisu (`Structured Outputs`) |
+| #217 | WDROŻONE | 2026-12-22 | v1.20261222.001059 | SUITE 217 w Chromium i 5 kontroli #217 w night-audit | Pełna 5-biegowa skrzynia LOW · MED · HIGH · XHIGH · MAX + darmowe XHi ($0) w AI Studio Helium + Strażnik Opłacalności „IQ vs $” + Kalkulator NBP PHP ⇄ PLN ⇄ USD ⇄ EUR |
+| #218 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | SUITE Auto-Radar w Chromium i 8 kontroli #218 w night-audit | Automatyczny Radar Premier Modeli 24h na 4 frontach (Claude Opus 5.6 + Sonnet 5.6, OpenRouter + Batch, XField Auto-Sync, Genspark Live Scanner, Perplexity Live Scanner) + ⭐ Moje Flagowce Luka + wtyczka 3.0.56 |
+| #219 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | Ta sama praca co HQ-00: przegląd dokumentu i odbiór Carbona 2026-12-22: 100% PASS | #219 (HQ-00) — Inwentaryzacja i dokumentacja wykonania (docs/HQ-00-inwentaryzacja.md) |
+| #221 | WDROŻONE | 2026-12-22 | v1.20261222.024306 | Harness PHP w night-audit: 4 dowody pozytywne i 3 negatywne (#221) | #221 (HOTFIX-F1 + ODBIÓR HQ-00) — naprawa P0 F1: jawny wybór modelu ≠ cichy płatny failover (HTTP 409 na :free, OpenRouter płatnym i XField) |
 
 ## CURRENT CORE STACK SUMMARY
 
@@ -28,6 +65,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #235 | 2026-12-23 12:57 | v1.20261223.112135 | commit: `0d839be`
+PROMPT #235 (HQ-10): plan i dziennik mają jedno źródło. Na publiczną stronę i do publicznego repozytorium trafiają tylko pola z białej listy, po skanerze kluczy, haseł, adresów i ścieżek. Wdrożone karty mają datę, wersję i metodę sprawdzenia. npm run docs:sync odświeża dokumentację bez nowego numeru wydania HQ. Ze starych wpisów usunięte ścieżki i login serwera. Aplikacja bez zmian.
 
 ### #234 | 2026-12-23 11:21 | v1.20261223.112135 | commit: `d8d2f3f`
 PROMPT #234: każdy silnik ma jedno logo, nazwę i kolor w #1 SILNIKI, na pasku nad czatem i w wybieraku (bez losowych emoji). Wybierak przełącza Web ⇄ API jednym kliknięciem (AI Studio, OpenRouter :free, OpenRouter płatny, Extreme Pro). Zniknęła pinezka i zdublowany zielony pasek. W widoku Pełnym zamiast paska „Cień” jest przycisk „Sugerowany silnik”. „Przejmij wątek” ma stalowy kolor. Okna z oczkiem, Ile PLN i inne zamykają się kliknięciem w tło i klawiszem Escape. HQ-09 przyjęte. Wtyczka Chrome 3.0.59 bez zmian.
@@ -101,11 +141,9 @@ PROMPT #209: 100% Full-Bleed rozciągnięcie sceny wideo HeroStage (Oryginał MP
 ### #208 | 2026-12-21 05:25 | v1.20261221.052515 | commit: `e80f64e`
 PROMPT #208: 100% kompletne tłumaczenie Native Pro EN (🇬🇧 EN) w całym HQ — reaktywny globalny język (useLang/useTx + odwracalny translator runtime EN z pełnym słownikiem dokładnych fraz i szablonów oraz pełnym powrotem do 🇵🇱 PL), wszystkie 43 karty podglądu oczka (src/feature-demos-en.ts z żółtymi zakreśleniami .hq-hl), wszystkie 9 person Styl (PERSONA_INFO_EN + angielski prompt wstrzykiwany w trybie EN), wszystkie 11 zakładek bocznych, dymki title/data-hq-tip/placeholder, modale (Ile PLN, Statystyki rozmowy, Zegar Limitów, Dołącz do HUB-a, Wtyczka Chrome), Wszystkie modele, Batch -50%, Finanse, HeroStage i S24 Ultra (dane prywatne użytkownika oznaczone data-user-content=1) + bezlitosna bramka Chromium suiteEnglish weryfikująca 0 polskich znaków diakrytycznych i 0 polskich słów UI w całym trybie EN.
 
-### #204 | 2026-12-21 04:10 | v1.20261221.041037 | commit: `34851b4`
-PROMPT #204–#207: (1) #204 Scena powitalna Hero Stage (src/hero-stage.tsx) z kopią 1:1 obu filmów Higgsfield MP4 w hero-media/ (16:9 020050 wyłącznie dla PC > 520px, 9:16 015836 opt-in na S24 Ultra <= 520px) + przełącznik Oryginał MP4 ⇄ Szare ASCII 24 FPS (8 odcieni szarości, Drobne HD / Średnie / Grube, auto-pauza przy document.hidden, Ukryj/Pokaż); (2) #205 Pancerna gwarancja --.00 OpenRouter :free — wykluczenie Lyria 3/4, whisper, tts, embed, moderation z FREE-C, żelazny wymóg sufiksu :free + 0 na wszystkich polach pricing (store.php, flagships.ts, atlas.tsx), serwerowa blokada provider.max_price = 0 i allow_fallbacks = false w server/api/chat.php (również na retry przy 429) oraz poszerzenie kolumny ceny w Flagowcach (.atlas-col-price min-width: 155px; padding-right: 14px); (3) #206 Pełny żywy katalog wszystkich modeli :batch prosto z OpenRouter API w Kolejce Batch -50% z 4 grupami (Flagowce / Złoty Środek & Helium w tym Google: Gemini Helium --.75/.75 / Ultra-Tanie EKO w tym DeepSeek V4.1 Flash 1214, Qwen4 35B A3B, Amazon Ergo / Wszystkie Live), ukryciem przestarzałych generacji (GPT-5.6 / Opus 4.8) z przełącznikiem archiwalnych, szklanymi przyciskami mocy LOW · MED · HIGH · MAX z supported_efforts zamiast <select> Bieg oraz zdejmowaniem :batch i obsługą xhigh w server/api/batch.php; (4) #207 Usunięcie wewnętrznych stylów i klas z .hq-split-main/.hq-split-eye we wszystkich kapsułach .hq-split-pill (w tym Auto-Wykresy ON), nuclear reset CSS (0px promień, 0 tła), szklany chip ON (rgba(255,255,255,0.22)) i twarda asercja getComputedStyle w headless Chromium.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #235 | 2026-12-23 | PROMPT #235 (HQ-10): plan i dziennik mają jedno źródło.
 - #234 | 2026-12-23 | PROMPT #234: każdy silnik ma jedno logo, nazwę i kolor w #1 SILNIKI, na pasku nad czatem i w wybieraku (bez losowych emoji).
 - #233 | 2026-12-23 | PROMPT #233 (HQ-09): nowy przełącznik „Widok: Pełny | Prosty” (domyślnie Pełny).
 - #232 | 2026-12-23 | PROMPT #232 (HQ-08): w Ślepej Arenie jest panel „HQ-08 Pilotaż”: 30 syntetycznych zadań (20 rozwojowych i 10 odłożonych), ślepy głos A / B / C / Remis /...
@@ -142,7 +180,7 @@ PROMPT #204–#207: (1) #204 Scena powitalna Hero Stage (src/hero-stage.tsx) z k
 - #195 | 2026-12-20 | PROMPT #195: Pływające, przesuwane myszką okna PVC (60 FPS Drag & Drop) dla podglądów oczka 👁️ (src/feature-demos.tsx), przelicznika 💱 Ile PLN NBP (sr...
 - #194 | 2026-12-20 | PROMPT #194: Krytyczna naprawa skrobaczki Gemini Web / Google Deep Research (raport HQ-#000021, wtyczka Chrome v3.0.53 — ZERO zmian w permissions/host_p...
 - #193 | 2026-12-20 | PROMPT #193: Optyka „mlecznej wizytówki PVC przyłożonej do okna” (Frosted Milky PVC Blur) w oknach podglądu oczka 👁️ (src/feature-demos.tsx), przeliczn...
-- #192 | 2026-12-20 | PROMPT #192: Naprawa kolejności deployu wtyczki („najpierw dysk [local-windows-path], dopiero potem serwer hq.lukjohn.com!”) + autonomiczny self-updater...
+- #192 | 2026-12-20 | PROMPT #192: Naprawa kolejności deployu wtyczki („najpierw dysk [folder lokalny], dopiero potem serwer hq.lukjohn.com!”) + autonomiczny self-updater w c...
 - #191 | 2026-12-20 | PROMPT #191: Żelazne Prawo jednolitego sterowania HQ — (1) wyłącznie rubinowo-czerwone ➤ WYŚLIJ (.hq-red-send-btn) odpala zapytanie: [ Szukaj najtaniej...
 - #190 | 2026-12-20 | PROMPT #190: Naprawa 4 błędów wykrytych w raporcie HQ-#000020 + wtyczka Chrome v3.0.51 (bez zmian permissions/host_permissions): (1) Ekstraktor Genspark...
 - #189 | 2026-12-20 | PROMPT #189: Naprawa błędu „Nie udało się wysłać pytania do Gemini.” w [ Szukaj najtaniej MAX | 👁️ ] + wtyczka Chrome v3.0.50 (bez zmian permissions/ho...
@@ -163,7 +201,7 @@ PROMPT #204–#207: (1) #204 Scena powitalna Hero Stage (src/hero-stage.tsx) z k
 - #174 | 2026-12-20 | PROMPT #174: Naprawa kontrastu białego tekstu na jasnym tle w modalu wtyczki Chrome (.hq-ext-primary-btn z background: linear-gradient(180deg, #059669 0...
 - #173 | 2026-12-20 | PROMPT #173: Maszynowy Carbon Feed na /dziennik-prac/ (zakładka 🤖 Carbon Feed — Wersja Maszynowa (.MD) + 1-klikowy Handoff dla nowego okna Carbona bez...
 - #172 | 2026-12-20 | PROMPT #172: Naprawa UX żółtej plakietki wtyczki Chrome (3.0.48, bez zmian w permissions/host_permissions) — weryfikacja HQ_AUTO_RELOAD_ACK + przywrócen...
-- #171 | 2026-12-20 | PROMPT #171: Bezdotykowy auto-reload wtyczki Chrome 3.0.47 (bez zmian w permissions/host_permissions) + synchronizacja na Windows [local-windows-path] W...
+- #171 | 2026-12-20 | PROMPT #171: Bezdotykowy auto-reload wtyczki Chrome 3.0.47 (bez zmian w permissions/host_permissions) + synchronizacja na Windows [folder lokalny].
 - #170 | 2026-12-19 | PROMPT #170: Pełny wybierak 9 odblokowanych modeli Perplexity Pro ($0.00: Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Hel...
 - #169 | 2026-12-19 | PROMPT #169: Drugie konto XField (Extreme Pro / Uncensored #2) z izolacją IP przez Cloudflare Worker oraz wybierak darmowych modeli OpenRouter (:free $0...
 - #168 | 2026-12-19 | PROMPT #168: Pełna matryca prawdy i kompatybilności wszystkich ustawień HQ (zero mylących zielonych przycisków).
@@ -188,8 +226,8 @@ PROMPT #204–#207: (1) #204 Scena powitalna Hero Stage (src/hero-stage.tsx) z k
 - #146 | 2026-12-18 | PROMPT #146: szybki hotfix HTTP 405 przy wysyłce .zip na Google Apps Script (Google Drive 5 TB).
 - #143 | 2026-12-18 | PROMPT #143 (dokręcenie): publiczny health-check GET /v1/models bramek XField i OpenRouter bez Bearer (HTTP 200), POST chat/completions nadal wymaga klu...
 - #143 | 2026-12-18 | PROMPT #143: szybki snajper — koniec samowolnego Autopilota w Sekcji A (wklejanie bez wyrywania myszki), 1-klik czat z pamięcią Huba, GitHub bez ponowne...
-- #142 | 2026-12-18 | PROMPT #142: szybki snajper — prywatne repozytoria GitHub w Hubach: PAT read-only w [redacted-data-dir], lista repo i import 1-klikiem, głęboki zrzut re...
-- #142 | 2026-12-18 | PROMPT #142: szybki snajper — prywatne repozytoria GitHub w Hubach: PAT read-only w [redacted-data-dir], lista repo i import 1-klikiem, głęboki zrzut re...
+- #142 | 2026-12-18 | PROMPT #142: szybki snajper — prywatne repozytoria GitHub w Hubach: PAT read-only w [prywatny katalog danych], lista repo i import 1-klikiem, głęboki zr...
+- #142 | 2026-12-18 | PROMPT #142: szybki snajper — prywatne repozytoria GitHub w Hubach: PAT read-only w [prywatny katalog danych], lista repo i import 1-klikiem, głęboki zr...
 - #141 | 2026-12-18 | PROMPT #141: wtyczka 3.0.36 — jiggle-scroll 5x, strukturalny Markdown, assets i Auto-OCR, GitHub w Sekcji A; autopilot 10 s, selektor silnika i bramka O...
 - #140 | 2026-12-17 | PROMPT #140: szybka delta Master-Biblii, bramka Cursor-XField, backup Google Drive 5 TB, ikona HQ 3.0.35.
 - B196 | 2026-12-17 | Wtyczka 3.0.34: karta robocza w tle, darmowy failover .00, telemetria tokenow i kompozytor.
@@ -386,5 +424,5 @@ PROMPT #204–#207: (1) #204 Scena powitalna Hero Stage (src/hero-stage.tsx) z k
 - B005 | 2026-12-10 | Górne przyciski zostają w HQ: Gemini włącza Moje Gemini Free API na Czacie, a Genspark, Perplexity, Higgsfield i Grok otwierają się w Oknie Web.
 - B004 | 2026-12-10 | Oficjalny branding HQ by LukJohn.com z logotypem LukJohn.com w pasku, tytule, logowaniu, manifeście i stopce.
 - B003 | 2026-12-10 | Przebudowa kokpitu: jasny motyw domyślnie i ciemny grafit, przełącznik na górnym pasku.
-- B002 | 2026-12-10 | Wysłano Luk HQ na serwer SSH [redacted-server-path] Archiwum idzie przez scp, bo potok PowerShell psuje plik tar.
+- B002 | 2026-12-10 | Wysłano Luk HQ na serwer SSH [ścieżka na serwerze].
 - B001 | 2026-12-10 | Postawiono Luk HQ na hq.lukjohn.com bez Vercela i bez Supabase.
