@@ -1,14 +1,14 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-23 12:06:43 UTC
-- **GENERATED_WARSAW:** 2026-12-23 13:06:43 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261223.112135
+- **GENERATED_UTC:** 2026-12-23 13:00:37 UTC
+- **GENERATED_WARSAW:** 2026-12-23 14:00:37 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261223.132745
 - **EXT_VERSION:** 3.0.59
 - **EXT_HASH:** 62510bf3b971c7c8cccf92a32de7e08ec9711effc0cada397b73d29f7bc670c6
-- **LAST_DEPLOYED_PROMPT:** #234
+- **LAST_DEPLOYED_PROMPT:** #236
 - **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #236
-- **TOTAL_WORKLOG_ENTRIES:** 283
+- **NEXT_FREE_PROMPT:** #237
+- **TOTAL_WORKLOG_ENTRIES:** 284
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -30,7 +30,7 @@
 | HQ-08 | WDROŻONE | 2026-12-23 | v1.20261223.011655 | npm run verify:eval 36/36 PASS; odbiór Carbona 2026-12-23: 100% PASS | Rada i Ślepa Arena: zestaw 30 ocen jakości |
 | HQ-09 | WDROŻONE | 2026-12-23 | v1.20261223.023101 | npm run verify:shadow 40/40 i night-audit 300/300; odbiór Carbona 2026-12-23: 100% PASS | Auto-Dobór w cieniu i uproszczone wejście |
 | HQ-10 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.112135 | npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania | Carbon Feed: prywatny plan i publiczny stan |
-| HQ-11 | W KOLEJCE | — | — | — | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
+| HQ-11 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.132745 | npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
 | HQ-13 | W KOLEJCE | — | — | — | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
 | BUILD-001 | PROPOZYCJA | — | — | — | Etap 01 — Kokpit & Skrzynka |
 | BUILD-002 | PROPOZYCJA | — | — | — | Etap 02 — Carbon Pack |
@@ -65,6 +65,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #236 | 2026-12-23 13:27 | v1.20261223.132745 | commit: `e149441`
+PROMPT #236 (HQ-11 + HQ-11A): nowa Czarna Skrzynka HQ. Przy nieudanym przebiegu przycisk „Zamień w test” tworzy zanonimizowany scenariusz, który odtwarza się i skraca w przeglądarce bez sieci i bez kosztów (cztery gotowe przypadki BB-01–BB-04). Poprawka HQ-11A: błąd dostawcy w połowie odpowiedzi nie jest już zielonym sukcesem, tylko wynikiem częściowym z ostrzeżeniem i zachowanym tekstem. Kandydat promptu Sędziego jest tylko do podglądu. Wtyczka Chrome 3.0.59 bez zmian.
 
 ### #235 | 2026-12-23 12:57 | v1.20261223.112135 | commit: `0d839be`
 PROMPT #235 (HQ-10): plan i dziennik mają jedno źródło. Na publiczną stronę i do publicznego repozytorium trafiają tylko pola z białej listy, po skanerze kluczy, haseł, adresów i ścieżek. Wdrożone karty mają datę, wersję i metodę sprawdzenia. npm run docs:sync odświeża dokumentację bez nowego numeru wydania HQ. Ze starych wpisów usunięte ścieżki i login serwera. Aplikacja bez zmian.
@@ -138,11 +141,9 @@ PROMPT #210: Canvas-only HeroStage (src/hero-stage.tsx + src/styles.css) — ca�
 ### #209 | 2026-12-21 06:30 | v1.20261221.063040 | commit: `f2cdacc`
 PROMPT #209: 100% Full-Bleed rozciągnięcie sceny wideo HeroStage (Oryginał MP4 16:9 + Szare ASCII) od krawędzi do krawędzi całej środkowej białej przestrzeni pustego czatu (#ffffff, padding: 0, width/height 100%, brak małego pudełka i marginesów), 1-klikowy przełącznik [ Pełne 100% (cover) | Cały kadr (contain) ] w pływającej kapsule w prawym górnym rogu (domyślnie cover), responsywny canvas Szare ASCII z ResizeObserver (DPR-aware, 3 gęstości Gęsty/Średni/Lekki z pełnym tłumaczeniem EN i auto-pause), ochrona przed ściskaniem .chat-log na 1440x900 i przewijaniem pustego czatu w dół oraz twarda asercja getBoundingClientRect() (>= 92% szerokości kolumny czatu) w scripts/e2e-real-browser.mjs + kontrola w scripts/night-audit.mjs.
 
-### #208 | 2026-12-21 05:25 | v1.20261221.052515 | commit: `e80f64e`
-PROMPT #208: 100% kompletne tłumaczenie Native Pro EN (🇬🇧 EN) w całym HQ — reaktywny globalny język (useLang/useTx + odwracalny translator runtime EN z pełnym słownikiem dokładnych fraz i szablonów oraz pełnym powrotem do 🇵🇱 PL), wszystkie 43 karty podglądu oczka (src/feature-demos-en.ts z żółtymi zakreśleniami .hq-hl), wszystkie 9 person Styl (PERSONA_INFO_EN + angielski prompt wstrzykiwany w trybie EN), wszystkie 11 zakładek bocznych, dymki title/data-hq-tip/placeholder, modale (Ile PLN, Statystyki rozmowy, Zegar Limitów, Dołącz do HUB-a, Wtyczka Chrome), Wszystkie modele, Batch -50%, Finanse, HeroStage i S24 Ultra (dane prywatne użytkownika oznaczone data-user-content=1) + bezlitosna bramka Chromium suiteEnglish weryfikująca 0 polskich znaków diakrytycznych i 0 polskich słów UI w całym trybie EN.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #236 | 2026-12-23 | PROMPT #236 (HQ-11 + HQ-11A): nowa Czarna Skrzynka HQ.
 - #235 | 2026-12-23 | PROMPT #235 (HQ-10): plan i dziennik mają jedno źródło.
 - #234 | 2026-12-23 | PROMPT #234: każdy silnik ma jedno logo, nazwę i kolor w #1 SILNIKI, na pasku nad czatem i w wybieraku (bez losowych emoji).
 - #233 | 2026-12-23 | PROMPT #233 (HQ-09): nowy przełącznik „Widok: Pełny | Prosty” (domyślnie Pełny).

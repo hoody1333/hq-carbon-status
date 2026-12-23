@@ -1,17 +1,17 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-23 12:57 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #235 (HQ-10)
+- **ROADMAP_UPDATED:** 2026-12-23 13:27 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #236 (HQ-11 + HQ-11A)
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** 3661a52f1f7f5f9544271c1e731db7545602ac30a1fe01de4a3675269cb5891b
+- **ROADMAP_SOURCE_SHA256:** dc200bbb9796a9736fea640d431243221dbf0f90564b763f41163180085fbf36
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
-- **BASELINE:** v1.20261223.112135 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.59
+- **BASELINE:** v1.20261223.132745 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.59
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 2 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 11 · WYCOFANE 0
-- **PLAN_PROGRESS:** 45% (26 kart) · Kolejka 100% · Faza I 83.6% · Faza II 0% · Faza III 0%
+- **STATUS_COUNTS:** PROPOZYCJA 12 · W KOLEJCE 1 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 2 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 11 · WYCOFANE 0
+- **PLAN_PROGRESS:** 47.7% (26 kart) · Kolejka 100% · Faza I 88.6% · Faza II 0% · Faza III 0%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -34,6 +34,7 @@
 | HQ-08 | WDROŻONE | 2026-12-23 | v1.20261223.011655 | npm run verify:eval 36/36 PASS; odbiór Carbona 2026-12-23: 100% PASS |
 | HQ-09 | WDROŻONE | 2026-12-23 | v1.20261223.023101 | npm run verify:shadow 40/40 i night-audit 300/300; odbiór Carbona 2026-12-23: 100% PASS |
 | HQ-10 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.112135 | npm run verify:feed (POS#1, NEG#1–NEG#4) i test zakładki planu w Chromium; bez nowego wydania |
+| HQ-11 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.132745 | npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser |
 | #217 | WDROŻONE | 2026-12-22 | v1.20261222.001059 | SUITE 217 w Chromium i 5 kontroli #217 w night-audit |
 | #218 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | SUITE Auto-Radar w Chromium i 8 kontroli #218 w night-audit |
 | #219 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | Ta sama praca co HQ-00: przegląd dokumentu i odbiór Carbona 2026-12-22: 100% PASS |
@@ -97,7 +98,7 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 10 | HQ-08 | Faza I | WDROŻONE | HQ-03, HQ-07 | Rada i Ślepa Arena: zestaw 30 ocen jakości |
 | 11 | HQ-09 | Faza I | WDROŻONE | HQ-04, HQ-08 | Auto-Dobór w cieniu i uproszczone wejście |
 | 12 | HQ-10 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-00 | Carbon Feed: prywatny plan i publiczny stan |
-| 13 | HQ-11 | Faza I | W KOLEJCE | HQ-05, HQ-06, HQ-08 | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
+| 13 | HQ-11 | Faza I | DO ODBIORU PRZEZ CARBONA | HQ-05, HQ-06, HQ-08 | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
 | 14 | HQ-13 | Faza I | W KOLEJCE | HQ-10, HQ-11 | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
 | 15 | BUILD-001 | Faza II | PROPOZYCJA | HQ-02, HQ-04 | Etap 01 — Kokpit & Skrzynka |
 | 16 | BUILD-002 | Faza II | PROPOZYCJA | BUILD-001, HQ-10 | Etap 02 — Carbon Pack |
@@ -269,7 +270,7 @@ Postęp: 100% · WDROŻONE 4
 
 14 kart: jeden identyfikator przebiegu, uczciwy paragon, prawdziwy STOP, Batch bez fałszywych obietnic, odporność wtyczki, pochodzenie kontekstu Huba, oceny jakości, Carbon Feed, Czarna Skrzynka i demo offline.
 
-Postęp: 83.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 2
+Postęp: 88.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 2 · W KOLEJCE 1
 
 ### HQ-00 — Inwentaryzacja i dokumentacja wykonania
 
@@ -757,8 +758,9 @@ Postęp: 83.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 2
 - **ID:** HQ-11
 - **FAZA:** Faza I — Rdzeń prawdy, niezawodności, rozliczeń i czarnej skrzynki (HQ-00 – HQ-13)
 - **KOLEJNOŚĆ:** 13
-- **STATUS:** W KOLEJCE
+- **STATUS:** DO ODBIORU PRZEZ CARBONA
 - **ZALEŻNOŚCI:** HQ-05, HQ-06, HQ-08
+- **DOWÓD:** data 2026-12-23 · wersja v1.20261223.132745 · metoda: npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser
 
 **Cel:** Każdą awarię da się zamienić jednym kliknięciem w zanonimizowany test offline, automatycznie skrócony do minimalnej sekwencji, która ją odtwarza — i który chroni przed powrotem błędu.
 
@@ -769,6 +771,7 @@ Postęp: 83.6% · WDROŻONE 11 · DO ODBIORU PRZEZ CARBONA 1 · W KOLEJCE 2
 - Shrinking wzorowany na CircuitCourt / fast-check: długa historia zdarzeń skracana do minimalnej sekwencji odtwarzającej błąd; test wariantu przed/po poprawce.
 - Deterministyczne odtwarzanie (inspiracja TigerBeetle VOPR — symulacja z ziarnem losowości).
 - Opcjonalny ręczny eksperyment promptu sędziego inspirowany Arize Phoenix + GEPA na zbiorze 20/10 z HQ-08 — zatwierdzany wyłącznie przez Luka.
+- PROMPT #236: Czarna Skrzynka i poprawka HQ-11A wdrożone; opis w docs/HQ-11-czarna-skrzynka-i-odtwarzanie.md.
 
 **Kryteria odbioru — pozytywne:**
 - Scenariusz HQ-11A odtwarzany offline: UI pokazuje częściowy tekst + błąd, stan `częściowy`/`błąd`.
