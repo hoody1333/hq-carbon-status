@@ -1,15 +1,15 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-24 00:34:00 UTC
-- **GENERATED_WARSAW:** 2026-12-24 01:34:00 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261224.011224
+- **GENERATED_UTC:** 2026-12-24 01:19:17 UTC
+- **GENERATED_WARSAW:** 2026-12-24 02:19:17 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261224.015835
 - **EXT_VERSION:** 3.0.60
 - **EXT_HASH:** adb6e4991470602990ef31e8cfa0419b1e20a92a999e2caea104cd6ed19295a1
-- **OFFLINE_DEMO_PACK_SHA256:** 799596245bf7190a2f2c24307a4e76bc32f5f075cde329ad2054910729df19be
-- **LAST_DEPLOYED_PROMPT:** #244
+- **OFFLINE_DEMO_PACK_SHA256:** 4bc2a4b7dc5882882aa699fccc0c8cfc17ae6225f5be347ca6c3c5a741049f39
+- **LAST_DEPLOYED_PROMPT:** #245
 - **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #245
-- **TOTAL_WORKLOG_ENTRIES:** 292
+- **NEXT_FREE_PROMPT:** #246
+- **TOTAL_WORKLOG_ENTRIES:** 293
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -38,7 +38,7 @@
 | BUILD-003 | WDROŻONE | 2026-12-23 | v1.20261223.214631 | npm run verify:flight-docs 26/26 PASS + openapi:check + verify:contradictions + verify:browser SUITE 26 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny); odbiór Carbona 2026-12-23: 100% PASS | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
 | BUILD-004 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.224555 | npm run verify:quality + verify:prompt-regression 20/20 (offline) + verify:browser SUITE 27 (PC i S24, PL/EN, jasny/ciemny); zero wywołań płatnych | Etap 04 — Doładowanie Jakości AI |
 | BUILD-RE-001 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.001000 | npm run verify:re (unshare -rn, próbki ZIP-jako-PDF, poligloty, 4 stany błędów, bez sesji 401) + verify:browser SUITE 28 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
-| RE-002 | PROPOZYCJA | — | — | — | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
+| RE-002 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.015835 | npm run verify:re-schema (unshare -rn: 00421 zostaje tekstem i zatruty parser odrzucony, zapis do SQLite odrzucony, daty niejednoznaczne i typy mieszane, klatka ścieżek, bez sesji 401) + verify:browser SUITE 30 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
 | RE-003 | PROPOZYCJA | — | — | — | Porównaj kontrakty API (`oasdiff` · `Buf`) |
 | RE-004 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.011224 | npm run verify:re-arch (unshare -rn: ścieżki A/B/C wobec HQ-00, zatruta krawędź dynamiczna, wstrzyknięte naruszenia warstw, bez sesji 401) + verify:browser SUITE 29 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | Rozrysuj własne HQ (`PHP-Parser` · `Deptrac` · `dependency-cruiser` · `Mermaid`) |
 | RE-005 | PROPOZYCJA | — | — | — | Zajrzyj do środka formatu (`Siegfried` · `Kaitai Struct Formats .ksy`) |
@@ -66,6 +66,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #245 | 2026-12-24 01:58 | v1.20261224.015835 | commit: `24784c1`
+PROMPT #245: RE-002: „Odtwórz schemat danych” w zakładce 🔬 RE — CSV/TSV i SQLite tylko do odczytu, wiodące zera zostają tekstem, niejednoznaczne daty i typy mieszane oznaczone, tabela mapowania migracji i szkic builda bez wierszy danych; verify:re-schema, SUITE 30. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
 ### #244 | 2026-12-24 01:12 | v1.20261224.011224 | commit: `8479b86`
 PROMPT #244: RE-004: „Rozrysuj własne HQ” w zakładce 🔬 RE — mapa PHP (reguły warstw), frontu TS (cykle) i wtyczki Chrome (tylko odczyt) z dowodem plik:linia, relacje dynamiczne osobno i linią przerywaną, diagramy ścieżek A/B/C; verify:re-arch, SUITE 29, ADR-011. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
@@ -139,11 +142,9 @@ PROMPT #221 (HOTFIX-F1 + ODBIÓR HQ-00): naprawa krytycznego błędu P0 F1 z inw
 ### #218 | 2026-12-22 01:24 | v1.20261222.012406 | commit: `5754fdb`
 PROMPT #218: 100% automatyczny 📡 Auto-Radar premier modeli (Auto-Discovery co 12 h) na 4 frontach + ⭐ Moje Flagowce Luka + wtyczka Chrome 3.0.56 — (1) OpenRouter: Claude Opus 5.6 ($4/$20, 1M) i Claude Sonnet 5.6 ($2/$10, 1M) w Flagowcach, Modelach średnich, Wszystkich modelach, Radzie, Trybach Bojowych, Auto-Dopytywaczu i HQ Pocket; rodziny (Opus, Sonnet, Fable, GPT Astra/Sol, Gemini Carbon/Neon, Grok) same przechodzą na wyższe generacje z żywego katalogu (5.7 / 6.0 / 7.0…) bez zmian w kodzie i nigdy w dół; jawny reasoning.effort (low/medium/high/xhigh/max) dla Claude Sonnet/Opus 5.6+ w czacie i Batch -50% (PHP), Batch dokłada nowsze generacje z models-cache; skaner OR co 12 h + ↻ Skanuj premiery teraz, zielona plakietka 🆕 NOWOŚĆ (EN 🆕 NEW) przez 72 h; ⭐ Moje Flagowce na górze każdej dolnej szuflady (Gemini 4 Carbon, Neon, Helium, najnowszy Claude Opus, Sonnet, GPT Astra, Sol, Grok, DeepSeek V4.1 Flash 1214 · XField EKO) + gwiazdki ⭐ w Wszystkich modelach, Batch -50%, Extreme Pro i szufladach (localStorage, 0 × /api/chat); (2) XField: auto-check co 12 h (hq_xfield_live_models_v1) — nowe modele tekstowe w 🔥 Extreme Pro z 🆕 LIVE i licznikiem Extreme Pro (N); (3) Genspark i (4) Perplexity Pro: wtyczka 3.0.56 (permissions bez zmian) raz na 12 h oraz po kliknięciu 🔍 Zeskanuj nowe modele Web otwiera menu modeli na ~200 ms, czyta listę i zamyka, a także pasywnie czyta menu, gdy Luk sam je otworzy — HQ_WEB_MODELS_DISCOVERED zapisuje hq_genspark_live_models_v1 / hq_perplexity_live_models_v1 (timestamp, scalone z fallbackiem), nowe modele z 🆕 w selektorach Genspark i Perplexity Pro; przy ➤ WYŚLIJ wtyczka dostaje targetModelLabel i wybiera dokładnie ten model (elastyczny matcher bez New/Max, rodzinny fallback na najwyższą dostępną wersję z jasnym statusem, modele 🔒 Max nigdy nieklikane); Claude Sonnet 5.6 i Opus 5.6 w bazowych listach Genspark i Perplexity; (5) pigułka 📡 Auto-Radar modeli: OR ✓ · XField ✓ · Genspark ✓ · Perplexity ✓ (EN 📡 Model Auto-Radar) z godziną ostatniego skanu i jednym ↻ Sprawdź premiery teraz w Wszystkich modelach oraz mini 📡 z dymkiem na karcie Perplexity Pro w #1 SILNIKI; nowa suita Chromium suiteAutoModelRadar + 8 checków #218 w night-audit.mjs; przy okazji naprawione dwa uszkodzone escape'y regexów w content-council.js (zdalne reguły ext-rules znów działają).
 
-### #217 | 2026-12-22 00:10 | v1.20261222.001059 | commit: `a315211`
-PROMPT #217 (3 w 1): (1) Pełna 5-biegowa skrzynia mocy LOW · MED · HIGH · XHIGH · MAX w całym HQ (EffortName 'low' | 'medium' | 'high' | 'xhigh' | 'max' w TS i PHP) — Gemini 4 Neon / Helium / Hydrogen kończą się na XHIGH (bez fałszywego MAX), Gemini 4 Carbon na HIGH, GPT-6.2/6.3 i Claude Opus/Sonnet 5.5 / Fable 5.2 mają osobne XHIGH i MAX; auto-clamp MAX → XHIGH (Neon) → HIGH (Carbon) w kompozytorze, Batch -50%, Trybach Bojowych, Radzie i HQ Pocket; zielona karta AI Studio · Helium ($0 API) ma 4 biegi Low | Med | Hi | XHi w jednej linii (nowrap) — backend AI Studio wysyła thinkingLevel XHIGH z bezpiecznym powrotem do HIGH przy HTTP 400 i maxOutputTokens 65536 (HIGH 32768), OpenRouter / Batch / XField przekazują reasoning.effort xhigh bez spłaszczania, a Google max jest normalizowany do xhigh/high; (2) Strażnik Opłacalności Biegów (src/effort-advisor.ts): mnożniki myślenia 1.15 / 1.5 / 2.4 / 3.8 / 6.8 (silniki $0.00 = $0.0000), ściśle rosnąca krzywa kosztu, odznaki 🎯 Złoty szczyt IQ (EN: IQ Sweet Spot), ⚠️ ~2× drożej niż XHIGH + 1-klik Przełącz na XHIGH (oszczędź ~45%) bez wysyłania oraz 💚 $0.00 MAX Google na Helium XHi; (3) Przelicznik podróżny NBP 🇵🇭 PHP ⇄ 🇵🇱 PLN ⇄ 🇺🇸 USD ⇄ 🇪🇺 EUR w Ile PLN (PC + HQ Pocket S24 Ultra): wpis w dowolne pole przelicza pozostałe na żywo, pigułki 100–10 000 PHP i $5–$100, 📋 Kopiuj przeliczenie, 💬 Wstaw do czatu (bez wysyłania), stopka Tabela A NBP + ↻ Odśwież NBP + znacznik Offline cache (localStorage na samolot/wyspy); notka w Web Gemini Pro o ręcznym XHIGH za $0 w AI Studio · Helium (XHi) i po API/Batch w Gemini 4 Neon; poprawiony kontrast trybu Ciemnego (modal Ile PLN, karta Helium, pigułki Batch); nowa suita Chromium suiteX217 i 5 checków #217 w night-audit.mjs.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #245 | 2026-12-24 | PROMPT #245: RE-002: „Odtwórz schemat danych” w zakładce 🔬 RE — CSV/TSV i SQLite tylko do odczytu, wiodące zera zostają tekstem, niejednoznaczne daty i...
 - #244 | 2026-12-24 | PROMPT #244: RE-004: „Rozrysuj własne HQ” w zakładce 🔬 RE — mapa PHP (reguły warstw), frontu TS (cykle) i wtyczki Chrome (tylko odczyt) z dowodem plik:...
 - #243 | 2026-12-24 | PROMPT #243: BUILD-RE-001: zakładka 🔬 RE (start Fazy III) i pierwszy przepis identify-file — prawdziwy typ pliku z zawartości, rozbieżność z rozszerzen...
 - #242 | 2026-12-23 | PROMPT #242: BUILD-004: Doładowanie jakości AI (regresja 20 buildów, twardy walidator JSON w PHP, lokalna konwersja DOCX/PPTX/PDF→Markdown, bramka zgody...

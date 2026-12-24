@@ -1,17 +1,17 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-24 01:12 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #244
+- **ROADMAP_UPDATED:** 2026-12-24 01:58 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #245
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** be218218aed01821325c7f7c20a9bc21370a44a17002818057f79b8166fd3284
+- **ROADMAP_SOURCE_SHA256:** 6a69ab991741e7add33456f99d00a1521094d4d912c4869b62de895fe2a292dc
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
-- **BASELINE:** v1.20261224.011224 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.60
+- **BASELINE:** v1.20261224.015835 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.60
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 6 · W KOLEJCE 0 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 3 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 17 · WYCOFANE 0
-- **PLAN_PROGRESS:** 73.5% (26 kart) · Kolejka 100% · Faza I 100% · Faza II 92.5% · Faza III 17.5%
+- **STATUS_COUNTS:** PROPOZYCJA 5 · W KOLEJCE 0 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 4 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 17 · WYCOFANE 0
+- **PLAN_PROGRESS:** 76.2% (26 kart) · Kolejka 100% · Faza I 100% · Faza II 92.5% · Faza III 26.3%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -41,6 +41,7 @@
 | BUILD-003 | WDROŻONE | 2026-12-23 | v1.20261223.214631 | npm run verify:flight-docs 26/26 PASS + openapi:check + verify:contradictions + verify:browser SUITE 26 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny); odbiór Carbona 2026-12-23: 100% PASS |
 | BUILD-004 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.224555 | npm run verify:quality + verify:prompt-regression 20/20 (offline) + verify:browser SUITE 27 (PC i S24, PL/EN, jasny/ciemny); zero wywołań płatnych |
 | BUILD-RE-001 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.001000 | npm run verify:re (unshare -rn, próbki ZIP-jako-PDF, poligloty, 4 stany błędów, bez sesji 401) + verify:browser SUITE 28 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji |
+| RE-002 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.015835 | npm run verify:re-schema (unshare -rn: 00421 zostaje tekstem i zatruty parser odrzucony, zapis do SQLite odrzucony, daty niejednoznaczne i typy mieszane, klatka ścieżek, bez sesji 401) + verify:browser SUITE 30 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji |
 | RE-004 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.011224 | npm run verify:re-arch (unshare -rn: ścieżki A/B/C wobec HQ-00, zatruta krawędź dynamiczna, wstrzyknięte naruszenia warstw, bez sesji 401) + verify:browser SUITE 29 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji |
 | #217 | WDROŻONE | 2026-12-22 | v1.20261222.001059 | SUITE 217 w Chromium i 5 kontroli #217 w night-audit |
 | #218 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | SUITE Auto-Radar w Chromium i 8 kontroli #218 w night-audit |
@@ -112,7 +113,7 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 17 | BUILD-003 | Faza II | WDROŻONE | BUILD-002, HQ-11 | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
 | 18 | BUILD-004 | Faza II | DO ODBIORU PRZEZ CARBONA | BUILD-003, HQ-08 | Etap 04 — Doładowanie Jakości AI |
 | 19 | BUILD-RE-001 | Faza III | DO ODBIORU PRZEZ CARBONA | HQ-04, BUILD-002 | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
-| 20 | RE-002 | Faza III | PROPOZYCJA | BUILD-RE-001 | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
+| 20 | RE-002 | Faza III | DO ODBIORU PRZEZ CARBONA | BUILD-RE-001 | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
 | 21 | RE-003 | Faza III | PROPOZYCJA | BUILD-RE-001, BUILD-003 | Porównaj kontrakty API (`oasdiff` · `Buf`) |
 | 22 | RE-004 | Faza III | DO ODBIORU PRZEZ CARBONA | BUILD-RE-001, HQ-00 | Rozrysuj własne HQ (`PHP-Parser` · `Deptrac` · `dependency-cruiser` · `Mermaid`) |
 | 23 | RE-005 | Faza III | PROPOZYCJA | BUILD-RE-001 | Zajrzyj do środka formatu (`Siegfried` · `Kaitai Struct Formats .ksy`) |
@@ -994,7 +995,7 @@ Postęp: 92.5% · WDROŻONE 3 · DO ODBIORU PRZEZ CARBONA 1
 
 8 kart: bezpieczne, read-only rozpoznawanie plików, danych, kontraktów API, kodu HQ, formatów binarnych i wydań, z pamięcią rozwiązanych przypadków i AI dobierającym przepis z zamkniętej listy.
 
-Postęp: 17.5% · DO ODBIORU PRZEZ CARBONA 2 · PROPOZYCJA 6
+Postęp: 26.3% · DO ODBIORU PRZEZ CARBONA 3 · PROPOZYCJA 5
 
 **Architektura 3 warstw:**
 - Warstwa 1 — Katalog: inspiracja i mapa narzędzi z `awesome-reverse-engineer-anything` (co w ogóle da się rozgryźć i czym).
@@ -1049,8 +1050,9 @@ Postęp: 17.5% · DO ODBIORU PRZEZ CARBONA 2 · PROPOZYCJA 6
 - **ID:** RE-002
 - **FAZA:** Faza III — Zakładka RE (Reverse Engineering) & własny katalog przepisów hq-re-cookbook (BUILD-RE-001, RE-002 – RE-008)
 - **KOLEJNOŚĆ:** 20
-- **STATUS:** PROPOZYCJA
+- **STATUS:** DO ODBIORU PRZEZ CARBONA
 - **ZALEŻNOŚCI:** BUILD-RE-001
+- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.015835 · metoda: npm run verify:re-schema (unshare -rn: 00421 zostaje tekstem i zatruty parser odrzucony, zapis do SQLite odrzucony, daty niejednoznaczne i typy mieszane, klatka ścieżek, bez sesji 401) + verify:browser SUITE 30 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji
 
 **Cel:** Bezpiecznie zrozumieć cudzy CSV lub bazę SQLite i przygotować szkic migracji do HQ.
 
