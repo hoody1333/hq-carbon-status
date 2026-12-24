@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-24 10:57:57 UTC
-- **GENERATED_WARSAW:** 2026-12-24 11:57:57 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261224.113034
+- **GENERATED_UTC:** 2026-12-24 11:47:46 UTC
+- **GENERATED_WARSAW:** 2026-12-24 12:47:46 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261224.121418
 - **EXT_VERSION:** 3.0.60
 - **EXT_HASH:** adb6e4991470602990ef31e8cfa0419b1e20a92a999e2caea104cd6ed19295a1
-- **OFFLINE_DEMO_PACK_SHA256:** e3fab97350a0ec959303cd3778d34271b117e43c990a8671f82350c2c00fd1f2
-- **RELEASE_SBOM_SHA256:** 4ffa04ae6d7f11869c76356ef7805ca15310481b3161a8ff66ba536afc9bf0b8
-- **LAST_DEPLOYED_PROMPT:** #249
+- **OFFLINE_DEMO_PACK_SHA256:** 387c0e25ee8bae3ca17bdd17e38de0ce2dad59fca7a272ad0bf1f5b7467f4cd8
+- **RELEASE_SBOM_SHA256:** 362b74e84cc7872c9b798862b21e1a70c8a4a838adf146e9cb1939fca1fcdcbf
+- **LAST_DEPLOYED_PROMPT:** #250
 - **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #250
-- **TOTAL_WORKLOG_ENTRIES:** 297
+- **NEXT_FREE_PROMPT:** #251
+- **TOTAL_WORKLOG_ENTRIES:** 298
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -45,7 +45,7 @@
 | RE-005 | WDROŻONE | 2026-12-24 | v1.20261224.033706 | npm run verify:re-binary (unshare -rn: pliki wzorcowe z PUID i offsetami, zatrute .ksy zablokowane w PHP i Node, mutacja strażnika oblewa, nieznane bajty niejednoznaczne, tylko odczyt, bez sesji 401) + verify:browser SUITE 32 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS | Zajrzyj do środka formatu (`Siegfried` · `Kaitai Struct Formats .ksy`) |
 | RE-006 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.103721 | npm run verify:re-sbom (unshare -rn: kompletność CycloneDX i SPDX, brak komponentu bundla = FAIL, porada prawna i brak klauzuli odrzucone w JS i PHP, tylko odczyt, zero sekretów, bez sesji 401) + verify:browser SUITE 33 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | Inwentaryzacja wydania (`Syft` · `ScanCode Toolkit`) |
 | RE-007 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.113034 | npm run verify:re-recipes (unshare -rn: 6 adapterów, skan wycieków = 422 i 0 wierszy, szkic i wycofany = 409, adapter spoza listy = 400, bez sesji 401) + verify:browser SUITE 34 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | „Zapisz jako przepis” (Pamięć Rozwiązanych Przypadków) |
-| RE-008 | PROPOZYCJA | — | — | — | AI do doboru przepisu (`Structured Outputs`) |
+| RE-008 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.121418 | npm run verify:re-ai (unshare -rn: 12 opisów, wymyślone i niezatwierdzone ID = 422, 2 pytania = 422, local_only 403, płatny 409, 0 bajtów pliku) + verify:browser SUITE 35 (PC i S24, PL/EN, jasny/ciemny, zero auto-startu) + verify:live 401 bez sesji | AI do doboru przepisu (`Structured Outputs`) |
 | #217 | WDROŻONE | 2026-12-22 | v1.20261222.001059 | SUITE 217 w Chromium i 5 kontroli #217 w night-audit | Pełna 5-biegowa skrzynia LOW · MED · HIGH · XHIGH · MAX + darmowe XHi ($0) w AI Studio Helium + Strażnik Opłacalności „IQ vs $” + Kalkulator NBP PHP ⇄ PLN ⇄ USD ⇄ EUR |
 | #218 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | SUITE Auto-Radar w Chromium i 8 kontroli #218 w night-audit | Automatyczny Radar Premier Modeli 24h na 4 frontach (Claude Opus 5.6 + Sonnet 5.6, OpenRouter + Batch, XField Auto-Sync, Genspark Live Scanner, Perplexity Live Scanner) + ⭐ Moje Flagowce Luka + wtyczka 3.0.56 |
 | #219 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | Ta sama praca co HQ-00: przegląd dokumentu i odbiór Carbona 2026-12-22: 100% PASS | #219 (HQ-00) — Inwentaryzacja i dokumentacja wykonania (docs/HQ-00-inwentaryzacja.md) |
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #250 | 2026-12-24 12:14 | v1.20261224.121418 | commit: `3babe51`
+PROMPT #250: RE-008: opcjonalny dobór przepisu przez AI w zakładce 🔬 RE (domyślnie OFF) — tylko opis i metadane pliku, zamknięta lista (Structured Outputs), najwyżej 1 pytanie, zła odpowiedź = HTTP 422, 0,00 USD z run_id i paragonem, przepis uruchamia wyłącznie Luk; verify:re-ai, SUITE 35, ADR-013
 
 ### #249 | 2026-12-24 11:30 | v1.20261224.113034 | commit: `45a7133`
 PROMPT #249: RE-007: „Zapisz jako przepis” w zakładce 🔬 RE — sama metoda bez treści pliku, skan wycieków (HTTP 422), syntetyczny autotest poniżej 200 ms, ręczna zgoda Luka, wersje i wycofanie bez kasowania, przepis niezatwierdzony = HTTP 409; verify:re-recipes, SUITE 34
@@ -140,11 +143,9 @@ PROMPT #227 (HQ-06): odporność integracji Web i bezpieczny tryb ręczny — ko
 ### #226 | 2026-12-22 13:00 | v1.20261222.130037 | commit: `0b99fe3`
 PROMPT #226 (HQ-05): Uczciwe stawki wariantów :batch (zero podwójnego 0.5x, zero fałszywego -50%, jawne no_data przy braku cennika), ścisłe wiązanie po custom_id (output_file + error_file + results), status częściowy partial zamiast fałszywego zielonego completed, naprawa F8 (atomowy claim BEGIN IMMEDIATE + batch_item_imports(batch_id, custom_id) dla webhooka i pollera — single, multi, council), uczciwe anulowanie (odmowa cancel_confirmed na finalizing/completed), dwustopniowe Ponów tylko nieudane (POST /api/batch/jobs/{id}/retry-failed, 0 wywołań /v1/chat/completions), prywatność Huba (local_only/no_batch -> HTTP 403), nota retencji JSONL i flagi cofnięcia HQ_BATCH_SUBMIT_ENABLED / HQ_BATCH_RETRY_FAILED_ENABLED; HQ-04 = WDROŻONE, HQ-05 = DO ODBIORU PRZEZ CARBONA; wtyczka Chrome 3.0.57 bez zmian.
 
-### #225 | 2026-12-22 12:15 | v1.20261222.121520 | commit: `e2c10cb`
-PROMPT #225 (HQ-04): Centralna kwalifikacja trasy (server/api/route-guard.php) z atomową rezerwacją budżetu w SQLite (hq_budget_holds: reserve → settle → release, BEGIN IMMEDIATE, TTL 15 min, idempotentność client_request_key), bramką prywatności Huba (HTTP 403) i utrwaloną polityką $0 (zakaz :online / płatnego failoveru po 429/502/503/timeout); naprawy F6 (dynamiczny timeout per bieg: 180/300/480/600s + stan indeterminate bez ślepego retry + uzgodnienie GET /api/v1/generation), F4 (jeden nadrzędny AbortController przebiegu Rady + 409 Run stopped dla judge/Auto-Mail) oraz F3 (wtyczka Chrome 3.0.57 z HQ_WEB_STOP / HQ_WEB_STOP_ACK / HQ_COUNCIL_STOP bez zmian uprawnień); HQ-03 = WDROŻONE, HQ-04 = DO ODBIORU PRZEZ CARBONA; verify:stop-budget 7/7 PASS, verify:receipts 9/9 PASS, verify:runs 46/46 PASS, verify:dr 47/47 PASS.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #250 | 2026-12-24 | PROMPT #250: RE-008: opcjonalny dobór przepisu przez AI w zakładce 🔬 RE (domyślnie OFF) — tylko opis i metadane pliku, zamknięta lista (Structured Outp...
 - #249 | 2026-12-24 | PROMPT #249: RE-007: „Zapisz jako przepis” w zakładce 🔬 RE — sama metoda bez treści pliku, skan wycieków (HTTP 422), syntetyczny autotest poniżej 200 m...
 - #248 | 2026-12-24 | PROMPT #248: RE-006: „Inwentaryzacja wydania” w zakładce 🔬 RE — SBOM HQ w CycloneDX 1.5 i SPDX 2.3 (4 warstwy) z RELEASE_SBOM_SHA256, spis package-lock...
 - #247 | 2026-12-24 | PROMPT #247: RE-005: „Zajrzyj do środka formatu” w zakładce 🔬 RE — identyfikator PRONOM PUID, drzewo pól binarnych z offsetami i podgląd hex, definicje...
