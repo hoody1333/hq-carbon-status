@@ -1,15 +1,15 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-24 02:14:50 UTC
-- **GENERATED_WARSAW:** 2026-12-24 03:14:50 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261224.025129
+- **GENERATED_UTC:** 2026-12-24 02:59:51 UTC
+- **GENERATED_WARSAW:** 2026-12-24 03:59:51 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261224.033706
 - **EXT_VERSION:** 3.0.60
 - **EXT_HASH:** adb6e4991470602990ef31e8cfa0419b1e20a92a999e2caea104cd6ed19295a1
-- **OFFLINE_DEMO_PACK_SHA256:** 0e75a1eef23a561476f6c22f772d7efade0f585096d3b8308e7e3f619b49df7d
-- **LAST_DEPLOYED_PROMPT:** #246
+- **OFFLINE_DEMO_PACK_SHA256:** f7b719fa5565e0eb8dd83c11239349d0ad8c53ad77ec5a45921623a4b7b7046c
+- **LAST_DEPLOYED_PROMPT:** #247
 - **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #247
-- **TOTAL_WORKLOG_ENTRIES:** 294
+- **NEXT_FREE_PROMPT:** #248
+- **TOTAL_WORKLOG_ENTRIES:** 295
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -41,7 +41,7 @@
 | RE-002 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.015835 | npm run verify:re-schema (unshare -rn: 00421 zostaje tekstem i zatruty parser odrzucony, zapis do SQLite odrzucony, daty niejednoznaczne i typy mieszane, klatka ścieżek, bez sesji 401) + verify:browser SUITE 30 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
 | RE-003 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.025129 | npm run verify:re-contracts (unshare -rn: 6 zatrutych par i 8 dalszych zawsze BREAKING, mutacje reguł oblewają, twierdzenia o runtime bez testu odrzucone, tylko odczyt, bez sesji 401) + verify:browser SUITE 31 (PC i S24, PL/EN, jasny/ciemny, delta tła filmu <= 3) + verify:live 401 bez sesji | Porównaj kontrakty API (`oasdiff` · `Buf`) |
 | RE-004 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.011224 | npm run verify:re-arch (unshare -rn: ścieżki A/B/C wobec HQ-00, zatruta krawędź dynamiczna, wstrzyknięte naruszenia warstw, bez sesji 401) + verify:browser SUITE 29 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | Rozrysuj własne HQ (`PHP-Parser` · `Deptrac` · `dependency-cruiser` · `Mermaid`) |
-| RE-005 | PROPOZYCJA | — | — | — | Zajrzyj do środka formatu (`Siegfried` · `Kaitai Struct Formats .ksy`) |
+| RE-005 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.033706 | npm run verify:re-binary (unshare -rn: pliki wzorcowe z PUID i offsetami, zatrute .ksy zablokowane w PHP i Node, mutacja strażnika oblewa, nieznane bajty niejednoznaczne, tylko odczyt, bez sesji 401) + verify:browser SUITE 32 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | Zajrzyj do środka formatu (`Siegfried` · `Kaitai Struct Formats .ksy`) |
 | RE-006 | PROPOZYCJA | — | — | — | Inwentaryzacja wydania (`Syft` · `ScanCode Toolkit`) |
 | RE-007 | PROPOZYCJA | — | — | — | „Zapisz jako przepis” (Pamięć Rozwiązanych Przypadków) |
 | RE-008 | PROPOZYCJA | — | — | — | AI do doboru przepisu (`Structured Outputs`) |
@@ -66,6 +66,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #247 | 2026-12-24 03:37 | v1.20261224.033706 | commit: `e831a74`
+PROMPT #247: RE-005: „Zajrzyj do środka formatu” w zakładce 🔬 RE — identyfikator PRONOM PUID, drzewo pól binarnych z offsetami i podgląd hex, definicje .ksy tylko ze zweryfikowaną otwartą licencją i zgodnym SHA-256; nieznany plik = niejednoznaczny; verify:re-binary, SUITE 32. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
 ### #246 | 2026-12-24 02:51 | v1.20261224.025129 | commit: `92f0b20`
 PROMPT #246: RE-003: „Porównaj kontrakty API” w zakładce 🔬 RE — OpenAPI 3.x i .proto, zmiany łamiące z dokładnym miejscem, specyfikacja oddzielona od runtime, macierz wtyczka × backend; film HQ bez szarego prostokąta (przełącznik Czysta biel / Szarość studyjna); BUILD-004 WDROŻONE; verify:re-contracts, SUITE 31. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
@@ -139,11 +142,9 @@ PROMPT #224 (HQ-03): Karta Wykonania i Uczciwy Paragon pod odpowiedzią (src/exe
 ### #223 | 2026-12-22 04:30 | v1.20261222.043055 | commit: `3864d25`
 PROMPT #223 (HQ-02): wspólny identyfikator przebiegu run_id i zdarzenia wg OpenTelemetry GenAI w SQLite. Migracja jest addytywna: tabele hq_runs i hq_run_events oraz kolumna usage_logs.run_id. Maszyna stanów (queued → running → partial → completed / error / stopped_locally / cancel_confirmed / indeterminate) nie wskrzesza stanów terminalnych. Osobny billing_status rośnie tylko w górę (unbilled → no_data → no_api_fee → estimated → billed_api). Zdarzenia są idempotentne (klucz UNIQUE). Prywatność: zero treści promptu, odpowiedzi i rozumowania. Wyłącznik HQ_TELEMETRY_RUNS_ENABLED. Ścieżki spięte jednym run_id: A (czat SSE, XField, AI Studio Helium, Rada 3 głosy + Sędzia z generation_id), B (Web przez wtyczkę z requestId; STOP → stopped_locally / no_api_fee), C (Batch z batch_id#custom_id; webhook i poller idempotentne). Nowe GET /api/runs (starsze rozmowy → 200 legacy:true) i POST /api/runs/stop. Higiena: F14 usunięte curl_close() ×41 (gotowość na PHP 8.5), F13 deploy zachowuje blok cPanel handler w .htaccess (scripts/htaccess-preserve.mjs), F11 pieczęć SHA-512 odświeżana po odpowiedzi Helium. Test npm run verify:runs: 46/46 PASS (3 dowody pozytywne + 4 negatywne, izolowana sieć, $0.0000), wpięty do night-audit. HQ-01 → SPRAWDZONE NA TESTOWYM (zostało tylko przełączenie MultiPHP w cPanel), HQ-02 → DO ODBIORU PRZEZ CARBONA. Wtyczka Chrome bez zmian (3.0.56).
 
-### #221 | 2026-12-22 02:43 | v1.20261222.024306 | commit: `f32d10b`
-PROMPT #221 (HOTFIX-F1 + ODBIÓR HQ-00): naprawa krytycznego błędu P0 F1 z inwentaryzacji HQ-00 — serwer (server/api/chat.php) rozdziela jawny wybór modelu przez Luka (➤ WYŚLIJ, jawnie obsadzony agent/sędzia Rady, płatny slot Master-Biblii) od cichego płatnego failoveru: (1) modele $0.00 (OpenRouter :free, openrouter/free, AI Studio · Helium $0, Web) nigdy nie dostają HTTP 409 przez allowPaidFailover:false; (2) jawnie wybrany płatny model (Claude Opus/Sonnet 5.6, Gemini 4 Neon, DeepSeek 1214 na XField) wykonuje się dokładnie ten wybrany, z zachowaniem Limitu max USD; (3) allowPaidFailover:false nadal twardo blokuje (HTTP 409 „Żelazna blokada $0.00”) każdą ucieczkę na inny płatny model, zdjęcie sufiksu :free po stronie backendu i przemycenie płatnego modelu w trybie zeroSpendLock / strictFreeOnly. Klient (src/chat.tsx, src/api.ts, src/hub-bible-run.ts) wysyła jawnie requestedModel + zeroSpendLock + explicitPaidIntent. Nowy offline harness PHP w night-audit.mjs na prawdziwych funkcjach strażnika: 4 dowody pozytywne + 3 dowody negatywne (13 przypadków) + kontrola, że ten sam harness wykrywa F1 na kodzie sprzed poprawki; 0 wywołań sieci, $0.0000. Karta HQ-00 (#219) odebrana przez Carbona 2026-12-22 (100% PASS) → WDROŻONE w Master-Planie. Wtyczka Chrome bez zmian (3.0.56).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #247 | 2026-12-24 | PROMPT #247: RE-005: „Zajrzyj do środka formatu” w zakładce 🔬 RE — identyfikator PRONOM PUID, drzewo pól binarnych z offsetami i podgląd hex, definicje...
 - #246 | 2026-12-24 | PROMPT #246: RE-003: „Porównaj kontrakty API” w zakładce 🔬 RE — OpenAPI 3.x i .proto, zmiany łamiące z dokładnym miejscem, specyfikacja oddzielona od r...
 - #245 | 2026-12-24 | PROMPT #245: RE-002: „Odtwórz schemat danych” w zakładce 🔬 RE — CSV/TSV i SQLite tylko do odczytu, wiodące zera zostają tekstem, niejednoznaczne daty i...
 - #244 | 2026-12-24 | PROMPT #244: RE-004: „Rozrysuj własne HQ” w zakładce 🔬 RE — mapa PHP (reguły warstw), frontu TS (cykle) i wtyczki Chrome (tylko odczyt) z dowodem plik:...

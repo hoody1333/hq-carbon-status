@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-24 03:19 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261224.025129
+- **WYGENEROWANO:** 2026-12-24 04:04 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261224.033706
 - **EXT_VERSION:** 3.0.60
-- **COMMIT:** 92f0b20
-- **WYNIK:** 375/375 kontroli — 100% PASS ✅
+- **COMMIT:** e831a74
+- **WYNIK:** 379/379 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -17,20 +17,20 @@
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 22/22 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 31/31 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
-| 6 | Backend PHP + SQLite (read-only SSH) | 103/103 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
-| 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 30/30 | ✅ ZALICZONE |
-| 8 | Dziennik Prac + Carbon Feed | 110/110 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 6 | Backend PHP + SQLite (read-only SSH) | 104/104 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 31/31 | ✅ ZALICZONE |
+| 8 | Dziennik Prac + Carbon Feed | 112/112 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
 ## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
 
 - **WYNIK:** ✔ 100% REAL BROWSER PASS — 0 błędów
 - **REALNE KLIKNIĘCIA:** 4306
 - **OCZKA 👁️:** 267 otwarć (40 unikalnych), 1720 odwiedzonych kart
-- **PC 1440x900:** 488 skanów, 19205 elementów, 0 usterek wizualnych
+- **PC 1440x900:** 488 skanów, 19200 elementów, 0 usterek wizualnych
 - **S24 Ultra 384x854:** 183 skanów, 4115 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
 - **BŁĘDY KONSOLI / pageerror / unhandledrejection:** 0
 - **SAMOWOLNE WYSYŁKI PROMPTÓW:** 0
-- **CZAS BIEGU:** 623 s
+- **CZAS BIEGU:** 622 s
 
 ### Usterki złapane przez Chromium i naprawione w #201
 - 🔧 Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits)
@@ -251,7 +251,7 @@
 - ✅ PROMPT #222 (HQ-01): runtime PHP produkcji — HTTP 8.4.29 (wspierane alt-php84/85; CLI 8.1.34) (minimum HQ 8.1; plan migracji w docs/HQ-01-php-i-odtwarzanie.md)
 - ✅ PROMPT #222 (HQ-01): runbook podaje aktualną wersję runtime produkcji (8.1.34)
 - ✅ PROMPT #222 (HQ-01): scripts/dr-restore-drill.mjs + npm run verify:dr
-- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 6.228 ms, PHP 8.4.29, izolowana sieć, $0.0000)
+- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 6.187 ms, PHP 8.4.29, izolowana sieć, $0.0000)
 - ✅ PROMPT #222 (HQ-01) DOWÓD POZYTYWNY: odtworzona instancja — logowanie i sesja 365 dni, pieczęć SHA-512 = źródło, Hub + Master-Biblia, załącznik (SHA-256 bajtów), kolejka Batch in_progress, eksport Huba i DOCX, czat SSE na atrapie
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #1: usunięty plik załącznika → weryfikator zgłasza brak, endpoint media zwraca 404 (nie fałszywe 200)
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #2: ucięta / uszkodzona kopia SQLite → odmowa (integrity_check ≠ ok), brak pustej bazy w celu
@@ -329,6 +329,7 @@
 - ✅ #244: migawka architektury zgodna ze źródłem
 - ✅ #245 / RE-002: npm run verify:re-schema — 00421 zostaje tekstem, SQLite tylko do odczytu, daty i typy mieszane, klatka ścieżek, bez sesji
 - ✅ #246 / RE-003: npm run verify:re-contracts — zatrute pary zawsze BREAKING, runtime tylko z testem, tylko odczyt, bez sesji, brzeg filmu delta <= 3
+- ✅ #247 / RE-005: npm run verify:re-binary — PUID + drzewo, zatrute .ksy zablokowane, nieznane = niejednoznaczne, tylko odczyt, bez sesji
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (17)
@@ -356,11 +357,12 @@
 - ✅ #241 / BUILD-003: /api/dev-docs po zalogowaniu, bez wywołań AI, dane strzeżone
 - ✅ #242 / BUILD-004: ekstrakcja po zalogowaniu, ze zgodą, strażnikiem prywatności i blokadą $0.00
 - ✅ #242: nowe pliki PHP bez zakazanych funkcji (Imunify360, PHP 8.5)
-- ✅ #243: PHP rekurencyjnie (51 plików) bez curl_close, a RE bez funkcji procesowych i backticków
+- ✅ #243: PHP rekurencyjnie (52 plików) bez curl_close, a RE bez funkcji procesowych i backticków
 - ✅ #243: /api/re/* po zalogowaniu, zamknięta biała lista adapterów, limit 25 MB
 - ✅ #244: adapter mapy natywny PHP (token_get_all), bez sieci, funkcji procesowych, curl_close i backticków; re.php ładuje go leniwie
 - ✅ #245: adapter schematu natywny PHP (mode=ro&immutable=1, query_only), bez sieci, funkcji procesowych, curl_close i backticków; ładowany leniwie
 - ✅ #246: adapter kontraktów natywny PHP, bez sieci, funkcji procesowych, curl_close i backticków; ładowany leniwie
+- ✅ #247: adapter formatów natywny PHP, strażnik licencji, bez sieci, funkcji procesowych, curl_close i backticków; ładowany leniwie
 
 ### 8. Dziennik Prac + Carbon Feed
 - ✅ timeline.json: komplet pól (zero unknown-date; pending tylko w bieżącym wpisie przed commitem)
@@ -371,7 +373,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261224.025129)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261224.033706)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -424,11 +426,11 @@
 - ✅ PROMPT #220: roadmap.md istnieje (docs/roadmap.md + mirror hq-carbon-status/roadmap.md)
 - ✅ PROMPT #220: roadmap.md = render z docs/hq-master-roadmap.json 1:1 (kopia lokalna i mirror, ten sam SHA-256 źródła)
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła cf57a8db3d8a)
+- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 554df5577966)
 - ✅ PROMPT #220: dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce public/dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła cf57a8db3d8a)
+- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 554df5577966)
 - ✅ PROMPT #220: public/dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka public/dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: test negatywny wycieku — docs/hq-master-roadmap.json i roadmap.md: 0 trafień (sk-xf-, sk-or-, AIza, ghp_, github_pat_, prywatny host, login serwera, katalog danych, katalog domowy, IPv4, e-mail, PEM…)
@@ -473,3 +475,5 @@
 - ✅ #245 / RE-002: karta z dowodem, wcześniejsze dowody zachowane, dokument bez wycieków
 - ✅ #246: SUITE 31 w bramce i ostatni pełny bieg = co najmniej 31 suit
 - ✅ #246 / RE-003: karta z dowodem, BUILD-004 WDROŻONE, wcześniejsze dowody zachowane, dokument bez wycieków
+- ✅ #247: SUITE 32 w bramce i ostatni pełny bieg = co najmniej 32 suity
+- ✅ #247 / RE-005: karta z dowodem, BUILD-004 WDROŻONE, wcześniejsze dowody zachowane, dokument bez wycieków
