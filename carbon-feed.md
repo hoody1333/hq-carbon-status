@@ -1,15 +1,15 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-23 23:43:37 UTC
-- **GENERATED_WARSAW:** 2026-12-24 00:43:37 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261224.001000
+- **GENERATED_UTC:** 2026-12-24 00:34:00 UTC
+- **GENERATED_WARSAW:** 2026-12-24 01:34:00 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261224.011224
 - **EXT_VERSION:** 3.0.60
 - **EXT_HASH:** adb6e4991470602990ef31e8cfa0419b1e20a92a999e2caea104cd6ed19295a1
-- **OFFLINE_DEMO_PACK_SHA256:** 9aabef24ad66965d057e57c6e1dab5fa338e0422bd4a051df2584ab0a2c63bfb
-- **LAST_DEPLOYED_PROMPT:** #243
+- **OFFLINE_DEMO_PACK_SHA256:** 799596245bf7190a2f2c24307a4e76bc32f5f075cde329ad2054910729df19be
+- **LAST_DEPLOYED_PROMPT:** #244
 - **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #244
-- **TOTAL_WORKLOG_ENTRIES:** 291
+- **NEXT_FREE_PROMPT:** #245
+- **TOTAL_WORKLOG_ENTRIES:** 292
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -34,13 +34,13 @@
 | HQ-11 | WDROŻONE | 2026-12-23 | v1.20261223.132745 | npm run verify:blackbox (POS#1, NEG#1–NEG#4, sieć zablokowana), npm run verify:runs i SUITE 21 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS | Czarna Skrzynka HQ (HQ-11 + HQ-11A + CircuitCourt / TigerBeetle / OpenRouter SSE Error): odtwarzanie, automatyczne skracanie awarii i kandydat promptu |
 | HQ-13 | WDROŻONE | 2026-12-23 | v1.20261223.171706 | npm run verify:demo (POS#1, NEG#1–NEG#3, tryb offline) i SUITE 22 w npm run verify:browser; odbiór Carbona 2026-12-23: 100% PASS | „Pokaż mi działające HQ bez klucza” — Demo Offline z dowodem wydania |
 | BUILD-001 | WDROŻONE | 2026-12-23 | v1.20261223.183114 | Odbiór Carbona 2026-12-23: 100% PASS — v1.20261223.183114, wtyczka 3.0.60, verify:inbox 30/30, night-audit 335/335 (commity 9bdd6b0, 874b480) | Etap 01 — Kokpit & Skrzynka |
-| BUILD-002 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.205908 | npm run verify:carbon-pack 54/54 PASS + verify:browser SUITE 25 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny) | Etap 02 — Carbon Pack |
-| BUILD-003 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.214631 | npm run verify:flight-docs 26/26 PASS + openapi:check + verify:contradictions + verify:browser SUITE 26 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny) | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
+| BUILD-002 | WDROŻONE | 2026-12-23 | v1.20261223.205908 | npm run verify:carbon-pack 54/54 PASS + verify:browser SUITE 25 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny); odbiór Carbona 2026-12-23: 100% PASS | Etap 02 — Carbon Pack |
+| BUILD-003 | WDROŻONE | 2026-12-23 | v1.20261223.214631 | npm run verify:flight-docs 26/26 PASS + openapi:check + verify:contradictions + verify:browser SUITE 26 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny); odbiór Carbona 2026-12-23: 100% PASS | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
 | BUILD-004 | DO ODBIORU PRZEZ CARBONA | 2026-12-23 | v1.20261223.224555 | npm run verify:quality + verify:prompt-regression 20/20 (offline) + verify:browser SUITE 27 (PC i S24, PL/EN, jasny/ciemny); zero wywołań płatnych | Etap 04 — Doładowanie Jakości AI |
 | BUILD-RE-001 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.001000 | npm run verify:re (unshare -rn, próbki ZIP-jako-PDF, poligloty, 4 stany błędów, bez sesji 401) + verify:browser SUITE 28 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
 | RE-002 | PROPOZYCJA | — | — | — | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
 | RE-003 | PROPOZYCJA | — | — | — | Porównaj kontrakty API (`oasdiff` · `Buf`) |
-| RE-004 | PROPOZYCJA | — | — | — | Rozrysuj własne HQ (`PHP-Parser` · `Deptrac` · `dependency-cruiser` · `Mermaid`) |
+| RE-004 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.011224 | npm run verify:re-arch (unshare -rn: ścieżki A/B/C wobec HQ-00, zatruta krawędź dynamiczna, wstrzyknięte naruszenia warstw, bez sesji 401) + verify:browser SUITE 29 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | Rozrysuj własne HQ (`PHP-Parser` · `Deptrac` · `dependency-cruiser` · `Mermaid`) |
 | RE-005 | PROPOZYCJA | — | — | — | Zajrzyj do środka formatu (`Siegfried` · `Kaitai Struct Formats .ksy`) |
 | RE-006 | PROPOZYCJA | — | — | — | Inwentaryzacja wydania (`Syft` · `ScanCode Toolkit`) |
 | RE-007 | PROPOZYCJA | — | — | — | „Zapisz jako przepis” (Pamięć Rozwiązanych Przypadków) |
@@ -66,6 +66,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #244 | 2026-12-24 01:12 | v1.20261224.011224 | commit: `8479b86`
+PROMPT #244: RE-004: „Rozrysuj własne HQ” w zakładce 🔬 RE — mapa PHP (reguły warstw), frontu TS (cykle) i wtyczki Chrome (tylko odczyt) z dowodem plik:linia, relacje dynamiczne osobno i linią przerywaną, diagramy ścieżek A/B/C; verify:re-arch, SUITE 29, ADR-011. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
 ### #243 | 2026-12-24 00:10 | v1.20261224.001000 | commit: `26eb242`
 PROMPT #243: BUILD-RE-001: zakładka 🔬 RE (start Fazy III) i pierwszy przepis identify-file — prawdziwy typ pliku z zawartości, rozbieżność z rozszerzeniem, dowody (SHA-256, 32 bajty), szkic builda dla Carbona; tylko odczyt, bez chmury; hq-re-cookbook; ADR-010. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
@@ -139,11 +142,9 @@ PROMPT #218: 100% automatyczny 📡 Auto-Radar premier modeli (Auto-Discovery co
 ### #217 | 2026-12-22 00:10 | v1.20261222.001059 | commit: `a315211`
 PROMPT #217 (3 w 1): (1) Pełna 5-biegowa skrzynia mocy LOW · MED · HIGH · XHIGH · MAX w całym HQ (EffortName 'low' | 'medium' | 'high' | 'xhigh' | 'max' w TS i PHP) — Gemini 4 Neon / Helium / Hydrogen kończą się na XHIGH (bez fałszywego MAX), Gemini 4 Carbon na HIGH, GPT-6.2/6.3 i Claude Opus/Sonnet 5.5 / Fable 5.2 mają osobne XHIGH i MAX; auto-clamp MAX → XHIGH (Neon) → HIGH (Carbon) w kompozytorze, Batch -50%, Trybach Bojowych, Radzie i HQ Pocket; zielona karta AI Studio · Helium ($0 API) ma 4 biegi Low | Med | Hi | XHi w jednej linii (nowrap) — backend AI Studio wysyła thinkingLevel XHIGH z bezpiecznym powrotem do HIGH przy HTTP 400 i maxOutputTokens 65536 (HIGH 32768), OpenRouter / Batch / XField przekazują reasoning.effort xhigh bez spłaszczania, a Google max jest normalizowany do xhigh/high; (2) Strażnik Opłacalności Biegów (src/effort-advisor.ts): mnożniki myślenia 1.15 / 1.5 / 2.4 / 3.8 / 6.8 (silniki $0.00 = $0.0000), ściśle rosnąca krzywa kosztu, odznaki 🎯 Złoty szczyt IQ (EN: IQ Sweet Spot), ⚠️ ~2× drożej niż XHIGH + 1-klik Przełącz na XHIGH (oszczędź ~45%) bez wysyłania oraz 💚 $0.00 MAX Google na Helium XHi; (3) Przelicznik podróżny NBP 🇵🇭 PHP ⇄ 🇵🇱 PLN ⇄ 🇺🇸 USD ⇄ 🇪🇺 EUR w Ile PLN (PC + HQ Pocket S24 Ultra): wpis w dowolne pole przelicza pozostałe na żywo, pigułki 100–10 000 PHP i $5–$100, 📋 Kopiuj przeliczenie, 💬 Wstaw do czatu (bez wysyłania), stopka Tabela A NBP + ↻ Odśwież NBP + znacznik Offline cache (localStorage na samolot/wyspy); notka w Web Gemini Pro o ręcznym XHIGH za $0 w AI Studio · Helium (XHi) i po API/Batch w Gemini 4 Neon; poprawiony kontrast trybu Ciemnego (modal Ile PLN, karta Helium, pigułki Batch); nowa suita Chromium suiteX217 i 5 checków #217 w night-audit.mjs.
 
-### #216 | 2026-12-21 21:42 | v1.20261221.214222 | commit: `86ea753`
-PROMPT #216: Pulchne, jednolite kapsuły 3D w #3 NARZĘDZIA bez natywnego checkboxa („ptaszka”) — Google Deep Research, Google NotebookLM, Gemini Canvas, Fact-Check (Anty-Halucynacje), Tryb Analityczny HQ i Auto-Wykresy mają ukryty wizualnie <input type=checkbox> (sr-only: opacity 0, 1px, pointer-events none — klawiatura, czytniki ekranu i selektory E2E działają dalej, ring :focus-visible na całej kapsule), stan pokazuje wyłącznie kolor kapsuły + chip ON/OFF; wszystkie .hq-split-pill w górnych paskach (#1/#2/#3) mają tę samą pulchną wysokość jak Google AI Pro / Porównaj karty / Link (main i 👁️ min-height 36px, padding 6px 13px, 13.5px — kapsuła 26px → 38px, delta 0px), bez naruszenia #207 (zero wewnętrznych pudełek), #214 (solidne szuflady .hq-model-drawer) i #215 (.hero-underlay-active); przy okazji naprawiono nieczytelne ciemne okna podglądu 👁️ (jasne karty z jasnym tekstem w trybie Ciemnym — reguły dark dostały !important); nowa suita Chromium suiteTogglePills216 (1536×864 jasny/ciemny PL, 1440×900 EN, 1920×1080 ciemny EN: 0 widocznych checkboxów, wysokość >= 32px, delta <= 4px, OFF ⇄ ON + 👁️, 0 × /api/chat) i check #216 w night-audit.mjs.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #244 | 2026-12-24 | PROMPT #244: RE-004: „Rozrysuj własne HQ” w zakładce 🔬 RE — mapa PHP (reguły warstw), frontu TS (cykle) i wtyczki Chrome (tylko odczyt) z dowodem plik:...
 - #243 | 2026-12-24 | PROMPT #243: BUILD-RE-001: zakładka 🔬 RE (start Fazy III) i pierwszy przepis identify-file — prawdziwy typ pliku z zawartości, rozbieżność z rozszerzen...
 - #242 | 2026-12-23 | PROMPT #242: BUILD-004: Doładowanie jakości AI (regresja 20 buildów, twardy walidator JSON w PHP, lokalna konwersja DOCX/PPTX/PDF→Markdown, bramka zgody...
 - #241 | 2026-12-23 | PROMPT #241: BUILD-003: Nagrywarka Lotu (lokalne ślady testów z maskowaniem sekretów), Wykrywacz Sprzeczności i Żywa Dokumentacja (OpenAPI 3.1, czytnik...
