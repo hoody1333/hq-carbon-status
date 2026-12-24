@@ -1,17 +1,17 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-24 03:37 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #247
+- **ROADMAP_UPDATED:** 2026-12-24 10:37 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #248
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** 554df557796673c2813ac6389be80307777daedbd318472cf600bfa77e0b4b42
+- **ROADMAP_SOURCE_SHA256:** ec9cc19ff59b6d3cd09aa6b7e77a7b8d581e1138baf8626be95992c46eb030da
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
-- **BASELINE:** v1.20261224.033706 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.60
+- **BASELINE:** v1.20261224.103721 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.60
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
-- **STATUS_COUNTS:** PROPOZYCJA 3 · W KOLEJCE 0 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 5 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 18 · WYCOFANE 0
-- **PLAN_PROGRESS:** 82.7% (26 kart) · Kolejka 100% · Faza I 100% · Faza II 100% · Faza III 43.8%
+- **STATUS_COUNTS:** PROPOZYCJA 2 · W KOLEJCE 0 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 1 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 23 · WYCOFANE 0
+- **PLAN_PROGRESS:** 91.2% (26 kart) · Kolejka 100% · Faza I 100% · Faza II 100% · Faza III 71.3%
 - **CARD_IDS:** HQ-00, HQ-01, HQ-02, HQ-03, HQ-04, HQ-05, HQ-06, HQ-07, HQ-08, HQ-09, HQ-10, HQ-11, HQ-12, HQ-13, BUILD-001, BUILD-002, BUILD-003, BUILD-004, BUILD-RE-001, RE-002, RE-003, RE-004, RE-005, RE-006, RE-007, RE-008
 
 > HQ — Master-Plan rozwoju (3 fazy, 26 kart) + Zasada Negatywnego Weryfikatora
@@ -40,11 +40,12 @@
 | BUILD-002 | WDROŻONE | 2026-12-23 | v1.20261223.205908 | npm run verify:carbon-pack 54/54 PASS + verify:browser SUITE 25 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny); odbiór Carbona 2026-12-23: 100% PASS |
 | BUILD-003 | WDROŻONE | 2026-12-23 | v1.20261223.214631 | npm run verify:flight-docs 26/26 PASS + openapi:check + verify:contradictions + verify:browser SUITE 26 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny); odbiór Carbona 2026-12-23: 100% PASS |
 | BUILD-004 | WDROŻONE | 2026-12-23 | v1.20261223.224555 | npm run verify:quality + verify:prompt-regression 20/20 (offline) + verify:browser SUITE 27 (PC i S24, PL/EN, jasny/ciemny); zero wywołań płatnych; odbiór Carbona 2026-12-23: 100% PASS (night-audit 357/357) |
-| BUILD-RE-001 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.001000 | npm run verify:re (unshare -rn, próbki ZIP-jako-PDF, poligloty, 4 stany błędów, bez sesji 401) + verify:browser SUITE 28 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji |
-| RE-002 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.015835 | npm run verify:re-schema (unshare -rn: 00421 zostaje tekstem i zatruty parser odrzucony, zapis do SQLite odrzucony, daty niejednoznaczne i typy mieszane, klatka ścieżek, bez sesji 401) + verify:browser SUITE 30 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji |
-| RE-003 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.025129 | npm run verify:re-contracts (unshare -rn: 6 zatrutych par i 8 dalszych zawsze BREAKING, mutacje reguł oblewają, twierdzenia o runtime bez testu odrzucone, tylko odczyt, bez sesji 401) + verify:browser SUITE 31 (PC i S24, PL/EN, jasny/ciemny, delta tła filmu <= 3) + verify:live 401 bez sesji |
-| RE-004 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.011224 | npm run verify:re-arch (unshare -rn: ścieżki A/B/C wobec HQ-00, zatruta krawędź dynamiczna, wstrzyknięte naruszenia warstw, bez sesji 401) + verify:browser SUITE 29 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji |
-| RE-005 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.033706 | npm run verify:re-binary (unshare -rn: pliki wzorcowe z PUID i offsetami, zatrute .ksy zablokowane w PHP i Node, mutacja strażnika oblewa, nieznane bajty niejednoznaczne, tylko odczyt, bez sesji 401) + verify:browser SUITE 32 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji |
+| BUILD-RE-001 | WDROŻONE | 2026-12-24 | v1.20261224.001000 | npm run verify:re (unshare -rn, próbki ZIP-jako-PDF, poligloty, 4 stany błędów, bez sesji 401) + verify:browser SUITE 28 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS |
+| RE-002 | WDROŻONE | 2026-12-24 | v1.20261224.015835 | npm run verify:re-schema (unshare -rn: 00421 zostaje tekstem i zatruty parser odrzucony, zapis do SQLite odrzucony, daty niejednoznaczne i typy mieszane, klatka ścieżek, bez sesji 401) + verify:browser SUITE 30 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS |
+| RE-003 | WDROŻONE | 2026-12-24 | v1.20261224.025129 | npm run verify:re-contracts (unshare -rn: 6 zatrutych par i 8 dalszych zawsze BREAKING, mutacje reguł oblewają, twierdzenia o runtime bez testu odrzucone, tylko odczyt, bez sesji 401) + verify:browser SUITE 31 (PC i S24, PL/EN, jasny/ciemny, delta tła filmu <= 3) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS |
+| RE-004 | WDROŻONE | 2026-12-24 | v1.20261224.011224 | npm run verify:re-arch (unshare -rn: ścieżki A/B/C wobec HQ-00, zatruta krawędź dynamiczna, wstrzyknięte naruszenia warstw, bez sesji 401) + verify:browser SUITE 29 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS |
+| RE-005 | WDROŻONE | 2026-12-24 | v1.20261224.033706 | npm run verify:re-binary (unshare -rn: pliki wzorcowe z PUID i offsetami, zatrute .ksy zablokowane w PHP i Node, mutacja strażnika oblewa, nieznane bajty niejednoznaczne, tylko odczyt, bez sesji 401) + verify:browser SUITE 32 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS |
+| RE-006 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.103721 | npm run verify:re-sbom (unshare -rn: kompletność CycloneDX i SPDX, brak komponentu bundla = FAIL, porada prawna i brak klauzuli odrzucone w JS i PHP, tylko odczyt, zero sekretów, bez sesji 401) + verify:browser SUITE 33 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji |
 | #217 | WDROŻONE | 2026-12-22 | v1.20261222.001059 | SUITE 217 w Chromium i 5 kontroli #217 w night-audit |
 | #218 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | SUITE Auto-Radar w Chromium i 8 kontroli #218 w night-audit |
 | #219 | WDROŻONE | 2026-12-22 | v1.20261222.012406 | Ta sama praca co HQ-00: przegląd dokumentu i odbiór Carbona 2026-12-22: 100% PASS |
@@ -114,12 +115,12 @@ Inspiracje: JEVIS — negatywny weryfikator: weryfikator musi umieć odrzucić w
 | 16 | BUILD-002 | Faza II | WDROŻONE | BUILD-001, HQ-10 | Etap 02 — Carbon Pack |
 | 17 | BUILD-003 | Faza II | WDROŻONE | BUILD-002, HQ-11 | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
 | 18 | BUILD-004 | Faza II | WDROŻONE | BUILD-003, HQ-08 | Etap 04 — Doładowanie Jakości AI |
-| 19 | BUILD-RE-001 | Faza III | DO ODBIORU PRZEZ CARBONA | HQ-04, BUILD-002 | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
-| 20 | RE-002 | Faza III | DO ODBIORU PRZEZ CARBONA | BUILD-RE-001 | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
-| 21 | RE-003 | Faza III | DO ODBIORU PRZEZ CARBONA | BUILD-RE-001, BUILD-003 | Porównaj kontrakty API (`oasdiff` · `Buf`) |
-| 22 | RE-004 | Faza III | DO ODBIORU PRZEZ CARBONA | BUILD-RE-001, HQ-00 | Rozrysuj własne HQ (`PHP-Parser` · `Deptrac` · `dependency-cruiser` · `Mermaid`) |
-| 23 | RE-005 | Faza III | DO ODBIORU PRZEZ CARBONA | BUILD-RE-001 | Zajrzyj do środka formatu (`Siegfried` · `Kaitai Struct Formats .ksy`) |
-| 24 | RE-006 | Faza III | PROPOZYCJA | BUILD-RE-001 | Inwentaryzacja wydania (`Syft` · `ScanCode Toolkit`) |
+| 19 | BUILD-RE-001 | Faza III | WDROŻONE | HQ-04, BUILD-002 | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
+| 20 | RE-002 | Faza III | WDROŻONE | BUILD-RE-001 | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
+| 21 | RE-003 | Faza III | WDROŻONE | BUILD-RE-001, BUILD-003 | Porównaj kontrakty API (`oasdiff` · `Buf`) |
+| 22 | RE-004 | Faza III | WDROŻONE | BUILD-RE-001, HQ-00 | Rozrysuj własne HQ (`PHP-Parser` · `Deptrac` · `dependency-cruiser` · `Mermaid`) |
+| 23 | RE-005 | Faza III | WDROŻONE | BUILD-RE-001 | Zajrzyj do środka formatu (`Siegfried` · `Kaitai Struct Formats .ksy`) |
+| 24 | RE-006 | Faza III | DO ODBIORU PRZEZ CARBONA | BUILD-RE-001 | Inwentaryzacja wydania (`Syft` · `ScanCode Toolkit`) |
 | 25 | RE-007 | Faza III | PROPOZYCJA | BUILD-RE-001, RE-002 | „Zapisz jako przepis” (Pamięć Rozwiązanych Przypadków) |
 | 26 | RE-008 | Faza III | PROPOZYCJA | RE-007, BUILD-004 | AI do doboru przepisu (`Structured Outputs`) |
 
@@ -997,7 +998,7 @@ Postęp: 100% · WDROŻONE 4
 
 8 kart: bezpieczne, read-only rozpoznawanie plików, danych, kontraktów API, kodu HQ, formatów binarnych i wydań, z pamięcią rozwiązanych przypadków i AI dobierającym przepis z zamkniętej listy.
 
-Postęp: 43.8% · DO ODBIORU PRZEZ CARBONA 5 · PROPOZYCJA 3
+Postęp: 71.3% · WDROŻONE 5 · DO ODBIORU PRZEZ CARBONA 1 · PROPOZYCJA 2
 
 **Architektura 3 warstw:**
 - Warstwa 1 — Katalog: inspiracja i mapa narzędzi z `awesome-reverse-engineer-anything` (co w ogóle da się rozgryźć i czym).
@@ -1013,9 +1014,9 @@ Postęp: 43.8% · DO ODBIORU PRZEZ CARBONA 5 · PROPOZYCJA 3
 - **ID:** BUILD-RE-001
 - **FAZA:** Faza III — Zakładka RE (Reverse Engineering) & własny katalog przepisów hq-re-cookbook (BUILD-RE-001, RE-002 – RE-008)
 - **KOLEJNOŚĆ:** 19
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** HQ-04, BUILD-002
-- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.001000 · metoda: npm run verify:re (unshare -rn, próbki ZIP-jako-PDF, poligloty, 4 stany błędów, bez sesji 401) + verify:browser SUITE 28 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji
+- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.001000 · metoda: npm run verify:re (unshare -rn, próbki ZIP-jako-PDF, poligloty, 4 stany błędów, bez sesji 401) + verify:browser SUITE 28 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS
 
 **Cel:** Uruchomić zakładkę RE z trójwarstwową architekturą pod przyszłe hq-re-cookbook i pierwszy aktywny lokalny przepis: rozpoznanie prawdziwego typu pliku z zawartości.
 
@@ -1052,9 +1053,9 @@ Postęp: 43.8% · DO ODBIORU PRZEZ CARBONA 5 · PROPOZYCJA 3
 - **ID:** RE-002
 - **FAZA:** Faza III — Zakładka RE (Reverse Engineering) & własny katalog przepisów hq-re-cookbook (BUILD-RE-001, RE-002 – RE-008)
 - **KOLEJNOŚĆ:** 20
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** BUILD-RE-001
-- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.015835 · metoda: npm run verify:re-schema (unshare -rn: 00421 zostaje tekstem i zatruty parser odrzucony, zapis do SQLite odrzucony, daty niejednoznaczne i typy mieszane, klatka ścieżek, bez sesji 401) + verify:browser SUITE 30 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji
+- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.015835 · metoda: npm run verify:re-schema (unshare -rn: 00421 zostaje tekstem i zatruty parser odrzucony, zapis do SQLite odrzucony, daty niejednoznaczne i typy mieszane, klatka ścieżek, bez sesji 401) + verify:browser SUITE 30 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS
 
 **Cel:** Bezpiecznie zrozumieć cudzy CSV lub bazę SQLite i przygotować szkic migracji do HQ.
 
@@ -1086,9 +1087,9 @@ Postęp: 43.8% · DO ODBIORU PRZEZ CARBONA 5 · PROPOZYCJA 3
 - **ID:** RE-003
 - **FAZA:** Faza III — Zakładka RE (Reverse Engineering) & własny katalog przepisów hq-re-cookbook (BUILD-RE-001, RE-002 – RE-008)
 - **KOLEJNOŚĆ:** 21
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** BUILD-RE-001, BUILD-003
-- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.025129 · metoda: npm run verify:re-contracts (unshare -rn: 6 zatrutych par i 8 dalszych zawsze BREAKING, mutacje reguł oblewają, twierdzenia o runtime bez testu odrzucone, tylko odczyt, bez sesji 401) + verify:browser SUITE 31 (PC i S24, PL/EN, jasny/ciemny, delta tła filmu <= 3) + verify:live 401 bez sesji
+- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.025129 · metoda: npm run verify:re-contracts (unshare -rn: 6 zatrutych par i 8 dalszych zawsze BREAKING, mutacje reguł oblewają, twierdzenia o runtime bez testu odrzucone, tylko odczyt, bez sesji 401) + verify:browser SUITE 31 (PC i S24, PL/EN, jasny/ciemny, delta tła filmu <= 3) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS
 
 **Cel:** Odpowiedzieć z dowodem, czy zmiana backendu złamie klienta — np. czy wtyczka Chrome przeżyje nową wersję API.
 
@@ -1119,10 +1120,10 @@ Postęp: 43.8% · DO ODBIORU PRZEZ CARBONA 5 · PROPOZYCJA 3
 - **ID:** RE-004
 - **FAZA:** Faza III — Zakładka RE (Reverse Engineering) & własny katalog przepisów hq-re-cookbook (BUILD-RE-001, RE-002 – RE-008)
 - **KOLEJNOŚĆ:** 22
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** BUILD-RE-001, HQ-00
 - **UWAGA KOLEJNOŚCI:** Może zostać przyspieszony przed RE-002 na podstawie audytu HQ-00.
-- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.011224 · metoda: npm run verify:re-arch (unshare -rn: ścieżki A/B/C wobec HQ-00, zatruta krawędź dynamiczna, wstrzyknięte naruszenia warstw, bez sesji 401) + verify:browser SUITE 29 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji
+- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.011224 · metoda: npm run verify:re-arch (unshare -rn: ścieżki A/B/C wobec HQ-00, zatruta krawędź dynamiczna, wstrzyknięte naruszenia warstw, bez sesji 401) + verify:browser SUITE 29 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS
 
 **Cel:** Mapa kodu HQ (PHP backend, front TS, wtyczka Chrome) i powiązań między nimi — z linkami do plików i linii.
 
@@ -1154,9 +1155,9 @@ Postęp: 43.8% · DO ODBIORU PRZEZ CARBONA 5 · PROPOZYCJA 3
 - **ID:** RE-005
 - **FAZA:** Faza III — Zakładka RE (Reverse Engineering) & własny katalog przepisów hq-re-cookbook (BUILD-RE-001, RE-002 – RE-008)
 - **KOLEJNOŚĆ:** 23
-- **STATUS:** DO ODBIORU PRZEZ CARBONA
+- **STATUS:** WDROŻONE
 - **ZALEŻNOŚCI:** BUILD-RE-001
-- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.033706 · metoda: npm run verify:re-binary (unshare -rn: pliki wzorcowe z PUID i offsetami, zatrute .ksy zablokowane w PHP i Node, mutacja strażnika oblewa, nieznane bajty niejednoznaczne, tylko odczyt, bez sesji 401) + verify:browser SUITE 32 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji
+- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.033706 · metoda: npm run verify:re-binary (unshare -rn: pliki wzorcowe z PUID i offsetami, zatrute .ksy zablokowane w PHP i Node, mutacja strażnika oblewa, nieznane bajty niejednoznaczne, tylko odczyt, bez sesji 401) + verify:browser SUITE 32 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS
 
 **Cel:** Rozpoznać archiwalne i binarne formaty po sygnaturach i pokazać drzewo pól binarnych.
 
@@ -1187,8 +1188,9 @@ Postęp: 43.8% · DO ODBIORU PRZEZ CARBONA 5 · PROPOZYCJA 3
 - **ID:** RE-006
 - **FAZA:** Faza III — Zakładka RE (Reverse Engineering) & własny katalog przepisów hq-re-cookbook (BUILD-RE-001, RE-002 – RE-008)
 - **KOLEJNOŚĆ:** 24
-- **STATUS:** PROPOZYCJA
+- **STATUS:** DO ODBIORU PRZEZ CARBONA
 - **ZALEŻNOŚCI:** BUILD-RE-001
+- **DOWÓD:** data 2026-12-24 · wersja v1.20261224.103721 · metoda: npm run verify:re-sbom (unshare -rn: kompletność CycloneDX i SPDX, brak komponentu bundla = FAIL, porada prawna i brak klauzuli odrzucone w JS i PHP, tylko odczyt, zero sekretów, bez sesji 401) + verify:browser SUITE 33 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji
 
 **Cel:** Spis komponentów wydania HQ (SBOM) oraz wykrytych licencji i copyrightów jako materiał techniczny.
 

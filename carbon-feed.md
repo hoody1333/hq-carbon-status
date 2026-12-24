@@ -1,15 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-24 02:59:51 UTC
-- **GENERATED_WARSAW:** 2026-12-24 03:59:51 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261224.033706
+- **GENERATED_UTC:** 2026-12-24 10:12:30 UTC
+- **GENERATED_WARSAW:** 2026-12-24 11:12:30 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261224.103721
 - **EXT_VERSION:** 3.0.60
 - **EXT_HASH:** adb6e4991470602990ef31e8cfa0419b1e20a92a999e2caea104cd6ed19295a1
-- **OFFLINE_DEMO_PACK_SHA256:** f7b719fa5565e0eb8dd83c11239349d0ad8c53ad77ec5a45921623a4b7b7046c
-- **LAST_DEPLOYED_PROMPT:** #247
+- **OFFLINE_DEMO_PACK_SHA256:** 2468da1be1974e68a45b930b7d1a20fca13ae77241dec138ccbedf251750f9de
+- **RELEASE_SBOM_SHA256:** 54572da3d3c92b3821e985ded9f016518493d93889aeacfa6e78505afbfb24fe
+- **LAST_DEPLOYED_PROMPT:** #248
 - **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #248
-- **TOTAL_WORKLOG_ENTRIES:** 295
+- **NEXT_FREE_PROMPT:** #249
+- **TOTAL_WORKLOG_ENTRIES:** 296
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -37,12 +38,12 @@
 | BUILD-002 | WDROŻONE | 2026-12-23 | v1.20261223.205908 | npm run verify:carbon-pack 54/54 PASS + verify:browser SUITE 25 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny); odbiór Carbona 2026-12-23: 100% PASS | Etap 02 — Carbon Pack |
 | BUILD-003 | WDROŻONE | 2026-12-23 | v1.20261223.214631 | npm run verify:flight-docs 26/26 PASS + openapi:check + verify:contradictions + verify:browser SUITE 26 (8/8 kombinacji PC i S24, PL/EN, jasny/ciemny); odbiór Carbona 2026-12-23: 100% PASS | Etap 03 — Nagrywarka Lotu, Wykrywacz Sprzeczności i Żywa Dokumentacja |
 | BUILD-004 | WDROŻONE | 2026-12-23 | v1.20261223.224555 | npm run verify:quality + verify:prompt-regression 20/20 (offline) + verify:browser SUITE 27 (PC i S24, PL/EN, jasny/ciemny); zero wywołań płatnych; odbiór Carbona 2026-12-23: 100% PASS (night-audit 357/357) | Etap 04 — Doładowanie Jakości AI |
-| BUILD-RE-001 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.001000 | npm run verify:re (unshare -rn, próbki ZIP-jako-PDF, poligloty, 4 stany błędów, bez sesji 401) + verify:browser SUITE 28 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
-| RE-002 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.015835 | npm run verify:re-schema (unshare -rn: 00421 zostaje tekstem i zatruty parser odrzucony, zapis do SQLite odrzucony, daty niejednoznaczne i typy mieszane, klatka ścieżek, bez sesji 401) + verify:browser SUITE 30 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
-| RE-003 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.025129 | npm run verify:re-contracts (unshare -rn: 6 zatrutych par i 8 dalszych zawsze BREAKING, mutacje reguł oblewają, twierdzenia o runtime bez testu odrzucone, tylko odczyt, bez sesji 401) + verify:browser SUITE 31 (PC i S24, PL/EN, jasny/ciemny, delta tła filmu <= 3) + verify:live 401 bez sesji | Porównaj kontrakty API (`oasdiff` · `Buf`) |
-| RE-004 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.011224 | npm run verify:re-arch (unshare -rn: ścieżki A/B/C wobec HQ-00, zatruta krawędź dynamiczna, wstrzyknięte naruszenia warstw, bez sesji 401) + verify:browser SUITE 29 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | Rozrysuj własne HQ (`PHP-Parser` · `Deptrac` · `dependency-cruiser` · `Mermaid`) |
-| RE-005 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.033706 | npm run verify:re-binary (unshare -rn: pliki wzorcowe z PUID i offsetami, zatrute .ksy zablokowane w PHP i Node, mutacja strażnika oblewa, nieznane bajty niejednoznaczne, tylko odczyt, bez sesji 401) + verify:browser SUITE 32 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | Zajrzyj do środka formatu (`Siegfried` · `Kaitai Struct Formats .ksy`) |
-| RE-006 | PROPOZYCJA | — | — | — | Inwentaryzacja wydania (`Syft` · `ScanCode Toolkit`) |
+| BUILD-RE-001 | WDROŻONE | 2026-12-24 | v1.20261224.001000 | npm run verify:re (unshare -rn, próbki ZIP-jako-PDF, poligloty, 4 stany błędów, bez sesji 401) + verify:browser SUITE 28 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS | MVP Zakładki RE + pierwszy przepis `identify-file` (Google Magika) |
+| RE-002 | WDROŻONE | 2026-12-24 | v1.20261224.015835 | npm run verify:re-schema (unshare -rn: 00421 zostaje tekstem i zatruty parser odrzucony, zapis do SQLite odrzucony, daty niejednoznaczne i typy mieszane, klatka ścieżek, bez sesji 401) + verify:browser SUITE 30 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS | Odtwórz schemat danych (`qsv` · `sqlite-utils`) |
+| RE-003 | WDROŻONE | 2026-12-24 | v1.20261224.025129 | npm run verify:re-contracts (unshare -rn: 6 zatrutych par i 8 dalszych zawsze BREAKING, mutacje reguł oblewają, twierdzenia o runtime bez testu odrzucone, tylko odczyt, bez sesji 401) + verify:browser SUITE 31 (PC i S24, PL/EN, jasny/ciemny, delta tła filmu <= 3) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS | Porównaj kontrakty API (`oasdiff` · `Buf`) |
+| RE-004 | WDROŻONE | 2026-12-24 | v1.20261224.011224 | npm run verify:re-arch (unshare -rn: ścieżki A/B/C wobec HQ-00, zatruta krawędź dynamiczna, wstrzyknięte naruszenia warstw, bez sesji 401) + verify:browser SUITE 29 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS | Rozrysuj własne HQ (`PHP-Parser` · `Deptrac` · `dependency-cruiser` · `Mermaid`) |
+| RE-005 | WDROŻONE | 2026-12-24 | v1.20261224.033706 | npm run verify:re-binary (unshare -rn: pliki wzorcowe z PUID i offsetami, zatrute .ksy zablokowane w PHP i Node, mutacja strażnika oblewa, nieznane bajty niejednoznaczne, tylko odczyt, bez sesji 401) + verify:browser SUITE 32 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji; odbiór Carbona 2026-12-24: 100% PASS | Zajrzyj do środka formatu (`Siegfried` · `Kaitai Struct Formats .ksy`) |
+| RE-006 | DO ODBIORU PRZEZ CARBONA | 2026-12-24 | v1.20261224.103721 | npm run verify:re-sbom (unshare -rn: kompletność CycloneDX i SPDX, brak komponentu bundla = FAIL, porada prawna i brak klauzuli odrzucone w JS i PHP, tylko odczyt, zero sekretów, bez sesji 401) + verify:browser SUITE 33 (PC i S24, PL/EN, jasny/ciemny) + verify:live 401 bez sesji | Inwentaryzacja wydania (`Syft` · `ScanCode Toolkit`) |
 | RE-007 | PROPOZYCJA | — | — | — | „Zapisz jako przepis” (Pamięć Rozwiązanych Przypadków) |
 | RE-008 | PROPOZYCJA | — | — | — | AI do doboru przepisu (`Structured Outputs`) |
 | #217 | WDROŻONE | 2026-12-22 | v1.20261222.001059 | SUITE 217 w Chromium i 5 kontroli #217 w night-audit | Pełna 5-biegowa skrzynia LOW · MED · HIGH · XHIGH · MAX + darmowe XHi ($0) w AI Studio Helium + Strażnik Opłacalności „IQ vs $” + Kalkulator NBP PHP ⇄ PLN ⇄ USD ⇄ EUR |
@@ -66,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #248 | 2026-12-24 10:37 | v1.20261224.103721 | commit: `2fde409`
+PROMPT #248: RE-006: „Inwentaryzacja wydania” w zakładce 🔬 RE — SBOM HQ w CycloneDX 1.5 i SPDX 2.3 (4 warstwy) z RELEASE_SBOM_SHA256, spis package-lock.json, composer.lock i ZIP z licencjami i notami Copyright, materiał wyłącznie techniczny; szlif: zdjęcia JPEG EXIF jako fmt/645, przycisk „Widok Telefon” prostokątny i nie zasłania RE; 5 kart RE WDROŻONE; verify:re-sbom, SUITE 33
 
 ### #247 | 2026-12-24 03:37 | v1.20261224.033706 | commit: `e831a74`
 PROMPT #247: RE-005: „Zajrzyj do środka formatu” w zakładce 🔬 RE — identyfikator PRONOM PUID, drzewo pól binarnych z offsetami i podgląd hex, definicje .ksy tylko ze zweryfikowaną otwartą licencją i zgodnym SHA-256; nieznany plik = niejednoznaczny; verify:re-binary, SUITE 32. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
@@ -139,11 +143,9 @@ PROMPT #225 (HQ-04): Centralna kwalifikacja trasy (server/api/route-guard.php) z
 ### #224 | 2026-12-22 10:17 | v1.20261222.101708 | commit: `4302af4`
 PROMPT #224 (HQ-03): Karta Wykonania i Uczciwy Paragon pod odpowiedzią (src/execution-card.tsx + flaga HQ_EXECUTION_CARD_ENABLED, PL + EN, WCAG >= 4.5:1, PC + S24 Ultra, 0× POST /api/chat), 4 twarde kategorie kosztu (billed_api / estimated / no_api_fee / no_data; $0.00 ≠ Brak danych) + niezmienny pricing_snapshot_json z zamrożonym cennikiem i kursem NBP; naprawy F5 (usunięty fallback $0.20/$0.60, realne stawki models-cache/XField), F7 (spójny kontrakt Batch xhigh = 24576 i wzór szacunku), F9 (deduplikacja portfela i usage_logs); potwierdzony żywy runtime HTTP PHP 8.4.29 (alt-php84) → HQ-01 i HQ-02 = WDROŻONE, HQ-03 = DO ODBIORU PRZEZ CARBONA; verify:receipts 9/9 PASS, verify:runs 46/46 PASS, verify:dr 47/47 PASS, verify:browser 3120 kliknięć 0 błędów.
 
-### #223 | 2026-12-22 04:30 | v1.20261222.043055 | commit: `3864d25`
-PROMPT #223 (HQ-02): wspólny identyfikator przebiegu run_id i zdarzenia wg OpenTelemetry GenAI w SQLite. Migracja jest addytywna: tabele hq_runs i hq_run_events oraz kolumna usage_logs.run_id. Maszyna stanów (queued → running → partial → completed / error / stopped_locally / cancel_confirmed / indeterminate) nie wskrzesza stanów terminalnych. Osobny billing_status rośnie tylko w górę (unbilled → no_data → no_api_fee → estimated → billed_api). Zdarzenia są idempotentne (klucz UNIQUE). Prywatność: zero treści promptu, odpowiedzi i rozumowania. Wyłącznik HQ_TELEMETRY_RUNS_ENABLED. Ścieżki spięte jednym run_id: A (czat SSE, XField, AI Studio Helium, Rada 3 głosy + Sędzia z generation_id), B (Web przez wtyczkę z requestId; STOP → stopped_locally / no_api_fee), C (Batch z batch_id#custom_id; webhook i poller idempotentne). Nowe GET /api/runs (starsze rozmowy → 200 legacy:true) i POST /api/runs/stop. Higiena: F14 usunięte curl_close() ×41 (gotowość na PHP 8.5), F13 deploy zachowuje blok cPanel handler w .htaccess (scripts/htaccess-preserve.mjs), F11 pieczęć SHA-512 odświeżana po odpowiedzi Helium. Test npm run verify:runs: 46/46 PASS (3 dowody pozytywne + 4 negatywne, izolowana sieć, $0.0000), wpięty do night-audit. HQ-01 → SPRAWDZONE NA TESTOWYM (zostało tylko przełączenie MultiPHP w cPanel), HQ-02 → DO ODBIORU PRZEZ CARBONA. Wtyczka Chrome bez zmian (3.0.56).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #248 | 2026-12-24 | PROMPT #248: RE-006: „Inwentaryzacja wydania” w zakładce 🔬 RE — SBOM HQ w CycloneDX 1.5 i SPDX 2.3 (4 warstwy) z RELEASE_SBOM_SHA256, spis package-lock...
 - #247 | 2026-12-24 | PROMPT #247: RE-005: „Zajrzyj do środka formatu” w zakładce 🔬 RE — identyfikator PRONOM PUID, drzewo pól binarnych z offsetami i podgląd hex, definicje...
 - #246 | 2026-12-24 | PROMPT #246: RE-003: „Porównaj kontrakty API” w zakładce 🔬 RE — OpenAPI 3.x i .proto, zmiany łamiące z dokładnym miejscem, specyfikacja oddzielona od r...
 - #245 | 2026-12-24 | PROMPT #245: RE-002: „Odtwórz schemat danych” w zakładce 🔬 RE — CSV/TSV i SQLite tylko do odczytu, wiodące zera zostają tekstem, niejednoznaczne daty i...
