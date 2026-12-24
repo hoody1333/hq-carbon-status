@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-24 13:50:42 UTC
-- **GENERATED_WARSAW:** 2026-12-24 14:50:42 Europe/Warsaw
+- **GENERATED_UTC:** 2026-12-24 14:21:15 UTC
+- **GENERATED_WARSAW:** 2026-12-24 15:21:15 Europe/Warsaw
 - **LIVE_VERSION:** v1.20261224.135224
 - **EXT_VERSION:** 3.0.60
 - **EXT_HASH:** adb6e4991470602990ef31e8cfa0419b1e20a92a999e2caea104cd6ed19295a1
 - **OFFLINE_DEMO_PACK_SHA256:** 86a2d6dd1e2ec6b8f56e46c29928af2269ca49a9aa2a278bb7315921c0c37d11
 - **RELEASE_SBOM_SHA256:** 9ec8f22d233b561d1571e275c47b1f60b116b536e414593810c88872f876bd9c
 - **LAST_DEPLOYED_PROMPT:** #251
-- **LAST_DOCS_PROMPT:** #235 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #252
-- **TOTAL_WORKLOG_ENTRIES:** 299
+- **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
+- **NEXT_FREE_PROMPT:** #253
+- **TOTAL_WORKLOG_ENTRIES:** 300
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #252 | 2026-12-24 14:58 | v1.20261224.135224 | commit: `fbd6a18`
+PROMPT #252: dziennik prac czytelny na komputerze i telefonie — Data, Wersja HQ i Typ w jednej linii, 4 zakładki w jednym rzędzie, stopka liczona automatycznie (PHP 8.4, liczba wpisów, Master-Plan 26/26, wtyczka), stare wpisy wyjęte z tabeli plików. Bez nowego numeru wydania HQ.
 
 ### #251 | 2026-12-24 13:52 | v1.20261224.135224 | commit: `c928b19`
 PROMPT #251: #1 SILNIKI w 2 rzędach (silniki AI u góry, Antigravity · Grok Bot · Cursor pod spodem), żywa plakietka [ AKTYWNY ] zgodna z kompozytorem i Ctrl+K, bez zdublowanego AI Studio · Helium i bez „za 0h 0m”; Master-Plan 26/26 WDROŻONE; SUITE 36
@@ -140,11 +143,9 @@ PROMPT #229 (HOTFIX): wtyczka Chrome 3.0.59 klika wyłącznie prawdziwe przełą
 ### #228 | 2026-12-22 18:26 | v1.20261222.182626 | commit: `344c784`
 PROMPT #228 (HQ-07): Huby — „Model dostał” przed i po wysyłce (pochodzenie, wykluczanie fragmentów i załączników, ten sam tekst w API i Web), rozdział źródło / synteza / zatwierdzona decyzja, propozycje zmian przy sprzecznościach (bez cichej podmiany), pakiet przekazania w „Przejmij wątek”, pełna blokada prywatnego Huba, wyszukiwanie hybrydowe #148 + SQLite FTS5, naprawa przycisku „Wstrzyknij kontekst”; HQ-06 = WDROŻONE, HQ-07 = DO ODBIORU PRZEZ CARBONA; wtyczka Chrome 3.0.58 bez zmian.
 
-### #227 | 2026-12-22 16:27 | v1.20261222.162724 | commit: `b2546e9`
-PROMPT #227 (HQ-06): odporność integracji Web i bezpieczny tryb ręczny — kontrakt hq-web/v2 (10 stanów; jedynie done to sukces), detektor DOM i 6 próbek dla Genspark/Gemini/Perplexity, koniec fałszywego „gotowe” (logowanie, zmieniony układ, pusty wynik, sam plan), szkic zachowany i przycisk „Otwórz oryginał ręcznie”, zero automatycznego ponawiania i cichego płatnego fallbacku, przetrwanie restartu service workera MV3 bez ponownej wysyłki, macierz zgodności 2×2, przeterminowany limit jako „nieaktualny”; HQ-05 = WDROŻONE, HQ-06 = DO ODBIORU PRZEZ CARBONA; wtyczka Chrome 3.0.58 (uprawnienia bez zmian).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #252 | 2026-12-24 | PROMPT #252: dziennik prac czytelny na komputerze i telefonie — Data, Wersja HQ i Typ w jednej linii, 4 zakładki w jednym rzędzie, stopka liczona automa...
 - #251 | 2026-12-24 | PROMPT #251: #1 SILNIKI w 2 rzędach (silniki AI u góry, Antigravity · Grok Bot · Cursor pod spodem), żywa plakietka [ AKTYWNY ] zgodna z kompozytorem i...
 - #250 | 2026-12-24 | PROMPT #250: RE-008: opcjonalny dobór przepisu przez AI w zakładce 🔬 RE (domyślnie OFF) — tylko opis i metadane pliku, zamknięta lista (Structured Outp...
 - #249 | 2026-12-24 | PROMPT #249: RE-007: „Zapisz jako przepis” w zakładce 🔬 RE — sama metoda bez treści pliku, skan wycieków (HTTP 422), syntetyczny autotest poniżej 200 m...

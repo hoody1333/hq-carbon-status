@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-24 14:50 CET (Europe/Warsaw)
+- **WYGENEROWANO:** 2026-12-24 15:38 CET (Europe/Warsaw)
 - **WERSJA_HQ:** v1.20261224.135224
 - **EXT_VERSION:** 3.0.60
-- **COMMIT:** pending
-- **WYNIK:** 397/397 kontroli — 100% PASS ✅
+- **COMMIT:** fbd6a18
+- **WYNIK:** 400/400 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -19,18 +19,18 @@
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 107/107 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 34/34 | ✅ ZALICZONE |
-| 8 | Dziennik Prac + Carbon Feed | 124/124 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 8 | Dziennik Prac + Carbon Feed | 127/127 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
 ## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
 
 - **WYNIK:** ✔ 100% REAL BROWSER PASS — 0 błędów
 - **REALNE KLIKNIĘCIA:** 4305
 - **OCZKA 👁️:** 267 otwarć (40 unikalnych), 1720 odwiedzonych kart
-- **PC 1440x900:** 488 skanów, 19218 elementów, 0 usterek wizualnych
+- **PC 1440x900:** 488 skanów, 19199 elementów, 0 usterek wizualnych
 - **S24 Ultra 384x854:** 183 skanów, 4115 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
 - **BŁĘDY KONSOLI / pageerror / unhandledrejection:** 0
 - **SAMOWOLNE WYSYŁKI PROMPTÓW:** 0
-- **CZAS BIEGU:** 692 s
+- **CZAS BIEGU:** 707 s
 
 ### Usterki złapane przez Chromium i naprawione w #201
 - 🔧 Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits)
@@ -251,7 +251,7 @@
 - ✅ PROMPT #222 (HQ-01): runtime PHP produkcji — HTTP 8.4.29 (wspierane alt-php84/85; CLI 8.1.34) (minimum HQ 8.1; plan migracji w docs/HQ-01-php-i-odtwarzanie.md)
 - ✅ PROMPT #222 (HQ-01): runbook podaje aktualną wersję runtime produkcji (8.1.34)
 - ✅ PROMPT #222 (HQ-01): scripts/dr-restore-drill.mjs + npm run verify:dr
-- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 5.939 ms, PHP 8.4.29, izolowana sieć, $0.0000)
+- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 6.236 ms, PHP 8.4.29, izolowana sieć, $0.0000)
 - ✅ PROMPT #222 (HQ-01) DOWÓD POZYTYWNY: odtworzona instancja — logowanie i sesja 365 dni, pieczęć SHA-512 = źródło, Hub + Master-Biblia, załącznik (SHA-256 bajtów), kolejka Batch in_progress, eksport Huba i DOCX, czat SSE na atrapie
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #1: usunięty plik załącznika → weryfikator zgłasza brak, endpoint media zwraca 404 (nie fałszywe 200)
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #2: ucięta / uszkodzona kopia SQLite → odmowa (integrity_check ≠ ok), brak pustej bazy w celu
@@ -495,3 +495,6 @@
 - ✅ #251: arkusz ui-251.css podpięty, bez 999px i blokady 100dvh/overflow:hidden
 - ✅ #251: SUITE 36 w bramce i ostatni pełny bieg = co najmniej 36 suit
 - ✅ #251: Master-Plan 26/26 WDROŻONE z trójką dowodową
+- ✅ #252: stopka dziennika bez PHP 8.1, licznik wpisów = nagłówek = timeline
+- ✅ #252 NEGATYWNY: zatruta stopka (PHP 8.1 + 237) = FAIL
+- ✅ #252: arkusz układu tabel wstrzyknięty, kolumny nowrap, bez 999px
