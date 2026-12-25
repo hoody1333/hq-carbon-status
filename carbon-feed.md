@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-25 06:04:30 UTC
-- **GENERATED_WARSAW:** 2026-12-25 07:04:30 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261225.061403
+- **GENERATED_UTC:** 2026-12-25 07:52:31 UTC
+- **GENERATED_WARSAW:** 2026-12-25 08:52:31 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261225.074545
 - **EXT_VERSION:** 3.0.62
 - **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** c5e65ede2525f05e3896eb0228391629b256b7e0ba20c896821a453beedd294e
-- **RELEASE_SBOM_SHA256:** 288f3dd3bda7c4ea99b8985289e85f689c4eff84e9e9c4af0b778cf7261e4186
-- **LAST_DEPLOYED_PROMPT:** #255
+- **OFFLINE_DEMO_PACK_SHA256:** d328eb830edbfe5b666b82ab5fd8ea2247fa6ddce57e5dd63d7452651d8165c5
+- **RELEASE_SBOM_SHA256:** 086975615adb2f1ca807378f356ff756cc100dbe89f46b3174c2475c8c1bf693
+- **LAST_DEPLOYED_PROMPT:** #256
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #256
-- **TOTAL_WORKLOG_ENTRIES:** 303
+- **NEXT_FREE_PROMPT:** #257
+- **TOTAL_WORKLOG_ENTRIES:** 304
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #256 | 2026-12-25 07:45 | v1.20261225.074545 | commit: `4a4f460`
+PROMPT #256: nocny polerunek UI — przełączniki bez skakania, sześć rodzin kolorów, karty 👁️ dla widoku i sugerowanego silnika, XField bez pomarańczowego baneru, dziennik z powrotem do kokpitu i sortowaniem; SUITE 40
 
 ### #255 | 2026-12-25 06:14 | v1.20261225.061403 | commit: `4e96917`
 PROMPT #255: naprawiony przycisk „↻ Limity” dla Genspark i Gemini — świeży odczyt przez wtyczkę 3.0.62 (bez nowych uprawnień), zapis przez samą stronę HQ, stan „Pobieram…” i czytelny komunikat zamiast ciszy; SUITE 39, verify:limits
@@ -140,11 +143,9 @@ PROMPT #233 (HQ-09): nowy przełącznik „Widok: Pełny | Prosty” (domyślnie
 ### #232 | 2026-12-23 01:16 | v1.20261223.011655 | commit: `c24cf6c`
 PROMPT #232 (HQ-08): w Ślepej Arenie jest panel „HQ-08 Pilotaż”: 30 syntetycznych zadań (20 rozwojowych i 10 odłożonych), ślepy głos A / B / C / Remis / Wszystkie słabe, trzy osobne warstwy ocen i lista zadań, w których pełna Rada pogorszyła wynik. Pierwszy przebieg to zapisane wzorcowe odpowiedzi ($0.0000): sprawdza miernik, nie jakość żywych modeli. Żywe płatne uruchomienie jest zablokowane. Wtyczka Chrome 3.0.59 bez zmian.
 
-### #231 | 2026-12-22 22:54 | v1.20261222.225400 | commit: `3147e44`
-PROMPT #231 (HQ-12): pod zatwierdzoną decyzją Huba jest przycisk „Sprawdź aktualność”: porównuje tylko zapisany fragment źródła i odpowiada „Fragment się zmienił” (stary i nowy tekst z datami), „Bez zmian w sprawdzanym fragmencie” albo „Nie udało się potwierdzić”. Można wkleić nową wersję bez wychodzenia w sieć, a zmianę jednym klikiem zapisać jako propozycję; stara decyzja nie jest nadpisywana. Hub „tylko lokalnie” niczego nie pobiera. Wtyczka Chrome 3.0.59 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #256 | 2026-12-25 | PROMPT #256: nocny polerunek UI — przełączniki bez skakania, sześć rodzin kolorów, karty 👁️ dla widoku i sugerowanego silnika, XField bez pomarańczoweg...
 - #255 | 2026-12-25 | PROMPT #255: naprawiony przycisk „↻ Limity” dla Genspark i Gemini — świeży odczyt przez wtyczkę 3.0.62 (bez nowych uprawnień), zapis przez samą stronę H...
 - #254 | 2026-12-25 | PROMPT #254: Strażnik Rezerwacji w Kokpicie Dzisiaj i Ctrl+K (odliczanie darmowego anulowania, śniadanie i spory z pośrednikiem, przeliczenie NBP na PLN...
 - #253 | 2026-12-25 | PROMPT #253: lewy pasek (13 klawiszy) i górne tryby jako prostokątne klawisze 3D, oczka | 👁️ na 13/13 pozycjach (nowe: Skrzynka, RE), cichy auto-odczyt...
