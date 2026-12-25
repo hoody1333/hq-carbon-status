@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-25 20:11:17 UTC
-- **GENERATED_WARSAW:** 2026-12-25 21:11:17 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261225.193532
+- **GENERATED_UTC:** 2026-12-25 22:15:43 UTC
+- **GENERATED_WARSAW:** 2026-12-25 23:15:43 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261225.215156
 - **EXT_VERSION:** 3.0.62
 - **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** 29fafa6fc1a8467ec65983e92dec3190c6aef23fb593d67738d178b96b8668c0
-- **RELEASE_SBOM_SHA256:** 79ab5ffa91348c3f971d122ccef79c8ab98532408f416709d96211f93151ef8f
-- **LAST_DEPLOYED_PROMPT:** #259
+- **OFFLINE_DEMO_PACK_SHA256:** 9032ca7c2f242a56bff34848054a00599f956a1fe04aa01211cc14ceaacce102
+- **RELEASE_SBOM_SHA256:** 38824bfb19439ecf7cae101edb1081dc3727ca28e46838971e08c00e6716eece
+- **LAST_DEPLOYED_PROMPT:** #260
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #260
-- **TOTAL_WORKLOG_ENTRIES:** 307
+- **NEXT_FREE_PROMPT:** #261
+- **TOTAL_WORKLOG_ENTRIES:** 308
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #260 | 2026-12-25 21:51 | v1.20261225.215156 | commit: `a4fefc5`
+PROMPT #260: OpenUncensored i Venice AI Private/TEE z żywym saldem, na kafelku tylko portfele z kluczem, oko w nagłówku Extreme Pro, paski Regolo i Gonka na OpenRouter, porządek w karcie XField, nowe prefiksy w strażniku sekretów; SUITE 44
 
 ### #259 | 2026-12-25 19:35 | v1.20261225.193532 | commit: `6cb77bf`
 PROMPT #259: przełączniki bez skoku wiersza, stałe kolory rodzin przycisków, powrót z dziennika do HQ, jedno okno i Korekta Auto-Doboru, zwarta klikalna Kolejka Batch; SUITE 43
@@ -140,11 +143,9 @@ PROMPT #237 (HQ-13 + E2E-TURBO-SHARDS): Demo Offline bez klucza (/demo-offline/ 
 ### #236 | 2026-12-23 13:27 | v1.20261223.132745 | commit: `e149441`
 PROMPT #236 (HQ-11 + HQ-11A): nowa Czarna Skrzynka HQ. Przy nieudanym przebiegu przycisk „Zamień w test” tworzy zanonimizowany scenariusz, który odtwarza się i skraca w przeglądarce bez sieci i bez kosztów (cztery gotowe przypadki BB-01–BB-04). Poprawka HQ-11A: błąd dostawcy w połowie odpowiedzi nie jest już zielonym sukcesem, tylko wynikiem częściowym z ostrzeżeniem i zachowanym tekstem. Kandydat promptu Sędziego jest tylko do podglądu. Wtyczka Chrome 3.0.59 bez zmian.
 
-### #235 | 2026-12-23 12:57 | v1.20261223.112135 | commit: `0d839be`
-PROMPT #235 (HQ-10): plan i dziennik mają jedno źródło. Na publiczną stronę i do publicznego repozytorium trafiają tylko pola z białej listy, po skanerze kluczy, haseł, adresów i ścieżek. Wdrożone karty mają datę, wersję i metodę sprawdzenia. npm run docs:sync odświeża dokumentację bez nowego numeru wydania HQ. Ze starych wpisów usunięte ścieżki i login serwera. Aplikacja bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #260 | 2026-12-25 | PROMPT #260: OpenUncensored i Venice AI Private/TEE z żywym saldem, na kafelku tylko portfele z kluczem, oko w nagłówku Extreme Pro, paski Regolo i Gonk...
 - #259 | 2026-12-25 | PROMPT #259: przełączniki bez skoku wiersza, stałe kolory rodzin przycisków, powrót z dziennika do HQ, jedno okno i Korekta Auto-Doboru, zwarta klikalna...
 - #258 | 2026-12-25 | PROMPT #258: Regolo EU i Gonka (darmowe pule bez karty) oraz Oathbreaker (6 modeli, saldo na klik); kafel Extreme Pro ukrywa Entrim bez klucza; SUITE 42
 - #257 | 2026-12-25 | PROMPT #257: Entrim.ai (UE, Zero Data Retention) jako trzeci portfel Extreme Pro — 8 modeli z cennikiem IN/CACHED/OUT, zegar 14-dniowego bonusu 10 USD,...
