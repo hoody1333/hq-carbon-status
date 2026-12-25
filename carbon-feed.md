@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-25 14:06:40 UTC
-- **GENERATED_WARSAW:** 2026-12-25 15:06:40 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261225.131743
+- **GENERATED_UTC:** 2026-12-25 16:02:49 UTC
+- **GENERATED_WARSAW:** 2026-12-25 17:02:49 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261225.153313
 - **EXT_VERSION:** 3.0.62
 - **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** 3876feefaffaf4959a499912a7fb969d483c6d0af449ec0a3e786d43ac0435eb
-- **RELEASE_SBOM_SHA256:** b1c74b9714c4e90c92cd7376253ecf0389475c416330617d98bfd94a78b8e01a
-- **LAST_DEPLOYED_PROMPT:** #257
+- **OFFLINE_DEMO_PACK_SHA256:** ff5ae74e8dddc08ac50a99eb12eaff582b8446a0d90bce27dcbd3467c66bc11b
+- **RELEASE_SBOM_SHA256:** 22bb75661347f043801a7d6ab70ab9b86447378af1bace8564b82442cb09d247
+- **LAST_DEPLOYED_PROMPT:** #258
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #258
-- **TOTAL_WORKLOG_ENTRIES:** 305
+- **NEXT_FREE_PROMPT:** #259
+- **TOTAL_WORKLOG_ENTRIES:** 306
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #258 | 2026-12-25 15:33 | v1.20261225.153313 | commit: `96740e2`
+PROMPT #258: Regolo EU i Gonka (darmowe pule bez karty) oraz Oathbreaker (6 modeli, saldo na klik); kafel Extreme Pro ukrywa Entrim bez klucza; SUITE 42
 
 ### #257 | 2026-12-25 13:17 | v1.20261225.131743 | commit: `973dc91`
 PROMPT #257: Entrim.ai (UE, Zero Data Retention) jako trzeci portfel Extreme Pro — 8 modeli z cennikiem IN/CACHED/OUT, zegar 14-dniowego bonusu 10 USD, paragon i strażnik tras; SUITE 41
@@ -140,11 +143,9 @@ PROMPT #235 (HQ-10): plan i dziennik mają jedno źródło. Na publiczną stron�
 ### #234 | 2026-12-23 11:21 | v1.20261223.112135 | commit: `d8d2f3f`
 PROMPT #234: każdy silnik ma jedno logo, nazwę i kolor w #1 SILNIKI, na pasku nad czatem i w wybieraku (bez losowych emoji). Wybierak przełącza Web ⇄ API jednym kliknięciem (AI Studio, OpenRouter :free, OpenRouter płatny, Extreme Pro). Zniknęła pinezka i zdublowany zielony pasek. W widoku Pełnym zamiast paska „Cień” jest przycisk „Sugerowany silnik”. „Przejmij wątek” ma stalowy kolor. Okna z oczkiem, Ile PLN i inne zamykają się kliknięciem w tło i klawiszem Escape. HQ-09 przyjęte. Wtyczka Chrome 3.0.59 bez zmian.
 
-### #233 | 2026-12-23 02:31 | v1.20261223.023101 | commit: `244cc70`
-PROMPT #233 (HQ-09): nowy przełącznik „Widok: Pełny | Prosty” (domyślnie Pełny). W Prostym cztery kroki: zadanie, Hub, sugerowana trasa i ➤ WYŚLIJ. Auto-Dobór działa w cieniu: liczy się w przeglądarce bez żadnych wywołań AI, pokazuje, co wykluczył i dlaczego, a „Zastosuj trasę” tylko ustawia silnik i bieg. „Najlepszy do…” pojawia się wyłącznie przy danych HQ-08 (to odpowiedzi wzorcowe, nie pomiar żywych modeli). Pod oczkiem widać zgodność sugestii z Twoim wyborem. Treść promptów nie jest zapisywana. Wtyczka Chrome 3.0.59 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #258 | 2026-12-25 | PROMPT #258: Regolo EU i Gonka (darmowe pule bez karty) oraz Oathbreaker (6 modeli, saldo na klik); kafel Extreme Pro ukrywa Entrim bez klucza; SUITE 42
 - #257 | 2026-12-25 | PROMPT #257: Entrim.ai (UE, Zero Data Retention) jako trzeci portfel Extreme Pro — 8 modeli z cennikiem IN/CACHED/OUT, zegar 14-dniowego bonusu 10 USD,...
 - #256 | 2026-12-25 | PROMPT #256: nocny polerunek UI — przełączniki bez skakania, sześć rodzin kolorów, karty 👁️ dla widoku i sugerowanego silnika, XField bez pomarańczoweg...
 - #255 | 2026-12-25 | PROMPT #255: naprawiony przycisk „↻ Limity” dla Genspark i Gemini — świeży odczyt przez wtyczkę 3.0.62 (bez nowych uprawnień), zapis przez samą stronę H...
