@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-24 14:21:15 UTC
-- **GENERATED_WARSAW:** 2026-12-24 15:21:15 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261224.135224
-- **EXT_VERSION:** 3.0.60
-- **EXT_HASH:** adb6e4991470602990ef31e8cfa0419b1e20a92a999e2caea104cd6ed19295a1
-- **OFFLINE_DEMO_PACK_SHA256:** 86a2d6dd1e2ec6b8f56e46c29928af2269ca49a9aa2a278bb7315921c0c37d11
-- **RELEASE_SBOM_SHA256:** 9ec8f22d233b561d1571e275c47b1f60b116b536e414593810c88872f876bd9c
-- **LAST_DEPLOYED_PROMPT:** #251
+- **GENERATED_UTC:** 2026-12-25 00:22:03 UTC
+- **GENERATED_WARSAW:** 2026-12-25 01:22:03 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261225.001848
+- **EXT_VERSION:** 3.0.61
+- **EXT_HASH:** 02f4c4f1932d93f23c7d5bc2651f5f97df4f3b4c726aee9e6d5de86ab83277c9
+- **OFFLINE_DEMO_PACK_SHA256:** 934479606a71ad7921581b9e00696598ef6225f5da272585478033d2b282f8d1
+- **RELEASE_SBOM_SHA256:** c9793a2ab5dabc59af7ca5d3b2cc2e462efd55baf658f4326a5af24b033db8d6
+- **LAST_DEPLOYED_PROMPT:** #253
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #253
-- **TOTAL_WORKLOG_ENTRIES:** 300
+- **NEXT_FREE_PROMPT:** #254
+- **TOTAL_WORKLOG_ENTRIES:** 301
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -58,7 +58,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.60):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.61):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #253 | 2026-12-25 00:18 | v1.20261225.001848 | commit: `34e9290`
+PROMPT #253: lewy pasek (13 klawiszy) i górne tryby jako prostokątne klawisze 3D, oczka | 👁️ na 13/13 pozycjach (nowe: Skrzynka, RE), cichy auto-odczyt limitów Genspark i Gemini (wtyczka 3.0.61, karta w tle, cooldown 45 min), jeden przełącznik Pełny | Prosty, runbook PHP 8.4.29; SUITE 37
 
 ### #252 | 2026-12-24 14:58 | v1.20261224.135224 | commit: `fbd6a18`
 PROMPT #252: dziennik prac czytelny na komputerze i telefonie — Data, Wersja HQ i Typ w jednej linii, 4 zakładki w jednym rzędzie, stopka liczona automatycznie (PHP 8.4, liczba wpisów, Master-Plan 26/26, wtyczka), stare wpisy wyjęte z tabeli plików. Bez nowego numeru wydania HQ.
@@ -140,11 +143,9 @@ PROMPT #230 (UI-3D-RECT): przyciski w sekcjach #1–#3, pasku akcji, kompozytorz
 ### #229 | 2026-12-22 19:47 | v1.20261222.194720 | commit: `c8a30af`
 PROMPT #229 (HOTFIX): wtyczka Chrome 3.0.59 klika wyłącznie prawdziwe przełączniki (koniec otwierania „Mojej aktywności” Google; najwyżej jedna karta robocza na dostawcę w przebiegu), jeden ■ STOP (Esc) zatrzymuje czat, Dopytywacza, Huby, Radę i kolejki wtyczki oraz zamyka karty robocze HQ, pigułki Google działają od pierwszego kliknięcia bez otwierania kart, licznik „X dziś” w aktywnej pigułce jest biały i czytelny, lista modeli Gensparka i Perplexity jest oczyszczona i pogrupowana. Uprawnienia wtyczki bez zmian.
 
-### #228 | 2026-12-22 18:26 | v1.20261222.182626 | commit: `344c784`
-PROMPT #228 (HQ-07): Huby — „Model dostał” przed i po wysyłce (pochodzenie, wykluczanie fragmentów i załączników, ten sam tekst w API i Web), rozdział źródło / synteza / zatwierdzona decyzja, propozycje zmian przy sprzecznościach (bez cichej podmiany), pakiet przekazania w „Przejmij wątek”, pełna blokada prywatnego Huba, wyszukiwanie hybrydowe #148 + SQLite FTS5, naprawa przycisku „Wstrzyknij kontekst”; HQ-06 = WDROŻONE, HQ-07 = DO ODBIORU PRZEZ CARBONA; wtyczka Chrome 3.0.58 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #253 | 2026-12-25 | PROMPT #253: lewy pasek (13 klawiszy) i górne tryby jako prostokątne klawisze 3D, oczka | 👁️ na 13/13 pozycjach (nowe: Skrzynka, RE), cichy auto-odczyt...
 - #252 | 2026-12-24 | PROMPT #252: dziennik prac czytelny na komputerze i telefonie — Data, Wersja HQ i Typ w jednej linii, 4 zakładki w jednym rzędzie, stopka liczona automa...
 - #251 | 2026-12-24 | PROMPT #251: #1 SILNIKI w 2 rzędach (silniki AI u góry, Antigravity · Grok Bot · Cursor pod spodem), żywa plakietka [ AKTYWNY ] zgodna z kompozytorem i...
 - #250 | 2026-12-24 | PROMPT #250: RE-008: opcjonalny dobór przepisu przez AI w zakładce 🔬 RE (domyślnie OFF) — tylko opis i metadane pliku, zamknięta lista (Structured Outp...

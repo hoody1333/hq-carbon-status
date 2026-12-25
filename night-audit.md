@@ -1,9 +1,9 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-24 16:03 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261224.135224
-- **EXT_VERSION:** 3.0.60
-- **COMMIT:** fbd6a18
+- **WYGENEROWANO:** 2026-12-25 01:27 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261225.001848
+- **EXT_VERSION:** 3.0.61
+- **COMMIT:** 34e9290
 - **WYNIK:** 400/400 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
@@ -24,13 +24,13 @@
 ## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
 
 - **WYNIK:** ✔ 100% REAL BROWSER PASS — 0 błędów
-- **REALNE KLIKNIĘCIA:** 4305
-- **OCZKA 👁️:** 267 otwarć (40 unikalnych), 1720 odwiedzonych kart
-- **PC 1440x900:** 488 skanów, 19199 elementów, 0 usterek wizualnych
-- **S24 Ultra 384x854:** 183 skanów, 4115 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
+- **REALNE KLIKNIĘCIA:** 4537
+- **OCZKA 👁️:** 287 otwarć (42 unikalnych), 1890 odwiedzonych kart
+- **PC 1440x900:** 512 skanów, 20157 elementów, 0 usterek wizualnych
+- **S24 Ultra 384x854:** 185 skanów, 4156 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
 - **BŁĘDY KONSOLI / pageerror / unhandledrejection:** 0
 - **SAMOWOLNE WYSYŁKI PROMPTÓW:** 0
-- **CZAS BIEGU:** 707 s
+- **CZAS BIEGU:** 740 s
 
 ### Usterki złapane przez Chromium i naprawione w #201
 - 🔧 Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits)
@@ -90,7 +90,7 @@
 - ✅ Karty widoków podświetlają stan aktywny (is-active)
 - ✅ Każda karta paska bocznego ma ostrą ikonę SVG
 - ✅ NAV.map używa stabilnego key
-- ✅ Przełącznik ✨ Prosty ⇄ 🎛️ Pełny (aria-pressed + onClick)
+- ✅ Jeden przełącznik Pełny ⇄ Prosty w górnym pasku (aria-pressed + onClick), bez duplikatu w kompozytorze (#253)
 - ✅ Przycisk 📱 Widok Telefon (384px) ma handler
 - ✅ PROMPT #231: strażnik SSRF, limit 512 KB, czas 8 s, blokada local_only i flaga cofnięcia w backendzie i froncie
 
@@ -105,7 +105,7 @@
 - ✅ Jeden górny pasek nawigacji modala 👁️ (zero zdublowanej dolnej stopki, zero scrolla na PC)
 - ✅ Przełącznik ultra-czytelnej czcionki Aa (Inter / Lexend / Atkinson Hyperlegible + A/A+/A++)
 - ✅ Jasny, hiper-czytelny przycisk [ ✕ Zamknij ] we wszystkich modalach (Eye, Auto-Wykresy, Zegar Limitów)
-- ✅ 11 wkomponowanych oczek .sidebar-eye-zone na lewym pasku (0px poszerzania) + 38 podglądów 👁️
+- ✅ 13/13 oczek .sidebar-eye-zone na lewym pasku (od #253, bez poszerzania paska) + 38 podglądów 👁️
 - ✅ Dropdown Styl: jasny papier, zero czarnego tooltipa, ostre SVG, 9 opisów .hq-hl i 0 sklejonych słów
 - ✅ PROMPT #185: src/nbp-pln.tsx pobiera oficjalne tabele NBP A i B Live + cache localStorage
 - ✅ PROMPT #185: [ Ile PLN | 👁️ ] w pasku akcji chat.tsx (od #230 bez klona w webchat.tsx) + karta #39 ile-pln-nbp
@@ -251,7 +251,7 @@
 - ✅ PROMPT #222 (HQ-01): runtime PHP produkcji — HTTP 8.4.29 (wspierane alt-php84/85; CLI 8.1.34) (minimum HQ 8.1; plan migracji w docs/HQ-01-php-i-odtwarzanie.md)
 - ✅ PROMPT #222 (HQ-01): runbook podaje aktualną wersję runtime produkcji (8.1.34)
 - ✅ PROMPT #222 (HQ-01): scripts/dr-restore-drill.mjs + npm run verify:dr
-- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 6.078 ms, PHP 8.4.29, izolowana sieć, $0.0000)
+- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 6.581 ms, PHP 8.4.29, izolowana sieć, $0.0000)
 - ✅ PROMPT #222 (HQ-01) DOWÓD POZYTYWNY: odtworzona instancja — logowanie i sesja 365 dni, pieczęć SHA-512 = źródło, Hub + Master-Biblia, załącznik (SHA-256 bajtów), kolejka Batch in_progress, eksport Huba i DOCX, czat SSE na atrapie
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #1: usunięty plik załącznika → weryfikator zgłasza brak, endpoint media zwraca 404 (nie fałszywe 200)
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #2: ucięta / uszkodzona kopia SQLite → odmowa (integrity_check ≠ ok), brak pustej bazy w celu
@@ -297,7 +297,7 @@
 - ✅ PROMPT #226 (HQ-05): server/api/batch.php — hq_batch_pricing_for, custom_id, BEGIN IMMEDIATE (F8), batch_item_imports, retry-failed i kill switch
 - ✅ PROMPT #226 (HQ-05): dokument docs/HQ-05-batch-stawki-czesciowe-wznawianie.md bez wycieków
 - ✅ PROMPT #226: statusy roadmapy — HQ-04=WDROŻONE, HQ-05=WDROŻONE
-- ✅ PROMPT #227 (HQ-06): npm run verify:web 100% PASS (76/76, $0.0000)
+- ✅ PROMPT #227 (HQ-06): npm run verify:web 100% PASS (80/80, $0.0000)
 - ✅ PROMPT #227 (HQ-06): 6 próbek DOM × 3 adaptery
 - ✅ PROMPT #227 (HQ-06): dokument docs/HQ-06-odpornosc-web-i-tryb-reczny.md bez wycieków
 - ✅ PROMPT #227: statusy roadmapy — HQ-05=WDROŻONE, HQ-06=WDROŻONE
@@ -336,7 +336,7 @@
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (17)
-- ✅ manifest.json 3.0.60 = version.json ext_version
+- ✅ manifest.json 3.0.61 = version.json ext_version
 - ✅ ext_hash = SHA-256 paczki hq-chrome-extension.zip
 - ✅ cursor-billing.js: 81% of Grok Models → cursorUsedPct=81
 - ✅ cursor-billing.js: 0% of Other Models → otherUsedPct=0
@@ -347,7 +347,7 @@
 - ✅ HQ_AUTO_RELOAD_ACK: ready.js odsyła ACK, background.js obsługuje reload, HQ czeka na ACK
 - ✅ Scraper limitów Grok Bot/Cursor przekazuje grokLeft do HQ
 - ✅ Uprawnienia wtyczki niezmienione (permissions/host_permissions obecne)
-- ✅ PROMPT #239: manifest 3.0.60 — uprawnienia zamrożone (jedyny dodatek: sidePanel), zmiana bez version = FAIL
+- ✅ PROMPT #239: manifest 3.0.61 — uprawnienia zamrożone (jedyny dodatek: sidePanel), zmiana bez version = FAIL
 - ✅ PROMPT #229: strażnik ui-guard.js (isSafeUiControl) przed kliknięciami wtyczki, w manifeście i executeScript
 - ✅ PROMPT #229: HQ_WEB_STOP_ALL (front → ready.js → background.js) i bezpiecznik myactivity
 - ✅ PROMPT #229: dowody negatywne w bramkach (SUITE 15 + #229 NEG w verify:web)
@@ -379,7 +379,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261224.135224)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261225.001848)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -432,11 +432,11 @@
 - ✅ PROMPT #220: roadmap.md istnieje (docs/roadmap.md + mirror hq-carbon-status/roadmap.md)
 - ✅ PROMPT #220: roadmap.md = render z docs/hq-master-roadmap.json 1:1 (kopia lokalna i mirror, ten sam SHA-256 źródła)
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła dd7b27927ef5)
+- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła bfd02cfd2058)
 - ✅ PROMPT #220: dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce public/dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła dd7b27927ef5)
+- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła bfd02cfd2058)
 - ✅ PROMPT #220: public/dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka public/dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: test negatywny wycieku — docs/hq-master-roadmap.json i roadmap.md: 0 trafień (sk-xf-, sk-or-, AIza, ghp_, github_pat_, prywatny host, login serwera, katalog danych, katalog domowy, IPv4, e-mail, PEM…)
