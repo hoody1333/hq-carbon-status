@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-25 16:02:49 UTC
-- **GENERATED_WARSAW:** 2026-12-25 17:02:49 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261225.153313
+- **GENERATED_UTC:** 2026-12-25 20:11:17 UTC
+- **GENERATED_WARSAW:** 2026-12-25 21:11:17 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261225.193532
 - **EXT_VERSION:** 3.0.62
 - **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** ff5ae74e8dddc08ac50a99eb12eaff582b8446a0d90bce27dcbd3467c66bc11b
-- **RELEASE_SBOM_SHA256:** 22bb75661347f043801a7d6ab70ab9b86447378af1bace8564b82442cb09d247
-- **LAST_DEPLOYED_PROMPT:** #258
+- **OFFLINE_DEMO_PACK_SHA256:** 29fafa6fc1a8467ec65983e92dec3190c6aef23fb593d67738d178b96b8668c0
+- **RELEASE_SBOM_SHA256:** 79ab5ffa91348c3f971d122ccef79c8ab98532408f416709d96211f93151ef8f
+- **LAST_DEPLOYED_PROMPT:** #259
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #259
-- **TOTAL_WORKLOG_ENTRIES:** 306
+- **NEXT_FREE_PROMPT:** #260
+- **TOTAL_WORKLOG_ENTRIES:** 307
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #259 | 2026-12-25 19:35 | v1.20261225.193532 | commit: `6cb77bf`
+PROMPT #259: przełączniki bez skoku wiersza, stałe kolory rodzin przycisków, powrót z dziennika do HQ, jedno okno i Korekta Auto-Doboru, zwarta klikalna Kolejka Batch; SUITE 43
 
 ### #258 | 2026-12-25 15:33 | v1.20261225.153313 | commit: `96740e2`
 PROMPT #258: Regolo EU i Gonka (darmowe pule bez karty) oraz Oathbreaker (6 modeli, saldo na klik); kafel Extreme Pro ukrywa Entrim bez klucza; SUITE 42
@@ -140,11 +143,9 @@ PROMPT #236 (HQ-11 + HQ-11A): nowa Czarna Skrzynka HQ. Przy nieudanym przebiegu 
 ### #235 | 2026-12-23 12:57 | v1.20261223.112135 | commit: `0d839be`
 PROMPT #235 (HQ-10): plan i dziennik mają jedno źródło. Na publiczną stronę i do publicznego repozytorium trafiają tylko pola z białej listy, po skanerze kluczy, haseł, adresów i ścieżek. Wdrożone karty mają datę, wersję i metodę sprawdzenia. npm run docs:sync odświeża dokumentację bez nowego numeru wydania HQ. Ze starych wpisów usunięte ścieżki i login serwera. Aplikacja bez zmian.
 
-### #234 | 2026-12-23 11:21 | v1.20261223.112135 | commit: `d8d2f3f`
-PROMPT #234: każdy silnik ma jedno logo, nazwę i kolor w #1 SILNIKI, na pasku nad czatem i w wybieraku (bez losowych emoji). Wybierak przełącza Web ⇄ API jednym kliknięciem (AI Studio, OpenRouter :free, OpenRouter płatny, Extreme Pro). Zniknęła pinezka i zdublowany zielony pasek. W widoku Pełnym zamiast paska „Cień” jest przycisk „Sugerowany silnik”. „Przejmij wątek” ma stalowy kolor. Okna z oczkiem, Ile PLN i inne zamykają się kliknięciem w tło i klawiszem Escape. HQ-09 przyjęte. Wtyczka Chrome 3.0.59 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #259 | 2026-12-25 | PROMPT #259: przełączniki bez skoku wiersza, stałe kolory rodzin przycisków, powrót z dziennika do HQ, jedno okno i Korekta Auto-Doboru, zwarta klikalna...
 - #258 | 2026-12-25 | PROMPT #258: Regolo EU i Gonka (darmowe pule bez karty) oraz Oathbreaker (6 modeli, saldo na klik); kafel Extreme Pro ukrywa Entrim bez klucza; SUITE 42
 - #257 | 2026-12-25 | PROMPT #257: Entrim.ai (UE, Zero Data Retention) jako trzeci portfel Extreme Pro — 8 modeli z cennikiem IN/CACHED/OUT, zegar 14-dniowego bonusu 10 USD,...
 - #256 | 2026-12-25 | PROMPT #256: nocny polerunek UI — przełączniki bez skakania, sześć rodzin kolorów, karty 👁️ dla widoku i sugerowanego silnika, XField bez pomarańczoweg...
