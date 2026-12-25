@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-25 01:20:37 UTC
-- **GENERATED_WARSAW:** 2026-12-25 02:20:37 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261225.014132
-- **EXT_VERSION:** 3.0.61
-- **EXT_HASH:** 02f4c4f1932d93f23c7d5bc2651f5f97df4f3b4c726aee9e6d5de86ab83277c9
-- **OFFLINE_DEMO_PACK_SHA256:** 77dc99da27757d4450ec577dd3b6eb46c04ddc075c9a5e5c06976386904c79d2
-- **RELEASE_SBOM_SHA256:** 7044fc4f5564af877a9ca3edf0376aa7388c6d921b59faa3e2221b39cdbdb9b2
-- **LAST_DEPLOYED_PROMPT:** #254
+- **GENERATED_UTC:** 2026-12-25 06:04:30 UTC
+- **GENERATED_WARSAW:** 2026-12-25 07:04:30 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261225.061403
+- **EXT_VERSION:** 3.0.62
+- **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
+- **OFFLINE_DEMO_PACK_SHA256:** c5e65ede2525f05e3896eb0228391629b256b7e0ba20c896821a453beedd294e
+- **RELEASE_SBOM_SHA256:** 288f3dd3bda7c4ea99b8985289e85f689c4eff84e9e9c4af0b778cf7261e4186
+- **LAST_DEPLOYED_PROMPT:** #255
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #255
-- **TOTAL_WORKLOG_ENTRIES:** 302
+- **NEXT_FREE_PROMPT:** #256
+- **TOTAL_WORKLOG_ENTRIES:** 303
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -58,7 +58,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.61):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.62):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #255 | 2026-12-25 06:14 | v1.20261225.061403 | commit: `4e96917`
+PROMPT #255: naprawiony przycisk „↻ Limity” dla Genspark i Gemini — świeży odczyt przez wtyczkę 3.0.62 (bez nowych uprawnień), zapis przez samą stronę HQ, stan „Pobieram…” i czytelny komunikat zamiast ciszy; SUITE 39, verify:limits
 
 ### #254 | 2026-12-25 01:41 | v1.20261225.014132 | commit: `bb651ae`
 PROMPT #254: Strażnik Rezerwacji w Kokpicie Dzisiaj i Ctrl+K (odliczanie darmowego anulowania, śniadanie i spory z pośrednikiem, przeliczenie NBP na PLN), rezerwacja 1 klikiem ze Skrzynki, lokalny generator reklamacji EN/PL bez AI; SUITE 38, verify:bookings
@@ -140,11 +143,9 @@ PROMPT #232 (HQ-08): w Ślepej Arenie jest panel „HQ-08 Pilotaż”: 30 syntet
 ### #231 | 2026-12-22 22:54 | v1.20261222.225400 | commit: `3147e44`
 PROMPT #231 (HQ-12): pod zatwierdzoną decyzją Huba jest przycisk „Sprawdź aktualność”: porównuje tylko zapisany fragment źródła i odpowiada „Fragment się zmienił” (stary i nowy tekst z datami), „Bez zmian w sprawdzanym fragmencie” albo „Nie udało się potwierdzić”. Można wkleić nową wersję bez wychodzenia w sieć, a zmianę jednym klikiem zapisać jako propozycję; stara decyzja nie jest nadpisywana. Hub „tylko lokalnie” niczego nie pobiera. Wtyczka Chrome 3.0.59 bez zmian.
 
-### #230 | 2026-12-22 21:58 | v1.20261222.215845 | commit: `54c9409`
-PROMPT #230 (UI-3D-RECT): przyciski w sekcjach #1–#3, pasku akcji, kompozytorze i szufladach modeli to teraz prostokątne klawisze 3D (6px) z mocnym kontrastem, czytelne kostki OFF i ● ON, jeden moduł z okiem 👁️, blokady z przerywaną ramką i kłódką; „Przejmij wątek”, „Ile PLN” i „Szukaj najtaniej MAX” są już tylko w pasku nad czatem (bez dubli). HQ-07 oznaczone jako WDROŻONE. Wtyczka Chrome 3.0.59 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #255 | 2026-12-25 | PROMPT #255: naprawiony przycisk „↻ Limity” dla Genspark i Gemini — świeży odczyt przez wtyczkę 3.0.62 (bez nowych uprawnień), zapis przez samą stronę H...
 - #254 | 2026-12-25 | PROMPT #254: Strażnik Rezerwacji w Kokpicie Dzisiaj i Ctrl+K (odliczanie darmowego anulowania, śniadanie i spory z pośrednikiem, przeliczenie NBP na PLN...
 - #253 | 2026-12-25 | PROMPT #253: lewy pasek (13 klawiszy) i górne tryby jako prostokątne klawisze 3D, oczka | 👁️ na 13/13 pozycjach (nowe: Skrzynka, RE), cichy auto-odczyt...
 - #252 | 2026-12-24 | PROMPT #252: dziennik prac czytelny na komputerze i telefonie — Data, Wersja HQ i Typ w jednej linii, 4 zakładki w jednym rzędzie, stopka liczona automa...
