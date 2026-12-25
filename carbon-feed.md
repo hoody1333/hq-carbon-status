@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-25 00:22:03 UTC
-- **GENERATED_WARSAW:** 2026-12-25 01:22:03 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261225.001848
+- **GENERATED_UTC:** 2026-12-25 01:20:37 UTC
+- **GENERATED_WARSAW:** 2026-12-25 02:20:37 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261225.014132
 - **EXT_VERSION:** 3.0.61
 - **EXT_HASH:** 02f4c4f1932d93f23c7d5bc2651f5f97df4f3b4c726aee9e6d5de86ab83277c9
-- **OFFLINE_DEMO_PACK_SHA256:** 934479606a71ad7921581b9e00696598ef6225f5da272585478033d2b282f8d1
-- **RELEASE_SBOM_SHA256:** c9793a2ab5dabc59af7ca5d3b2cc2e462efd55baf658f4326a5af24b033db8d6
-- **LAST_DEPLOYED_PROMPT:** #253
+- **OFFLINE_DEMO_PACK_SHA256:** 77dc99da27757d4450ec577dd3b6eb46c04ddc075c9a5e5c06976386904c79d2
+- **RELEASE_SBOM_SHA256:** 7044fc4f5564af877a9ca3edf0376aa7388c6d921b59faa3e2221b39cdbdb9b2
+- **LAST_DEPLOYED_PROMPT:** #254
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #254
-- **TOTAL_WORKLOG_ENTRIES:** 301
+- **NEXT_FREE_PROMPT:** #255
+- **TOTAL_WORKLOG_ENTRIES:** 302
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #254 | 2026-12-25 01:41 | v1.20261225.014132 | commit: `bb651ae`
+PROMPT #254: Strażnik Rezerwacji w Kokpicie Dzisiaj i Ctrl+K (odliczanie darmowego anulowania, śniadanie i spory z pośrednikiem, przeliczenie NBP na PLN), rezerwacja 1 klikiem ze Skrzynki, lokalny generator reklamacji EN/PL bez AI; SUITE 38, verify:bookings
 
 ### #253 | 2026-12-25 00:18 | v1.20261225.001848 | commit: `34e9290`
 PROMPT #253: lewy pasek (13 klawiszy) i górne tryby jako prostokątne klawisze 3D, oczka | 👁️ na 13/13 pozycjach (nowe: Skrzynka, RE), cichy auto-odczyt limitów Genspark i Gemini (wtyczka 3.0.61, karta w tle, cooldown 45 min), jeden przełącznik Pełny | Prosty, runbook PHP 8.4.29; SUITE 37
@@ -140,11 +143,9 @@ PROMPT #231 (HQ-12): pod zatwierdzoną decyzją Huba jest przycisk „Sprawdź a
 ### #230 | 2026-12-22 21:58 | v1.20261222.215845 | commit: `54c9409`
 PROMPT #230 (UI-3D-RECT): przyciski w sekcjach #1–#3, pasku akcji, kompozytorze i szufladach modeli to teraz prostokątne klawisze 3D (6px) z mocnym kontrastem, czytelne kostki OFF i ● ON, jeden moduł z okiem 👁️, blokady z przerywaną ramką i kłódką; „Przejmij wątek”, „Ile PLN” i „Szukaj najtaniej MAX” są już tylko w pasku nad czatem (bez dubli). HQ-07 oznaczone jako WDROŻONE. Wtyczka Chrome 3.0.59 bez zmian.
 
-### #229 | 2026-12-22 19:47 | v1.20261222.194720 | commit: `c8a30af`
-PROMPT #229 (HOTFIX): wtyczka Chrome 3.0.59 klika wyłącznie prawdziwe przełączniki (koniec otwierania „Mojej aktywności” Google; najwyżej jedna karta robocza na dostawcę w przebiegu), jeden ■ STOP (Esc) zatrzymuje czat, Dopytywacza, Huby, Radę i kolejki wtyczki oraz zamyka karty robocze HQ, pigułki Google działają od pierwszego kliknięcia bez otwierania kart, licznik „X dziś” w aktywnej pigułce jest biały i czytelny, lista modeli Gensparka i Perplexity jest oczyszczona i pogrupowana. Uprawnienia wtyczki bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #254 | 2026-12-25 | PROMPT #254: Strażnik Rezerwacji w Kokpicie Dzisiaj i Ctrl+K (odliczanie darmowego anulowania, śniadanie i spory z pośrednikiem, przeliczenie NBP na PLN...
 - #253 | 2026-12-25 | PROMPT #253: lewy pasek (13 klawiszy) i górne tryby jako prostokątne klawisze 3D, oczka | 👁️ na 13/13 pozycjach (nowe: Skrzynka, RE), cichy auto-odczyt...
 - #252 | 2026-12-24 | PROMPT #252: dziennik prac czytelny na komputerze i telefonie — Data, Wersja HQ i Typ w jednej linii, 4 zakładki w jednym rzędzie, stopka liczona automa...
 - #251 | 2026-12-24 | PROMPT #251: #1 SILNIKI w 2 rzędach (silniki AI u góry, Antigravity · Grok Bot · Cursor pod spodem), żywa plakietka [ AKTYWNY ] zgodna z kompozytorem i...
