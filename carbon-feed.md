@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-25 07:52:31 UTC
-- **GENERATED_WARSAW:** 2026-12-25 08:52:31 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261225.074545
+- **GENERATED_UTC:** 2026-12-25 14:06:40 UTC
+- **GENERATED_WARSAW:** 2026-12-25 15:06:40 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261225.131743
 - **EXT_VERSION:** 3.0.62
 - **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** d328eb830edbfe5b666b82ab5fd8ea2247fa6ddce57e5dd63d7452651d8165c5
-- **RELEASE_SBOM_SHA256:** 086975615adb2f1ca807378f356ff756cc100dbe89f46b3174c2475c8c1bf693
-- **LAST_DEPLOYED_PROMPT:** #256
+- **OFFLINE_DEMO_PACK_SHA256:** 3876feefaffaf4959a499912a7fb969d483c6d0af449ec0a3e786d43ac0435eb
+- **RELEASE_SBOM_SHA256:** b1c74b9714c4e90c92cd7376253ecf0389475c416330617d98bfd94a78b8e01a
+- **LAST_DEPLOYED_PROMPT:** #257
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #257
-- **TOTAL_WORKLOG_ENTRIES:** 304
+- **NEXT_FREE_PROMPT:** #258
+- **TOTAL_WORKLOG_ENTRIES:** 305
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #257 | 2026-12-25 13:17 | v1.20261225.131743 | commit: `973dc91`
+PROMPT #257: Entrim.ai (UE, Zero Data Retention) jako trzeci portfel Extreme Pro — 8 modeli z cennikiem IN/CACHED/OUT, zegar 14-dniowego bonusu 10 USD, paragon i strażnik tras; SUITE 41
 
 ### #256 | 2026-12-25 07:45 | v1.20261225.074545 | commit: `4a4f460`
 PROMPT #256: nocny polerunek UI — przełączniki bez skakania, sześć rodzin kolorów, karty 👁️ dla widoku i sugerowanego silnika, XField bez pomarańczowego baneru, dziennik z powrotem do kokpitu i sortowaniem; SUITE 40
@@ -140,11 +143,9 @@ PROMPT #234: każdy silnik ma jedno logo, nazwę i kolor w #1 SILNIKI, na pasku 
 ### #233 | 2026-12-23 02:31 | v1.20261223.023101 | commit: `244cc70`
 PROMPT #233 (HQ-09): nowy przełącznik „Widok: Pełny | Prosty” (domyślnie Pełny). W Prostym cztery kroki: zadanie, Hub, sugerowana trasa i ➤ WYŚLIJ. Auto-Dobór działa w cieniu: liczy się w przeglądarce bez żadnych wywołań AI, pokazuje, co wykluczył i dlaczego, a „Zastosuj trasę” tylko ustawia silnik i bieg. „Najlepszy do…” pojawia się wyłącznie przy danych HQ-08 (to odpowiedzi wzorcowe, nie pomiar żywych modeli). Pod oczkiem widać zgodność sugestii z Twoim wyborem. Treść promptów nie jest zapisywana. Wtyczka Chrome 3.0.59 bez zmian.
 
-### #232 | 2026-12-23 01:16 | v1.20261223.011655 | commit: `c24cf6c`
-PROMPT #232 (HQ-08): w Ślepej Arenie jest panel „HQ-08 Pilotaż”: 30 syntetycznych zadań (20 rozwojowych i 10 odłożonych), ślepy głos A / B / C / Remis / Wszystkie słabe, trzy osobne warstwy ocen i lista zadań, w których pełna Rada pogorszyła wynik. Pierwszy przebieg to zapisane wzorcowe odpowiedzi ($0.0000): sprawdza miernik, nie jakość żywych modeli. Żywe płatne uruchomienie jest zablokowane. Wtyczka Chrome 3.0.59 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #257 | 2026-12-25 | PROMPT #257: Entrim.ai (UE, Zero Data Retention) jako trzeci portfel Extreme Pro — 8 modeli z cennikiem IN/CACHED/OUT, zegar 14-dniowego bonusu 10 USD,...
 - #256 | 2026-12-25 | PROMPT #256: nocny polerunek UI — przełączniki bez skakania, sześć rodzin kolorów, karty 👁️ dla widoku i sugerowanego silnika, XField bez pomarańczoweg...
 - #255 | 2026-12-25 | PROMPT #255: naprawiony przycisk „↻ Limity” dla Genspark i Gemini — świeży odczyt przez wtyczkę 3.0.62 (bez nowych uprawnień), zapis przez samą stronę H...
 - #254 | 2026-12-25 | PROMPT #254: Strażnik Rezerwacji w Kokpicie Dzisiaj i Ctrl+K (odliczanie darmowego anulowania, śniadanie i spory z pośrednikiem, przeliczenie NBP na PLN...
