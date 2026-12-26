@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-25 22:15:43 UTC
-- **GENERATED_WARSAW:** 2026-12-25 23:15:43 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261225.215156
+- **GENERATED_UTC:** 2026-12-26 00:38:05 UTC
+- **GENERATED_WARSAW:** 2026-12-26 01:38:05 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261226.003233
 - **EXT_VERSION:** 3.0.62
 - **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** 9032ca7c2f242a56bff34848054a00599f956a1fe04aa01211cc14ceaacce102
-- **RELEASE_SBOM_SHA256:** 38824bfb19439ecf7cae101edb1081dc3727ca28e46838971e08c00e6716eece
-- **LAST_DEPLOYED_PROMPT:** #260
+- **OFFLINE_DEMO_PACK_SHA256:** 9fc70f3fc492814b1419962e80cdf4b113f9b9072e00e48831645df32bea773b
+- **RELEASE_SBOM_SHA256:** 5a7ac220be7350994b8fcc6fc1b35bf00d249874a31684846b39db5946c391c0
+- **LAST_DEPLOYED_PROMPT:** #261
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #261
-- **TOTAL_WORKLOG_ENTRIES:** 308
+- **NEXT_FREE_PROMPT:** #262
+- **TOTAL_WORKLOG_ENTRIES:** 309
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #261 | 2026-12-26 00:32 | v1.20261226.003233 | commit: `d6cf424`
+PROMPT #261: natywne Abliteration.ai, menu 🛡️ Azyl AI z atlasem 20 dostawców Uncensored / Offshore / TEE i 3 uniwersalne Gniazda Bunkra (własne API zgodne z OpenAI, z ochroną anty-SSRF); SUITE 45, verify:bunker261
 
 ### #260 | 2026-12-25 21:51 | v1.20261225.215156 | commit: `a4fefc5`
 PROMPT #260: OpenUncensored i Venice AI Private/TEE z żywym saldem, na kafelku tylko portfele z kluczem, oko w nagłówku Extreme Pro, paski Regolo i Gonka na OpenRouter, porządek w karcie XField, nowe prefiksy w strażniku sekretów; SUITE 44
@@ -140,11 +143,9 @@ PROMPT #238 (aktywacja HQ-13 + Batch Top-2 + czysty dymek Genspark): Faza I zamk
 ### #237 | 2026-12-23 14:44 | v1.20261223.144444 | commit: `1c5663c`
 PROMPT #237 (HQ-13 + E2E-TURBO-SHARDS): Demo Offline bez klucza (/demo-offline/ oraz przycisk na ekranie logowania): zmyślony Hub, przerwana odpowiedź, decyzja „nie wznawiam w ciemno bez zgody” i uczciwy paragon, bez sieci i kosztów; paczka RO-Crate z sumą SHA-256 w Carbon Feed. Testy przeglądarkowe biegną równolegle. Wtyczka Chrome 3.0.59 bez zmian.
 
-### #236 | 2026-12-23 13:27 | v1.20261223.132745 | commit: `e149441`
-PROMPT #236 (HQ-11 + HQ-11A): nowa Czarna Skrzynka HQ. Przy nieudanym przebiegu przycisk „Zamień w test” tworzy zanonimizowany scenariusz, który odtwarza się i skraca w przeglądarce bez sieci i bez kosztów (cztery gotowe przypadki BB-01–BB-04). Poprawka HQ-11A: błąd dostawcy w połowie odpowiedzi nie jest już zielonym sukcesem, tylko wynikiem częściowym z ostrzeżeniem i zachowanym tekstem. Kandydat promptu Sędziego jest tylko do podglądu. Wtyczka Chrome 3.0.59 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #261 | 2026-12-26 | PROMPT #261: natywne Abliteration.ai, menu 🛡️ Azyl AI z atlasem 20 dostawców Uncensored / Offshore / TEE i 3 uniwersalne Gniazda Bunkra (własne API zgo...
 - #260 | 2026-12-25 | PROMPT #260: OpenUncensored i Venice AI Private/TEE z żywym saldem, na kafelku tylko portfele z kluczem, oko w nagłówku Extreme Pro, paski Regolo i Gonk...
 - #259 | 2026-12-25 | PROMPT #259: przełączniki bez skoku wiersza, stałe kolory rodzin przycisków, powrót z dziennika do HQ, jedno okno i Korekta Auto-Doboru, zwarta klikalna...
 - #258 | 2026-12-25 | PROMPT #258: Regolo EU i Gonka (darmowe pule bez karty) oraz Oathbreaker (6 modeli, saldo na klik); kafel Extreme Pro ukrywa Entrim bez klucza; SUITE 42
