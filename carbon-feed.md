@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-26 11:09:47 UTC
-- **GENERATED_WARSAW:** 2026-12-26 12:09:47 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261226.110300
+- **GENERATED_UTC:** 2026-12-26 14:31:05 UTC
+- **GENERATED_WARSAW:** 2026-12-26 15:31:05 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261226.135800
 - **EXT_VERSION:** 3.0.62
 - **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** fcf1935c31189f9357af50d8f15ba635bce81ce8b7d66c1550d975c6eb9f495d
-- **RELEASE_SBOM_SHA256:** 1f5d3f6d12a402f0357ee4e6bb0cb54630b34055bd823a6e8aaf0657950249e8
-- **LAST_DEPLOYED_PROMPT:** #266
+- **OFFLINE_DEMO_PACK_SHA256:** 57b80bc6d133305c60e17bebd2215c0c89455d1bd02b28fb1d85f2d61347721e
+- **RELEASE_SBOM_SHA256:** 077c1303dadd1bd14bb004448f869ab18cb9d19e7c3ac32bb682ead94fb30ba4
+- **LAST_DEPLOYED_PROMPT:** #267
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #267
-- **TOTAL_WORKLOG_ENTRIES:** 314
+- **NEXT_FREE_PROMPT:** #268
+- **TOTAL_WORKLOG_ENTRIES:** 315
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #267 | 2026-12-26 13:58 | v1.20261226.135800 | commit: `d2bf59f`
+PROMPT #267: Kokpit Myśliwca w #1 SILNIKI: kolorowe kafelki 3D w barwach marek (bez białych płacht), sekcja na PC ma 168 px wysokości, czytelne limity „Zostało X% (zużyte Y%)” z paskami, jedna plakietka [ AKTYWNY ] bez przesuwania sąsiadów, XF#2 ukryty bez klucza, na S24 szuflada #1 zwija się po wyjściu z czatu; SUITE 51, verify:engines267.
 
 ### #266 | 2026-12-26 11:03 | v1.20261226.110300 | commit: `a72ee12`
 PROMPT #266: Obraz AI & Wideo 2.0: generowanie przez Regolo Qwen-Image ($0.0000 w trialu), OpenUncensored i Venice (płatne, blokada $0.00 je zatrzymuje, Hub local_only blokuje wszystkie); nowy Reżyser Scen i Kamer z szablonem Klip Hero HQ by LukJohn.com (16:9 i 9:16, 0 wywołań AI); przycisk 📄 Raport VIP przy odpowiedziach i werdyktach Rady (HTML / druk do PDF, z wycinaniem sekretów).
@@ -140,11 +143,9 @@ PROMPT #244: RE-004: „Rozrysuj własne HQ” w zakładce 🔬 RE — mapa PHP 
 ### #243 | 2026-12-24 00:10 | v1.20261224.001000 | commit: `26eb242`
 PROMPT #243: BUILD-RE-001: zakładka 🔬 RE (start Fazy III) i pierwszy przepis identify-file — prawdziwy typ pliku z zawartości, rozbieżność z rozszerzeniem, dowody (SHA-256, 32 bajty), szkic builda dla Carbona; tylko odczyt, bez chmury; hq-re-cookbook; ADR-010. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
-### #242 | 2026-12-23 22:45 | v1.20261223.224555 | commit: `36b44ce`
-PROMPT #242: BUILD-004: Doładowanie jakości AI (regresja 20 buildów, twardy walidator JSON w PHP, lokalna konwersja DOCX/PPTX/PDF→Markdown, bramka zgody Tavily/Firecrawl, raport błędu bez sekretów) oraz kafelki limitów z procentami i godziną odczytu. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #267 | 2026-12-26 | PROMPT #267: Kokpit Myśliwca w #1 SILNIKI: kolorowe kafelki 3D w barwach marek (bez białych płacht), sekcja na PC ma 168 px wysokości, czytelne limity „...
 - #266 | 2026-12-26 | PROMPT #266: Obraz AI & Wideo 2.0: generowanie przez Regolo Qwen-Image ($0.0000 w trialu), OpenUncensored i Venice (płatne, blokada $0.00 je zatrzymuje,...
 - #265 | 2026-12-26 | PROMPT #265: darmowe AI Studio ma teraz trzy modele (Helium, Hydrogen, Gemini 3.8 Flash, $0.0000, bez płatnej wyszukiwarki); osobne, płatne gniazdo ⚡ Go...
 - #264 | 2026-12-26 | PROMPT #264: Failover ma 3 stany i domyślnie próbuje tylko darmowych silników ($0.0000, nigdy płatny); Snajper Kontekstu ściska starszy ogon długiej roz...
