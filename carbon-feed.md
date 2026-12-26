@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-26 09:32:01 UTC
-- **GENERATED_WARSAW:** 2026-12-26 10:32:01 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261226.081700
+- **GENERATED_UTC:** 2026-12-26 10:57:19 UTC
+- **GENERATED_WARSAW:** 2026-12-26 11:57:19 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261226.110300
 - **EXT_VERSION:** 3.0.62
 - **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** ea8ab5a2eee7f4a7bee2069b9a488b5f59e3b69d2780f81060f446f382025a4c
-- **RELEASE_SBOM_SHA256:** d7beee7c5da8ad291f4002d7f54c92075923a19133ae270ac7123654cb01006a
-- **LAST_DEPLOYED_PROMPT:** #265
+- **OFFLINE_DEMO_PACK_SHA256:** fcf1935c31189f9357af50d8f15ba635bce81ce8b7d66c1550d975c6eb9f495d
+- **RELEASE_SBOM_SHA256:** c3c39490b75f88334763fd3b15b8c9a7ef172920525cc16b80dce3d7c21ad1a1
+- **LAST_DEPLOYED_PROMPT:** #266
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #266
-- **TOTAL_WORKLOG_ENTRIES:** 313
+- **NEXT_FREE_PROMPT:** #267
+- **TOTAL_WORKLOG_ENTRIES:** 314
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #266 | 2026-12-26 11:03 | v1.20261226.110300 | commit: `a72ee12`
+PROMPT #266: Obraz AI & Wideo 2.0: generowanie przez Regolo Qwen-Image ($0.0000 w trialu), OpenUncensored i Venice (płatne, blokada $0.00 je zatrzymuje, Hub local_only blokuje wszystkie); nowy Reżyser Scen i Kamer z szablonem Klip Hero HQ by LukJohn.com (16:9 i 9:16, 0 wywołań AI); przycisk 📄 Raport VIP przy odpowiedziach i werdyktach Rady (HTML / druk do PDF, z wycinaniem sekretów).
 
 ### #265 | 2026-12-26 08:17 | v1.20261226.081700 | commit: `58083ef`
 PROMPT #265: darmowe AI Studio ma teraz trzy modele (Helium, Hydrogen, Gemini 3.8 Flash, $0.0000, bez płatnej wyszukiwarki); osobne, płatne gniazdo ⚡ Google Carbon FLEX -50% z własnym kluczem (puste i zwinięte, dopóki go nie zapiszesz; blokada $0.00 i Hub local_only je zatrzymują); Optymalizator i Mózg dyktują tym samym mikrofonem co czat (WAV 16 kHz), a do AI wysyła tylko ➤ WYŚLIJ.
@@ -140,11 +143,9 @@ PROMPT #243: BUILD-RE-001: zakładka 🔬 RE (start Fazy III) i pierwszy przepis
 ### #242 | 2026-12-23 22:45 | v1.20261223.224555 | commit: `36b44ce`
 PROMPT #242: BUILD-004: Doładowanie jakości AI (regresja 20 buildów, twardy walidator JSON w PHP, lokalna konwersja DOCX/PPTX/PDF→Markdown, bramka zgody Tavily/Firecrawl, raport błędu bez sekretów) oraz kafelki limitów z procentami i godziną odczytu. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
-### #241 | 2026-12-23 21:46 | v1.20261223.214631 | commit: `ea43231`
-PROMPT #241: BUILD-003: Nagrywarka Lotu (lokalne ślady testów z maskowaniem sekretów), Wykrywacz Sprzeczności i Żywa Dokumentacja (OpenAPI 3.1, czytnik API, ADR-001–008). Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #266 | 2026-12-26 | PROMPT #266: Obraz AI & Wideo 2.0: generowanie przez Regolo Qwen-Image ($0.0000 w trialu), OpenUncensored i Venice (płatne, blokada $0.00 je zatrzymuje,...
 - #265 | 2026-12-26 | PROMPT #265: darmowe AI Studio ma teraz trzy modele (Helium, Hydrogen, Gemini 3.8 Flash, $0.0000, bez płatnej wyszukiwarki); osobne, płatne gniazdo ⚡ Go...
 - #264 | 2026-12-26 | PROMPT #264: Failover ma 3 stany i domyślnie próbuje tylko darmowych silników ($0.0000, nigdy płatny); Snajper Kontekstu ściska starszy ogon długiej roz...
 - #263 | 2026-12-26 | PROMPT #263: dyktowanie na S24 i PC przez Regolo Whisper (tekst wstawia się w kursorze, nigdy sam nie wysyła; Hub local_only blokuje chmurę), czytanie o...
