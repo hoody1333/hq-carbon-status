@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-26 00:38:05 UTC
-- **GENERATED_WARSAW:** 2026-12-26 01:38:05 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261226.003233
+- **GENERATED_UTC:** 2026-12-26 02:43:24 UTC
+- **GENERATED_WARSAW:** 2026-12-26 03:43:24 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261226.022353
 - **EXT_VERSION:** 3.0.62
 - **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** 9fc70f3fc492814b1419962e80cdf4b113f9b9072e00e48831645df32bea773b
-- **RELEASE_SBOM_SHA256:** 5a7ac220be7350994b8fcc6fc1b35bf00d249874a31684846b39db5946c391c0
-- **LAST_DEPLOYED_PROMPT:** #261
+- **OFFLINE_DEMO_PACK_SHA256:** daed0d6374bca510b1edf7dbf9714c2fa0e4900d8149e7fffa8155cc62737fd3
+- **RELEASE_SBOM_SHA256:** 8821d03c083ab581b6d0f4eede00c7e61160396a509458dccb534bbb7c81dad0
+- **LAST_DEPLOYED_PROMPT:** #262
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #262
-- **TOTAL_WORKLOG_ENTRIES:** 309
+- **NEXT_FREE_PROMPT:** #263
+- **TOTAL_WORKLOG_ENTRIES:** 310
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #262 | 2026-12-26 02:23 | v1.20261226.022353 | commit: `473ae9e`
+PROMPT #262: katalog OpenRouter jako wyśrodkowana karta nad tłem, kolorowe zakładki, równa siatka z sortowaniem w nagłówkach, poprawiony opis GLM 5.4, Karta Bojowa Modelu z 5 biegami i symulatorem kosztów w $ i zł, zamykanie okien kliknięciem w tło i Escape; SUITE 46, verify:catalog262
 
 ### #261 | 2026-12-26 00:32 | v1.20261226.003233 | commit: `d6cf424`
 PROMPT #261: natywne Abliteration.ai, menu 🛡️ Azyl AI z atlasem 20 dostawców Uncensored / Offshore / TEE i 3 uniwersalne Gniazda Bunkra (własne API zgodne z OpenAI, z ochroną anty-SSRF); SUITE 45, verify:bunker261
@@ -140,11 +143,9 @@ PROMPT #239: BUILD-001 (start Fazy II): Skrzynka HQ z kokpitem „Dzisiaj · Skr
 ### #238 | 2026-12-23 17:17 | v1.20261223.171706 | commit: `dff4196`
 PROMPT #238 (aktywacja HQ-13 + Batch Top-2 + czysty dymek Genspark): Faza I zamknięta (14/14 WDROŻONE) i Demo Offline (/demo-offline/) włączone na produkcji. Kolejka Batch: we Flagowcach maks. 2 najnowsze modele na dostawcę (Gemini 4 Carbon i Neon na górze), starsze generacje w „Pokaż starsze archiwalne”. Dymek limitów Genspark bez sklejonych napisów, z czytelną datą; limity w #1 Silniki zawsze jako „Zostało X% (zużyte Y%)”. Wtyczka Chrome 3.0.59 bez zmian.
 
-### #237 | 2026-12-23 14:44 | v1.20261223.144444 | commit: `1c5663c`
-PROMPT #237 (HQ-13 + E2E-TURBO-SHARDS): Demo Offline bez klucza (/demo-offline/ oraz przycisk na ekranie logowania): zmyślony Hub, przerwana odpowiedź, decyzja „nie wznawiam w ciemno bez zgody” i uczciwy paragon, bez sieci i kosztów; paczka RO-Crate z sumą SHA-256 w Carbon Feed. Testy przeglądarkowe biegną równolegle. Wtyczka Chrome 3.0.59 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #262 | 2026-12-26 | PROMPT #262: katalog OpenRouter jako wyśrodkowana karta nad tłem, kolorowe zakładki, równa siatka z sortowaniem w nagłówkach, poprawiony opis GLM 5.4, K...
 - #261 | 2026-12-26 | PROMPT #261: natywne Abliteration.ai, menu 🛡️ Azyl AI z atlasem 20 dostawców Uncensored / Offshore / TEE i 3 uniwersalne Gniazda Bunkra (własne API zgo...
 - #260 | 2026-12-25 | PROMPT #260: OpenUncensored i Venice AI Private/TEE z żywym saldem, na kafelku tylko portfele z kluczem, oko w nagłówku Extreme Pro, paski Regolo i Gonk...
 - #259 | 2026-12-25 | PROMPT #259: przełączniki bez skoku wiersza, stałe kolory rodzin przycisków, powrót z dziennika do HQ, jedno okno i Korekta Auto-Doboru, zwarta klikalna...
