@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-26 02:43:24 UTC
-- **GENERATED_WARSAW:** 2026-12-26 03:43:24 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261226.022353
+- **GENERATED_UTC:** 2026-12-26 04:19:32 UTC
+- **GENERATED_WARSAW:** 2026-12-26 05:19:32 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261226.041646
 - **EXT_VERSION:** 3.0.62
 - **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** daed0d6374bca510b1edf7dbf9714c2fa0e4900d8149e7fffa8155cc62737fd3
-- **RELEASE_SBOM_SHA256:** 8821d03c083ab581b6d0f4eede00c7e61160396a509458dccb534bbb7c81dad0
-- **LAST_DEPLOYED_PROMPT:** #262
+- **OFFLINE_DEMO_PACK_SHA256:** fd2806a5ab179475a6c1f700accacbfbc227e63e2bde50bcad49e6fd44c093ca
+- **RELEASE_SBOM_SHA256:** 1a4acd6d2c463a238d2518e7ffc7faca40c41b06ac8af812914a13066bc66429
+- **LAST_DEPLOYED_PROMPT:** #263
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #263
-- **TOTAL_WORKLOG_ENTRIES:** 310
+- **NEXT_FREE_PROMPT:** #264
+- **TOTAL_WORKLOG_ENTRIES:** 311
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #263 | 2026-12-26 04:16 | v1.20261226.041646 | commit: `6d3005b`
+PROMPT #263: dyktowanie na S24 i PC przez Regolo Whisper (tekst wstawia się w kursorze, nigdy sam nie wysyła; Hub local_only blokuje chmurę), czytanie odpowiedzi na głos offline z tempem 1.0–1.5×, ▶️ Live Artifacts w piaskownicy bez dostępu do HQ i sieci, naprawiony dolny pasek zasłaniający kompozytor na S24 w EN; SUITE 47, verify:voice263
 
 ### #262 | 2026-12-26 02:23 | v1.20261226.022353 | commit: `473ae9e`
 PROMPT #262: katalog OpenRouter jako wyśrodkowana karta nad tłem, kolorowe zakładki, równa siatka z sortowaniem w nagłówkach, poprawiony opis GLM 5.4, Karta Bojowa Modelu z 5 biegami i symulatorem kosztów w $ i zł, zamykanie okien kliknięciem w tło i Escape; SUITE 46, verify:catalog262
@@ -140,11 +143,9 @@ PROMPT #240: HeroStage z nowym filmem Luka 21:9 (MP4 i gęstsze szare ASCII) ora
 ### #239 | 2026-12-23 18:31 | v1.20261223.183114 | commit: `9bdd6b0`
 PROMPT #239: BUILD-001 (start Fazy II): Skrzynka HQ z kokpitem „Dzisiaj · Skrzynka · Buildy”, panel boczny Chrome „Złap do HQ” (wtyczka 3.0.60, jedyne nowe uprawnienie: sidePanel) i paleta poleceń Ctrl/⌘+K. Prywatne pozycje nie wychodzą do silników Web ani API (403). Przechwytywanie, Skrzynka i paleta nie wysyłają niczego do AI.
 
-### #238 | 2026-12-23 17:17 | v1.20261223.171706 | commit: `dff4196`
-PROMPT #238 (aktywacja HQ-13 + Batch Top-2 + czysty dymek Genspark): Faza I zamknięta (14/14 WDROŻONE) i Demo Offline (/demo-offline/) włączone na produkcji. Kolejka Batch: we Flagowcach maks. 2 najnowsze modele na dostawcę (Gemini 4 Carbon i Neon na górze), starsze generacje w „Pokaż starsze archiwalne”. Dymek limitów Genspark bez sklejonych napisów, z czytelną datą; limity w #1 Silniki zawsze jako „Zostało X% (zużyte Y%)”. Wtyczka Chrome 3.0.59 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #263 | 2026-12-26 | PROMPT #263: dyktowanie na S24 i PC przez Regolo Whisper (tekst wstawia się w kursorze, nigdy sam nie wysyła; Hub local_only blokuje chmurę), czytanie o...
 - #262 | 2026-12-26 | PROMPT #262: katalog OpenRouter jako wyśrodkowana karta nad tłem, kolorowe zakładki, równa siatka z sortowaniem w nagłówkach, poprawiony opis GLM 5.4, K...
 - #261 | 2026-12-26 | PROMPT #261: natywne Abliteration.ai, menu 🛡️ Azyl AI z atlasem 20 dostawców Uncensored / Offshore / TEE i 3 uniwersalne Gniazda Bunkra (własne API zgo...
 - #260 | 2026-12-25 | PROMPT #260: OpenUncensored i Venice AI Private/TEE z żywym saldem, na kafelku tylko portfele z kluczem, oko w nagłówku Extreme Pro, paski Regolo i Gonk...
