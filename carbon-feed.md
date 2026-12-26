@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-26 14:31:05 UTC
-- **GENERATED_WARSAW:** 2026-12-26 15:31:05 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261226.135800
-- **EXT_VERSION:** 3.0.62
-- **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** 57b80bc6d133305c60e17bebd2215c0c89455d1bd02b28fb1d85f2d61347721e
-- **RELEASE_SBOM_SHA256:** 077c1303dadd1bd14bb004448f869ab18cb9d19e7c3ac32bb682ead94fb30ba4
-- **LAST_DEPLOYED_PROMPT:** #267
+- **GENERATED_UTC:** 2026-12-26 19:35:01 UTC
+- **GENERATED_WARSAW:** 2026-12-26 20:35:01 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261226.164754
+- **EXT_VERSION:** 3.0.63
+- **EXT_HASH:** 1fa4565e35d420f2cad6ba346e3f3cad67ad2b6f504941cee54efb73a6bbde07
+- **OFFLINE_DEMO_PACK_SHA256:** 754fa14d12d667e8079d9b9a22e94465c1fc2620070e2f6f7a34d259630dfe38
+- **RELEASE_SBOM_SHA256:** e1bcc122371cbe5f74cce58dd678fd3bb42c233c77524abe10f3a80affe2f4f2
+- **LAST_DEPLOYED_PROMPT:** #268
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #268
-- **TOTAL_WORKLOG_ENTRIES:** 315
+- **NEXT_FREE_PROMPT:** #269
+- **TOTAL_WORKLOG_ENTRIES:** 316
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -58,7 +58,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.62):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.63):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #268 | 2026-12-26 16:47 | v1.20261226.164754 | commit: `ee79143`
+PROMPT #268: nowy silnik Mammouth na pozycji #2 w #1 SILNIKI (7 kolorowych kafli w jednym rzędzie, sekcja 168 px), Mammouth Web (abonament) i Mammouth API (pula miesięczna, blokowana przez $0.00 i Hub local_only), salda „Zostało X% (zużyte Y%)”, obrazy przez API, Sąd i Rada; wtyczka Chrome 3.0.63 (mammouth.ai: Modele rozumowania zamiast Auto, pin Carbon/Opus, licznik 3 h); SUITE 52, verify:mammouth268.
 
 ### #267 | 2026-12-26 13:58 | v1.20261226.135800 | commit: `d2bf59f`
 PROMPT #267: Kokpit Myśliwca w #1 SILNIKI: kolorowe kafelki 3D w barwach marek (bez białych płacht), sekcja na PC ma 168 px wysokości, czytelne limity „Zostało X% (zużyte Y%)” z paskami, jedna plakietka [ AKTYWNY ] bez przesuwania sąsiadów, XF#2 ukryty bez klucza, na S24 szuflada #1 zwija się po wyjściu z czatu; SUITE 51, verify:engines267.
@@ -140,11 +143,9 @@ PROMPT #245: RE-002: „Odtwórz schemat danych” w zakładce 🔬 RE — CSV/T
 ### #244 | 2026-12-24 01:12 | v1.20261224.011224 | commit: `8479b86`
 PROMPT #244: RE-004: „Rozrysuj własne HQ” w zakładce 🔬 RE — mapa PHP (reguły warstw), frontu TS (cykle) i wtyczki Chrome (tylko odczyt) z dowodem plik:linia, relacje dynamiczne osobno i linią przerywaną, diagramy ścieżek A/B/C; verify:re-arch, SUITE 29, ADR-011. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
-### #243 | 2026-12-24 00:10 | v1.20261224.001000 | commit: `26eb242`
-PROMPT #243: BUILD-RE-001: zakładka 🔬 RE (start Fazy III) i pierwszy przepis identify-file — prawdziwy typ pliku z zawartości, rozbieżność z rozszerzeniem, dowody (SHA-256, 32 bajty), szkic builda dla Carbona; tylko odczyt, bez chmury; hq-re-cookbook; ADR-010. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #268 | 2026-12-26 | PROMPT #268: nowy silnik Mammouth na pozycji #2 w #1 SILNIKI (7 kolorowych kafli w jednym rzędzie, sekcja 168 px), Mammouth Web (abonament) i Mammouth A...
 - #267 | 2026-12-26 | PROMPT #267: Kokpit Myśliwca w #1 SILNIKI: kolorowe kafelki 3D w barwach marek (bez białych płacht), sekcja na PC ma 168 px wysokości, czytelne limity „...
 - #266 | 2026-12-26 | PROMPT #266: Obraz AI & Wideo 2.0: generowanie przez Regolo Qwen-Image ($0.0000 w trialu), OpenUncensored i Venice (płatne, blokada $0.00 je zatrzymuje,...
 - #265 | 2026-12-26 | PROMPT #265: darmowe AI Studio ma teraz trzy modele (Helium, Hydrogen, Gemini 3.8 Flash, $0.0000, bez płatnej wyszukiwarki); osobne, płatne gniazdo ⚡ Go...
