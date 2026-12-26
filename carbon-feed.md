@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-26 06:08:15 UTC
-- **GENERATED_WARSAW:** 2026-12-26 07:08:15 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261226.061500
+- **GENERATED_UTC:** 2026-12-26 09:32:01 UTC
+- **GENERATED_WARSAW:** 2026-12-26 10:32:01 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261226.081700
 - **EXT_VERSION:** 3.0.62
 - **EXT_HASH:** 54b10396c4eef5ff620e8dc49269c654d49dfa279ed80a4ea613d7bce952d0c3
-- **OFFLINE_DEMO_PACK_SHA256:** a8a9979c897b19d082bb1b2a7d24540288be0902c2a720105897c607748595c6
-- **RELEASE_SBOM_SHA256:** 5059905e4fa3dbc39fb5f9d35a2ea9790ea2090e8ca5222905a7eda912f63259
-- **LAST_DEPLOYED_PROMPT:** #264
+- **OFFLINE_DEMO_PACK_SHA256:** ea8ab5a2eee7f4a7bee2069b9a488b5f59e3b69d2780f81060f446f382025a4c
+- **RELEASE_SBOM_SHA256:** d7beee7c5da8ad291f4002d7f54c92075923a19133ae270ac7123654cb01006a
+- **LAST_DEPLOYED_PROMPT:** #265
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #265
-- **TOTAL_WORKLOG_ENTRIES:** 312
+- **NEXT_FREE_PROMPT:** #266
+- **TOTAL_WORKLOG_ENTRIES:** 313
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #265 | 2026-12-26 08:17 | v1.20261226.081700 | commit: `58083ef`
+PROMPT #265: darmowe AI Studio ma teraz trzy modele (Helium, Hydrogen, Gemini 3.8 Flash, $0.0000, bez płatnej wyszukiwarki); osobne, płatne gniazdo ⚡ Google Carbon FLEX -50% z własnym kluczem (puste i zwinięte, dopóki go nie zapiszesz; blokada $0.00 i Hub local_only je zatrzymują); Optymalizator i Mózg dyktują tym samym mikrofonem co czat (WAV 16 kHz), a do AI wysyła tylko ➤ WYŚLIJ.
 
 ### #264 | 2026-12-26 06:15 | v1.20261226.061500 | commit: `38d4c3f`
 PROMPT #264: Failover ma 3 stany i domyślnie próbuje tylko darmowych silników ($0.0000, nigdy płatny); Snajper Kontekstu ściska starszy ogon długiej rozmowy za $0 i pokazuje oszczędność w $ i zł; Pilot ze strzałkami ①→② i przewodnik 1-2-3-4; 1 klik pakuje dużą wklejkę do NotebookLM; naprawiony przycisk Styl wypychany poza formularz; SUITE 48, verify:coach264
@@ -140,11 +143,9 @@ PROMPT #242: BUILD-004: Doładowanie jakości AI (regresja 20 buildów, twardy w
 ### #241 | 2026-12-23 21:46 | v1.20261223.214631 | commit: `ea43231`
 PROMPT #241: BUILD-003: Nagrywarka Lotu (lokalne ślady testów z maskowaniem sekretów), Wykrywacz Sprzeczności i Żywa Dokumentacja (OpenAPI 3.1, czytnik API, ADR-001–008). Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
-### #240 | 2026-12-23 20:59 | v1.20261223.205908 | commit: `8df6f10`
-PROMPT #240: HeroStage z nowym filmem Luka 21:9 (MP4 i gęstsze szare ASCII) oraz BUILD-002: Carbon Pack (hq-carbon-pack/v1) z „Kopiuj dla Carbona”, AGENTS.md i idempotentny eksport do GitHub Issue po potwierdzeniu. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #265 | 2026-12-26 | PROMPT #265: darmowe AI Studio ma teraz trzy modele (Helium, Hydrogen, Gemini 3.8 Flash, $0.0000, bez płatnej wyszukiwarki); osobne, płatne gniazdo ⚡ Go...
 - #264 | 2026-12-26 | PROMPT #264: Failover ma 3 stany i domyślnie próbuje tylko darmowych silników ($0.0000, nigdy płatny); Snajper Kontekstu ściska starszy ogon długiej roz...
 - #263 | 2026-12-26 | PROMPT #263: dyktowanie na S24 i PC przez Regolo Whisper (tekst wstawia się w kursorze, nigdy sam nie wysyła; Hub local_only blokuje chmurę), czytanie o...
 - #262 | 2026-12-26 | PROMPT #262: katalog OpenRouter jako wyśrodkowana karta nad tłem, kolorowe zakładki, równa siatka z sortowaniem w nagłówkach, poprawiony opis GLM 5.4, K...
