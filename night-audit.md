@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-27 13:54 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261227.134949
+- **WYGENEROWANO:** 2026-12-27 15:45 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261227.154000
 - **EXT_VERSION:** 3.0.65
-- **COMMIT:** caa7e26
-- **WYNIK:** 435/435 kontroli — 100% PASS ✅
+- **COMMIT:** 4a3cf10
+- **WYNIK:** 438/438 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -14,10 +14,10 @@
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 9/9 | ✅ ZALICZONE |
 | 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 46/46 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
-| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 36/36 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
+| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 38/38 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 31/31 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
-| 6 | Backend PHP + SQLite (read-only SSH) | 107/107 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 6 | Backend PHP + SQLite (read-only SSH) | 108/108 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 41/41 | ✅ ZALICZONE |
 | 8 | Dziennik Prac + Carbon Feed | 141/141 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
@@ -179,6 +179,8 @@
 - ✅ PROMPT #268: src/ui-268.css zaimportowany, kafel data-engine-brand=mammouth
 - ✅ PROMPT #240: HeroStage — nowy film domyślnie, fallback do starych klipów i klatki syntetycznej, miękka pętla
 - ✅ #242: kafelki limitów pokazują wiek odczytu, bez gołego „nieaktualny” i bez drugiego ↻ na Genspark
+- ✅ PROMPT #273: klik OpenRouter/Extreme nie otwiera katalogu ani szuflady; ui-273.css podpiety
+- ✅ PROMPT #273: wiersz tabeli otwiera Karte Bojowa, + Wybierz zamyka; XF#2 <= $0.0001 ukryty
 
 ### 4. Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty
 - ✅ Czerwony WYŚLIJ = rubinowo-karmazynowe szkło (#f43f5e → #e11d48 → #be123c) + #ffffff !important
@@ -347,6 +349,7 @@
 - ✅ #248 / RE-006: npm run verify:re-sbom — kompletny SBOM, brak komponentu oblewa, porada prawna odrzucona, fmt/645, tylko odczyt, bez sesji
 - ✅ #249 / RE-007: npm run verify:re-recipes — wyciek źródła = 422 i 0 wierszy, szkic i wycofany = 409, adapter spoza listy = 400, bez sesji 401
 - ✅ #250 / RE-008: npm run verify:re-ai — 12 opisów, wymyślone ID i 2 pytania = 422, zero auto-startu, local_only 403, płatny 409, zero bajtów pliku
+- ✅ PROMPT #273: npm run verify:inspector273 100% PASS (brak wyniku, $0.0000)
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (18)
@@ -369,7 +372,7 @@
 - ✅ PROMPT #238: śmieci z dymka Genspark — ta sama lista w parserze HQ i ext-rules.json
 - ✅ PROMPT #256: dziennik — logo i przycisk powrotu do „/”, wpisy PROMPT ściśle malejąco (dowód negatywny: rosnąca próbka nie przechodzi)
 - ✅ PROMPT #266: bramka obrazu przed kluczem (local_only 403, $0 409), bezpieczne pobranie URL, Reżyser bez tras API
-- ✅ PROMPT #267/#271: XF#2 tylko z kluczem i saldem > 0.0001, widok przekazany do FireLines
+- ✅ PROMPT #267/#272/#273: XF#2 znika przy saldzie <= $0.0001, widok przekazany do FireLines
 - ✅ PROMPT #268/#271: wtyczka 3.0.65 z content-mammouth.js i hostami mammouth.ai
 - ✅ PROMPT #268: PHP Mammouth bez zakazanych wywołań i bez klucza w repo
 - ✅ PROMPT #255: „↻ Limity” idzie przez ready.js do background.js, a wtyczka nie pisze sama do /api/usage
@@ -400,7 +403,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261227.134949)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261227.154000)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
