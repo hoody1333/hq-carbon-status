@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-27 17:27 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261227.172309
-- **EXT_VERSION:** 3.0.65
-- **COMMIT:** 6c8983d
-- **WYNIK:** 446/446 kontroli — 100% PASS ✅
+- **WYGENEROWANO:** 2026-12-27 19:35 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261227.192955
+- **EXT_VERSION:** 3.0.66
+- **COMMIT:** 9074d6f
+- **WYNIK:** 448/448 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -14,10 +14,10 @@
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 9/9 | ✅ ZALICZONE |
 | 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 46/46 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
-| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 42/42 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
+| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 43/43 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 31/31 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
-| 6 | Backend PHP + SQLite (read-only SSH) | 112/112 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 6 | Backend PHP + SQLite (read-only SSH) | 113/113 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 41/41 | ✅ ZALICZONE |
 | 8 | Dziennik Prac + Carbon Feed | 141/141 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
@@ -182,9 +182,10 @@
 - ✅ PROMPT #273: klik OpenRouter/Extreme nie otwiera katalogu ani szuflady; ui-273.css podpiety
 - ✅ PROMPT #273: wiersz tabeli otwiera Karte Bojowa, + Wybierz zamyka; XF#2 <= $0.0001 ukryty
 - ✅ PROMPT #274: engine-picker mowi prawde o dostawcy; pasek ma 2 wiersze; Karta bez drugiej tabeli biegow
-- ✅ PROMPT #275: pasek ma slot biegow i tablica bezpiecznikow; ui-275.css podpiety; wtyczka 3.0.65
-- ✅ PROMPT #276: kafelek ma siatke 2x3 nowrap, pasek ma pelne nazwy; ui-276.css podpiety; wtyczka 3.0.65
-- ✅ PROMPT #277: oczka bez hover, ui-277.css podpiety, XF#2 chowany w modalu; wtyczka 3.0.65
+- ✅ PROMPT #275: pasek ma slot biegow i tablica bezpiecznikow; ui-275.css podpiety; wtyczka 3.0.66
+- ✅ PROMPT #276: kafelek ma siatke 2x3 nowrap, pasek ma pelne nazwy; ui-276.css podpiety; wtyczka 3.0.66
+- ✅ PROMPT #277: oczka bez hover, ui-277.css podpiety, XF#2 chowany w modalu; wtyczka 3.0.66
+- ✅ PROMPT #278: brak paska hq-mammouth-topbar, mapowanie Fable 5.2, EN no key; wtyczka 3.0.66
 
 ### 4. Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty
 - ✅ Czerwony WYŚLIJ = rubinowo-karmazynowe szkło (#f43f5e → #e11d48 → #be123c) + #ffffff !important
@@ -358,10 +359,11 @@
 - ✅ PROMPT #275: npm run verify:fusebox275 100% PASS (27 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #276: verify-276-extreme-tile-and-fusebar.mjs 100% PASS (28 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #277: verify-composer-277.mjs 100% PASS (43 PASS, 0 FAIL, $0.0000)
+- ✅ PROMPT #278: verify-mammouth-278.mjs 100% PASS (28 PASS, 0 FAIL, $0.0000)
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (18)
-- ✅ manifest.json 3.0.65 = version.json ext_version
+- ✅ manifest.json 3.0.66 = version.json ext_version
 - ✅ ext_hash = SHA-256 paczki hq-chrome-extension.zip
 - ✅ cursor-billing.js: 81% of Grok Models → cursorUsedPct=81
 - ✅ cursor-billing.js: 0% of Other Models → otherUsedPct=0
@@ -372,7 +374,7 @@
 - ✅ HQ_AUTO_RELOAD_ACK: ready.js odsyła ACK, background.js obsługuje reload, HQ czeka na ACK
 - ✅ Scraper limitów Grok Bot/Cursor przekazuje grokLeft do HQ
 - ✅ Uprawnienia wtyczki niezmienione (permissions/host_permissions obecne)
-- ✅ PROMPT #239/#268/#271: manifest 3.0.65 — uprawnienia zamrożone (dodatki: sidePanel i hosty mammouth.ai), zmiana bez version = FAIL
+- ✅ PROMPT #239/#268/#271: manifest 3.0.66 — uprawnienia zamrożone (dodatki: sidePanel i hosty mammouth.ai), zmiana bez version = FAIL
 - ✅ PROMPT #229: strażnik ui-guard.js (isSafeUiControl) przed kliknięciami wtyczki, w manifeście i executeScript
 - ✅ PROMPT #229: HQ_WEB_STOP_ALL (front → ready.js → background.js) i bezpiecznik myactivity
 - ✅ PROMPT #229: dowody negatywne w bramkach (SUITE 15 + #229 NEG w verify:web)
@@ -381,7 +383,7 @@
 - ✅ PROMPT #256: dziennik — logo i przycisk powrotu do „/”, wpisy PROMPT ściśle malejąco (dowód negatywny: rosnąca próbka nie przechodzi)
 - ✅ PROMPT #266: bramka obrazu przed kluczem (local_only 403, $0 409), bezpieczne pobranie URL, Reżyser bez tras API
 - ✅ PROMPT #267/#272/#273: XF#2 znika przy saldzie <= $0.0001, widok przekazany do FireLines
-- ✅ PROMPT #268/#271: wtyczka 3.0.65 z content-mammouth.js i hostami mammouth.ai
+- ✅ PROMPT #268/#271: wtyczka 3.0.66 z content-mammouth.js i hostami mammouth.ai
 - ✅ PROMPT #268: PHP Mammouth bez zakazanych wywołań i bez klucza w repo
 - ✅ PROMPT #255: „↻ Limity” idzie przez ready.js do background.js, a wtyczka nie pisze sama do /api/usage
 - ✅ PROMPT #254: front Strażnika nie zna tras AI
@@ -411,7 +413,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261227.172309)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261227.192955)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -464,11 +466,11 @@
 - ✅ PROMPT #220: roadmap.md istnieje (docs/roadmap.md + mirror hq-carbon-status/roadmap.md)
 - ✅ PROMPT #220: roadmap.md = render z docs/hq-master-roadmap.json 1:1 (kopia lokalna i mirror, ten sam SHA-256 źródła)
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 6a59c082084a)
+- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 6b1c66fa8f00)
 - ✅ PROMPT #220: dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce public/dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 6a59c082084a)
+- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 6b1c66fa8f00)
 - ✅ PROMPT #220: public/dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka public/dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: test negatywny wycieku — docs/hq-master-roadmap.json i roadmap.md: 0 trafień (sk-xf-, sk-or-, AIza, ghp_, github_pat_, prywatny host, login serwera, katalog danych, katalog domowy, IPv4, e-mail, PEM…)

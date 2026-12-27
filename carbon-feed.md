@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-27 16:27:21 UTC
-- **GENERATED_WARSAW:** 2026-12-27 17:27:21 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261227.172309
-- **EXT_VERSION:** 3.0.65
-- **EXT_HASH:** 9e285f071578e12ce4271171b2cb9a9555928e2d3fe6537aa41697ead39eeb5b
-- **OFFLINE_DEMO_PACK_SHA256:** 36efb5c9f5c1a6fff5b2938985280e75985b282720ee8e534a298e3b60de2f21
-- **RELEASE_SBOM_SHA256:** d3f95eb454543658039be2f648cbc87799547630a52e3e03383457a108aab6bf
-- **LAST_DEPLOYED_PROMPT:** #277
+- **GENERATED_UTC:** 2026-12-27 18:33:12 UTC
+- **GENERATED_WARSAW:** 2026-12-27 19:33:12 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261227.192955
+- **EXT_VERSION:** 3.0.66
+- **EXT_HASH:** ccfb611b8ddab25a0f35ccf0b68201cb04eda7080ffc4a5ad9c6b24ade10780d
+- **OFFLINE_DEMO_PACK_SHA256:** 34d961e2bec2d247136542dad6b41d57bba2e358d095a40dc9b0721eeb1b8ecf
+- **RELEASE_SBOM_SHA256:** 66793ffdcfd87fbeea127a73a908a02304b411276a9f2899c5ecf130ab22e2f7
+- **LAST_DEPLOYED_PROMPT:** #278
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #278
-- **TOTAL_WORKLOG_ENTRIES:** 325
+- **NEXT_FREE_PROMPT:** #279
+- **TOTAL_WORKLOG_ENTRIES:** 326
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -58,7 +58,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.65):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.66):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #278 | 2026-12-27 19:29 | v1.20261227.192955 | commit: `9074d6f`
+PROMPT #278: wtyczka 3.0.66 usuwa pasek Mammouth, nie nadpisuje recznie wybranego modelu, mapuje Fable 5.2 i Astre przy wysylce z HQ; EN no key i Gemini Web only.
 
 ### #277 | 2026-12-27 17:23 | v1.20261227.172309 | commit: `6c8983d`
 PROMPT #277: oczka 👁️ tylko na klik, identyczny pasek nad czatem dla kazdego dostawcy, XF#2 ukryty w modalu portfeli; wtyczka 3.0.65 bez zmian.
@@ -140,11 +143,9 @@ PROMPT #255: naprawiony przycisk „↻ Limity” dla Genspark i Gemini — świ
 ### #254 | 2026-12-25 01:41 | v1.20261225.014132 | commit: `bb651ae`
 PROMPT #254: Strażnik Rezerwacji w Kokpicie Dzisiaj i Ctrl+K (odliczanie darmowego anulowania, śniadanie i spory z pośrednikiem, przeliczenie NBP na PLN), rezerwacja 1 klikiem ze Skrzynki, lokalny generator reklamacji EN/PL bez AI; SUITE 38, verify:bookings
 
-### #253 | 2026-12-25 00:18 | v1.20261225.001848 | commit: `34e9290`
-PROMPT #253: lewy pasek (13 klawiszy) i górne tryby jako prostokątne klawisze 3D, oczka | 👁️ na 13/13 pozycjach (nowe: Skrzynka, RE), cichy auto-odczyt limitów Genspark i Gemini (wtyczka 3.0.61, karta w tle, cooldown 45 min), jeden przełącznik Pełny | Prosty, runbook PHP 8.4.29; SUITE 37
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #278 | 2026-12-27 | PROMPT #278: wtyczka 3.0.66 usuwa pasek Mammouth, nie nadpisuje recznie wybranego modelu, mapuje Fable 5.2 i Astre przy wysylce z HQ; EN no key i Gemini...
 - #277 | 2026-12-27 | PROMPT #277: oczka 👁️ tylko na klik, identyczny pasek nad czatem dla kazdego dostawcy, XF#2 ukryty w modalu portfeli; wtyczka 3.0.65 bez zmian.
 - #276 | 2026-12-27 | PROMPT #276: czysta siatka 2x3 nowrap na kafelku Extreme Pro bez bialych poduch, szeroka tablica bezpiecznikow nad Czat HQ z pelnymi nazwami, ↻ i okiem,...
 - #275 | 2026-12-27 | PROMPT #275: zamrozony kompozytor 0.00 px, tablica bezpiecznikow Extreme z kropka 🟢/🔴, kwota, ↻ i okiem; XF#2 ukryty przy $0.00; wtyczka 3.0.65 bez zm...
