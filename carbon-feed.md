@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-27 18:33:12 UTC
-- **GENERATED_WARSAW:** 2026-12-27 19:33:12 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261227.192955
+- **GENERATED_UTC:** 2026-12-27 19:17:19 UTC
+- **GENERATED_WARSAW:** 2026-12-27 20:17:19 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261227.201238
 - **EXT_VERSION:** 3.0.66
 - **EXT_HASH:** ccfb611b8ddab25a0f35ccf0b68201cb04eda7080ffc4a5ad9c6b24ade10780d
-- **OFFLINE_DEMO_PACK_SHA256:** 34d961e2bec2d247136542dad6b41d57bba2e358d095a40dc9b0721eeb1b8ecf
-- **RELEASE_SBOM_SHA256:** 66793ffdcfd87fbeea127a73a908a02304b411276a9f2899c5ecf130ab22e2f7
-- **LAST_DEPLOYED_PROMPT:** #278
+- **OFFLINE_DEMO_PACK_SHA256:** dde0846f27b70e27e51ef6fe12f0f8951b6790c396fb52efc9eb08f3085a8e8f
+- **RELEASE_SBOM_SHA256:** 446b72cd6aec2047c6a7fd9c96e964e52ee15c64b5aefc5ab1e241fb51ed739c
+- **LAST_DEPLOYED_PROMPT:** #279
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #279
-- **TOTAL_WORKLOG_ENTRIES:** 326
+- **NEXT_FREE_PROMPT:** #280
+- **TOTAL_WORKLOG_ENTRIES:** 327
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #279 | 2026-12-27 20:12 | v1.20261227.201238 | commit: `c153e87`
+PROMPT #279: 100% zoom 1920px — skrocone chipy bezpiecznikow (XF#1/Oath/OpenUnc + —), krotki przycisk Modele/Models, stale szerokosci PL/EN, siatka Extreme Pro 10px; wtyczka 3.0.66 bez zmian.
 
 ### #278 | 2026-12-27 19:29 | v1.20261227.192955 | commit: `9074d6f`
 PROMPT #278: wtyczka 3.0.66 usuwa pasek Mammouth, nie nadpisuje recznie wybranego modelu, mapuje Fable 5.2 i Astre przy wysylce z HQ; EN no key i Gemini Web only.
@@ -140,11 +143,9 @@ PROMPT #256: nocny polerunek UI — przełączniki bez skakania, sześć rodzin 
 ### #255 | 2026-12-25 06:14 | v1.20261225.061403 | commit: `4e96917`
 PROMPT #255: naprawiony przycisk „↻ Limity” dla Genspark i Gemini — świeży odczyt przez wtyczkę 3.0.62 (bez nowych uprawnień), zapis przez samą stronę HQ, stan „Pobieram…” i czytelny komunikat zamiast ciszy; SUITE 39, verify:limits
 
-### #254 | 2026-12-25 01:41 | v1.20261225.014132 | commit: `bb651ae`
-PROMPT #254: Strażnik Rezerwacji w Kokpicie Dzisiaj i Ctrl+K (odliczanie darmowego anulowania, śniadanie i spory z pośrednikiem, przeliczenie NBP na PLN), rezerwacja 1 klikiem ze Skrzynki, lokalny generator reklamacji EN/PL bez AI; SUITE 38, verify:bookings
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #279 | 2026-12-27 | PROMPT #279: 100% zoom 1920px — skrocone chipy bezpiecznikow (XF#1/Oath/OpenUnc + —), krotki przycisk Modele/Models, stale szerokosci PL/EN, siatka Extr...
 - #278 | 2026-12-27 | PROMPT #278: wtyczka 3.0.66 usuwa pasek Mammouth, nie nadpisuje recznie wybranego modelu, mapuje Fable 5.2 i Astre przy wysylce z HQ; EN no key i Gemini...
 - #277 | 2026-12-27 | PROMPT #277: oczka 👁️ tylko na klik, identyczny pasek nad czatem dla kazdego dostawcy, XF#2 ukryty w modalu portfeli; wtyczka 3.0.65 bez zmian.
 - #276 | 2026-12-27 | PROMPT #276: czysta siatka 2x3 nowrap na kafelku Extreme Pro bez bialych poduch, szeroka tablica bezpiecznikow nad Czat HQ z pelnymi nazwami, ↻ i okiem,...

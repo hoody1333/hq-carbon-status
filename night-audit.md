@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-27 19:35 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261227.192955
+- **WYGENEROWANO:** 2026-12-27 20:17 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261227.201238
 - **EXT_VERSION:** 3.0.66
-- **COMMIT:** 9074d6f
-- **WYNIK:** 448/448 kontroli — 100% PASS ✅
+- **COMMIT:** c153e87
+- **WYNIK:** 450/450 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -14,10 +14,10 @@
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 9/9 | ✅ ZALICZONE |
 | 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 46/46 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
-| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 43/43 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
+| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 44/44 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 31/31 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
-| 6 | Backend PHP + SQLite (read-only SSH) | 113/113 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 6 | Backend PHP + SQLite (read-only SSH) | 114/114 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 41/41 | ✅ ZALICZONE |
 | 8 | Dziennik Prac + Carbon Feed | 141/141 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
@@ -185,7 +185,8 @@
 - ✅ PROMPT #275: pasek ma slot biegow i tablica bezpiecznikow; ui-275.css podpiety; wtyczka 3.0.66
 - ✅ PROMPT #276: kafelek ma siatke 2x3 nowrap, pasek ma pelne nazwy; ui-276.css podpiety; wtyczka 3.0.66
 - ✅ PROMPT #277: oczka bez hover, ui-277.css podpiety, XF#2 chowany w modalu; wtyczka 3.0.66
-- ✅ PROMPT #278: brak paska hq-mammouth-topbar, mapowanie Fable 5.2, EN no key; wtyczka 3.0.66
+- ✅ PROMPT #278: brak paska hq-mammouth-topbar, mapowanie Fable 5.2, Gemini Web only; wtyczka 3.0.66
+- ✅ PROMPT #279: skrocone chipy XF#1/OpenUnc, Modele/Models, ui-279.css, stale szerokosci; wtyczka 3.0.66
 
 ### 4. Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty
 - ✅ Czerwony WYŚLIJ = rubinowo-karmazynowe szkło (#f43f5e → #e11d48 → #be123c) + #ffffff !important
@@ -360,6 +361,7 @@
 - ✅ PROMPT #276: verify-276-extreme-tile-and-fusebar.mjs 100% PASS (28 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #277: verify-composer-277.mjs 100% PASS (43 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #278: verify-mammouth-278.mjs 100% PASS (28 PASS, 0 FAIL, $0.0000)
+- ✅ PROMPT #279: verify-zoom-279.mjs 100% PASS (29 PASS, 0 FAIL, $0.0000)
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (18)
@@ -413,7 +415,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261227.192955)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261227.201238)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
