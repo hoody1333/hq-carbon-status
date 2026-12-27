@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-27 16:03:20 UTC
-- **GENERATED_WARSAW:** 2026-12-27 17:03:20 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261227.165954
+- **GENERATED_UTC:** 2026-12-27 16:27:21 UTC
+- **GENERATED_WARSAW:** 2026-12-27 17:27:21 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261227.172309
 - **EXT_VERSION:** 3.0.65
 - **EXT_HASH:** 9e285f071578e12ce4271171b2cb9a9555928e2d3fe6537aa41697ead39eeb5b
-- **OFFLINE_DEMO_PACK_SHA256:** 512b08b54a028fb9cd43cdbf39115cc2455516057514fb942b8477b0ba138387
-- **RELEASE_SBOM_SHA256:** 6c8dc9e31f39b3107b9809ca2b5a9c0f1ac88b655f58abfb7a924e432390a204
-- **LAST_DEPLOYED_PROMPT:** #276
+- **OFFLINE_DEMO_PACK_SHA256:** 36efb5c9f5c1a6fff5b2938985280e75985b282720ee8e534a298e3b60de2f21
+- **RELEASE_SBOM_SHA256:** d3f95eb454543658039be2f648cbc87799547630a52e3e03383457a108aab6bf
+- **LAST_DEPLOYED_PROMPT:** #277
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #277
-- **TOTAL_WORKLOG_ENTRIES:** 324
+- **NEXT_FREE_PROMPT:** #278
+- **TOTAL_WORKLOG_ENTRIES:** 325
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #277 | 2026-12-27 17:23 | v1.20261227.172309 | commit: `6c8983d`
+PROMPT #277: oczka 👁️ tylko na klik, identyczny pasek nad czatem dla kazdego dostawcy, XF#2 ukryty w modalu portfeli; wtyczka 3.0.65 bez zmian.
 
 ### #276 | 2026-12-27 16:59 | v1.20261227.165954 | commit: `522a7bb`
 PROMPT #276: czysta siatka 2x3 nowrap na kafelku Extreme Pro bez bialych poduch, szeroka tablica bezpiecznikow nad Czat HQ z pelnymi nazwami, ↻ i okiem, XF#2 ukryty przy .00; wtyczka 3.0.65 bez zmian.
@@ -140,11 +143,9 @@ PROMPT #254: Strażnik Rezerwacji w Kokpicie Dzisiaj i Ctrl+K (odliczanie darmow
 ### #253 | 2026-12-25 00:18 | v1.20261225.001848 | commit: `34e9290`
 PROMPT #253: lewy pasek (13 klawiszy) i górne tryby jako prostokątne klawisze 3D, oczka | 👁️ na 13/13 pozycjach (nowe: Skrzynka, RE), cichy auto-odczyt limitów Genspark i Gemini (wtyczka 3.0.61, karta w tle, cooldown 45 min), jeden przełącznik Pełny | Prosty, runbook PHP 8.4.29; SUITE 37
 
-### #252 | 2026-12-24 14:58 | v1.20261224.135224 | commit: `fbd6a18`
-PROMPT #252: dziennik prac czytelny na komputerze i telefonie — Data, Wersja HQ i Typ w jednej linii, 4 zakładki w jednym rzędzie, stopka liczona automatycznie (PHP 8.4, liczba wpisów, Master-Plan 26/26, wtyczka), stare wpisy wyjęte z tabeli plików. Bez nowego numeru wydania HQ.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #277 | 2026-12-27 | PROMPT #277: oczka 👁️ tylko na klik, identyczny pasek nad czatem dla kazdego dostawcy, XF#2 ukryty w modalu portfeli; wtyczka 3.0.65 bez zmian.
 - #276 | 2026-12-27 | PROMPT #276: czysta siatka 2x3 nowrap na kafelku Extreme Pro bez bialych poduch, szeroka tablica bezpiecznikow nad Czat HQ z pelnymi nazwami, ↻ i okiem,...
 - #275 | 2026-12-27 | PROMPT #275: zamrozony kompozytor 0.00 px, tablica bezpiecznikow Extreme z kropka 🟢/🔴, kwota, ↻ i okiem; XF#2 ukryty przy $0.00; wtyczka 3.0.65 bez zm...
 - #274 | 2026-12-27 | PROMPT #274: prawdziwa etykieta aktywnego dostawcy pod polem czatu, jednolity pasek bez skakania i uporzadkowana Karta Bojowa z prawdziwym dopasowaniem...
