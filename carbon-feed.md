@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-26 19:35:01 UTC
-- **GENERATED_WARSAW:** 2026-12-26 20:35:01 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261226.164754
-- **EXT_VERSION:** 3.0.63
-- **EXT_HASH:** 1fa4565e35d420f2cad6ba346e3f3cad67ad2b6f504941cee54efb73a6bbde07
-- **OFFLINE_DEMO_PACK_SHA256:** 754fa14d12d667e8079d9b9a22e94465c1fc2620070e2f6f7a34d259630dfe38
-- **RELEASE_SBOM_SHA256:** e1bcc122371cbe5f74cce58dd678fd3bb42c233c77524abe10f3a80affe2f4f2
-- **LAST_DEPLOYED_PROMPT:** #268
+- **GENERATED_UTC:** 2026-12-27 00:06:21 UTC
+- **GENERATED_WARSAW:** 2026-12-27 01:06:21 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261226.232117
+- **EXT_VERSION:** 3.0.64
+- **EXT_HASH:** 5024095fec5a209253ba30a3d64a8ec936af62c18368ed9533d9cfe15e5cb1ad
+- **OFFLINE_DEMO_PACK_SHA256:** b36f80826ed0459314a36d83a0a5171353dd9d33d3e37a12aeb261722bb5fad3
+- **RELEASE_SBOM_SHA256:** ce5d2bd76be4e3181a239306d8a4afd6cd80494dfe52c4b51655b12f61006b4d
+- **LAST_DEPLOYED_PROMPT:** #269
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #269
-- **TOTAL_WORKLOG_ENTRIES:** 316
+- **NEXT_FREE_PROMPT:** #270
+- **TOTAL_WORKLOG_ENTRIES:** 317
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -58,7 +58,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.63):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.64):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #269 | 2026-12-26 23:21 | v1.20261226.232117 | commit: `a29712e`
+PROMPT #269: jednolity kompozytor Czat HQ dla wszystkich silników w #1 SILNIKI (klik kafelka nigdy nie otwiera osadzonego webchatu), opcjonalny „🌐 Oryginał” dla silników Web z „← Wróć do okna HQ” (Mammouth 389390 jako karta sterowania), logo HQ i świeży start = Genspark AI Chat · Gemini 4 Carbon, wybierak: Mammouth Web / Mammouth API, auto-saldo Mammouth na starcie; wtyczka Chrome 3.0.64 z centralnym paskiem HQ nad polem czatu mammouth.ai (Carbon/Opus/Sol/Wył, 🌐 Sieć ON/OFF, 😎 Asystent HQ); commit a29712e, ext 3.0.64; verify:home269 38/38, SUITE 53 8/8, #1 SILNIKI 162 px, verify:live 100% PASS.
 
 ### #268 | 2026-12-26 16:47 | v1.20261226.164754 | commit: `ee79143`
 PROMPT #268: nowy silnik Mammouth na pozycji #2 w #1 SILNIKI (7 kolorowych kafli w jednym rzędzie, sekcja 168 px), Mammouth Web (abonament) i Mammouth API (pula miesięczna, blokowana przez $0.00 i Hub local_only), salda „Zostało X% (zużyte Y%)”, obrazy przez API, Sąd i Rada; wtyczka Chrome 3.0.63 (mammouth.ai: Modele rozumowania zamiast Auto, pin Carbon/Opus, licznik 3 h); SUITE 52, verify:mammouth268.
@@ -140,11 +143,9 @@ PROMPT #246: RE-003: „Porównaj kontrakty API” w zakładce 🔬 RE — OpenA
 ### #245 | 2026-12-24 01:58 | v1.20261224.015835 | commit: `24784c1`
 PROMPT #245: RE-002: „Odtwórz schemat danych” w zakładce 🔬 RE — CSV/TSV i SQLite tylko do odczytu, wiodące zera zostają tekstem, niejednoznaczne daty i typy mieszane oznaczone, tabela mapowania migracji i szkic builda bez wierszy danych; verify:re-schema, SUITE 30. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
-### #244 | 2026-12-24 01:12 | v1.20261224.011224 | commit: `8479b86`
-PROMPT #244: RE-004: „Rozrysuj własne HQ” w zakładce 🔬 RE — mapa PHP (reguły warstw), frontu TS (cykle) i wtyczki Chrome (tylko odczyt) z dowodem plik:linia, relacje dynamiczne osobno i linią przerywaną, diagramy ścieżek A/B/C; verify:re-arch, SUITE 29, ADR-011. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #269 | 2026-12-26 | PROMPT #269: jednolity kompozytor Czat HQ dla wszystkich silników w #1 SILNIKI (klik kafelka nigdy nie otwiera osadzonego webchatu), opcjonalny „🌐 Oryg...
 - #268 | 2026-12-26 | PROMPT #268: nowy silnik Mammouth na pozycji #2 w #1 SILNIKI (7 kolorowych kafli w jednym rzędzie, sekcja 168 px), Mammouth Web (abonament) i Mammouth A...
 - #267 | 2026-12-26 | PROMPT #267: Kokpit Myśliwca w #1 SILNIKI: kolorowe kafelki 3D w barwach marek (bez białych płacht), sekcja na PC ma 168 px wysokości, czytelne limity „...
 - #266 | 2026-12-26 | PROMPT #266: Obraz AI & Wideo 2.0: generowanie przez Regolo Qwen-Image ($0.0000 w trialu), OpenUncensored i Venice (płatne, blokada $0.00 je zatrzymuje,...
