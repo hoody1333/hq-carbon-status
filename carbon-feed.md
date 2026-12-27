@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-27 19:17:19 UTC
-- **GENERATED_WARSAW:** 2026-12-27 20:17:19 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261227.201238
+- **GENERATED_UTC:** 2026-12-27 20:57:08 UTC
+- **GENERATED_WARSAW:** 2026-12-27 21:57:08 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261227.215301
 - **EXT_VERSION:** 3.0.66
 - **EXT_HASH:** ccfb611b8ddab25a0f35ccf0b68201cb04eda7080ffc4a5ad9c6b24ade10780d
-- **OFFLINE_DEMO_PACK_SHA256:** dde0846f27b70e27e51ef6fe12f0f8951b6790c396fb52efc9eb08f3085a8e8f
-- **RELEASE_SBOM_SHA256:** 446b72cd6aec2047c6a7fd9c96e964e52ee15c64b5aefc5ab1e241fb51ed739c
-- **LAST_DEPLOYED_PROMPT:** #279
+- **OFFLINE_DEMO_PACK_SHA256:** 25327a58d773332a497089abddd346bba719771eb96927a1ededd5e488983029
+- **RELEASE_SBOM_SHA256:** 217c85e2f1f3e898fa8ce87247e728b72a5b3cb426bffb67b9310139e6035ae8
+- **LAST_DEPLOYED_PROMPT:** #280
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #280
-- **TOTAL_WORKLOG_ENTRIES:** 327
+- **NEXT_FREE_PROMPT:** #281
+- **TOTAL_WORKLOG_ENTRIES:** 328
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #280 | 2026-12-27 21:53 | v1.20261227.215301 | commit: `303cd0f`
+PROMPT #280: naprawa poucinanych przyciskow WYŚLIJ/SEND, Głos/Voice, Web +ON i licznika tokenow; stala siatka PL/EN dla gornego paska, #2 i #3; wtyczka 3.0.66 bez zmian.
 
 ### #279 | 2026-12-27 20:12 | v1.20261227.201238 | commit: `c153e87`
 PROMPT #279: 100% zoom 1920px — skrocone chipy bezpiecznikow (XF#1/Oath/OpenUnc + —), krotki przycisk Modele/Models, stale szerokosci PL/EN, siatka Extreme Pro 10px; wtyczka 3.0.66 bez zmian.
@@ -140,11 +143,9 @@ PROMPT #257: Entrim.ai (UE, Zero Data Retention) jako trzeci portfel Extreme Pro
 ### #256 | 2026-12-25 07:45 | v1.20261225.074545 | commit: `4a4f460`
 PROMPT #256: nocny polerunek UI — przełączniki bez skakania, sześć rodzin kolorów, karty 👁️ dla widoku i sugerowanego silnika, XField bez pomarańczowego baneru, dziennik z powrotem do kokpitu i sortowaniem; SUITE 40
 
-### #255 | 2026-12-25 06:14 | v1.20261225.061403 | commit: `4e96917`
-PROMPT #255: naprawiony przycisk „↻ Limity” dla Genspark i Gemini — świeży odczyt przez wtyczkę 3.0.62 (bez nowych uprawnień), zapis przez samą stronę HQ, stan „Pobieram…” i czytelny komunikat zamiast ciszy; SUITE 39, verify:limits
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #280 | 2026-12-27 | PROMPT #280: naprawa poucinanych przyciskow WYŚLIJ/SEND, Głos/Voice, Web +ON i licznika tokenow; stala siatka PL/EN dla gornego paska, #2 i #3; wtyczka...
 - #279 | 2026-12-27 | PROMPT #279: 100% zoom 1920px — skrocone chipy bezpiecznikow (XF#1/Oath/OpenUnc + —), krotki przycisk Modele/Models, stale szerokosci PL/EN, siatka Extr...
 - #278 | 2026-12-27 | PROMPT #278: wtyczka 3.0.66 usuwa pasek Mammouth, nie nadpisuje recznie wybranego modelu, mapuje Fable 5.2 i Astre przy wysylce z HQ; EN no key i Gemini...
 - #277 | 2026-12-27 | PROMPT #277: oczka 👁️ tylko na klik, identyczny pasek nad czatem dla kazdego dostawcy, XF#2 ukryty w modalu portfeli; wtyczka 3.0.65 bez zmian.
