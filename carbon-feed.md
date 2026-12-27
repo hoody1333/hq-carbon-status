@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-27 15:07:32 UTC
-- **GENERATED_WARSAW:** 2026-12-27 16:07:32 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261227.160334
+- **GENERATED_UTC:** 2026-12-27 15:35:14 UTC
+- **GENERATED_WARSAW:** 2026-12-27 16:35:14 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261227.163133
 - **EXT_VERSION:** 3.0.65
-- **EXT_HASH:** 8171641e97aaa8c1c014a05ed1f498beb8a8f54bb5b40a84c94cac3218fd87d8
-- **OFFLINE_DEMO_PACK_SHA256:** cd8e5aec3cda4ab5c7452babcfe957b03f19260731232910d8f22e2ca123660c
-- **RELEASE_SBOM_SHA256:** 2e0ca95d6f706c2377c7edae9b0785db5e46b2c56ded4feb2ec89647fa63c462
-- **LAST_DEPLOYED_PROMPT:** #274
+- **EXT_HASH:** 9e285f071578e12ce4271171b2cb9a9555928e2d3fe6537aa41697ead39eeb5b
+- **OFFLINE_DEMO_PACK_SHA256:** 5eceaff08bbbb06897b1011d81e258943d9757ff07d35506834f6b4d13079e06
+- **RELEASE_SBOM_SHA256:** 4ac41c1ed6fb8198ca990736ad0cdf30071e01185f548bf6f1438b72c86ecb77
+- **LAST_DEPLOYED_PROMPT:** #275
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #275
-- **TOTAL_WORKLOG_ENTRIES:** 322
+- **NEXT_FREE_PROMPT:** #276
+- **TOTAL_WORKLOG_ENTRIES:** 323
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #275 | 2026-12-27 16:31 | v1.20261227.163133 | commit: `8c162d6`
+PROMPT #275: zamrozony kompozytor 0.00 px, tablica bezpiecznikow Extreme z kropka 🟢/🔴, kwota, ↻ i okiem; XF#2 ukryty przy $0.00; wtyczka 3.0.65 bez zmian.
 
 ### #274 | 2026-12-27 16:03 | v1.20261227.160334 | commit: `c394ce4`
 PROMPT #274: prawdziwa etykieta aktywnego dostawcy pod polem czatu, jednolity pasek bez skakania i uporzadkowana Karta Bojowa z prawdziwym dopasowaniem modeli do kluczy. Wtyczka 3.0.65 bez zmian.
@@ -140,11 +143,9 @@ PROMPT #252: dziennik prac czytelny na komputerze i telefonie — Data, Wersja H
 ### #251 | 2026-12-24 13:52 | v1.20261224.135224 | commit: `c928b19`
 PROMPT #251: #1 SILNIKI w 2 rzędach (silniki AI u góry, Antigravity · Grok Bot · Cursor pod spodem), żywa plakietka [ AKTYWNY ] zgodna z kompozytorem i Ctrl+K, bez zdublowanego AI Studio · Helium i bez „za 0h 0m”; Master-Plan 26/26 WDROŻONE; SUITE 36
 
-### #250 | 2026-12-24 12:14 | v1.20261224.121418 | commit: `3babe51`
-PROMPT #250: RE-008: opcjonalny dobór przepisu przez AI w zakładce 🔬 RE (domyślnie OFF) — tylko opis i metadane pliku, zamknięta lista (Structured Outputs), najwyżej 1 pytanie, zła odpowiedź = HTTP 422, 0,00 USD z run_id i paragonem, przepis uruchamia wyłącznie Luk; verify:re-ai, SUITE 35, ADR-013
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #275 | 2026-12-27 | PROMPT #275: zamrozony kompozytor 0.00 px, tablica bezpiecznikow Extreme z kropka 🟢/🔴, kwota, ↻ i okiem; XF#2 ukryty przy $0.00; wtyczka 3.0.65 bez zm...
 - #274 | 2026-12-27 | PROMPT #274: prawdziwa etykieta aktywnego dostawcy pod polem czatu, jednolity pasek bez skakania i uporzadkowana Karta Bojowa z prawdziwym dopasowaniem...
 - #273 | 2026-12-27 | PROMPT #273: klik kafelka OpenRouter i Extreme Pro otwiera czysty Czat HQ z Carbonem, XF#2 przy $0.00 znika z UI, tabela modeli ma Karte Bojowa LOW/MED/...
 - #272 | 2026-12-27 | PROMPT #272: naprawa zgniecionego kafelka OpenRouter (klikaly naglowek + kolumna Regolo/Gonka) oraz osobny wybor kazdego dostawcy Extreme/Free z wlasna...
