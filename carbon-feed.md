@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-27 00:06:21 UTC
-- **GENERATED_WARSAW:** 2026-12-27 01:06:21 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261226.232117
+- **GENERATED_UTC:** 2026-12-27 01:51:40 UTC
+- **GENERATED_WARSAW:** 2026-12-27 02:51:40 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261227.013715
 - **EXT_VERSION:** 3.0.64
 - **EXT_HASH:** 5024095fec5a209253ba30a3d64a8ec936af62c18368ed9533d9cfe15e5cb1ad
-- **OFFLINE_DEMO_PACK_SHA256:** b36f80826ed0459314a36d83a0a5171353dd9d33d3e37a12aeb261722bb5fad3
-- **RELEASE_SBOM_SHA256:** ce5d2bd76be4e3181a239306d8a4afd6cd80494dfe52c4b51655b12f61006b4d
-- **LAST_DEPLOYED_PROMPT:** #269
+- **OFFLINE_DEMO_PACK_SHA256:** 285b841e4ec42329b0ce78dd0c7dcff127277e950b33ce2aa34668deece3c9a9
+- **RELEASE_SBOM_SHA256:** 92694fedbafca810d1525f2641d6c1b0c651d52a70f8f4fc9608702e76ee7d9a
+- **LAST_DEPLOYED_PROMPT:** #270
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #270
-- **TOTAL_WORKLOG_ENTRIES:** 317
+- **NEXT_FREE_PROMPT:** #271
+- **TOTAL_WORKLOG_ENTRIES:** 318
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #270 | 2026-12-27 01:37 | v1.20261227.013715 | commit: `779c044`
+PROMPT #270: kompaktowa ikona 🌐 obok ↻ Limity na kaflach #1 SILNIKI (bez nakładania na „0 dziś”), saldo Mammouth z puli $9.00/mies. (max $3/3h) zamiast „API: brak danych”, ukryty pusty XF#2 na kafelku Extreme Pro, night-audit z powrotem do 100% PASS; wtyczka 3.0.64 bez zmian.
 
 ### #269 | 2026-12-26 23:21 | v1.20261226.232117 | commit: `a29712e`
 PROMPT #269: jednolity kompozytor Czat HQ dla wszystkich silników w #1 SILNIKI (klik kafelka nigdy nie otwiera osadzonego webchatu), opcjonalny „🌐 Oryginał” dla silników Web z „← Wróć do okna HQ” (Mammouth 389390 jako karta sterowania), logo HQ i świeży start = Genspark AI Chat · Gemini 4 Carbon, wybierak: Mammouth Web / Mammouth API, auto-saldo Mammouth na starcie; wtyczka Chrome 3.0.64 z centralnym paskiem HQ nad polem czatu mammouth.ai (Carbon/Opus/Sol/Wył, 🌐 Sieć ON/OFF, 😎 Asystent HQ); commit a29712e, ext 3.0.64; verify:home269 38/38, SUITE 53 8/8, #1 SILNIKI 162 px, verify:live 100% PASS.
@@ -140,11 +143,9 @@ PROMPT #247: RE-005: „Zajrzyj do środka formatu” w zakładce 🔬 RE — id
 ### #246 | 2026-12-24 02:51 | v1.20261224.025129 | commit: `92f0b20`
 PROMPT #246: RE-003: „Porównaj kontrakty API” w zakładce 🔬 RE — OpenAPI 3.x i .proto, zmiany łamiące z dokładnym miejscem, specyfikacja oddzielona od runtime, macierz wtyczka × backend; film HQ bez szarego prostokąta (przełącznik Czysta biel / Szarość studyjna); BUILD-004 WDROŻONE; verify:re-contracts, SUITE 31. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
 
-### #245 | 2026-12-24 01:58 | v1.20261224.015835 | commit: `24784c1`
-PROMPT #245: RE-002: „Odtwórz schemat danych” w zakładce 🔬 RE — CSV/TSV i SQLite tylko do odczytu, wiodące zera zostają tekstem, niejednoznaczne daty i typy mieszane oznaczone, tabela mapowania migracji i szkic builda bez wierszy danych; verify:re-schema, SUITE 30. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #270 | 2026-12-27 | PROMPT #270: kompaktowa ikona 🌐 obok ↻ Limity na kaflach #1 SILNIKI (bez nakładania na „0 dziś”), saldo Mammouth z puli $9.00/mies.
 - #269 | 2026-12-26 | PROMPT #269: jednolity kompozytor Czat HQ dla wszystkich silników w #1 SILNIKI (klik kafelka nigdy nie otwiera osadzonego webchatu), opcjonalny „🌐 Oryg...
 - #268 | 2026-12-26 | PROMPT #268: nowy silnik Mammouth na pozycji #2 w #1 SILNIKI (7 kolorowych kafli w jednym rzędzie, sekcja 168 px), Mammouth Web (abonament) i Mammouth A...
 - #267 | 2026-12-26 | PROMPT #267: Kokpit Myśliwca w #1 SILNIKI: kolorowe kafelki 3D w barwach marek (bez białych płacht), sekcja na PC ma 168 px wysokości, czytelne limity „...
