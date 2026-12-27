@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-27 03:05 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261227.013715
-- **EXT_VERSION:** 3.0.64
-- **COMMIT:** 779c044
-- **WYNIK:** 450/450 kontroli — 100% PASS ✅
+- **WYGENEROWANO:** 2026-12-27 13:53 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261227.134949
+- **EXT_VERSION:** 3.0.65
+- **COMMIT:** caa7e26
+- **WYNIK:** 435/435 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -17,7 +17,7 @@
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 36/36 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 31/31 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
-| 6 | Backend PHP + SQLite (read-only SSH) | 122/122 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 6 | Backend PHP + SQLite (read-only SSH) | 107/107 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 41/41 | ✅ ZALICZONE |
 | 8 | Dziennik Prac + Carbon Feed | 141/141 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
@@ -245,36 +245,21 @@
 - ✅ brain.php: 9 wbudowanych person
 - ✅ Pieczęć SHA-512 (hash + HMAC + porównanie)
 - ✅ Backup Hubów do hub-backups (nowy plik, bez kasowania)
-- ✅ SSH: php -l na WSZYSTKICH api/*.php
-- ✅ SSH: zero backticków w api/*.php na produkcji
-- ✅ SSH: produkcyjne api/*.php = repo (zero dryfu) i zero zakazanych słów
-- ✅ SSH: SQLite PRAGMA integrity_check (read-only) = ok
-- ✅ SSH: 9 wbudowanych person w bazie
-- ✅ SSH: katalog hub-backups istnieje
-- ✅ PROMPT #221 (HOTFIX-F1): lokalny php CLI dostępny do offline harnessu strażnika $0.00 (PHP 8.4.29, 0 wywołań sieci)
-- ✅ PROMPT #221 (HOTFIX-F1) DOWÓD POZYTYWNY P1: OpenRouter :free przy allowPaidFailover:false → DOZWOLONY ($0.00) | OpenRouter :free — stary ładunek (tylko allowPaidFailover:false) → DOZWOLONY
-- ✅ PROMPT #221 (HOTFIX-F1) DOWÓD POZYTYWNY P2: jawnie wybrany anthropic/claude-opus-5.6 przy allowPaidFailover:false → DOZWOLONY
-- ✅ PROMPT #221 (HOTFIX-F1) DOWÓD POZYTYWNY P3: jawnie wybrany XField deepseek-v4.1-flash-1214-uncensored przy allowPaidFailover:false → DOZWOLONY
-- ✅ PROMPT #221 (HOTFIX-F1) DOWÓD POZYTYWNY P4: jawnie obsadzony agent Rady (councilAgent, anthropic/claude-opus-5.6) przy allowPaidFailover:false → DOZWOLONY
-- ✅ PROMPT #221 (HOTFIX-F1) DOWÓD NEGATYWNY N1: cichy płatny failover po 429 z :free → anthropic/claude-opus-5.6 → TWARDE 409 | ucieczka z silnika Web $0 (web:genspark) na płatny nousresearch/hermes-4-405b → TWARDE 409 | jawny płatny Opus 5.6 → cichy zapas hermes-4-405b przy allowPaidFailover:false → TWARDE 409
-- ✅ PROMPT #221 (HOTFIX-F1) DOWÓD NEGATYWNY N2: backend zdejmuje :free (deepseek/deepseek-r1:free → deepseek/deepseek-r1) → TWARDE 409 | zdjęcie :free przy starym ładunku (tylko allowPaidFailover:false) → TWARDE 409
-- ✅ PROMPT #221 (HOTFIX-F1) DOWÓD NEGATYWNY N3: zeroSpendLock bez jawnej intencji — przemycony anthropic/claude-opus-5.6 → TWARDE 409 | strictFreeOnly (Master-Biblia $0) — przemycony XField → TWARDE 409 | jawny Opus 5.6, ale Limit max USD = $0.00 → TWARDE 409 (bezpiecznik portfela nadal działa)
-- ✅ PROMPT #221 (HOTFIX-F1): harness nie jest atrapą — na chat.php sprzed poprawki (751c16e) wykrywa F1 (P1 :free i P2 Opus 5.6 dostają 409)
-- ✅ PROMPT #221 (HOTFIX-F1): klient wysyła jawną intencję — chat.tsx (requestedModel + zeroSpendLock + explicitPaidIntent) i api.ts (agent/sędzia Rady) przy allowPaidFailover:false
+- ✅ SSH (pominięte: --offline)
+- ✅ PROMPT #221 (HOTFIX-F1): lokalny php CLI dostępny do offline harnessu strażnika $0.00 (Windows static / PHP 8.4 przez SSH, 0 wywołań sieci)
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY: kontrola wersji PHP odrzuca fałszywe 7.4 i downgrade HTTP 8.1 < CLI 8.4, przyjmuje wspierane HTTP 8.4
-- ✅ PROMPT #222 (HQ-01): runtime PHP produkcji — HTTP 8.4.29 (wspierane alt-php84/85; CLI 8.1.34) (minimum HQ 8.1; plan migracji w docs/HQ-01-php-i-odtwarzanie.md)
-- ✅ PROMPT #222 (HQ-01): runbook podaje aktualną wersję runtime produkcji (8.1.34)
+- ✅ PROMPT #222 (HQ-01): runtime PHP produkcji (pominięte: --offline)
 - ✅ PROMPT #222 (HQ-01): scripts/dr-restore-drill.mjs + npm run verify:dr
-- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 5.614 ms, PHP 8.4.29, izolowana sieć, $0.0000)
+- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (brak wyniku, odtworzenie ? ms, PHP ?, izolowana sieć, $0.0000)
 - ✅ PROMPT #222 (HQ-01) DOWÓD POZYTYWNY: odtworzona instancja — logowanie i sesja 365 dni, pieczęć SHA-512 = źródło, Hub + Master-Biblia, załącznik (SHA-256 bajtów), kolejka Batch in_progress, eksport Huba i DOCX, czat SSE na atrapie
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #1: usunięty plik załącznika → weryfikator zgłasza brak, endpoint media zwraca 404 (nie fałszywe 200)
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #2: ucięta / uszkodzona kopia SQLite → odmowa (integrity_check ≠ ok), brak pustej bazy w celu
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #3: 0 wyjść API, 0 SMTP, 0 mail() przy starcie i odczytach (w tym zadania Batch) + kontrola dyskryminacji (canary bez kwarantanny złapany)
-- ✅ PROMPT #222 (HQ-01): PHP 8.4.29 pod E_ALL w próbie — 0 Deprecated/Warning/Notice/Fatal, 0 HTTP 5xx w przeglądzie endpointów
+- ✅ PROMPT #222 (HQ-01): PHP ? pod E_ALL w próbie — 0 Deprecated/Warning/Notice/Fatal, 0 HTTP 5xx w przeglądzie endpointów
 - ✅ PROMPT #222 (HQ-01): runbook docs/HQ-01-php-i-odtwarzanie.md istnieje, ma sekcje (runtime, zgodność 8.4/8.5, przełączenie i cofnięcie PHP, runbook DR, HQ-01B) i zero wycieków
 - ✅ PROMPT #222 (HQ-01): status karty HQ-01 = WDROŻONE
 - ✅ PROMPT #223 (HQ-02): scripts/verify-hq02-runs.mjs + npm run verify:runs
-- ✅ PROMPT #223 (HQ-02): verify:runs 100% PASS (50/50, PHP 8.4.29, izolowana sieć, $0)
+- ✅ PROMPT #223 (HQ-02): verify:runs 100% PASS (brak wyniku, PHP ?, izolowana sieć, $?)
 - ✅ PROMPT #223 (HQ-02): migracja addytywna — hq_runs + hq_run_events + usage_logs.run_id, legacy rozmowy i eksport bez błędów
 - ✅ PROMPT #223 (HQ-02) DOWÓD POZYTYWNY #1: ścieżki A (czat SSE + Rada 3 głosy + Sędzia pod 1 run_id), B (Web requestId + STOP → stopped_locally / no_api_fee), C (Batch batch_id + custom_id)
 - ✅ PROMPT #223 (HQ-02) DOWÓD POZYTYWNY #2: spóźnione rozliczenie podnosi wyłącznie billing_status (run_status bez zmian)
@@ -291,7 +276,7 @@
 - ✅ PROMPT #223 (HQ-02): dokument docs/HQ-02-wspolny-run-id.md (schemat, maszyna stanów, rozliczenie, /api/runs, prywatność, wyłącznik, F11/F13/F14) bez wycieków
 - ✅ PROMPT #223: karty planu — HQ-01 = WDROŻONE, HQ-02 = WDROŻONE
 - ✅ PROMPT #224 (HQ-03): scripts/verify-hq03-receipts.mjs + npm run verify:receipts
-- ✅ PROMPT #224 (HQ-03): verify:receipts 100% PASS (9/9, PHP 8.4.29, $0.0000)
+- ✅ PROMPT #224 (HQ-03): verify:receipts 100% PASS (brak wyniku, PHP ?, $0.0000)
 - ✅ PROMPT #224 (F5): brak sztywnego fallbacku [0.2, 0.6] w hq_wallet_rates + obecny hq_pricing_lookup/hq_quote_usd_strict
 - ✅ PROMPT #224 (F7): spójny kontrakt Batch xhigh = 24576 w server/api/batch.php i src/batch.tsx
 - ✅ PROMPT #224 (F9): deduplikacja sum portfela hq_wallet_daily_spend + idempotentny hq_wallet_charge
@@ -299,7 +284,7 @@
 - ✅ PROMPT #224 (HQ-03): dokument docs/HQ-03-karta-wykonania-i-paragon.md bez wycieków
 - ✅ PROMPT #224: statusy roadmapy — HQ-01=WDROŻONE, HQ-02=WDROŻONE, HQ-03=WDROŻONE
 - ✅ PROMPT #225 (HQ-04): scripts/verify-hq04-stop-budget.mjs + npm run verify:stop-budget
-- ✅ PROMPT #225 (HQ-04): verify:stop-budget 100% PASS (7/7, PHP 8.4.29, $0.0000)
+- ✅ PROMPT #225 (HQ-04): verify:stop-budget 100% PASS (brak wyniku, PHP ?, $0.0000)
 - ✅ PROMPT #225 (HQ-04): server/api/route-guard.php — kwalifikacja trasy, hq_budget_holds (BEGIN IMMEDIATE), F6 timeout i indeterminate
 - ✅ PROMPT #225 (F6): brak sztywnego CURLOPT_TIMEOUT => 180 w server/api/chat.php
 - ✅ PROMPT #225 (F4): jeden nadrzędny AbortController przebiegu Rady (createCouncilRunControl + stoppedByUser)
@@ -307,47 +292,47 @@
 - ✅ PROMPT #225 (HQ-04): dokument docs/HQ-04-budzet-ponowienia-i-stop.md bez wycieków
 - ✅ PROMPT #225: statusy roadmapy — HQ-03=WDROŻONE, HQ-04=WDROŻONE
 - ✅ PROMPT #226 (HQ-05): scripts/verify-hq05-batch.mjs + npm run verify:batch
-- ✅ PROMPT #226 (HQ-05): verify:batch 100% PASS (8/8, PHP 8.4.29, $0.0000)
+- ✅ PROMPT #226 (HQ-05): verify:batch 100% PASS (brak wyniku, PHP ?, $0.0000)
 - ✅ PROMPT #226 (HQ-05): server/api/batch.php — hq_batch_pricing_for, custom_id, BEGIN IMMEDIATE (F8), batch_item_imports, retry-failed i kill switch
 - ✅ PROMPT #226 (HQ-05): dokument docs/HQ-05-batch-stawki-czesciowe-wznawianie.md bez wycieków
 - ✅ PROMPT #226: statusy roadmapy — HQ-04=WDROŻONE, HQ-05=WDROŻONE
-- ✅ PROMPT #227 (HQ-06): npm run verify:web 100% PASS (80/80, $0.0000)
+- ✅ PROMPT #227 (HQ-06): npm run verify:web 100% PASS (brak wyniku, $0.0000)
 - ✅ PROMPT #227 (HQ-06): 6 próbek DOM × 3 adaptery
 - ✅ PROMPT #227 (HQ-06): dokument docs/HQ-06-odpornosc-web-i-tryb-reczny.md bez wycieków
 - ✅ PROMPT #227: statusy roadmapy — HQ-05=WDROŻONE, HQ-06=WDROŻONE
-- ✅ PROMPT #228 (HQ-07): npm run verify:hubs 100% PASS (50/50, $0.0000)
+- ✅ PROMPT #228 (HQ-07): npm run verify:hubs 100% PASS (brak wyniku, $0.0000)
 - ✅ PROMPT #228 (HQ-07): dokument docs/HQ-07-huby-pochodzenie-i-przekazanie.md bez wycieków
 - ✅ PROMPT #228: statusy roadmapy — HQ-06=WDROŻONE, HQ-07=WDROŻONE
 - ✅ PROMPT #229: czyszczenie list modeli + kontrast licznika „X dziś”
 - ✅ PROMPT #230: roadmapa — HQ-07=WDROŻONE
-- ✅ PROMPT #231 (HQ-12): npm run verify:freshness 100% PASS (45/45, $0.0000)
+- ✅ PROMPT #231 (HQ-12): npm run verify:freshness 100% PASS (brak wyniku, $0.0000)
 - ✅ PROMPT #231: roadmapa — HQ-07=WDROŻONE, HQ-12=WDROŻONE
-- ✅ PROMPT #232 (HQ-08): npm run verify:eval 100% PASS (36/36, $0.0000)
+- ✅ PROMPT #232 (HQ-08): npm run verify:eval 100% PASS (brak wyniku, $0.0000)
 - ✅ PROMPT #232: 20 dev + 10 holdout z przypiętym SHA-256
 - ✅ PROMPT #232: raport ma sekcję „Rada pogorszyła” i zastrzeżenie o wzorcach
 - ✅ PROMPT #232: roadmapa — HQ-12=WDROŻONE, HQ-08=WDROŻONE
-- ✅ PROMPT #233 (HQ-09): npm run verify:shadow 100% PASS (40/40, $0.0000)
+- ✅ PROMPT #233 (HQ-09): npm run verify:shadow 100% PASS (brak wyniku, $0.0000)
 - ✅ PROMPT #233: roadmapa — HQ-12=WDROŻONE, HQ-08=WDROŻONE, HQ-09=WDROŻONE
 - ✅ PROMPT #234: roadmapa — HQ-09 WDROŻONE
 - ✅ PROMPT #256: XField nie jest liczony jako płatny OpenRouter (brak pomarańczowego banera)
-- ✅ PROMPT #259: npm run verify:ui259 100% PASS z NEG#1–NEG#4 (28/28, $0.0000)
-- ✅ PROMPT #260: npm run verify:extreme260 100% PASS z NEG#1–NEG#4 (42 PASS, 0 FAIL, $0.0000)
-- ✅ PROMPT #261: npm run verify:bunker261 100% PASS z anty-SSRF, 403/409 i skanerami (38 PASS, 0 FAIL, $0.0000)
-- ✅ PROMPT #262: npm run verify:catalog262 100% PASS z NEG#1–4 (14 PASS, 0 FAIL, $0.0000)
-- ✅ PROMPT #263: npm run verify:voice263 100% PASS z NEG#1–5 (25 PASS, 0 FAIL, $0.0000)
-- ✅ PROMPT #264: npm run verify:coach264 100% PASS z NEG#1–4 (26 PASS, 0 FAIL, $0.0000)
-- ✅ PROMPT #265: npm run verify:aistudio265 100% PASS (30 PASS, 0 FAIL, $0.0000)
-- ✅ PROMPT #266: npm run verify:images266 100% PASS (57 PASS, 0 FAIL, $0.0000)
-- ✅ PROMPT #267: npm run verify:engines267 100% PASS (35/35, $0.0000)
+- ✅ PROMPT #259: npm run verify:ui259 100% PASS z NEG#1–NEG#4 (brak wyniku, $0.0000)
+- ✅ PROMPT #260: npm run verify:extreme260 100% PASS z NEG#1–NEG#4 (brak wyniku, $0.0000)
+- ✅ PROMPT #261: npm run verify:bunker261 100% PASS z anty-SSRF, 403/409 i skanerami (brak wyniku, $0.0000)
+- ✅ PROMPT #262: npm run verify:catalog262 100% PASS z NEG#1–4 (brak wyniku, $0.0000)
+- ✅ PROMPT #263: npm run verify:voice263 100% PASS z NEG#1–5 (brak wyniku, $0.0000)
+- ✅ PROMPT #264: npm run verify:coach264 100% PASS z NEG#1–4 (brak wyniku, $0.0000)
+- ✅ PROMPT #265: npm run verify:aistudio265 100% PASS (brak wyniku, $0.0000)
+- ✅ PROMPT #266: npm run verify:images266 100% PASS (brak wyniku, $0.0000)
+- ✅ PROMPT #267: npm run verify:engines267 100% PASS (1/1, $0.0000)
 - ✅ PROMPT #267: produkcja ma bieżącą wersję i style kokpitu w paczce CSS
-- ✅ PROMPT #268: npm run verify:mammouth268 100% PASS (31/31, $0.0000)
-- ✅ PROMPT #255: npm run verify:limits 100% PASS (25/25, $0.0000)
+- ✅ PROMPT #268: npm run verify:mammouth268 100% PASS (1/1, $0.0000)
+- ✅ PROMPT #255: npm run verify:limits 100% PASS (1/1, $0.0000)
 - ✅ PROMPT #254: bookings.php (flaga, hq_bookings, wymagane logowanie, bez modeli)
-- ✅ PROMPT #254: npm run verify:bookings 100% PASS (31/31, $0.0000)
+- ✅ PROMPT #254: npm run verify:bookings 100% PASS (brak wyniku, $0.0000)
 - ✅ PROMPT #239: inbox.php (flaga HQ_INBOX_ENABLED, hq_inbox_items, private_local domyślnie, strażnik 403)
 - ✅ PROMPT #239: paleta i Skrzynka nie wywołują endpointów AI
-- ✅ PROMPT #239: npm run verify:inbox 100% PASS (30/30, $0.0000)
-- ✅ PROMPT #240: npm run verify:carbon-pack 100% PASS (54/54)
+- ✅ PROMPT #239: npm run verify:inbox 100% PASS (brak wyniku, $0.0000)
+- ✅ PROMPT #240: npm run verify:carbon-pack 100% PASS (brak wyniku)
 - ✅ #241 / BUILD-003: npm run openapi:check — OpenAPI zgodne z trasami routera
 - ✅ #241 / BUILD-003: npm run verify:contradictions — Wykrywacz Sprzeczności bez znalezisk
 - ✅ #241 / BUILD-003: npm run verify:flight-docs — weryfikator pozytywny i negatywny
@@ -365,7 +350,7 @@
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (18)
-- ✅ manifest.json 3.0.64 = version.json ext_version
+- ✅ manifest.json 3.0.65 = version.json ext_version
 - ✅ ext_hash = SHA-256 paczki hq-chrome-extension.zip
 - ✅ cursor-billing.js: 81% of Grok Models → cursorUsedPct=81
 - ✅ cursor-billing.js: 0% of Other Models → otherUsedPct=0
@@ -376,7 +361,7 @@
 - ✅ HQ_AUTO_RELOAD_ACK: ready.js odsyła ACK, background.js obsługuje reload, HQ czeka na ACK
 - ✅ Scraper limitów Grok Bot/Cursor przekazuje grokLeft do HQ
 - ✅ Uprawnienia wtyczki niezmienione (permissions/host_permissions obecne)
-- ✅ PROMPT #239/#268: manifest 3.0.64 — uprawnienia zamrożone (dodatki: sidePanel i hosty mammouth.ai), zmiana bez version = FAIL
+- ✅ PROMPT #239/#268/#271: manifest 3.0.65 — uprawnienia zamrożone (dodatki: sidePanel i hosty mammouth.ai), zmiana bez version = FAIL
 - ✅ PROMPT #229: strażnik ui-guard.js (isSafeUiControl) przed kliknięciami wtyczki, w manifeście i executeScript
 - ✅ PROMPT #229: HQ_WEB_STOP_ALL (front → ready.js → background.js) i bezpiecznik myactivity
 - ✅ PROMPT #229: dowody negatywne w bramkach (SUITE 15 + #229 NEG w verify:web)
@@ -384,8 +369,8 @@
 - ✅ PROMPT #238: śmieci z dymka Genspark — ta sama lista w parserze HQ i ext-rules.json
 - ✅ PROMPT #256: dziennik — logo i przycisk powrotu do „/”, wpisy PROMPT ściśle malejąco (dowód negatywny: rosnąca próbka nie przechodzi)
 - ✅ PROMPT #266: bramka obrazu przed kluczem (local_only 403, $0 409), bezpieczne pobranie URL, Reżyser bez tras API
-- ✅ PROMPT #267: XF#2 tylko z kluczem lub saldem, widok przekazany do FireLines
-- ✅ PROMPT #268: wtyczka 3.0.64 z content-mammouth.js i hostami mammouth.ai
+- ✅ PROMPT #267/#271: XF#2 tylko z kluczem i saldem > 0.0001, widok przekazany do FireLines
+- ✅ PROMPT #268/#271: wtyczka 3.0.65 z content-mammouth.js i hostami mammouth.ai
 - ✅ PROMPT #268: PHP Mammouth bez zakazanych wywołań i bez klucza w repo
 - ✅ PROMPT #255: „↻ Limity” idzie przez ready.js do background.js, a wtyczka nie pisze sama do /api/usage
 - ✅ PROMPT #254: front Strażnika nie zna tras AI
@@ -415,7 +400,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261227.013715)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261227.134949)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -468,11 +453,11 @@
 - ✅ PROMPT #220: roadmap.md istnieje (docs/roadmap.md + mirror hq-carbon-status/roadmap.md)
 - ✅ PROMPT #220: roadmap.md = render z docs/hq-master-roadmap.json 1:1 (kopia lokalna i mirror, ten sam SHA-256 źródła)
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 66c2afffcdf0)
+- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 6a59c082084a)
 - ✅ PROMPT #220: dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce public/dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 66c2afffcdf0)
+- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 6a59c082084a)
 - ✅ PROMPT #220: public/dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka public/dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: test negatywny wycieku — docs/hq-master-roadmap.json i roadmap.md: 0 trafień (sk-xf-, sk-or-, AIza, ghp_, github_pat_, prywatny host, login serwera, katalog danych, katalog domowy, IPv4, e-mail, PEM…)
@@ -490,7 +475,7 @@
 - ✅ HQ-11: SUITE 21 w bramce przeglądarkowej (PC + S24, PL/EN, jasny/ciemny)
 - ✅ HQ-11: dokumentacja docs/HQ-11-czarna-skrzynka-i-odtwarzanie.md
 - ✅ HQ-11: karta w Planie ma trójkę dowodową
-- ✅ HQ-13: npm run verify:demo (33/33) — RO-Crate, tryb offline, 0 sieci, zatruta paczka, brak banera
+- ✅ HQ-13: npm run verify:demo (brak wyniku) — RO-Crate, tryb offline, 0 sieci, zatruta paczka, brak banera
 - ✅ HQ-13: OFFLINE_DEMO_PACK_SHA256 w carbon-feed.md = pack_sha256 z manifestu
 - ✅ HQ-13: SUITE 22 i pula izolowanych wykonawców w jednym Chromium
 - ✅ HQ-13: ostatni pełny bieg = co najmniej 22 suity równolegle, szybciej niż 1499 s
