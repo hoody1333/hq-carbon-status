@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-27 12:53:21 UTC
-- **GENERATED_WARSAW:** 2026-12-27 13:53:21 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261227.134949
+- **GENERATED_UTC:** 2026-12-27 13:13:42 UTC
+- **GENERATED_WARSAW:** 2026-12-27 14:13:42 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261227.140844
 - **EXT_VERSION:** 3.0.65
-- **EXT_HASH:** 52372432c45203b3a1c8f4db3e08e19e102848075ea25ab2388e7cea3d8eff55
-- **OFFLINE_DEMO_PACK_SHA256:** 810a230908126372ae04ff4d2062cdcc06af02bc37b7331ace7988457fa94191
-- **RELEASE_SBOM_SHA256:** 2fd0280d37a51603ca055f4714a524530c03ae12d481c60acf2a1938cee7d257
-- **LAST_DEPLOYED_PROMPT:** #271
+- **EXT_HASH:** 695080c25762d6cf20e522bda16c1ea3c4601bfb3342fec634f87e14f4522a2f
+- **OFFLINE_DEMO_PACK_SHA256:** d90f98bf00a09b139fd68f9dba5930e629264bf15685f9b521864750c28c4470
+- **RELEASE_SBOM_SHA256:** a15bfa10ae58af45753e3ace878d4049ce4754a1ac49b5e0cae1d7ffa4bfef92
+- **LAST_DEPLOYED_PROMPT:** #272
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #272
-- **TOTAL_WORKLOG_ENTRIES:** 319
+- **NEXT_FREE_PROMPT:** #273
+- **TOTAL_WORKLOG_ENTRIES:** 320
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #272 | 2026-12-27 14:08 | v1.20261227.140844 | commit: `2a1fe90`
+PROMPT #272: naprawa zgniecionego kafelka OpenRouter (klikaly naglowek + kolumna Regolo/Gonka) oraz osobny wybor kazdego dostawcy Extreme/Free z wlasna lista modeli i cen. Wtyczka 3.0.65 bez zmian.
 
 ### #271 | 2026-12-27 13:49 | v1.20261227.134949 | commit: `caa7e26`
 PROMPT #271: pasek HQ Mammouth na body bez mrugania, ramka Oryginał, kokpit Gemini/XF#2/modal Extreme Pro, radar kluczy HIGH; wtyczka 3.0.65.
@@ -140,11 +143,9 @@ PROMPT #249: RE-007: „Zapisz jako przepis” w zakładce 🔬 RE — sama meto
 ### #248 | 2026-12-24 10:37 | v1.20261224.103721 | commit: `2fde409`
 PROMPT #248: RE-006: „Inwentaryzacja wydania” w zakładce 🔬 RE — SBOM HQ w CycloneDX 1.5 i SPDX 2.3 (4 warstwy) z RELEASE_SBOM_SHA256, spis package-lock.json, composer.lock i ZIP z licencjami i notami Copyright, materiał wyłącznie techniczny; szlif: zdjęcia JPEG EXIF jako fmt/645, przycisk „Widok Telefon” prostokątny i nie zasłania RE; 5 kart RE WDROŻONE; verify:re-sbom, SUITE 33
 
-### #247 | 2026-12-24 03:37 | v1.20261224.033706 | commit: `e831a74`
-PROMPT #247: RE-005: „Zajrzyj do środka formatu” w zakładce 🔬 RE — identyfikator PRONOM PUID, drzewo pól binarnych z offsetami i podgląd hex, definicje .ksy tylko ze zweryfikowaną otwartą licencją i zgodnym SHA-256; nieznany plik = niejednoznaczny; verify:re-binary, SUITE 32. Wtyczka 3.0.60 bez zmian. Zero wywołań AI.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #272 | 2026-12-27 | PROMPT #272: naprawa zgniecionego kafelka OpenRouter (klikaly naglowek + kolumna Regolo/Gonka) oraz osobny wybor kazdego dostawcy Extreme/Free z wlasna...
 - #271 | 2026-12-27 | PROMPT #271: pasek HQ Mammouth na body bez mrugania, ramka Oryginał, kokpit Gemini/XF#2/modal Extreme Pro, radar kluczy HIGH; wtyczka 3.0.65.
 - #270 | 2026-12-27 | PROMPT #270: kompaktowa ikona 🌐 obok ↻ Limity na kaflach #1 SILNIKI (bez nakładania na „0 dziś”), saldo Mammouth z puli $9.00/mies.
 - #269 | 2026-12-26 | PROMPT #269: jednolity kompozytor Czat HQ dla wszystkich silników w #1 SILNIKI (klik kafelka nigdy nie otwiera osadzonego webchatu), opcjonalny „🌐 Oryg...
