@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-28 12:19:51 UTC
-- **GENERATED_WARSAW:** 2026-12-28 13:19:51 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261228.131414
+- **GENERATED_UTC:** 2026-12-28 16:39:13 UTC
+- **GENERATED_WARSAW:** 2026-12-28 17:39:13 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261228.173542
 - **EXT_VERSION:** 3.0.67
 - **EXT_HASH:** 15b02d18f258dd2f53189318f504bfa5abb3400596564221dfbfab8b571fc889
-- **OFFLINE_DEMO_PACK_SHA256:** a964a1872d19bce4299bdc347ecfe00bce0cff2a9c8c789c0595ffeeb4e1e6f8
-- **RELEASE_SBOM_SHA256:** f368b63dbf2771ea2b842b7e4ed351e4408a88ffc513a3772f1d640168fd3137
-- **LAST_DEPLOYED_PROMPT:** #282
+- **OFFLINE_DEMO_PACK_SHA256:** f48995b59ba1dac6ab812f01e96328a50b5c11326cb5aba6e7cd618543b21671
+- **RELEASE_SBOM_SHA256:** d908efaac1a56f839d7d19e4291ad36dabc63e986040cba4272c6f3561d932fd
+- **LAST_DEPLOYED_PROMPT:** #283
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #283
-- **TOTAL_WORKLOG_ENTRIES:** 330
+- **NEXT_FREE_PROMPT:** #284
+- **TOTAL_WORKLOG_ENTRIES:** 331
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #283 | 2026-12-28 17:35 | v1.20261228.173542 | commit: `36ce3be`
+PROMPT #283: Poligon Extreme Pro — karty kluczy z kolejka zapasowa, zywy test 0 USD, Uncensored Priority Queue, detektor kazan, ranking skutecznosc vs koszt, koszyk OpenRouter, oczko 28px i znacznik Mammouth 58%; wtyczka 3.0.67 bez zmian.
 
 ### #282 | 2026-12-28 13:14 | v1.20261228.131414 | commit: `6a1ce9b`
 PROMPT #282: Paski Paliwa 3D w #1 SILNIKI oraz zywe saldo XField #1 z GET /api/v1/key; prepaid 0.00 USD z czerwona sygnalizacja; wtyczka 3.0.67 bez zmian.
@@ -140,11 +143,9 @@ PROMPT #260: OpenUncensored i Venice AI Private/TEE z żywym saldem, na kafelku 
 ### #259 | 2026-12-25 19:35 | v1.20261225.193532 | commit: `6cb77bf`
 PROMPT #259: przełączniki bez skoku wiersza, stałe kolory rodzin przycisków, powrót z dziennika do HQ, jedno okno i Korekta Auto-Doboru, zwarta klikalna Kolejka Batch; SUITE 43
 
-### #258 | 2026-12-25 15:33 | v1.20261225.153313 | commit: `96740e2`
-PROMPT #258: Regolo EU i Gonka (darmowe pule bez karty) oraz Oathbreaker (6 modeli, saldo na klik); kafel Extreme Pro ukrywa Entrim bez klucza; SUITE 42
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #283 | 2026-12-28 | PROMPT #283: Poligon Extreme Pro — karty kluczy z kolejka zapasowa, zywy test 0 USD, Uncensored Priority Queue, detektor kazan, ranking skutecznosc vs k...
 - #282 | 2026-12-28 | PROMPT #282: Paski Paliwa 3D w #1 SILNIKI oraz zywe saldo XField #1 z GET /api/v1/key; prepaid 0.00 USD z czerwona sygnalizacja; wtyczka 3.0.67 bez zmian.
 - #281 | 2026-12-28 | PROMPT #281: automatyczny odczyt i auto-wygaszanie 3-godzinnego limitu Mammouth Web; wtyczka 3.0.67 czysci stary pasek i cicho odswieza kafelek bez recz...
 - #280 | 2026-12-27 | PROMPT #280: naprawa poucinanych przyciskow WYŚLIJ/SEND, Głos/Voice, Web +ON i licznika tokenow; stala siatka PL/EN dla gornego paska, #2 i #3; wtyczka...
