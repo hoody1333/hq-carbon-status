@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-28 22:21:33 UTC
-- **GENERATED_WARSAW:** 2026-12-28 23:21:33 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261228.231637
+- **GENERATED_UTC:** 2026-12-28 23:14:05 UTC
+- **GENERATED_WARSAW:** 2026-12-29 00:14:05 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261229.000913
 - **EXT_VERSION:** 3.0.67
 - **EXT_HASH:** 15b02d18f258dd2f53189318f504bfa5abb3400596564221dfbfab8b571fc889
-- **OFFLINE_DEMO_PACK_SHA256:** 46e577b803ffbe4bd1d8730f867621c07a004a2b450fe773f156c629bba3c031
-- **RELEASE_SBOM_SHA256:** e6fa8037fde198efa645dc3e28558b70dcc637b10d18cc88d7c70fe3fe832018
-- **LAST_DEPLOYED_PROMPT:** #284
+- **OFFLINE_DEMO_PACK_SHA256:** 5c06498bd38e536f10c602b76942f3c19c148d06783d51add7abaa4bd3653a69
+- **RELEASE_SBOM_SHA256:** cfe1a406d4e89384db8b2ae217687d36c50ef3288018b92fe5310781ac2e50a9
+- **LAST_DEPLOYED_PROMPT:** #285
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #285
-- **TOTAL_WORKLOG_ENTRIES:** 332
+- **NEXT_FREE_PROMPT:** #286
+- **TOTAL_WORKLOG_ENTRIES:** 333
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #285 | 2026-12-29 00:09 | v1.20261229.000913 | commit: `421d968`
+PROMPT #285: pelny widok Extreme Pro, Venice 0.15/0.60 i kafelek bez wystajacego 0 dzis; wtyczka 3.0.67 bez zmian.
 
 ### #284 | 2026-12-28 23:16 | v1.20261228.231637 | commit: `a37e0f6`
 PROMPT #284: Refuseless i Abliterator.ai, matryca cennikow Extreme (USD/PLN, strzaly za ), 6 slotow kafelka; wtyczka 3.0.67 bez zmian.
@@ -140,11 +143,9 @@ PROMPT #262: katalog OpenRouter jako wyśrodkowana karta nad tłem, kolorowe zak
 ### #261 | 2026-12-26 00:32 | v1.20261226.003233 | commit: `d6cf424`
 PROMPT #261: natywne Abliteration.ai, menu 🛡️ Azyl AI z atlasem 20 dostawców Uncensored / Offshore / TEE i 3 uniwersalne Gniazda Bunkra (własne API zgodne z OpenAI, z ochroną anty-SSRF); SUITE 45, verify:bunker261
 
-### #260 | 2026-12-25 21:51 | v1.20261225.215156 | commit: `a4fefc5`
-PROMPT #260: OpenUncensored i Venice AI Private/TEE z żywym saldem, na kafelku tylko portfele z kluczem, oko w nagłówku Extreme Pro, paski Regolo i Gonka na OpenRouter, porządek w karcie XField, nowe prefiksy w strażniku sekretów; SUITE 44
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #285 | 2026-12-29 | PROMPT #285: pelny widok Extreme Pro, Venice 0.15/0.60 i kafelek bez wystajacego 0 dzis; wtyczka 3.0.67 bez zmian.
 - #284 | 2026-12-28 | PROMPT #284: Refuseless i Abliterator.ai, matryca cennikow Extreme (USD/PLN, strzaly za ), 6 slotow kafelka; wtyczka 3.0.67 bez zmian.
 - #283 | 2026-12-28 | PROMPT #283: Poligon Extreme Pro — karty kluczy z kolejka zapasowa, zywy test 0 USD, Uncensored Priority Queue, detektor kazan, ranking skutecznosc vs k...
 - #282 | 2026-12-28 | PROMPT #282: Paski Paliwa 3D w #1 SILNIKI oraz zywe saldo XField #1 z GET /api/v1/key; prepaid 0.00 USD z czerwona sygnalizacja; wtyczka 3.0.67 bez zmian.
