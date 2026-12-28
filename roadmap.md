@@ -1,10 +1,10 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-28 23:10 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #285
+- **ROADMAP_UPDATED:** 2026-12-29 00:28 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #286
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** 99789b76fad6022210c965a5ab6c58de6a6b9bbdb533fe297bdd487df177db70
+- **ROADMAP_SOURCE_SHA256:** f31b2ca6d99c6937c72088af26ebdf7bd5ac6dd7511ee5dc1846dc8f3adedab6
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania

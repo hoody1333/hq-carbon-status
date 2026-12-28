@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-29 00:14 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261229.000913
+- **WYGENEROWANO:** 2026-12-29 00:40 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261229.003629
 - **EXT_VERSION:** 3.0.67
-- **COMMIT:** 421d968
-- **WYNIK:** 462/462 kontroli — 100% PASS ✅
+- **COMMIT:** c640fe4
+- **WYNIK:** 455/464 kontroli — 98.1% ❌
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -14,12 +14,12 @@
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 9/9 | ✅ ZALICZONE |
 | 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 46/46 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
-| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 50/50 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
+| 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 51/51 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 31/31 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
-| 6 | Backend PHP + SQLite (read-only SSH) | 120/120 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
-| 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 41/41 | ✅ ZALICZONE |
-| 8 | Dziennik Prac + Carbon Feed | 141/141 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 6 | Backend PHP + SQLite (read-only SSH) | 121/121 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 40/41 | ❌ DO NAPRAWY |
+| 8 | Dziennik Prac + Carbon Feed | 133/141 | ❌ DO NAPRAWY |
 
 ## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
 
@@ -193,6 +193,7 @@
 - ✅ PROMPT #283: detektor, kolejka Extreme, oczko 28px, znacznik Mammouth 58%, wtyczka 3.0.67
 - ✅ PROMPT #284: Refuseless, Abliterator.ai, matryca cennikow, wtyczka 3.0.67
 - ✅ PROMPT #285: widok extreme, Venice 0.15/0.60, wtyczka 3.0.67
+- ✅ PROMPT #286: werdykt, scenariusze, slupki IN/CACHE/OUT, wtyczka 3.0.67
 
 ### 4. Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty
 - ✅ Czerwony WYŚLIJ = rubinowo-karmazynowe szkło (#f43f5e → #e11d48 → #be123c) + #ffffff !important
@@ -373,7 +374,8 @@
 - ✅ PROMPT #282: verify-fuel-282.mjs 100% PASS (39 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #283: verify-poligon-283.mjs 100% PASS (37 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #284: verify-extreme-284.mjs 100% PASS (35 PASS, 0 FAIL, $0.0000)
-- ✅ PROMPT #285: verify-extreme-285.mjs 100% PASS (brak wyniku, $0.0000)
+- ✅ PROMPT #285: verify-extreme-285.mjs 100% PASS (33 PASS, 0 FAIL, $0.0000)
+- ✅ PROMPT #286: verify-charts-286.mjs 100% PASS (30 PASS, 0 FAIL, $0.0000)
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (18)
@@ -394,7 +396,7 @@
 - ✅ PROMPT #229: dowody negatywne w bramkach (SUITE 15 + #229 NEG w verify:web)
 - ✅ PROMPT #230: SUITE 16 (promień, kontrast, duble, każdy przełącznik i oko) w bramce Chromium
 - ✅ PROMPT #238: śmieci z dymka Genspark — ta sama lista w parserze HQ i ext-rules.json
-- ✅ PROMPT #256: dziennik — logo i przycisk powrotu do „/”, wpisy PROMPT ściśle malejąco (dowód negatywny: rosnąca próbka nie przechodzi)
+- ❌ PROMPT #256: dziennik — logo i przycisk powrotu do „/”, wpisy PROMPT ściśle malejąco (dowód negatywny: rosnąca próbka nie przechodzi)
 - ✅ PROMPT #266: bramka obrazu przed kluczem (local_only 403, $0 409), bezpieczne pobranie URL, Reżyser bez tras API
 - ✅ PROMPT #267/#272/#273: XF#2 znika przy saldzie <= $0.0001, widok przekazany do FireLines
 - ✅ PROMPT #268/#271: wtyczka 3.0.67 z content-mammouth.js i hostami mammouth.ai
@@ -425,12 +427,12 @@
 - ✅ CHANGELOG.md: chronologia malejąca
 - ✅ CHANGELOG.md: godzina nagłówka = timeline.json
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
-- ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
+- ❌ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261229.000913)
+- ❌ Tabela Luka zawiera najnowszy wpis timeline (v1.20261229.003629)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
-- ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
+- ❌ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
 - ✅ carbon-feed.md: obie kopie identyczne
 - ✅ carbon-feed.md: zero unknown-date w nagłówkach wpisów
 - ✅ carbon-feed.md: 0 trafień bezpieczeństwa
@@ -479,12 +481,12 @@
 - ✅ PROMPT #220: źródło planu poprawne — 26 kart (Faza I 14 · II 4 · III 8), Kolejka #217–#221, 13 pól na kartę, 7 statusów, Zasada Zamknięcia z 8 elementami
 - ✅ PROMPT #220: roadmap.md istnieje (docs/roadmap.md + mirror hq-carbon-status/roadmap.md)
 - ✅ PROMPT #220: roadmap.md = render z docs/hq-master-roadmap.json 1:1 (kopia lokalna i mirror, ten sam SHA-256 źródła)
-- ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 99789b76fad6)
-- ✅ PROMPT #220: dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
+- ❌ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
+- ❌ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła f31b2ca6d99c)
+- ❌ PROMPT #220: dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce public/dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 99789b76fad6)
+- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła f31b2ca6d99c)
 - ✅ PROMPT #220: public/dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka public/dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: test negatywny wycieku — docs/hq-master-roadmap.json i roadmap.md: 0 trafień (sk-xf-, sk-or-, AIza, ghp_, github_pat_, prywatny host, login serwera, katalog danych, katalog domowy, IPv4, e-mail, PEM…)
@@ -557,6 +559,6 @@
 - ✅ #251: arkusz ui-251.css podpięty, bez 999px i blokady 100dvh/overflow:hidden
 - ✅ #251: SUITE 36 w bramce i ostatni pełny bieg = co najmniej 36 suit
 - ✅ #251: Master-Plan 26/26 WDROŻONE z trójką dowodową
-- ✅ #252: stopka dziennika bez PHP 8.1, licznik wpisów = nagłówek = timeline
+- ❌ #252: stopka dziennika bez PHP 8.1, licznik wpisów = nagłówek = timeline
 - ✅ #252 NEGATYWNY: zatruta stopka (PHP 8.1 + 237) = FAIL
-- ✅ #252: arkusz układu tabel wstrzyknięty, kolumny nowrap, bez 999px
+- ❌ #252: arkusz układu tabel wstrzyknięty, kolumny nowrap, bez 999px
