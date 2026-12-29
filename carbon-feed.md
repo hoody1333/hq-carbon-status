@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-28 23:41:08 UTC
-- **GENERATED_WARSAW:** 2026-12-29 00:41:08 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261229.003629
+- **GENERATED_UTC:** 2026-12-29 00:03:14 UTC
+- **GENERATED_WARSAW:** 2026-12-29 01:03:14 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261229.010048
 - **EXT_VERSION:** 3.0.67
 - **EXT_HASH:** 15b02d18f258dd2f53189318f504bfa5abb3400596564221dfbfab8b571fc889
-- **OFFLINE_DEMO_PACK_SHA256:** 72f35a990eff76a7f97f2630445bfd719b79cc4868884483b1db8a575d2b46eb
-- **RELEASE_SBOM_SHA256:** 11a85d829d65129af5083948b29ecefeac4c6b166409753f14ec8c100a8eeb54
-- **LAST_DEPLOYED_PROMPT:** #286
+- **OFFLINE_DEMO_PACK_SHA256:** 35991679f56f24f2956785e2b16478e5df64908cb7bb0a242fa8eaceeb179a04
+- **RELEASE_SBOM_SHA256:** 5a78ef4915e08a7584c643414a5eabbf27409e54c13cc500551842cc23966883
+- **LAST_DEPLOYED_PROMPT:** #287
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #287
-- **TOTAL_WORKLOG_ENTRIES:** 334
+- **NEXT_FREE_PROMPT:** #288
+- **TOTAL_WORKLOG_ENTRIES:** 335
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #287 | 2026-12-29 01:00 | v1.20261229.010048 | commit: `c176286`
+PROMPT #287: zwarty 1-wierszowy ranking dostawcow Extreme Pro, sort od najtanszego, NAJTANIEJ vs +X% / Yx drozej; wtyczka 3.0.67 bez zmian.
 
 ### #286 | 2026-12-29 00:36 | v1.20261229.003629 | commit: `c640fe4`
 PROMPT #286: wykresy 3D IN/CACHE/OUT, werdykt i zywy symulator sesji Extreme Pro; wtyczka 3.0.67 bez zmian.
@@ -140,11 +143,9 @@ PROMPT #264: Failover ma 3 stany i domyślnie próbuje tylko darmowych silników
 ### #263 | 2026-12-26 04:16 | v1.20261226.041646 | commit: `6d3005b`
 PROMPT #263: dyktowanie na S24 i PC przez Regolo Whisper (tekst wstawia się w kursorze, nigdy sam nie wysyła; Hub local_only blokuje chmurę), czytanie odpowiedzi na głos offline z tempem 1.0–1.5×, ▶️ Live Artifacts w piaskownicy bez dostępu do HQ i sieci, naprawiony dolny pasek zasłaniający kompozytor na S24 w EN; SUITE 47, verify:voice263
 
-### #262 | 2026-12-26 02:23 | v1.20261226.022353 | commit: `473ae9e`
-PROMPT #262: katalog OpenRouter jako wyśrodkowana karta nad tłem, kolorowe zakładki, równa siatka z sortowaniem w nagłówkach, poprawiony opis GLM 5.4, Karta Bojowa Modelu z 5 biegami i symulatorem kosztów w $ i zł, zamykanie okien kliknięciem w tło i Escape; SUITE 46, verify:catalog262
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #287 | 2026-12-29 | PROMPT #287: zwarty 1-wierszowy ranking dostawcow Extreme Pro, sort od najtanszego, NAJTANIEJ vs +X% / Yx drozej; wtyczka 3.0.67 bez zmian.
 - #286 | 2026-12-29 | PROMPT #286: wykresy 3D IN/CACHE/OUT, werdykt i zywy symulator sesji Extreme Pro; wtyczka 3.0.67 bez zmian.
 - #285 | 2026-12-29 | PROMPT #285: pelny widok Extreme Pro, Venice 0.15/0.60 i kafelek bez wystajacego 0 dzis; wtyczka 3.0.67 bez zmian.
 - #284 | 2026-12-28 | PROMPT #284: Refuseless i Abliterator.ai, matryca cennikow Extreme (USD/PLN, strzaly za ), 6 slotow kafelka; wtyczka 3.0.67 bez zmian.
