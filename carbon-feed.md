@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-29 15:49:23 UTC
-- **GENERATED_WARSAW:** 2026-12-29 16:49:23 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261229.164624
+- **GENERATED_UTC:** 2026-12-29 22:25:17 UTC
+- **GENERATED_WARSAW:** 2026-12-29 23:25:17 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261229.223445
 - **EXT_VERSION:** 3.0.67
 - **EXT_HASH:** 15b02d18f258dd2f53189318f504bfa5abb3400596564221dfbfab8b571fc889
-- **OFFLINE_DEMO_PACK_SHA256:** 377a85dd3a37cf4d476d95e8af888d21762ca33ee7ca4457396df04d6aadbc1b
-- **RELEASE_SBOM_SHA256:** aa0dd273b55af742de096d9a620055b8563019c8b3128b9419c17e2b8e076020
-- **LAST_DEPLOYED_PROMPT:** #290
+- **OFFLINE_DEMO_PACK_SHA256:** fa04945943c41f8c53ad4b4c24ccc9c7115820867fff1872073a258eddc56d49
+- **RELEASE_SBOM_SHA256:** efbadc1dd9eb4fbd1121c73ea97ea928e2e96ba5f5da31828d73c390aeaf3860
+- **LAST_DEPLOYED_PROMPT:** #291
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #291
-- **TOTAL_WORKLOG_ENTRIES:** 339
+- **NEXT_FREE_PROMPT:** #292
+- **TOTAL_WORKLOG_ENTRIES:** 340
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #291 | 2026-12-29 22:34 | v1.20261229.223445 | commit: `10d309f`
+PROMPT #291: kompleksowa modernizacja Extreme Pro — nieobciete przyciski + Wybierz (22px, overflow: visible), kolorowe pigulki cenowe z kwota PLN, mnoznikiem × i NAJDROZEJ + legenda, uczciwa kropka salda ($0.00 = ⚪ $0, >$0 = 🟢), SSOT stawek gora === dol, sortowanie IQ (76 > 72, kolumna 120px), Tarcza Prawdy Cenzury (Zero filtra API vs Filtr GPU), 4 nowi dostawcy (Lyber.ai micro-USDC, Featherless.ai, RedPill.ai TEE, UncensuredAI), X-OU-Strategy oraz pasek ratunkowy GPU (content_policy_violation, $0.00) w Czat HQ; wtyczka 3.0.67 bez zmian.
 
 ### #290 | 2026-12-29 16:46 | v1.20261229.164624 | commit: `a4a347c`
 PROMPT #290: dolny katalog Extreme w jednej linii 34 px na model i na oferte (widok zgrupowany i 128 ofert), osobna kolumna szybkosci, jeden kompaktowy przycisk kosztu + Portal · X gr (~Y / $10), wyrazne linie, zebra i hover; uczciwe klasy dla modeli bez pomiaru IQ (po modelach zmierzonych); wtyczka 3.0.67 bez zmian.
@@ -140,11 +143,9 @@ PROMPT #269: jednolity kompozytor Czat HQ dla wszystkich silników w #1 SILNIKI 
 ### #268 | 2026-12-26 16:47 | v1.20261226.164754 | commit: `ee79143`
 PROMPT #268: nowy silnik Mammouth na pozycji #2 w #1 SILNIKI (7 kolorowych kafli w jednym rzędzie, sekcja 168 px), Mammouth Web (abonament) i Mammouth API (pula miesięczna, blokowana przez $0.00 i Hub local_only), salda „Zostało X% (zużyte Y%)”, obrazy przez API, Sąd i Rada; wtyczka Chrome 3.0.63 (mammouth.ai: Modele rozumowania zamiast Auto, pin Carbon/Opus, licznik 3 h); SUITE 52, verify:mammouth268.
 
-### #267 | 2026-12-26 13:58 | v1.20261226.135800 | commit: `d2bf59f`
-PROMPT #267: Kokpit Myśliwca w #1 SILNIKI: kolorowe kafelki 3D w barwach marek (bez białych płacht), sekcja na PC ma 168 px wysokości, czytelne limity „Zostało X% (zużyte Y%)” z paskami, jedna plakietka [ AKTYWNY ] bez przesuwania sąsiadów, XF#2 ukryty bez klucza, na S24 szuflada #1 zwija się po wyjściu z czatu; SUITE 51, verify:engines267.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #291 | 2026-12-29 | PROMPT #291: kompleksowa modernizacja Extreme Pro — nieobciete przyciski + Wybierz (22px, overflow: visible), kolorowe pigulki cenowe z kwota PLN, mnozn...
 - #290 | 2026-12-29 | PROMPT #290: dolny katalog Extreme w jednej linii 34 px na model i na oferte (widok zgrupowany i 128 ofert), osobna kolumna szybkosci, jeden kompaktowy...
 - #289 | 2026-12-29 | PROMPT #289: oczka 👁️ z podpowiedzia i odznaki IQ/klasy na 10 kartach Extreme Pro, kokpit katalogu 1 model = 1 wiersz z 6 zakladkami i ludzkim kosztem...
 - #288 | 2026-12-29 | PROMPT #288: poprawa ukladu kafelkow #1 SILNIKI i kontrastu oraz zgodnosci weryfikatorow #260, #262, #267 i #268; wtyczka 3.0.67 bez zmian.

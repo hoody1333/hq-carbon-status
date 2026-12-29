@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-29 17:06 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261229.164624
+- **WYGENEROWANO:** 2026-12-30 00:28 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261229.223445
 - **EXT_VERSION:** 3.0.67
-- **COMMIT:** a4a347c
-- **WYNIK:** 487/487 kontroli — 100% PASS ✅
+- **COMMIT:** 10d309f
+- **WYNIK:** 487/488 kontroli — 99.8% ❌
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -17,9 +17,9 @@
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 55/55 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 31/31 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
-| 6 | Backend PHP + SQLite (read-only SSH) | 140/140 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
+| 6 | Backend PHP + SQLite (read-only SSH) | 141/141 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 41/41 | ✅ ZALICZONE |
-| 8 | Dziennik Prac + Carbon Feed | 141/141 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 8 | Dziennik Prac + Carbon Feed | 140/141 | ❌ DO NAPRAWY |
 
 ## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
 
@@ -284,7 +284,7 @@
 - ✅ PROMPT #222 (HQ-01): runtime PHP produkcji — HTTP 8.4.29 (wspierane alt-php84/85; CLI 8.1.34) (minimum HQ 8.1; plan migracji w docs/HQ-01-php-i-odtwarzanie.md)
 - ✅ PROMPT #222 (HQ-01): runbook podaje aktualną wersję runtime produkcji (8.1.34)
 - ✅ PROMPT #222 (HQ-01): scripts/dr-restore-drill.mjs + npm run verify:dr
-- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 6.106 ms, PHP 8.4.29, izolowana sieć, $0.0000)
+- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 6.518 ms, PHP 8.4.29, izolowana sieć, $0.0000)
 - ✅ PROMPT #222 (HQ-01) DOWÓD POZYTYWNY: odtworzona instancja — logowanie i sesja 365 dni, pieczęć SHA-512 = źródło, Hub + Master-Biblia, załącznik (SHA-256 bajtów), kolejka Batch in_progress, eksport Huba i DOCX, czat SSE na atrapie
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #1: usunięty plik załącznika → weryfikator zgłasza brak, endpoint media zwraca 404 (nie fałszywe 200)
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #2: ucięta / uszkodzona kopia SQLite → odmowa (integrity_check ≠ ok), brak pustej bazy w celu
@@ -399,6 +399,7 @@
 - ✅ PROMPT #288: verify-extreme-288.mjs 100% PASS (54 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #289: verify-extreme-289.mjs 100% PASS (54 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #290: verify-extreme-290.mjs 100% PASS (103 PASS, 0 FAIL, $0.0000)
+- ✅ PROMPT #291: verify-extreme-291.mjs 100% PASS (31 PASS, 0 FAIL, $0.0000)
 
 ### 7. Wtyczka Chrome 3.0.49 + ext-rules.json
 - ✅ node --check na wszystkich chrome-extension/*.js (18)
@@ -452,7 +453,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261229.164624)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261229.223445)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -505,18 +506,18 @@
 - ✅ PROMPT #220: roadmap.md istnieje (docs/roadmap.md + mirror hq-carbon-status/roadmap.md)
 - ✅ PROMPT #220: roadmap.md = render z docs/hq-master-roadmap.json 1:1 (kopia lokalna i mirror, ten sam SHA-256 źródła)
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła c492558db895)
+- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła a1811c46de60)
 - ✅ PROMPT #220: dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce public/dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła c492558db895)
+- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła a1811c46de60)
 - ✅ PROMPT #220: public/dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka public/dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: test negatywny wycieku — docs/hq-master-roadmap.json i roadmap.md: 0 trafień (sk-xf-, sk-or-, AIza, ghp_, github_pat_, prywatny host, login serwera, katalog danych, katalog domowy, IPv4, e-mail, PEM…)
 - ✅ PROMPT #220: DOWÓD NEGATYWNY — strażnik odrzuca 13 zatrutych próbek (klucze OR/XField/Google/GitHub, host, login, katalog danych, IPv4, e-mail, PEM) oraz zatrutą kartę wstrzykniętą do źródła; czysty tekst przechodzi
 - ✅ PROMPT #220: nagłówek carbon-feed.md zawiera ROADMAP_RAW_MIRROR: https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md (wszystkie kopie)
 - ✅ PROMPT #220 (zasada HQ-00/HQ-10): zmiany ROADMAP-TAB nie dotykają src/*, server/api/*, chrome-extension/* ani public/version.json (1 commit(ów) ROADMAP-TAB)
-- ✅ PROMPT #235 (HQ-10): npm run verify:feed 100% PASS (17/17) — parytet, biała lista, 12 zatrutych próbek, anty-bump, brak dowodu
+- ❌ PROMPT #235 (HQ-10): npm run verify:feed 100% PASS (16/17) — parytet, biała lista, 12 zatrutych próbek, anty-bump, brak dowodu
 - ✅ PROMPT #235: npm run docs:sync nie przebudowuje aplikacji
 - ✅ PROMPT #235: roadmapa — HQ-10=WDROŻONE
 - ✅ HQ-11: npm run verify:blackbox istnieje
