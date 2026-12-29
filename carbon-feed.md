@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-29 11:04:23 UTC
-- **GENERATED_WARSAW:** 2026-12-29 12:04:23 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261229.112739
+- **GENERATED_UTC:** 2026-12-29 15:49:23 UTC
+- **GENERATED_WARSAW:** 2026-12-29 16:49:23 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261229.164624
 - **EXT_VERSION:** 3.0.67
 - **EXT_HASH:** 15b02d18f258dd2f53189318f504bfa5abb3400596564221dfbfab8b571fc889
-- **OFFLINE_DEMO_PACK_SHA256:** 208851ee5d1e49cc2b86310ebe60bc9bb2782a4004db4eae86854c563165ff34
-- **RELEASE_SBOM_SHA256:** 0128258d55ef102c0ba7068de4e049243251f4a31abce2c978497e6bf1fa001c
-- **LAST_DEPLOYED_PROMPT:** #289
+- **OFFLINE_DEMO_PACK_SHA256:** 377a85dd3a37cf4d476d95e8af888d21762ca33ee7ca4457396df04d6aadbc1b
+- **RELEASE_SBOM_SHA256:** aa0dd273b55af742de096d9a620055b8563019c8b3128b9419c17e2b8e076020
+- **LAST_DEPLOYED_PROMPT:** #290
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #290
-- **TOTAL_WORKLOG_ENTRIES:** 338
+- **NEXT_FREE_PROMPT:** #291
+- **TOTAL_WORKLOG_ENTRIES:** 339
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #290 | 2026-12-29 16:46 | v1.20261229.164624 | commit: `a4a347c`
+PROMPT #290: dolny katalog Extreme w jednej linii 34 px na model i na oferte (widok zgrupowany i 128 ofert), osobna kolumna szybkosci, jeden kompaktowy przycisk kosztu + Portal · X gr (~Y / $10), wyrazne linie, zebra i hover; uczciwe klasy dla modeli bez pomiaru IQ (po modelach zmierzonych); wtyczka 3.0.67 bez zmian.
 
 ### #289 | 2026-12-29 11:27 | v1.20261229.112739 | commit: `7d1f4b8`
 PROMPT #289: oczka 👁️ z podpowiedzia i odznaki IQ/klasy na 10 kartach Extreme Pro, kokpit katalogu 1 model = 1 wiersz z 6 zakladkami i ludzkim kosztem sesji, rankings.json w zywym skanerze; wtyczka 3.0.67 bez zmian.
@@ -140,11 +143,9 @@ PROMPT #268: nowy silnik Mammouth na pozycji #2 w #1 SILNIKI (7 kolorowych kafli
 ### #267 | 2026-12-26 13:58 | v1.20261226.135800 | commit: `d2bf59f`
 PROMPT #267: Kokpit Myśliwca w #1 SILNIKI: kolorowe kafelki 3D w barwach marek (bez białych płacht), sekcja na PC ma 168 px wysokości, czytelne limity „Zostało X% (zużyte Y%)” z paskami, jedna plakietka [ AKTYWNY ] bez przesuwania sąsiadów, XF#2 ukryty bez klucza, na S24 szuflada #1 zwija się po wyjściu z czatu; SUITE 51, verify:engines267.
 
-### #266 | 2026-12-26 11:03 | v1.20261226.110300 | commit: `a72ee12`
-PROMPT #266: Obraz AI & Wideo 2.0: generowanie przez Regolo Qwen-Image ($0.0000 w trialu), OpenUncensored i Venice (płatne, blokada $0.00 je zatrzymuje, Hub local_only blokuje wszystkie); nowy Reżyser Scen i Kamer z szablonem Klip Hero HQ by LukJohn.com (16:9 i 9:16, 0 wywołań AI); przycisk 📄 Raport VIP przy odpowiedziach i werdyktach Rady (HTML / druk do PDF, z wycinaniem sekretów).
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #290 | 2026-12-29 | PROMPT #290: dolny katalog Extreme w jednej linii 34 px na model i na oferte (widok zgrupowany i 128 ofert), osobna kolumna szybkosci, jeden kompaktowy...
 - #289 | 2026-12-29 | PROMPT #289: oczka 👁️ z podpowiedzia i odznaki IQ/klasy na 10 kartach Extreme Pro, kokpit katalogu 1 model = 1 wiersz z 6 zakladkami i ludzkim kosztem...
 - #288 | 2026-12-29 | PROMPT #288: poprawa ukladu kafelkow #1 SILNIKI i kontrastu oraz zgodnosci weryfikatorow #260, #262, #267 i #268; wtyczka 3.0.67 bez zmian.
 - #288 | 2026-12-29 | PROMPT #288: pelny katalog Extreme Pro — 10 grup porownawczych z XField i Amazon Ergo 1.0, tabela 128 pozycji z filtrem, przycisk zywej aktualizacji cen...
