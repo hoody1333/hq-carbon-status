@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-29 05:45:12 UTC
-- **GENERATED_WARSAW:** 2026-12-29 06:45:12 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261229.061736
+- **GENERATED_UTC:** 2026-12-29 11:04:23 UTC
+- **GENERATED_WARSAW:** 2026-12-29 12:04:23 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261229.112739
 - **EXT_VERSION:** 3.0.67
 - **EXT_HASH:** 15b02d18f258dd2f53189318f504bfa5abb3400596564221dfbfab8b571fc889
-- **OFFLINE_DEMO_PACK_SHA256:** de912d8e368bb1a937030015438e25c98980d8b9226bcd5b235f435d88ef771c
-- **RELEASE_SBOM_SHA256:** 924f2e7b20ca679011420a125fb23100effe1297240f13fb9e3dbfc913180a32
-- **LAST_DEPLOYED_PROMPT:** #288
+- **OFFLINE_DEMO_PACK_SHA256:** 208851ee5d1e49cc2b86310ebe60bc9bb2782a4004db4eae86854c563165ff34
+- **RELEASE_SBOM_SHA256:** 0128258d55ef102c0ba7068de4e049243251f4a31abce2c978497e6bf1fa001c
+- **LAST_DEPLOYED_PROMPT:** #289
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #289
-- **TOTAL_WORKLOG_ENTRIES:** 337
+- **NEXT_FREE_PROMPT:** #290
+- **TOTAL_WORKLOG_ENTRIES:** 338
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #289 | 2026-12-29 11:27 | v1.20261229.112739 | commit: `7d1f4b8`
+PROMPT #289: oczka 👁️ z podpowiedzia i odznaki IQ/klasy na 10 kartach Extreme Pro, kokpit katalogu 1 model = 1 wiersz z 6 zakladkami i ludzkim kosztem sesji, rankings.json w zywym skanerze; wtyczka 3.0.67 bez zmian.
 
 ### #288 | 2026-12-29 06:17 | v1.20261229.061736 | commit: `2312dd7`
 PROMPT #288: poprawa ukladu kafelkow #1 SILNIKI i kontrastu oraz zgodnosci weryfikatorow #260, #262, #267 i #268; wtyczka 3.0.67 bez zmian.
@@ -140,11 +143,9 @@ PROMPT #267: Kokpit Myśliwca w #1 SILNIKI: kolorowe kafelki 3D w barwach marek 
 ### #266 | 2026-12-26 11:03 | v1.20261226.110300 | commit: `a72ee12`
 PROMPT #266: Obraz AI & Wideo 2.0: generowanie przez Regolo Qwen-Image ($0.0000 w trialu), OpenUncensored i Venice (płatne, blokada $0.00 je zatrzymuje, Hub local_only blokuje wszystkie); nowy Reżyser Scen i Kamer z szablonem Klip Hero HQ by LukJohn.com (16:9 i 9:16, 0 wywołań AI); przycisk 📄 Raport VIP przy odpowiedziach i werdyktach Rady (HTML / druk do PDF, z wycinaniem sekretów).
 
-### #265 | 2026-12-26 08:17 | v1.20261226.081700 | commit: `58083ef`
-PROMPT #265: darmowe AI Studio ma teraz trzy modele (Helium, Hydrogen, Gemini 3.8 Flash, $0.0000, bez płatnej wyszukiwarki); osobne, płatne gniazdo ⚡ Google Carbon FLEX -50% z własnym kluczem (puste i zwinięte, dopóki go nie zapiszesz; blokada $0.00 i Hub local_only je zatrzymują); Optymalizator i Mózg dyktują tym samym mikrofonem co czat (WAV 16 kHz), a do AI wysyła tylko ➤ WYŚLIJ.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #289 | 2026-12-29 | PROMPT #289: oczka 👁️ z podpowiedzia i odznaki IQ/klasy na 10 kartach Extreme Pro, kokpit katalogu 1 model = 1 wiersz z 6 zakladkami i ludzkim kosztem...
 - #288 | 2026-12-29 | PROMPT #288: poprawa ukladu kafelkow #1 SILNIKI i kontrastu oraz zgodnosci weryfikatorow #260, #262, #267 i #268; wtyczka 3.0.67 bez zmian.
 - #288 | 2026-12-29 | PROMPT #288: pelny katalog Extreme Pro — 10 grup porownawczych z XField i Amazon Ergo 1.0, tabela 128 pozycji z filtrem, przycisk zywej aktualizacji cen...
 - #287 | 2026-12-29 | PROMPT #287: zwarty 1-wierszowy ranking dostawcow Extreme Pro, sort od najtanszego, NAJTANIEJ vs +X% / Yx drozej; wtyczka 3.0.67 bez zmian.

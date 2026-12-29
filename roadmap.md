@@ -2,9 +2,9 @@
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
 - **ROADMAP_UPDATED:** 2026-12-29 05:39 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #288
+- **ROADMAP_PROMPT:** #289
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** 0036e186899fe530607667f6cea8920093c9628438198744752b1040336096a1
+- **ROADMAP_SOURCE_SHA256:** 6608657f1f7c817bf66d9a9cae2e5165c0d119c41d6f3f830d6329de6524d882
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
