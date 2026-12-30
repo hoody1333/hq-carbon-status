@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-30 16:52:34 UTC
-- **GENERATED_WARSAW:** 2026-12-30 17:52:34 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261230.170654
-- **EXT_VERSION:** 3.0.72
-- **EXT_HASH:** 367d927052314705112338c4ab8c6941f98956f727884baf116179518daf7934
-- **OFFLINE_DEMO_PACK_SHA256:** 90b1ebe0fd79f392b6f50518fcc5b2314ee25e1fcc997da4585a3f894738c68f
-- **RELEASE_SBOM_SHA256:** 5d9a2c1a586a6ec403ca0d42f1d3a3d4913207f7523cd14843b6909968203c30
-- **LAST_DEPLOYED_PROMPT:** #299
+- **GENERATED_UTC:** 2026-12-30 22:01:59 UTC
+- **GENERATED_WARSAW:** 2026-12-30 23:01:59 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261230.183926
+- **EXT_VERSION:** 3.0.73
+- **EXT_HASH:** 1e6f576d6a492256dbec9438ee703260214201cb2f441412804e194ae1604eb2
+- **OFFLINE_DEMO_PACK_SHA256:** c20ffa846f898987c15b4d5ec9c2c871fd59410250bcd01bb391ab6b5bb30973
+- **RELEASE_SBOM_SHA256:** f150193967d9d420400ed695e99b6684f1dc1b1939dd1e15c0209ffcc076a089
+- **LAST_DEPLOYED_PROMPT:** #300
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #300
-- **TOTAL_WORKLOG_ENTRIES:** 350
+- **NEXT_FREE_PROMPT:** #301
+- **TOTAL_WORKLOG_ENTRIES:** 351
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -58,7 +58,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.72):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.73):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #300 | 2026-12-30 18:39 | v1.20261230.183926 | commit: `1a3c248`
+PROMPT #300 (jubileusz): desktop [⚡ Easy | 🎛️ Med | 🚀 Full], domyślnie Med; pusty Pilot oszczędności w Full zwinięty do 28 px. Zawsze widoczna ⚡ Sztafeta na PC z 4 kafelkami. Wtyczka Chrome 3.0.73: ciche odświeżanie limitu Mammouth bez otwierania kart, ulepszone selektory Live Sync i ręczne 📥 Zassij otwarte karty teraz (1-klik). Wdrożono 30.12.2026 o 23:01 (czas warszawski), commit 1a3c248. Pełny verify:browser: 53 suity, 0 porażek, 0 baboli wizualnych, 0 błędów konsoli (4949 kliknięć); wcześniejsze przebiegi miały 281, 203 i 34 porażki w starszych suitach hq257/hq265/hq267/hq268, które nie nadążały za zamierzonymi zmianami UI z #277/#298 (hq257 padał też na czystym #299), dostosowano je bez osłabiania asercji. Koszt API $0.0000.
 
 ### #299 | 2026-12-30 17:06 | v1.20261230.170654 | commit: `ceb7de0`
 PROMPT #299: naprawa geometrii S24 Ultra (1A: ➤ WYŚLIJ w 100% wewnątrz kapsuły na 360/384px; 1B: kompozytor na dole nad Tab Bar także na pustym czacie Easy/Med; 1C: nieucięta szuflada modeli w 3 grupach DARMOWE $0 / TWOJE PAKIETY API / ZSYNCHRONIZOWANE Z PC + usunięto błędną etykietę Recursive: Flint Lates) oraz PC Live Auto-Sync (wtyczka Chrome 3.0.72 z MutationObserver + 4s debounce + canvas 1024px/0.72 max 3 obrazy, endpoint server/api/live-sync.php z darmowym OCR $0.00 i Roboczym Hubem Live, widoki Live z PC + przejęcie 0/80 obrazów). Desktop: #1 SILNIKI 161 px, przesunięcie 0.00 px. Koszt API $0.0000.
@@ -140,11 +143,9 @@ PROMPT #280: naprawa poucinanych przyciskow WYŚLIJ/SEND, Głos/Voice, Web +ON i
 ### #279 | 2026-12-27 20:12 | v1.20261227.201238 | commit: `c153e87`
 PROMPT #279: 100% zoom 1920px — skrocone chipy bezpiecznikow (XF#1/Oath/OpenUnc + —), krotki przycisk Modele/Models, stale szerokosci PL/EN, siatka Extreme Pro 10px; wtyczka 3.0.66 bez zmian.
 
-### #278 | 2026-12-27 19:29 | v1.20261227.192955 | commit: `9074d6f`
-PROMPT #278: wtyczka 3.0.66 usuwa pasek Mammouth, nie nadpisuje recznie wybranego modelu, mapuje Fable 5.2 i Astre przy wysylce z HQ; EN no key i Gemini Web only.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #300 | 2026-12-30 | PROMPT #300 (jubileusz): desktop [⚡ Easy | 🎛️ Med | 🚀 Full], domyślnie Med; pusty Pilot oszczędności w Full zwinięty do 28 px.
 - #299 | 2026-12-30 | PROMPT #299: naprawa geometrii S24 Ultra (1A: ➤ WYŚLIJ w 100% wewnątrz kapsuły na 360/384px; 1B: kompozytor na dole nad Tab Bar także na pustym czacie E...
 - #298 | 2026-12-30 | PROMPT #298: wdrożenie poprawki serwera — skompresowana historia lub ręczna Kapsuła Sztafety jest faktycznie przekazywana do modelu API.
 - #298 | 2026-12-30 | PROMPT #298: (1) Prawdziwa powłoka mobilna HQ Pocket Pro (Easy / Med / Full) aktywowana automatycznie na realnym viewporcie <= 820px (hook useMobileShel...
