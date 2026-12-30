@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-30 10:14:31 UTC
-- **GENERATED_WARSAW:** 2026-12-30 11:14:31 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261230.110137
+- **GENERATED_UTC:** 2026-12-30 14:10:03 UTC
+- **GENERATED_WARSAW:** 2026-12-30 15:10:03 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261230.150015
 - **EXT_VERSION:** 3.0.71
 - **EXT_HASH:** a6e982e75b9b124a30b9a14b2ba8084f24576c2ab48e7a815b3f495f03a164a2
-- **OFFLINE_DEMO_PACK_SHA256:** bf37fd65a27d0d1e40a9c0a88a0b313738663a65485f5f43e876e21610d17dea
-- **RELEASE_SBOM_SHA256:** 17b7ef35afb3c06755febae52c32ae65a71e93e1b5bdbc59f425d50910cecd83
-- **LAST_DEPLOYED_PROMPT:** #297
+- **OFFLINE_DEMO_PACK_SHA256:** f3b11bb92be7c040592731ffda54eaa811289786355c743ef699cf59c650b707
+- **RELEASE_SBOM_SHA256:** c675c6f74ffaa08a74bc4d1dea80bdb60d1cc02bf7f38081053894d1450735d5
+- **LAST_DEPLOYED_PROMPT:** #298
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #298
-- **TOTAL_WORKLOG_ENTRIES:** 347
+- **NEXT_FREE_PROMPT:** #299
+- **TOTAL_WORKLOG_ENTRIES:** 349
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,12 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #298 | 2026-12-30 15:00 | v1.20261230.150015 | commit: `f2e107a`
+PROMPT #298: wdrożenie poprawki serwera — skompresowana historia lub ręczna Kapsuła Sztafety jest faktycznie przekazywana do modelu API. Dostosowano testy HQ-255, HQ-267 i HQ-268 do automatycznej powłoki mobilnej, zachowując wszystkie asercje desktopu. Desktop: #1 SILNIKI 164 px, przesunięcie 0.00 px. Wtyczka Chrome 3.0.71 bez zmian. Koszt API $0.0000.
+
+### #298 | 2026-12-30 14:26 | v1.20261230.142621 | commit: `d84ad7b`
+PROMPT #298: (1) Prawdziwa powłoka mobilna HQ Pocket Pro (Easy / Med / Full) aktywowana automatycznie na realnym viewporcie <= 820px (hook useMobileShell() na matchMedia('(max-width: 820px)') + resize/orientationchange + jawny przełącznik 'Wymuś pełny pulpit PC' w menu ⋯). Fizyczne odcięcie JSX (brak w DOM) starego paska header.app-header, ViewSwitch (Widok: Pełny/Prosty), desktopowego .hq272-provider-bar i kreatora Krok 1..4 przy wspólnym stanie rozmowy; 50px topbar, 56px bottom tab bar, 16px kompozytor ponad paskiem zakładek (0 overlap, 0 overflow), 1-rzędowy pasek Med z 🧲 Sztafeta, 4 akordeony Full (w tym Extreme Pro 1-kolumnowy). (2) Sztafeta Kontekstu bez Huba (src/context-relay.mjs + src/chat.tsx + server/api/chat.php): przenoszenie historii przy zmianie silnika w trakcie rozmowy (API: prepareRelayMessages z kompresją [PAMIĘĆ POPRZEDNIEJ CZĘŚCI ROZMOWY] i ostatnimi 8–10 wiadomościami; Web: buildRelayCapsule $0), pigułka ciągłości (🔗 Ciągłość / ⚡ Sztafeta aktywna), Pasek Ratunkowy na błędy limitu 429/402/3h/timeout (0 samoistnych POST, respektuje zeroSpendLock HTTP 409) oraz Odchudzacz 80 Obrazów (hq_slim_history_images <= 3 ostatnie tury binarne + 🧲 Zkondensuj wątek 0/80 + 📋 Kopiuj Kapsułę). Wtyczka Chrome bez zmian: 3.0.71. verify:relay298 26/26 PASS, PHP 8.4/8.5 65/65 OK, koszt API $0.0000.
 
 ### #297 | 2026-12-30 11:01 | v1.20261230.110137 | commit: `44153ad`
 PROMPT #297: Odblokowanie sesji logowania Mammouth.ai wewnątrz wbudowanego okna iframe HQ — wtyczka Chrome 3.0.71 (uprawnienie cookies oraz host_permissions mammouth.ai/*.mammouth.ai zachowane bez zmian, identyczne co do bajtu). W background.js i ready.js dodano celowany synchronizator unlockMammouthIframeCookies() działający wyłącznie dla mammouth.ai i *.mammouth.ai: przepisuje ciasteczka na sameSite=no_restriction i secure=true (z obsługą hostOnly / prefiksu __Host- bez pola domain), zapisuje bliźniaczy wpis CHIPS z partitionKey https://lukjohn.com i uruchamia się w onInstalled/onStartup, na żądanie HQ_UNLOCK_MAMMOUTH_COOKIES oraz w chrome.cookies.onChanged ze strażą anty-pętlową. W content-mammouth.js (all_frames) dodano HQ_UNLOCK_MAMMOUTH_COOKIES, document.hasStorageAccess()/requestStorageAccess() (+ jednorazowy listener pointerdown/click) oraz jednorazowy przeskok location.replace na /app/a/389390 z flagą sessionStorage. W src/original-web.tsx dodano pre-mount HQ_UNLOCK_MAMMOUTH_COOKIES (max 250 ms), przycisk Zsynchronizuj sesję z ikoną SVG IconKey wyłącznie dla Mammouth oraz allow="... storage-access ..." na iframe, bez utraty wbudowanego widoku inline z #296 (0 window.open, 0 popupów). Synchronizacja Windows 29/29 SHA-256 przed wdrożeniem. verify:mammouth297 31/31 PASS, verify:inline296 61/61 PASS, koszt API $0.0000.
@@ -137,14 +143,10 @@ PROMPT #278: wtyczka 3.0.66 usuwa pasek Mammouth, nie nadpisuje recznie wybraneg
 ### #277 | 2026-12-27 17:23 | v1.20261227.172309 | commit: `6c8983d`
 PROMPT #277: oczka 👁️ tylko na klik, identyczny pasek nad czatem dla kazdego dostawcy, XF#2 ukryty w modalu portfeli; wtyczka 3.0.65 bez zmian.
 
-### #276 | 2026-12-27 16:59 | v1.20261227.165954 | commit: `522a7bb`
-PROMPT #276: czysta siatka 2x3 nowrap na kafelku Extreme Pro bez bialych poduch, szeroka tablica bezpiecznikow nad Czat HQ z pelnymi nazwami, ↻ i okiem, XF#2 ukryty przy .00; wtyczka 3.0.65 bez zmian.
-
-### #275 | 2026-12-27 16:31 | v1.20261227.163133 | commit: `8c162d6`
-PROMPT #275: zamrozony kompozytor 0.00 px, tablica bezpiecznikow Extreme z kropka 🟢/🔴, kwota, ↻ i okiem; XF#2 ukryty przy $0.00; wtyczka 3.0.65 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #298 | 2026-12-30 | PROMPT #298: wdrożenie poprawki serwera — skompresowana historia lub ręczna Kapsuła Sztafety jest faktycznie przekazywana do modelu API.
+- #298 | 2026-12-30 | PROMPT #298: (1) Prawdziwa powłoka mobilna HQ Pocket Pro (Easy / Med / Full) aktywowana automatycznie na realnym viewporcie <= 820px (hook useMobileShel...
 - #297 | 2026-12-30 | PROMPT #297: Odblokowanie sesji logowania Mammouth.ai wewnątrz wbudowanego okna iframe HQ — wtyczka Chrome 3.0.71 (uprawnienie cookies oraz host_permiss...
 - #296 | 2026-12-30 | PROMPT #296: PILNY HOTFIX / revert regresji z #295 — klik ikony Ziemi (Oryginał Web) dla Genspark, Mammouth, Gemini Pro i Perplexity znów otwiera wbudow...
 - #295 | 2026-12-30 | PROMPT #295: Koniec z niedziałającym logowaniem w iframe (Mammouth / Perplexity / Gemini / Genspark) — zadokowane żywe okno natywne Docked Live Viewport...
