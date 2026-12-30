@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-30 01:42:00 UTC
-- **GENERATED_WARSAW:** 2026-12-30 02:42:00 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261230.023346
+- **GENERATED_UTC:** 2026-12-30 02:51:54 UTC
+- **GENERATED_WARSAW:** 2026-12-30 03:51:54 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261230.032338
 - **EXT_VERSION:** 3.0.68
 - **EXT_HASH:** a4a96f8a55dd6c5a59c3c3a1ad0a000d850e6c170ae6355e54f3461edb745374
-- **OFFLINE_DEMO_PACK_SHA256:** d17487885be6fc288c88a4032bd1b85a582788f8c0d6e6149431dd2a746d318a
-- **RELEASE_SBOM_SHA256:** 82eb240a44aee4fffda7aca109eaaf7eed2dd60e1fb99db0192f36c2eddc1cb3
+- **OFFLINE_DEMO_PACK_SHA256:** 378ca9f95c4ecb3e207b3ccfe552b1de1beefc08e078e9601874d8e9d5c44b36
+- **RELEASE_SBOM_SHA256:** 24d471a609446b13e73415717489e5b520d868a89ab35edef067010b15653f0d
 - **LAST_DEPLOYED_PROMPT:** #292
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
 - **NEXT_FREE_PROMPT:** #293
-- **TOTAL_WORKLOG_ENTRIES:** 341
+- **TOTAL_WORKLOG_ENTRIES:** 342
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #292 | 2026-12-30 03:23 | v1.20261230.032338 | commit: `727c9db`
+PROMPT #292: ponowne wdrożenie poprawki pastylki salda Extreme Pro — ciemniejsze tło pastylki, kontrast powyżej 6,5:1 i promień 6 px; sekcja #1 SILNIKI 164 px, przesunięcie kompozytora 0,00 px. Ujednolicona wersja wtyczki Chrome 3.0.68 w roadmapie, wtyczka i ext_hash bez zmian. Testy extreme292 24/24, engines267 35/35, mammouth268 31/31 oraz weryfikacja dokumentacji zaliczone. Kopia zapasowa przed wdrożeniem, chronione zasoby serwera bez zmian, koszt API $0.0000.
 
 ### #292 | 2026-12-30 02:33 | v1.20261230.023346 | commit: `8da1c9b`
 PROMPT #292: Wielka Nocna Polerka UI/UX Extreme Pro i naprawa okna 🌐 Oryginał — wszystkie karty dostawców Extreme w 1 rzędzie na PC (>=1500px) z oczkiem 👁️ (modal) i sortowaniem portfeli z saldem >$0 na początku, 3-4 zwarte karty wykresów modeli w rzędzie (wiersz ~415px, 🏆#1, + Wybierz 22px), dolna tabela z kolumną 🏆 Najtaniej 295px bez ucinania (~X/$10), pełną szerokością Pozostałe portale, 3-warstwowym sortowaniem IQ ▼ (zmierzone > wariant > brak pomiaru) i bez pustych pigułek UncensuredAI, kafelek Extreme Pro w #1 SILNIKI z dużą pastylką salda + PLN NBP, 6 slotami malejąco po USD i diodami LED 8px CSS, wtyczka Chrome 3.0.68 (rules.json mammouth.ai/perplexity.ai, HQ_FRAME_READY) oraz osłona 2.5 s anty-martwy-iframe + Pop-out w 🌐 Oryginał; naprawa synchronizacji night-audit.md z mirrorem; verify:extreme292 24/24 PASS.
@@ -140,11 +143,9 @@ PROMPT #271: pasek HQ Mammouth na body bez mrugania, ramka Oryginał, kokpit Gem
 ### #270 | 2026-12-27 01:37 | v1.20261227.013715 | commit: `779c044`
 PROMPT #270: kompaktowa ikona 🌐 obok ↻ Limity na kaflach #1 SILNIKI (bez nakładania na „0 dziś”), saldo Mammouth z puli $9.00/mies. (max $3/3h) zamiast „API: brak danych”, ukryty pusty XF#2 na kafelku Extreme Pro, night-audit z powrotem do 100% PASS; wtyczka 3.0.64 bez zmian.
 
-### #269 | 2026-12-26 23:21 | v1.20261226.232117 | commit: `a29712e`
-PROMPT #269: jednolity kompozytor Czat HQ dla wszystkich silników w #1 SILNIKI (klik kafelka nigdy nie otwiera osadzonego webchatu), opcjonalny „🌐 Oryginał” dla silników Web z „← Wróć do okna HQ” (Mammouth 389390 jako karta sterowania), logo HQ i świeży start = Genspark AI Chat · Gemini 4 Carbon, wybierak: Mammouth Web / Mammouth API, auto-saldo Mammouth na starcie; wtyczka Chrome 3.0.64 z centralnym paskiem HQ nad polem czatu mammouth.ai (Carbon/Opus/Sol/Wył, 🌐 Sieć ON/OFF, 😎 Asystent HQ); commit a29712e, ext 3.0.64; verify:home269 38/38, SUITE 53 8/8, #1 SILNIKI 162 px, verify:live 100% PASS.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #292 | 2026-12-30 | PROMPT #292: ponowne wdrożenie poprawki pastylki salda Extreme Pro — ciemniejsze tło pastylki, kontrast powyżej 6,5:1 i promień 6 px; sekcja #1 SILNIKI...
 - #292 | 2026-12-30 | PROMPT #292: Wielka Nocna Polerka UI/UX Extreme Pro i naprawa okna 🌐 Oryginał — wszystkie karty dostawców Extreme w 1 rzędzie na PC (>=1500px) z oczkie...
 - #291 | 2026-12-29 | PROMPT #291: kompleksowa modernizacja Extreme Pro — nieobciete przyciski + Wybierz (22px, overflow: visible), kolorowe pigulki cenowe z kwota PLN, mnozn...
 - #290 | 2026-12-29 | PROMPT #290: dolny katalog Extreme w jednej linii 34 px na model i na oferte (widok zgrupowany i 128 ofert), osobna kolumna szybkosci, jeden kompaktowy...
