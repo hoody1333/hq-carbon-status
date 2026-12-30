@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-30 02:51:54 UTC
-- **GENERATED_WARSAW:** 2026-12-30 03:51:54 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261230.032338
+- **GENERATED_UTC:** 2026-12-30 03:56:10 UTC
+- **GENERATED_WARSAW:** 2026-12-30 04:56:10 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261230.045340
 - **EXT_VERSION:** 3.0.68
 - **EXT_HASH:** a4a96f8a55dd6c5a59c3c3a1ad0a000d850e6c170ae6355e54f3461edb745374
-- **OFFLINE_DEMO_PACK_SHA256:** 378ca9f95c4ecb3e207b3ccfe552b1de1beefc08e078e9601874d8e9d5c44b36
-- **RELEASE_SBOM_SHA256:** 24d471a609446b13e73415717489e5b520d868a89ab35edef067010b15653f0d
-- **LAST_DEPLOYED_PROMPT:** #292
+- **OFFLINE_DEMO_PACK_SHA256:** 8b81f5ed27b31fa233687291b6e65eeb6f64e6af2fa8ebb9a554cbf79e1926de
+- **RELEASE_SBOM_SHA256:** 9a4e53bb14e2f420f60e2ed6762d54287571997fcdfb26a653b7904ceefb8a91
+- **LAST_DEPLOYED_PROMPT:** #293
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #293
-- **TOTAL_WORKLOG_ENTRIES:** 342
+- **NEXT_FREE_PROMPT:** #294
+- **TOTAL_WORKLOG_ENTRIES:** 343
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #293 | 2026-12-30 04:53 | v1.20261230.045340 | commit: `01921ad`
+PROMPT #293: Million-Dollar Mobile UI 2026 (HQ Pocket Pro: 3 tryby telefonu Easy / Med / Full w localStorage hq_mobile_tier z domyślnym Easy, jednowierszowy topbar 50 px z przełącznikiem Easy|Med|Full, pigułką portfela i dolną szufladką ⋯ zamykaną na backdrop/Esc, kapsuła kompozytora 18 px, poziomy pasek pigułek Medium, składany akordeon Full, 5-kolumnowy dolny pasek nawigacji, twarda izolacja desktopowego ProviderComposerBar, Krok 1..4 i pływającego PocketPcSwitch) + wielowarstwowa ikona SVG CosmicEarthIcon (useId, gradient oceanu, kontynenty, aureola atmosfery) zamiast surowego emoji 🌐 w Oryginał Web, przełączniku Sieć i odznace Dozwolone API (0.00 px shift na PC, #1 SILNIKI <= 168 px) + helper prod-fetch.mjs uodparniający odczyty produkcji (#222/#267) na stronę weryfikacji hostingu. Wtyczka Chrome 3.0.68 i ext_hash bez zmian. verify:mobile293 18/18 PASS (Chromium 384/360/1440 px), koszt API $0.0000.
 
 ### #292 | 2026-12-30 03:23 | v1.20261230.032338 | commit: `727c9db`
 PROMPT #292: ponowne wdrożenie poprawki pastylki salda Extreme Pro — ciemniejsze tło pastylki, kontrast powyżej 6,5:1 i promień 6 px; sekcja #1 SILNIKI 164 px, przesunięcie kompozytora 0,00 px. Ujednolicona wersja wtyczki Chrome 3.0.68 w roadmapie, wtyczka i ext_hash bez zmian. Testy extreme292 24/24, engines267 35/35, mammouth268 31/31 oraz weryfikacja dokumentacji zaliczone. Kopia zapasowa przed wdrożeniem, chronione zasoby serwera bez zmian, koszt API $0.0000.
@@ -140,11 +143,9 @@ PROMPT #272: naprawa zgniecionego kafelka OpenRouter (klikaly naglowek + kolumna
 ### #271 | 2026-12-27 13:49 | v1.20261227.134949 | commit: `caa7e26`
 PROMPT #271: pasek HQ Mammouth na body bez mrugania, ramka Oryginał, kokpit Gemini/XF#2/modal Extreme Pro, radar kluczy HIGH; wtyczka 3.0.65.
 
-### #270 | 2026-12-27 01:37 | v1.20261227.013715 | commit: `779c044`
-PROMPT #270: kompaktowa ikona 🌐 obok ↻ Limity na kaflach #1 SILNIKI (bez nakładania na „0 dziś”), saldo Mammouth z puli $9.00/mies. (max $3/3h) zamiast „API: brak danych”, ukryty pusty XF#2 na kafelku Extreme Pro, night-audit z powrotem do 100% PASS; wtyczka 3.0.64 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #293 | 2026-12-30 | PROMPT #293: Million-Dollar Mobile UI 2026 (HQ Pocket Pro: 3 tryby telefonu Easy / Med / Full w localStorage hq_mobile_tier z domyślnym Easy, jednowiers...
 - #292 | 2026-12-30 | PROMPT #292: ponowne wdrożenie poprawki pastylki salda Extreme Pro — ciemniejsze tło pastylki, kontrast powyżej 6,5:1 i promień 6 px; sekcja #1 SILNIKI...
 - #292 | 2026-12-30 | PROMPT #292: Wielka Nocna Polerka UI/UX Extreme Pro i naprawa okna 🌐 Oryginał — wszystkie karty dostawców Extreme w 1 rzędzie na PC (>=1500px) z oczkie...
 - #291 | 2026-12-29 | PROMPT #291: kompleksowa modernizacja Extreme Pro — nieobciete przyciski + Wybierz (22px, overflow: visible), kolorowe pigulki cenowe z kwota PLN, mnozn...
