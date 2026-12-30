@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-30 05:27 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261230.045340
+- **WYGENEROWANO:** 2026-12-30 06:10 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261230.055101
 - **EXT_VERSION:** 3.0.68
-- **COMMIT:** 01921ad
-- **WYNIK:** 489/490 kontroli — 99.8% ❌
+- **COMMIT:** 4848c2f
+- **WYNIK:** 491/491 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -13,11 +13,11 @@
 | # | Obszar | Kontrole | Status |
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 9/9 | ✅ ZALICZONE |
-| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 48/48 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
+| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 49/49 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 55/55 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 31/31 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
-| 6 | Backend PHP + SQLite (read-only SSH) | 140/141 | ❌ DO NAPRAWY |
+| 6 | Backend PHP + SQLite (read-only SSH) | 141/141 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 41/41 | ✅ ZALICZONE |
 | 8 | Dziennik Prac + Carbon Feed | 141/141 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
@@ -143,6 +143,7 @@
 - ✅ PROMPT #234: wybierak i rejestr silników nie wołają AI
 - ✅ PROMPT #292: verify-extreme-292.mjs 100% PASS (24 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #293: verify-mobile-earth-293.mjs 100% PASS (18 PASS, 0 FAIL, $0.0000)
+- ✅ PROMPT #294: verify-polish-294.mjs 100% PASS (54 PASS, 0 FAIL, $0.0000)
 
 ### 3. Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX
 - ✅ Zero napisów Low/Med/Hi/Medium/Podstawowy/Średni/Rozszerzony w UI (tylko LOW · MED · HIGH · XHIGH · MAX; wyjątek #217: karta AI Studio · Helium Low | Med | Hi | XHi)
@@ -286,7 +287,7 @@
 - ✅ PROMPT #222 (HQ-01): runtime PHP produkcji — HTTP 8.4.29 (wspierane alt-php84/85; CLI 8.1.34) (minimum HQ 8.1; plan migracji w docs/HQ-01-php-i-odtwarzanie.md)
 - ✅ PROMPT #222 (HQ-01): runbook podaje aktualną wersję runtime produkcji (8.1.34)
 - ✅ PROMPT #222 (HQ-01): scripts/dr-restore-drill.mjs + npm run verify:dr
-- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 5.704 ms, PHP 8.4.29, izolowana sieć, $0.0000)
+- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 5.652 ms, PHP 8.4.29, izolowana sieć, $0.0000)
 - ✅ PROMPT #222 (HQ-01) DOWÓD POZYTYWNY: odtworzona instancja — logowanie i sesja 365 dni, pieczęć SHA-512 = źródło, Hub + Master-Biblia, załącznik (SHA-256 bajtów), kolejka Batch in_progress, eksport Huba i DOCX, czat SSE na atrapie
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #1: usunięty plik załącznika → weryfikator zgłasza brak, endpoint media zwraca 404 (nie fałszywe 200)
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #2: ucięta / uszkodzona kopia SQLite → odmowa (integrity_check ≠ ok), brak pustej bazy w celu
@@ -353,7 +354,7 @@
 - ✅ PROMPT #256: XField nie jest liczony jako płatny OpenRouter (brak pomarańczowego banera)
 - ✅ PROMPT #259: npm run verify:ui259 100% PASS z NEG#1–NEG#4 (28/28, $0.0000)
 - ✅ PROMPT #260: npm run verify:extreme260 100% PASS z NEG#1–NEG#4 (42 PASS, 0 FAIL, $0.0000)
-- ❌ PROMPT #261: npm run verify:bunker261 100% PASS z anty-SSRF, 403/409 i skanerami (36 PASS, 2 FAIL, $0.0000)
+- ✅ PROMPT #261: npm run verify:bunker261 100% PASS z anty-SSRF, 403/409 i skanerami (38 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #262: npm run verify:catalog262 100% PASS z NEG#1–4 (14 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #263: npm run verify:voice263 100% PASS z NEG#1–5 (25 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #264: npm run verify:coach264 100% PASS z NEG#1–4 (26 PASS, 0 FAIL, $0.0000)
@@ -455,7 +456,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261230.045340)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261230.055101)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°

@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-30 03:56:10 UTC
-- **GENERATED_WARSAW:** 2026-12-30 04:56:10 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261230.045340
+- **GENERATED_UTC:** 2026-12-30 04:54:23 UTC
+- **GENERATED_WARSAW:** 2026-12-30 05:54:23 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261230.055101
 - **EXT_VERSION:** 3.0.68
 - **EXT_HASH:** a4a96f8a55dd6c5a59c3c3a1ad0a000d850e6c170ae6355e54f3461edb745374
-- **OFFLINE_DEMO_PACK_SHA256:** 8b81f5ed27b31fa233687291b6e65eeb6f64e6af2fa8ebb9a554cbf79e1926de
-- **RELEASE_SBOM_SHA256:** 9a4e53bb14e2f420f60e2ed6762d54287571997fcdfb26a653b7904ceefb8a91
-- **LAST_DEPLOYED_PROMPT:** #293
+- **OFFLINE_DEMO_PACK_SHA256:** 5b3274db371809f05cf1f664cc6979197d3e02aca7c06002d8eb5624dcb3f8bd
+- **RELEASE_SBOM_SHA256:** 956d3ae5bed71282fa618805a87e2ccdc7e125b2a0076fd710a2030111684d37
+- **LAST_DEPLOYED_PROMPT:** #294
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #294
-- **TOTAL_WORKLOG_ENTRIES:** 343
+- **NEXT_FREE_PROMPT:** #295
+- **TOTAL_WORKLOG_ENTRIES:** 344
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #294 | 2026-12-30 05:51 | v1.20261230.055101 | commit: `4848c2f`
+PROMPT #294: domknięcie detali po #292/#293 — zakładka Flagowce pokazuje wyłącznie modele ze zmierzonym IQ >= 80 (bez „brak pomiaru” i „wariant”), zakładki Wszystkie/Flagowce/Fabuła zawsze sortują IQ ▼ malejąco i żadna zakładka nie przestawia sortowania na koszt, pierwszy klik 🏆 Najtaniej sortuje rosnąco ▲; dolna tabela liczy koszty według tego samego scenariusza co górne wykresy (1 strzał / Sesja 30 wiadomości / Wsad 200k) z etykietą „Koszty w tabeli wg wybranego wyżej scenariusza”; karta OpenUnc ma 3 równe przyciski ⚡ Auto | 💰 Tanio | 🚀 Szybko w siatce repeat(3, 1fr), więc wszystkie karty dostawców mają równą wysokość; HQ Pocket: płynny pionowy scroll w Easy/Med/Full i w podglądzie Widok Telefon na PC (desktopowy #1 SILNIKI nie wraca już nad telefon), zapas pod stałym kompozytorem; verify:bunker261 bez wyścigu o port php -S. Wtyczka Chrome 3.0.68 i ext_hash bez zmian. verify:polish294 54/54 PASS, koszt API $0.0000.
 
 ### #293 | 2026-12-30 04:53 | v1.20261230.045340 | commit: `01921ad`
 PROMPT #293: Million-Dollar Mobile UI 2026 (HQ Pocket Pro: 3 tryby telefonu Easy / Med / Full w localStorage hq_mobile_tier z domyślnym Easy, jednowierszowy topbar 50 px z przełącznikiem Easy|Med|Full, pigułką portfela i dolną szufladką ⋯ zamykaną na backdrop/Esc, kapsuła kompozytora 18 px, poziomy pasek pigułek Medium, składany akordeon Full, 5-kolumnowy dolny pasek nawigacji, twarda izolacja desktopowego ProviderComposerBar, Krok 1..4 i pływającego PocketPcSwitch) + wielowarstwowa ikona SVG CosmicEarthIcon (useId, gradient oceanu, kontynenty, aureola atmosfery) zamiast surowego emoji 🌐 w Oryginał Web, przełączniku Sieć i odznace Dozwolone API (0.00 px shift na PC, #1 SILNIKI <= 168 px) + helper prod-fetch.mjs uodparniający odczyty produkcji (#222/#267) na stronę weryfikacji hostingu. Wtyczka Chrome 3.0.68 i ext_hash bez zmian. verify:mobile293 18/18 PASS (Chromium 384/360/1440 px), koszt API $0.0000.
@@ -140,11 +143,9 @@ PROMPT #273: klik kafelka OpenRouter i Extreme Pro otwiera czysty Czat HQ z Carb
 ### #272 | 2026-12-27 14:08 | v1.20261227.140844 | commit: `2a1fe90`
 PROMPT #272: naprawa zgniecionego kafelka OpenRouter (klikaly naglowek + kolumna Regolo/Gonka) oraz osobny wybor kazdego dostawcy Extreme/Free z wlasna lista modeli i cen. Wtyczka 3.0.65 bez zmian.
 
-### #271 | 2026-12-27 13:49 | v1.20261227.134949 | commit: `caa7e26`
-PROMPT #271: pasek HQ Mammouth na body bez mrugania, ramka Oryginał, kokpit Gemini/XF#2/modal Extreme Pro, radar kluczy HIGH; wtyczka 3.0.65.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #294 | 2026-12-30 | PROMPT #294: domknięcie detali po #292/#293 — zakładka Flagowce pokazuje wyłącznie modele ze zmierzonym IQ >= 80 (bez „brak pomiaru” i „wariant”), zakła...
 - #293 | 2026-12-30 | PROMPT #293: Million-Dollar Mobile UI 2026 (HQ Pocket Pro: 3 tryby telefonu Easy / Med / Full w localStorage hq_mobile_tier z domyślnym Easy, jednowiers...
 - #292 | 2026-12-30 | PROMPT #292: ponowne wdrożenie poprawki pastylki salda Extreme Pro — ciemniejsze tło pastylki, kontrast powyżej 6,5:1 i promień 6 px; sekcja #1 SILNIKI...
 - #292 | 2026-12-30 | PROMPT #292: Wielka Nocna Polerka UI/UX Extreme Pro i naprawa okna 🌐 Oryginał — wszystkie karty dostawców Extreme w 1 rzędzie na PC (>=1500px) z oczkie...
