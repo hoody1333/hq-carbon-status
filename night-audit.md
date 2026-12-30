@@ -1,10 +1,10 @@
 # 🛡️ HQ — AUDYT NOCNY 360° (PROMPT #181)
 
-- **WYGENEROWANO:** 2026-12-30 23:38 CET (Europe/Warsaw)
-- **WERSJA_HQ:** v1.20261230.183926
+- **WYGENEROWANO:** 2026-12-31 00:56 CET (Europe/Warsaw)
+- **WERSJA_HQ:** v1.20261231.003322
 - **EXT_VERSION:** 3.0.73
-- **COMMIT:** 1a3c248
-- **WYNIK:** 496/496 kontroli — 100% PASS ✅
+- **COMMIT:** 40b334c
+- **WYNIK:** 498/498 kontroli — 100% PASS ✅
 - **METODA:** czysty Node (statyczny + runtime harness), TypeScript, Vite build, read-only SSH + prawdziwy headless Chromium (Playwright) wyłącznie w kontenerze Linux (npm run verify:browser). 0 przeglądarek na Windowsie, 0 płatnych wywołań API.
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/night-audit.md
 
@@ -13,13 +13,13 @@
 | # | Obszar | Kontrole | Status |
 |---|---|---|---|
 | 1 | Lewy pasek boczny i widoki główne | 9/9 | ✅ ZALICZONE |
-| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 54/54 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
+| 2 | Przyciski, ON/OFF i oczka [ Funkcja \| 👁️ ] | 55/55 | 🔧 WYKRYTO I NAPRAWIONO W #181 (3) |
 | 3 | Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX | 55/55 | 🔧 WYKRYTO I NAPRAWIONO W #181 (2) |
 | 4 | Kontrast CSS, łuk ::before, czerwony WYŚLIJ, procenty | 31/31 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 | 5 | Mobilny S24 Ultra (360–384px) + PWA | 24/24 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 6 | Backend PHP + SQLite (read-only SSH) | 141/141 | 🔧 WYKRYTO I NAPRAWIONO W #181 (1) |
 | 7 | Wtyczka Chrome 3.0.49 + ext-rules.json | 41/41 | ✅ ZALICZONE |
-| 8 | Dziennik Prac + Carbon Feed | 141/141 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
+| 8 | Dziennik Prac + Carbon Feed | 142/142 | 🔧 WYKRYTO I NAPRAWIONO W #181 (4) |
 
 ## PRAWDZIWY CHROMIUM E2E (npm run verify:browser)
 
@@ -27,10 +27,11 @@
 - **REALNE KLIKNIĘCIA:** 4949
 - **OCZKA 👁️:** 320 otwarć (45 unikalnych), 2250 odwiedzonych kart
 - **PC 1440x900:** 543 skanów, 21494 elementów, 0 usterek wizualnych
-- **S24 Ultra 384x854:** 191 skanów, 4293 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
+- **S24 Ultra 384x854:** 191 skanów, 4063 elementów, 0 usterek wizualnych (scrollWidth ≤ 384)
 - **BŁĘDY KONSOLI / pageerror / unhandledrejection:** 0
 - **SAMOWOLNE WYSYŁKI PROMPTÓW:** 0
-- **CZAS BIEGU:** 1387 s
+- **CZAS BIEGU:** 1371 s
+- **ZAKOŃCZONO BIEG (UTC):** 2026-12-30T23:32:30.247Z · zestawy: 53
 
 ### Usterki złapane przez Chromium i naprawione w #201
 - 🔧 Biały ekran całego HQ (RootErrorBoundary) przy niepełnej odpowiedzi /api/coding-limits — „Cannot read properties of undefined (reading 'fiveReset')” (src/coding-limits.tsx: normalizeLimits)
@@ -149,6 +150,7 @@
 - ✅ PROMPT #298: verify-mobile-relay-298.mjs 100% PASS (26 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #299: verify-sync-mobile-299.mjs 100% PASS (23 PASS, 0 FAIL, $0.0000)
 - ✅ PROMPT #300: verify-cockpit-300.mjs 100% PASS (19 PASS, 0 FAIL, $0.0000)
+- ✅ PROMPT #301: verify-mobile-scroll-301.mjs 100% PASS (27/27 PASS, 0 FAIL, $0.0000)
 
 ### 3. Matryca prawdy #168 i biegi LOW · MED · HIGH · MAX
 - ✅ Zero napisów Low/Med/Hi/Medium/Podstawowy/Średni/Rozszerzony w UI (tylko LOW · MED · HIGH · XHIGH · MAX; wyjątek #217: karta AI Studio · Helium Low | Med | Hi | XHi)
@@ -292,7 +294,7 @@
 - ✅ PROMPT #222 (HQ-01): runtime PHP produkcji — HTTP 8.4.29 (wspierane alt-php84/85; CLI 8.1.34) (minimum HQ 8.1; plan migracji w docs/HQ-01-php-i-odtwarzanie.md)
 - ✅ PROMPT #222 (HQ-01): runbook podaje aktualną wersję runtime produkcji (8.1.34)
 - ✅ PROMPT #222 (HQ-01): scripts/dr-restore-drill.mjs + npm run verify:dr
-- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 6.399 ms, PHP 8.4.29, izolowana sieć, $0.0000)
+- ✅ PROMPT #222 (HQ-01): DR drill 100% PASS (47/47, odtworzenie 6.409 ms, PHP 8.4.29, izolowana sieć, $0.0000)
 - ✅ PROMPT #222 (HQ-01) DOWÓD POZYTYWNY: odtworzona instancja — logowanie i sesja 365 dni, pieczęć SHA-512 = źródło, Hub + Master-Biblia, załącznik (SHA-256 bajtów), kolejka Batch in_progress, eksport Huba i DOCX, czat SSE na atrapie
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #1: usunięty plik załącznika → weryfikator zgłasza brak, endpoint media zwraca 404 (nie fałszywe 200)
 - ✅ PROMPT #222 (HQ-01) DOWÓD NEGATYWNY #2: ucięta / uszkodzona kopia SQLite → odmowa (integrity_check ≠ ok), brak pustej bazy w celu
@@ -461,7 +463,7 @@
 - ✅ CHANGELOG.md: zero „pending” w najnowszych wpisach (poza bieżącym przed commitem)
 - ✅ dziennik-prac/index.html = public/dziennik-prac/index.html (deploy z dist/ nie cofa wpisów)
 - ✅ Tabela Luka: godziny zgodne z timeline.json i malejąca chronologia
-- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261230.183926)
+- ✅ Tabela Luka zawiera najnowszy wpis timeline (v1.20261231.003322)
 - ✅ Nagłówek i stopka dziennika wskazują bieżącą wersję
 - ✅ Wideo ASCII palm zachowane (hq-ascii-bg, ascii-diffusion-bg.js?v=152j, hero-h-opt.mp4)
 - ✅ 3 zakładki: Tabela Luka · Carbon Feed · 🛡️ Audyt Nocny 360°
@@ -514,11 +516,11 @@
 - ✅ PROMPT #220: roadmap.md istnieje (docs/roadmap.md + mirror hq-carbon-status/roadmap.md)
 - ✅ PROMPT #220: roadmap.md = render z docs/hq-master-roadmap.json 1:1 (kopia lokalna i mirror, ten sam SHA-256 źródła)
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła eabb1d21d8a2)
+- ✅ PROMPT #220: 4. zakładka w dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 461b2282d9df)
 - ✅ PROMPT #220: dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: wszystkie 26 ID kart (HQ-00..HQ-13, BUILD-001..004, BUILD-RE-001, RE-002..RE-008) w roadmap.md ORAZ w 4. zakładce public/dziennik-prac/index.html — parytet 1:1 (ta sama kolejność)
-- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła eabb1d21d8a2)
+- ✅ PROMPT #220: 4. zakładka w public/dziennik-prac/index.html = render z tego samego źródła 1:1 (panel, przycisk, CSS, skrypt; sha256 źródła 461b2282d9df)
 - ✅ PROMPT #220: public/dziennik-prac/index.html zachowuje tło ASCII palm (hq-ascii-bg, /ascii-diffusion-bg.js?v=152j, /hero-h-opt.mp4), nagłówek i 3 dotychczasowe zakładki + dokłada 4. (generator idempotentny)
 - ✅ PROMPT #220: test negatywny wycieku — 4. zakładka public/dziennik-prac/index.html bez kluczy, prywatnych hostów/IP, maili, ścieżek serwera; cała strona bez kluczy/tokenów
 - ✅ PROMPT #220: test negatywny wycieku — docs/hq-master-roadmap.json i roadmap.md: 0 trafień (sk-xf-, sk-or-, AIza, ghp_, github_pat_, prywatny host, login serwera, katalog danych, katalog domowy, IPv4, e-mail, PEM…)
@@ -594,3 +596,4 @@
 - ✅ #252: stopka dziennika bez PHP 8.1, licznik wpisów = nagłówek = timeline
 - ✅ #252 NEGATYWNY: zatruta stopka (PHP 8.1 + 237) = FAIL
 - ✅ #252: arkusz układu tabel wstrzyknięty, kolumny nowrap, bez 999px
+- ✅ PROMPT #301: zapisany pełny verify:browser jest świeży dla bieżącego wydania (zakończony: 2026-12-30T23:32:30.247Z, poprzednie wydanie: v1.20261230.183926)

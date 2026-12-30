@@ -1,14 +1,14 @@
 # HQ — MASTER-PLAN ROZWOJU (ROADMAP · CARBON MACHINE FEED)
 
 - **ROADMAP_SCHEMA:** hq-master-roadmap/v1
-- **ROADMAP_UPDATED:** 2026-12-30 18:39 (Europe/Warsaw)
-- **ROADMAP_PROMPT:** #300
+- **ROADMAP_UPDATED:** 2026-12-31 00:35 (Europe/Warsaw)
+- **ROADMAP_PROMPT:** #301
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json (repo hoody1333/hq-lukjohn) → scripts/generate-roadmap.mjs
-- **ROADMAP_SOURCE_SHA256:** eabb1d21d8a298ad17390a7e972b91bbebd00130e7153b29c911e84274d46007
+- **ROADMAP_SOURCE_SHA256:** 461b2282d9dfcc2d4a29b096b4102da3ca4c2c996f7018b483d49e4a346ef30e
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **CARBON_FEED_RAW:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **DASHBOARD:** https://hq.lukjohn.com/dziennik-prac/#prace-do-wykonania
-- **BASELINE:** v1.20261230.183926 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.73
+- **BASELINE:** v1.20261231.003322 · HQ-05 0b99fe3/bb56d6b · #218 5754fdb/751c16e · HQ-00 bc66798 · wtyczka 3.0.73
 - **TOTAL_CARDS:** 26 (Faza I 14 · Faza II 4 · Faza III 8) + Kolejka Bieżąca 4
 - **STATUS_COUNTS:** PROPOZYCJA 0 · W KOLEJCE 0 · W TRAKCIE 0 · DO ODBIORU PRZEZ CARBONA 0 · SPRAWDZONE NA TESTOWYM 0 · WDROŻONE 26 · WYCOFANE 0
 - **PLAN_PROGRESS:** 100% (26 kart) · Kolejka 100% · Faza I 100% · Faza II 100% · Faza III 100%
@@ -871,6 +871,7 @@ Postęp: 100% · WDROŻONE 4
 - Paleta poleceń `Ctrl/⌘+K`: wyszukiwanie akcji, Hubów, rozmów i modeli; akcje konfiguracyjne tylko przełączają, wysyłka wyłącznie przez czerwony ➤ WYŚLIJ.
 - Zmiana uprawnień wtyczki (sidePanel) tylko z podbiciem wersji i żelazną kolejnością: git push → sync folderu wtyczki na dysku Luka + weryfikacja manifest.json → dopiero deploy.
 - Mobilnie (HQ Pocket): Skrzynka do odczytu i przypisania; Side Panel tylko na PC.
+- PROMPT #301 (wdrożone, v1.20261231.003322, commit 40b334c): mobilny HQ Pocket w 3-wierszowym CSS Grid — 4 akordeony Full na górze przewijanej strefy, wszystkie zakładki przewijane dotykiem, Bottom Tab Bar nie zasłania ➤ WYŚLIJ.
 
 **Kryteria odbioru — pozytywne:**
 - Zaznaczony tekst z dowolnej strony ląduje w Skrzynce z URL i datą w < 2 s; Ctrl/⌘+K otwiera paletę z każdego widoku.
@@ -883,6 +884,7 @@ Postęp: 100% · WDROŻONE 4
 **Testy:**
 - Chromium: Side Panel na fixture strony, paleta Ctrl/⌘+K, 0 × /api/chat
 - night-audit: manifest permissions diff
+- PROMPT #301: npm run verify:scroll301 27/27 PASS (360×740 i 384×854; Easy/Med/Full); dowód negatywny na #300: 15 FAIL.
 
 **Plan cofnięcia:**
 - Przywrócenie poprzedniej wersji wtyczki żelazną kolejnością; Skrzynka addytywna za flagą.

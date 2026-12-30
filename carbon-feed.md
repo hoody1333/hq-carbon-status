@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-30 22:01:59 UTC
-- **GENERATED_WARSAW:** 2026-12-30 23:01:59 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261230.183926
+- **GENERATED_UTC:** 2026-12-30 23:40:08 UTC
+- **GENERATED_WARSAW:** 2026-12-31 00:40:08 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261231.003322
 - **EXT_VERSION:** 3.0.73
 - **EXT_HASH:** 1e6f576d6a492256dbec9438ee703260214201cb2f441412804e194ae1604eb2
-- **OFFLINE_DEMO_PACK_SHA256:** c20ffa846f898987c15b4d5ec9c2c871fd59410250bcd01bb391ab6b5bb30973
-- **RELEASE_SBOM_SHA256:** f150193967d9d420400ed695e99b6684f1dc1b1939dd1e15c0209ffcc076a089
-- **LAST_DEPLOYED_PROMPT:** #300
+- **OFFLINE_DEMO_PACK_SHA256:** 72cc787dad471458f552ad8628e3ef0857ce3073575f8d2b0f40997d814624d5
+- **RELEASE_SBOM_SHA256:** 8be2224a520d246ad6e28ce1e498324064bad9ecd4bff21239140259c5d3f4b4
+- **LAST_DEPLOYED_PROMPT:** #301
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #301
-- **TOTAL_WORKLOG_ENTRIES:** 351
+- **NEXT_FREE_PROMPT:** #302
+- **TOTAL_WORKLOG_ENTRIES:** 352
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #301 | 2026-12-31 00:33 | v1.20261231.003322 | commit: `40b334c`
+PROMPT #301: przebudowa powłoki mobilnej HQ Pocket na 3-wierszowy CSS Grid (50px | minmax(0,1fr) | 58px+safe-area) z 100dvh + fallbackiem visualViewport.height i Bottom Tab Bar jako normalny Wiersz 3 (zero zasłaniania ➤ WYŚLIJ). Przeniesienie 4 akordeonów Full na górę .hq-mobile-scroll-zone (usunięta biała dziura 471–585 px, 4/4 akordeony otwierane naraz, pełny scroll dotykowy i w zakładce Extreme 🔥). verify:scroll301 27/27 PASS (negatywny dowód na #300: 12/27, 15 FAIL); pełny verify:browser 53 suity, 4949 kliknięć, 0 błędów. Desktop 1440×900 nietknięty (#1 SILNIKI 161 px), wtyczka 3.0.73 bez zmian. Koszt API $0.0000. Wdrożono 31.12.2026 o 00:35 (czas warszawski), commit 40b334c; verify:cockpit300 19/19, verify:sync299 23/23, verify:relay298 26/26, lokalny php -l 60/60, serwerowy php -l PHP 8.4 66/66 i PHP 8.5 66/66.
 
 ### #300 | 2026-12-30 18:39 | v1.20261230.183926 | commit: `1a3c248`
 PROMPT #300 (jubileusz): desktop [⚡ Easy | 🎛️ Med | 🚀 Full], domyślnie Med; pusty Pilot oszczędności w Full zwinięty do 28 px. Zawsze widoczna ⚡ Sztafeta na PC z 4 kafelkami. Wtyczka Chrome 3.0.73: ciche odświeżanie limitu Mammouth bez otwierania kart, ulepszone selektory Live Sync i ręczne 📥 Zassij otwarte karty teraz (1-klik). Wdrożono 30.12.2026 o 23:01 (czas warszawski), commit 1a3c248. Pełny verify:browser: 53 suity, 0 porażek, 0 baboli wizualnych, 0 błędów konsoli (4949 kliknięć); wcześniejsze przebiegi miały 281, 203 i 34 porażki w starszych suitach hq257/hq265/hq267/hq268, które nie nadążały za zamierzonymi zmianami UI z #277/#298 (hq257 padał też na czystym #299), dostosowano je bez osłabiania asercji. Koszt API $0.0000.
@@ -140,11 +143,9 @@ PROMPT #281: automatyczny odczyt i auto-wygaszanie 3-godzinnego limitu Mammouth 
 ### #280 | 2026-12-27 21:53 | v1.20261227.215301 | commit: `303cd0f`
 PROMPT #280: naprawa poucinanych przyciskow WYŚLIJ/SEND, Głos/Voice, Web +ON i licznika tokenow; stala siatka PL/EN dla gornego paska, #2 i #3; wtyczka 3.0.66 bez zmian.
 
-### #279 | 2026-12-27 20:12 | v1.20261227.201238 | commit: `c153e87`
-PROMPT #279: 100% zoom 1920px — skrocone chipy bezpiecznikow (XF#1/Oath/OpenUnc + —), krotki przycisk Modele/Models, stale szerokosci PL/EN, siatka Extreme Pro 10px; wtyczka 3.0.66 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #301 | 2026-12-31 | PROMPT #301: przebudowa powłoki mobilnej HQ Pocket na 3-wierszowy CSS Grid (50px | minmax(0,1fr) | 58px+safe-area) z 100dvh + fallbackiem visualViewport...
 - #300 | 2026-12-30 | PROMPT #300 (jubileusz): desktop [⚡ Easy | 🎛️ Med | 🚀 Full], domyślnie Med; pusty Pilot oszczędności w Full zwinięty do 28 px.
 - #299 | 2026-12-30 | PROMPT #299: naprawa geometrii S24 Ultra (1A: ➤ WYŚLIJ w 100% wewnątrz kapsuły na 360/384px; 1B: kompozytor na dole nad Tab Bar także na pustym czacie E...
 - #298 | 2026-12-30 | PROMPT #298: wdrożenie poprawki serwera — skompresowana historia lub ręczna Kapsuła Sztafety jest faktycznie przekazywana do modelu API.
