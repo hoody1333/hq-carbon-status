@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-30 09:33:36 UTC
-- **GENERATED_WARSAW:** 2026-12-30 10:33:36 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261230.103011
-- **EXT_VERSION:** 3.0.70
-- **EXT_HASH:** 8887131d58b5e694a86ffc8224683f3ef44456430e8ebb9919098eaee87ee681
-- **OFFLINE_DEMO_PACK_SHA256:** 82421d5a33fba4836f3ee67dd29cdcbe4596b0b18f4911c0a3fcecfc08edec3e
-- **RELEASE_SBOM_SHA256:** b6310373eb689979074317c00ad9715dbcdac303f8c8704314081f36298572a9
-- **LAST_DEPLOYED_PROMPT:** #296
+- **GENERATED_UTC:** 2026-12-30 10:14:31 UTC
+- **GENERATED_WARSAW:** 2026-12-30 11:14:31 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261230.110137
+- **EXT_VERSION:** 3.0.71
+- **EXT_HASH:** a6e982e75b9b124a30b9a14b2ba8084f24576c2ab48e7a815b3f495f03a164a2
+- **OFFLINE_DEMO_PACK_SHA256:** bf37fd65a27d0d1e40a9c0a88a0b313738663a65485f5f43e876e21610d17dea
+- **RELEASE_SBOM_SHA256:** 17b7ef35afb3c06755febae52c32ae65a71e93e1b5bdbc59f425d50910cecd83
+- **LAST_DEPLOYED_PROMPT:** #297
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #297
-- **TOTAL_WORKLOG_ENTRIES:** 346
+- **NEXT_FREE_PROMPT:** #298
+- **TOTAL_WORKLOG_ENTRIES:** 347
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -58,7 +58,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.70):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.71):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #297 | 2026-12-30 11:01 | v1.20261230.110137 | commit: `44153ad`
+PROMPT #297: Odblokowanie sesji logowania Mammouth.ai wewnątrz wbudowanego okna iframe HQ — wtyczka Chrome 3.0.71 (uprawnienie cookies oraz host_permissions mammouth.ai/*.mammouth.ai zachowane bez zmian, identyczne co do bajtu). W background.js i ready.js dodano celowany synchronizator unlockMammouthIframeCookies() działający wyłącznie dla mammouth.ai i *.mammouth.ai: przepisuje ciasteczka na sameSite=no_restriction i secure=true (z obsługą hostOnly / prefiksu __Host- bez pola domain), zapisuje bliźniaczy wpis CHIPS z partitionKey https://lukjohn.com i uruchamia się w onInstalled/onStartup, na żądanie HQ_UNLOCK_MAMMOUTH_COOKIES oraz w chrome.cookies.onChanged ze strażą anty-pętlową. W content-mammouth.js (all_frames) dodano HQ_UNLOCK_MAMMOUTH_COOKIES, document.hasStorageAccess()/requestStorageAccess() (+ jednorazowy listener pointerdown/click) oraz jednorazowy przeskok location.replace na /app/a/389390 z flagą sessionStorage. W src/original-web.tsx dodano pre-mount HQ_UNLOCK_MAMMOUTH_COOKIES (max 250 ms), przycisk Zsynchronizuj sesję z ikoną SVG IconKey wyłącznie dla Mammouth oraz allow="... storage-access ..." na iframe, bez utraty wbudowanego widoku inline z #296 (0 window.open, 0 popupów). Synchronizacja Windows 29/29 SHA-256 przed wdrożeniem. verify:mammouth297 31/31 PASS, verify:inline296 61/61 PASS, koszt API $0.0000.
 
 ### #296 | 2026-12-30 10:30 | v1.20261230.103011 | commit: `e1fa074`
 PROMPT #296: PILNY HOTFIX / revert regresji z #295 — klik ikony Ziemi (Oryginał Web) dla Genspark, Mammouth, Gemini Pro i Perplexity znów otwiera wbudowany pełnowymiarowy iframe WEWNĄTRZ obszaru roboczego HQ (pod paskami #1/#2/#3, na prawo od lewego menu), z mostkiem wtyczki liczącym tokeny. Całkowicie usunięte automatyczne otwieranie zewnętrznego okna popup (window.open / HQ_OPEN_DOCKED_WEB) i Karta Dokowania; żaden timer 2.5 s nie ukrywa ani nie zastępuje iframe. URL-e: Genspark https://www.genspark.ai/agents?type=ai_chat, Mammouth https://mammouth.ai/app/a/389390, Gemini https://gemini.google.com/app, Perplexity https://www.perplexity.ai/. Pasek 32 px nad iframe: ← Wróć do okna HQ, licznik sesji / status mostka tokenów, ⟳ Odśwież, ręczny ↗ Otwórz w karcie obok (zwykły link target=_blank); usunięty znak okna spoza BMP. Wtyczka Chrome 3.0.70 (permissions i host_permissions identyczne co do bajtu względem 3.0.69); reguły DNR rules.json zdejmujące X-Frame-Options/CSP na sub_frame obejmują genspark.ai, *.genspark.ai, gemini.google.com, perplexity.ai, *.perplexity.ai, mammouth.ai, *.mammouth.ai; content scripts z all_frames: true bez zmian. Nowy test anty-popup verify:inline296 61/61 PASS; bramka verify:docked295 w night-audit zastąpiona przez verify:inline296, verify-docked-web-295.mjs wycofany. Synchronizacja lokalnego folderu wtyczki 29/29 plików 100% SHA-256 przed wdrożeniem. Koszt API $0.0000.
@@ -140,11 +143,9 @@ PROMPT #276: czysta siatka 2x3 nowrap na kafelku Extreme Pro bez bialych poduch,
 ### #275 | 2026-12-27 16:31 | v1.20261227.163133 | commit: `8c162d6`
 PROMPT #275: zamrozony kompozytor 0.00 px, tablica bezpiecznikow Extreme z kropka 🟢/🔴, kwota, ↻ i okiem; XF#2 ukryty przy $0.00; wtyczka 3.0.65 bez zmian.
 
-### #274 | 2026-12-27 16:03 | v1.20261227.160334 | commit: `c394ce4`
-PROMPT #274: prawdziwa etykieta aktywnego dostawcy pod polem czatu, jednolity pasek bez skakania i uporzadkowana Karta Bojowa z prawdziwym dopasowaniem modeli do kluczy. Wtyczka 3.0.65 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #297 | 2026-12-30 | PROMPT #297: Odblokowanie sesji logowania Mammouth.ai wewnątrz wbudowanego okna iframe HQ — wtyczka Chrome 3.0.71 (uprawnienie cookies oraz host_permiss...
 - #296 | 2026-12-30 | PROMPT #296: PILNY HOTFIX / revert regresji z #295 — klik ikony Ziemi (Oryginał Web) dla Genspark, Mammouth, Gemini Pro i Perplexity znów otwiera wbudow...
 - #295 | 2026-12-30 | PROMPT #295: Koniec z niedziałającym logowaniem w iframe (Mammouth / Perplexity / Gemini / Genspark) — zadokowane żywe okno natywne Docked Live Viewport...
 - #294 | 2026-12-30 | PROMPT #294: domknięcie detali po #292/#293 — zakładka Flagowce pokazuje wyłącznie modele ze zmierzonym IQ >= 80 (bez „brak pomiaru” i „wariant”), zakła...
