@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-29 22:25:17 UTC
-- **GENERATED_WARSAW:** 2026-12-29 23:25:17 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261229.223445
-- **EXT_VERSION:** 3.0.67
-- **EXT_HASH:** 15b02d18f258dd2f53189318f504bfa5abb3400596564221dfbfab8b571fc889
-- **OFFLINE_DEMO_PACK_SHA256:** fa04945943c41f8c53ad4b4c24ccc9c7115820867fff1872073a258eddc56d49
-- **RELEASE_SBOM_SHA256:** efbadc1dd9eb4fbd1121c73ea97ea928e2e96ba5f5da31828d73c390aeaf3860
-- **LAST_DEPLOYED_PROMPT:** #291
+- **GENERATED_UTC:** 2026-12-30 01:42:00 UTC
+- **GENERATED_WARSAW:** 2026-12-30 02:42:00 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261230.023346
+- **EXT_VERSION:** 3.0.68
+- **EXT_HASH:** a4a96f8a55dd6c5a59c3c3a1ad0a000d850e6c170ae6355e54f3461edb745374
+- **OFFLINE_DEMO_PACK_SHA256:** d17487885be6fc288c88a4032bd1b85a582788f8c0d6e6149431dd2a746d318a
+- **RELEASE_SBOM_SHA256:** 82eb240a44aee4fffda7aca109eaaf7eed2dd60e1fb99db0192f36c2eddc1cb3
+- **LAST_DEPLOYED_PROMPT:** #292
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #292
-- **TOTAL_WORKLOG_ENTRIES:** 340
+- **NEXT_FREE_PROMPT:** #293
+- **TOTAL_WORKLOG_ENTRIES:** 341
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -58,7 +58,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.67):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.68):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #292 | 2026-12-30 02:33 | v1.20261230.023346 | commit: `8da1c9b`
+PROMPT #292: Wielka Nocna Polerka UI/UX Extreme Pro i naprawa okna 🌐 Oryginał — wszystkie karty dostawców Extreme w 1 rzędzie na PC (>=1500px) z oczkiem 👁️ (modal) i sortowaniem portfeli z saldem >$0 na początku, 3-4 zwarte karty wykresów modeli w rzędzie (wiersz ~415px, 🏆#1, + Wybierz 22px), dolna tabela z kolumną 🏆 Najtaniej 295px bez ucinania (~X/$10), pełną szerokością Pozostałe portale, 3-warstwowym sortowaniem IQ ▼ (zmierzone > wariant > brak pomiaru) i bez pustych pigułek UncensuredAI, kafelek Extreme Pro w #1 SILNIKI z dużą pastylką salda + PLN NBP, 6 slotami malejąco po USD i diodami LED 8px CSS, wtyczka Chrome 3.0.68 (rules.json mammouth.ai/perplexity.ai, HQ_FRAME_READY) oraz osłona 2.5 s anty-martwy-iframe + Pop-out w 🌐 Oryginał; naprawa synchronizacji night-audit.md z mirrorem; verify:extreme292 24/24 PASS.
 
 ### #291 | 2026-12-29 22:34 | v1.20261229.223445 | commit: `10d309f`
 PROMPT #291: kompleksowa modernizacja Extreme Pro — nieobciete przyciski + Wybierz (22px, overflow: visible), kolorowe pigulki cenowe z kwota PLN, mnoznikiem × i NAJDROZEJ + legenda, uczciwa kropka salda ($0.00 = ⚪ $0, >$0 = 🟢), SSOT stawek gora === dol, sortowanie IQ (76 > 72, kolumna 120px), Tarcza Prawdy Cenzury (Zero filtra API vs Filtr GPU), 4 nowi dostawcy (Lyber.ai micro-USDC, Featherless.ai, RedPill.ai TEE, UncensuredAI), X-OU-Strategy oraz pasek ratunkowy GPU (content_policy_violation, $0.00) w Czat HQ; wtyczka 3.0.67 bez zmian.
@@ -140,11 +143,9 @@ PROMPT #270: kompaktowa ikona 🌐 obok ↻ Limity na kaflach #1 SILNIKI (bez na
 ### #269 | 2026-12-26 23:21 | v1.20261226.232117 | commit: `a29712e`
 PROMPT #269: jednolity kompozytor Czat HQ dla wszystkich silników w #1 SILNIKI (klik kafelka nigdy nie otwiera osadzonego webchatu), opcjonalny „🌐 Oryginał” dla silników Web z „← Wróć do okna HQ” (Mammouth 389390 jako karta sterowania), logo HQ i świeży start = Genspark AI Chat · Gemini 4 Carbon, wybierak: Mammouth Web / Mammouth API, auto-saldo Mammouth na starcie; wtyczka Chrome 3.0.64 z centralnym paskiem HQ nad polem czatu mammouth.ai (Carbon/Opus/Sol/Wył, 🌐 Sieć ON/OFF, 😎 Asystent HQ); commit a29712e, ext 3.0.64; verify:home269 38/38, SUITE 53 8/8, #1 SILNIKI 162 px, verify:live 100% PASS.
 
-### #268 | 2026-12-26 16:47 | v1.20261226.164754 | commit: `ee79143`
-PROMPT #268: nowy silnik Mammouth na pozycji #2 w #1 SILNIKI (7 kolorowych kafli w jednym rzędzie, sekcja 168 px), Mammouth Web (abonament) i Mammouth API (pula miesięczna, blokowana przez $0.00 i Hub local_only), salda „Zostało X% (zużyte Y%)”, obrazy przez API, Sąd i Rada; wtyczka Chrome 3.0.63 (mammouth.ai: Modele rozumowania zamiast Auto, pin Carbon/Opus, licznik 3 h); SUITE 52, verify:mammouth268.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #292 | 2026-12-30 | PROMPT #292: Wielka Nocna Polerka UI/UX Extreme Pro i naprawa okna 🌐 Oryginał — wszystkie karty dostawców Extreme w 1 rzędzie na PC (>=1500px) z oczkie...
 - #291 | 2026-12-29 | PROMPT #291: kompleksowa modernizacja Extreme Pro — nieobciete przyciski + Wybierz (22px, overflow: visible), kolorowe pigulki cenowe z kwota PLN, mnozn...
 - #290 | 2026-12-29 | PROMPT #290: dolny katalog Extreme w jednej linii 34 px na model i na oferte (widok zgrupowany i 128 ofert), osobna kolumna szybkosci, jeden kompaktowy...
 - #289 | 2026-12-29 | PROMPT #289: oczka 👁️ z podpowiedzia i odznaki IQ/klasy na 10 kartach Extreme Pro, kokpit katalogu 1 model = 1 wiersz z 6 zakladkami i ludzkim kosztem...
