@@ -1,16 +1,16 @@
 # HQ ARCHITECTURE STATUS & CHRONOLOGICAL WORKLOG (CARBON MACHINE FEED)
 
-- **GENERATED_UTC:** 2026-12-30 23:40:08 UTC
-- **GENERATED_WARSAW:** 2026-12-31 00:40:08 Europe/Warsaw
-- **LIVE_VERSION:** v1.20261231.003322
-- **EXT_VERSION:** 3.0.73
-- **EXT_HASH:** 1e6f576d6a492256dbec9438ee703260214201cb2f441412804e194ae1604eb2
-- **OFFLINE_DEMO_PACK_SHA256:** 72cc787dad471458f552ad8628e3ef0857ce3073575f8d2b0f40997d814624d5
-- **RELEASE_SBOM_SHA256:** 8be2224a520d246ad6e28ce1e498324064bad9ecd4bff21239140259c5d3f4b4
-- **LAST_DEPLOYED_PROMPT:** #301
+- **GENERATED_UTC:** 2026-12-31 06:54:21 UTC
+- **GENERATED_WARSAW:** 2026-12-31 07:54:21 Europe/Warsaw
+- **LIVE_VERSION:** v1.20261231.051222
+- **EXT_VERSION:** 3.0.74
+- **EXT_HASH:** 446d6bda4b4e317819a0b6c1184daaa590f7c326851aaed4ff860c07841bcc89
+- **OFFLINE_DEMO_PACK_SHA256:** a7034e559e55e8d4a0d526b231534af3c7ef3eedb05905ee1c2fed1c9368836c
+- **RELEASE_SBOM_SHA256:** e069c370d811276dce8b5ff33e76179bffc943de06ad934eea5fd7a1a050e395
+- **LAST_DEPLOYED_PROMPT:** #302
 - **LAST_DOCS_PROMPT:** #252 (dokumentacja, bez nowego wydania)
-- **NEXT_FREE_PROMPT:** #302
-- **TOTAL_WORKLOG_ENTRIES:** 352
+- **NEXT_FREE_PROMPT:** #303
+- **TOTAL_WORKLOG_ENTRIES:** 353
 - **PUBLIC_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/carbon-feed.md
 - **ROADMAP_RAW_MIRROR:** https://raw.githubusercontent.com/hoody1333/hq-carbon-status/main/roadmap.md
 - **ROADMAP_SOURCE:** docs/hq-master-roadmap.json → scripts/generate-roadmap.mjs (Zasada Zamknięcia + Negatywny Weryfikator, Kolejka #217–#221, Faza I HQ-00..HQ-13, Faza II BUILD-001..004, Faza III BUILD-RE-001 + RE-002..RE-008)
@@ -58,7 +58,7 @@
 3. **OpenRouter Free Selector ($0.00 · 1000 req/day):** 15 curated `:free` models grouped into `FREE-A / FREE-B / FREE-C`, sorted by intelligence (`🏆▼`) with IQ badge, context window, and paid `Failover` / `:online` plugins strictly locked off on $0 engines.
 4. **Perplexity Pro ($0.00) Full Selector:** 9 unlocked models (Najlepszy, Gemini 4 Neon, Claude Sonnet 5.5, GPT-6.2 Sol, Grok 4.7, Gemini Helium, GLM 5.3, Kimi K3, Nemotron 3.5 Super VL) + `Szukaj / Computer` mode switch, Max models hard-locked, clean DOM citation formatting.
 5. **9 Style Personas (UI + Backend):** Custom `🎭 Styl` dropdown with 9 personas including Concierge Podróży, Śledczy & Audytor, Konsylium Medyczne, Native Copywriter PL⇄EN — natively injected on the backend for API calls and client-side for Web engines.
-6. **Chrome Extension Auto-Update (v3.0.73):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
+6. **Chrome Extension Auto-Update (v3.0.74):** `HQ_AUTO_RELOAD_ACK`-verified reload cycle (450 ms ACK timeout, 900 ms guarded reload via `sessionStorage`) + full rescue modal with 1-click `chrome://extensions` copy, `Win+R` sync command, and ZIP download; zero changes to manifest permissions.
 7. **Isolated Mobile View (HQ Pocket):** Dedicated `440px` mobile layout (Samsung S24 Ultra optimized) with single `WYŚLIJ` action and clean responsive wrapping.
 8. **Google Drive 5 TB Hub Backups:** Automated full Hub archive backups and `00_MASTER_BIBLIA` knowledge base inside the HQ build Hub.
 9. **SHA-512 Integrity & Exports:** Real-time SHA-512 seal refresh after WebChat and API writes plus clean `.md` / `.docx` export headers.
@@ -67,6 +67,9 @@
 12. **Carbon Feed Machine Mirror:** Automated `carbon-feed.md` generated on every build, exposed on `/dziennik-prac/` with 1-click Handoff copy and mirrored to public GitHub raw URL (zero secrets/hosts/code).
 
 ## RECENT PROMPTS (DETAILED — LAST 25)
+
+### #302 | 2026-12-31 05:12 | v1.20261231.051222 | commit: `09b9a8a`
+PROMPT #302: 📌 Pinezka Tematu — wspólny przypięty wątek dla Genspark Agent/Chat, Gemini Web, Mammouth, Perplexity, Extreme Pro API i AI Studio Helium (stan w localStorage + na serwerze live-sync.php?action=pin_state, dopinanie z kart przez append_to_pin z deduplikacją po hash, plakietki autora, buildPinnedUnifiedHistory przekazuje cały wątek kolejnemu silnikowi; wtyczka 3.0.74 pokazuje złotą pigułkę 📌 HQ Zbiera w prawym dolnym rogu kart AI tylko przy aktywnej Pinezce). 🎻 Orkiestra Badawcza w Białej Księdze STORM: 5 etapów (konspekt, DOI z Semantic Scholar z fallbackiem OpenAlex, pisarz sekcji, Wirtualny Recenzent #2, eksport PDF/HTML i pakiet .md pod NotebookLM). Pełny verify:browser złapał 3 regresje: #215 (belka Pinezki spychała kompozytor PC, naprawione fix1), #246 (cień pigułki przy prawej krawędzi filmu, naprawione fix2 padding-right 12 px) oraz hq256 (okno aktualizacji wtyczki przechwyciło kliknięcie oczka; hq256 osobno 0 błędów, kolejny pełny przebieg 0 błędów). verify:orchestra302 27/27, verify:scroll301 27/27. Koszt API $0.0000.
 
 ### #301 | 2026-12-31 00:33 | v1.20261231.003322 | commit: `40b334c`
 PROMPT #301: przebudowa powłoki mobilnej HQ Pocket na 3-wierszowy CSS Grid (50px | minmax(0,1fr) | 58px+safe-area) z 100dvh + fallbackiem visualViewport.height i Bottom Tab Bar jako normalny Wiersz 3 (zero zasłaniania ➤ WYŚLIJ). Przeniesienie 4 akordeonów Full na górę .hq-mobile-scroll-zone (usunięta biała dziura 471–585 px, 4/4 akordeony otwierane naraz, pełny scroll dotykowy i w zakładce Extreme 🔥). verify:scroll301 27/27 PASS (negatywny dowód na #300: 12/27, 15 FAIL); pełny verify:browser 53 suity, 4949 kliknięć, 0 błędów. Desktop 1440×900 nietknięty (#1 SILNIKI 161 px), wtyczka 3.0.73 bez zmian. Koszt API $0.0000. Wdrożono 31.12.2026 o 00:35 (czas warszawski), commit 40b334c; verify:cockpit300 19/19, verify:sync299 23/23, verify:relay298 26/26, lokalny php -l 60/60, serwerowy php -l PHP 8.4 66/66 i PHP 8.5 66/66.
@@ -140,11 +143,9 @@ PROMPT #282: Paski Paliwa 3D w #1 SILNIKI oraz zywe saldo XField #1 z GET /api/v
 ### #281 | 2026-12-28 01:06 | v1.20261228.010644 | commit: `2289039`
 PROMPT #281: automatyczny odczyt i auto-wygaszanie 3-godzinnego limitu Mammouth Web; wtyczka 3.0.67 czysci stary pasek i cicho odswieza kafelek bez recznego wchodzenia w ustawienia.
 
-### #280 | 2026-12-27 21:53 | v1.20261227.215301 | commit: `303cd0f`
-PROMPT #280: naprawa poucinanych przyciskow WYŚLIJ/SEND, Głos/Voice, Web +ON i licznika tokenow; stala siatka PL/EN dla gornego paska, #2 i #3; wtyczka 3.0.66 bez zmian.
-
 ## FULL CHRONOLOGICAL INDEX (ALL PROMPTS)
 
+- #302 | 2026-12-31 | PROMPT #302: 📌 Pinezka Tematu — wspólny przypięty wątek dla Genspark Agent/Chat, Gemini Web, Mammouth, Perplexity, Extreme Pro API i AI Studio Helium (...
 - #301 | 2026-12-31 | PROMPT #301: przebudowa powłoki mobilnej HQ Pocket na 3-wierszowy CSS Grid (50px | minmax(0,1fr) | 58px+safe-area) z 100dvh + fallbackiem visualViewport...
 - #300 | 2026-12-30 | PROMPT #300 (jubileusz): desktop [⚡ Easy | 🎛️ Med | 🚀 Full], domyślnie Med; pusty Pilot oszczędności w Full zwinięty do 28 px.
 - #299 | 2026-12-30 | PROMPT #299: naprawa geometrii S24 Ultra (1A: ➤ WYŚLIJ w 100% wewnątrz kapsuły na 360/384px; 1B: kompozytor na dole nad Tab Bar także na pustym czacie E...
